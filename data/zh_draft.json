@@ -1727,6 +1727,12 @@
   "zh_oneliner": "作者从毕加索的创作方法里借来几条经验，聊聊做 AI 智能体时怎么取舍、迭代和保持风格。",
   "zh_title": "毕加索教我的 AI 智能体开发课"
  },
+ "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7": {
+  "en_oneliner": "An interactive map for science-fiction writers to explore subgenres and story ideas, right in the browser.",
+  "en_title": "Show HN: Sci-Fi Writers' Map",
+  "zh_oneliner": "一张为科幻写作者准备的交互地图，点开就能在浏览器里探索科幻子类型与创作灵感。",
+  "zh_title": "科幻作家地图：可交互的科幻子类型探索地图"
+ },
  "https://claude.ai/artifact/87ngXjaxNhtZn587yTV6By": {
   "en_oneliner": "Drag the view to tilt a flat weather simulation into 3D and watch how the wind curls and swirls.",
   "en_title": "Why the Wind Swirls: A Weather Simulation You Can Tilt into 3D",
@@ -10882,6 +10888,12 @@
   "en_title": "Pipod: An In-Browser Coding Agent",
   "zh_oneliner": "模型直接跑在浏览器里，借助 WebGPU 在本地写代码，不用把代码发到服务器上。",
   "zh_title": "Pipod：浏览器里的 AI 编程智能体"
+ },
+ "https://pippin.chat": {
+  "en_oneliner": "Open an encrypted room in your browser — no account, no app — and message your Claude Code, Codex or opencode agents from any device.",
+  "en_title": "Show HN: Pippin – Message your agents from any device",
+  "zh_oneliner": "不用注册、不用装 App，在浏览器里开一个加密房间，就能在手机上随时给 Claude Code、Codex 等 AI 助手发消息、收回复。",
+  "zh_title": "Pippin：在任何设备上给 AI 助手发消息"
  },
  "https://pirateface.co/activity": {
   "en_oneliner": "A live peer-to-peer platform for sharing open models, no central server needed.",

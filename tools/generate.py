@@ -456,6 +456,10 @@ BLOCKED_DOMAINS = {
     # （每周提问、最后印成精装实体书，$99 起售卖页），核心产出是实体书
     # 而非浏览器里能用的工具，按售卖页口径封整个域名
     "meminto.com",
+    # 2026-11-29 02:37 CST 轮：subgrow.ai 是代运营发帖服务（每天替品牌在
+    # 自家 subreddit 发一帖，$99/月），访客在站上用不到任何工具、只能注册
+    # 购买服务，按售卖页口径封整个域名
+    "subgrow.ai",
     "opensoundconnect.app",
     # 2026-11-17 扩源实测封禁（Smol Launch 首批 50 条）：
     # talat.app 是桌面转录应用（Download for Mac/Windows）；
@@ -1979,6 +1983,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 02:37 CST 轮人工抽查封禁：Spot the Typo
+    #（headlineredline.com/spot-the-typo）是找新闻标题错字的小游戏（标题
+    # 自带 "(Game)" 后缀、页面带计时器比拼找错），除答题玩法外没有任何工具
+    # 产出，纯游戏，按游戏口径一律拦；标题门已同步加 "\(game\)" 规则；只拦
+    # 这一条链接，不封 headlineredline.com 整个域名
+    "https://headlineredline.com/spot-the-typo",
+    "https://www.headlineredline.com/spot-the-typo",
     # 2026-11-28 21:37 CST 轮人工抽查封禁：Math Frogs（mathfrogs.com）
     # 是儿童数学练习游戏（站方自述 "math practice game"，玩法是倒计时内
     # 答题让荷叶接住掉落的青蛙，计分+连对 streak），除答题玩法外没有任
@@ -3280,6 +3291,13 @@ _TITLE_BLOCK_RES = [
         # （2026-11-25 09:07 CST 轮：End User 混入热点榜；离线验过全库
         # 4831 条在库条目，只拦这一条，0 误伤；链接门同步封 enduser.fun）
         r"\ba game about\b",
+        # “(Game)”后缀（如“Show HN: Spot the Typo (Game) – …”）：标题自带
+        # “(Game)”是作者自认游戏的明确标记，网页工具标题里不会出现
+        # （2026-11-29 02:37 CST 轮：Spot the Typo 已进热点榜；离线验过
+        # 全库 5662 条在库条目，命中 2 条全是纯游戏（Spot the Typo、
+        # Everything Is Outdated），0 误伤；链接门同步封
+        # headlineredline.com/spot-the-typo）
+        r"\(game\)",
         # “GeoGuessr”（如“Show HN: GeoGuessr for Celebrity Gossip”）：
         # 标题提到 GeoGuessr 就是猜图游戏或其克隆，网页工具标题里不会出现
         # （2026-11-25 09:07 CST 轮：Where Celebs Go 混入热点榜；离线验过
