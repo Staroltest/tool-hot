@@ -489,6 +489,11 @@ BLOCKED_DOMAINS = {
     # 应用调 API 用，需申请 key 接入；站内 Try it 只是 API 试调用演示，
     # 不是浏览器里能直接用的工具），按 toklab.ai 纯 API 平台口径封整个域名
     "wikivectors.com",
+    # 2026-11-28 15:07 PST 轮：patentref.io 是美国专利 PatentsView 兼容 API
+    # （给代码调 API 查专利数据，需申请 key 接入；站内 Try it 只跑四个固定
+    # 演示请求，不是浏览器里能直接用的工具），按 toklab.ai 纯 API 平台口径
+    # 封整个域名
+    "patentref.io",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
@@ -1996,6 +2001,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 07:07 CST 轮人工抽查封禁：SUMOMARKET
+    #（moai.studio/SUMOMARKET）是寿司相扑实时预测市场游戏（下注猜胜负），
+    # 纯游戏、无工具产出，按游戏口径一律拦；页面本身也加载失败（Arena
+    # unavailable）；只拦这一条链接，不封 moai.studio 整个域名
+    "https://moai.studio/SUMOMARKET",
+    # 2026-11-29 07:07 CST 轮人工抽查封禁：lmwarden.com/leanprompt/audits
+    # 是 leanprompt 的审计报告页（32 个开源应用 LLM token 浪费审计结果
+    # 列表），是文章/报告页不是能直接用的工具；只拦这一条链接，不封
+    # lmwarden.com 整个域名（leanprompt 本身另议）
+    "https://lmwarden.com/leanprompt/audits",
+    "https://www.lmwarden.com/leanprompt/audits",
     # 2026-11-29 04:37 CST 轮热点榜自查补封：elliotbonneville.com/
     # a-715-painting 是个人博客长文（讲作者花 $715 代币让 AI 画一幅画
     # 的过程），是文章不是能直接用的工具；只拦这一条链接，不封整个域名
