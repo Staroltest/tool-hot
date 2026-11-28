@@ -1974,6 +1974,19 @@ BLOCKED_EXACT = {
     "www.smartdrugs.com.br",
     "sms-verification-number.com",
     "www.sms-verification-number.com",
+    # 2026-11-29 04:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # agentwitch.com 是在用户电脑后台运行的桌面应用（站方自述 "runs in
+    # the background on your computer"、"on your computer"、5 分钟安装），
+    # 须下载安装才能用，不是浏览器里能直接用的工具；整站就是这一个
+    # 桌面应用的营销页，根域与 www 一起封；
+    # ph7builder.com 是开源自托管约会软件（站方自述 "self-hosted PHP
+    # software"、"run it on your infrastructure"），链到的
+    # /social-dating-features 是产品功能介绍文章页；自托管工具与文章
+    # 页都不收，整站都是同一款自托管软件的介绍，根域与 www 一起封
+    "agentwitch.com",
+    "www.agentwitch.com",
+    "ph7builder.com",
+    "www.ph7builder.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -1983,6 +1996,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 04:37 CST 轮热点榜自查补封：elliotbonneville.com/
+    # a-715-painting 是个人博客长文（讲作者花 $715 代币让 AI 画一幅画
+    # 的过程），是文章不是能直接用的工具；只拦这一条链接，不封整个域名
+    "https://elliotbonneville.com/a-715-painting",
+    "https://www.elliotbonneville.com/a-715-painting",
     # 2026-11-29 04:07 CST 轮人工抽查封禁：Character Jam
     #（characterjam.com）是 AI 角色聊天娱乐页（挑两个角色、AI 让他们你一言
     # 我一语聊下去、边读边生成），除阅读消遣外没有任何工具产出（无转换、

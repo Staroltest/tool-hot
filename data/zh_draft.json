@@ -9425,6 +9425,12 @@
     "zh_oneliner": "在线生成带同步原声与口型对齐的 AI 视频，画面与声音一次成型，直接在浏览器里出片。",
     "zh_title": "Magi2AI：MAGI-2 AI 视频生成器"
   },
+  "https://magi2app.com": {
+    "en_oneliner": "Generate cinematic AI videos with the MAGI-2 model right in the browser — picture, dialogue, sound effects and music come out in sync, no local GPU needed.",
+    "en_title": "Magi2 – Cinematic MAGI-2 AI video generator with synced audio",
+    "zh_oneliner": "在浏览器里用 MAGI-2 模型生成电影级 AI 视频，画面与对白、音效、音乐一次同步生成，不用本地显卡也能出片。",
+    "zh_title": "Magi2：电影级 MAGI-2 AI 视频生成器"
+  },
   "https://magicremover.org": {
     "en_oneliner": "Brush over anything in a photo — people, text, or watermarks — and it disappears in seconds, free with no signup and no watermark.",
     "en_title": "MagicRemover: Free AI Object Remover for Photos",
@@ -12965,6 +12971,12 @@
     "zh_oneliner": "AI 乐队视频生成器，自选阵容、自搭舞台，迷你演唱会说开就开。",
     "zh_title": "Tiny Desk AI Video：AI 乐队视频生成器"
   },
+  "https://tinysfo.com": {
+    "en_oneliner": "Watch a tiny live replica of San Francisco Airport in your browser, with flights taking off and landing in real time.",
+    "en_title": "Tiny SFO: A Tiny Live Replica of SFO",
+    "zh_oneliner": "在浏览器里看旧金山机场的实时微缩复刻，航班起降动态一览无余。",
+    "zh_title": "Tiny SFO：旧金山机场实时微缩复刻"
+  },
   "https://tinyworlds.nihey.org/tinynyc": {
     "en_oneliner": "A tiny interactive version of New York City you can explore in the browser.",
     "en_title": "I built a tiny version of NYC.",
@@ -13324,6 +13336,12 @@
     "en_title": "Tutti",
     "zh_oneliner": "在线打开 PDF 乐谱直接演奏、移调，还能分享给别人，练琴不用再打印一堆谱子。",
     "zh_title": "Tutti：在线演奏与移调乐谱"
+  },
+  "https://tweenery.com": {
+    "en_oneliner": "Give it an idea or a link to a post you like, and the AI agent plans, writes, and designs Instagram carousels, TikTok slideshows, or LinkedIn image posts ready to publish.",
+    "en_title": "Tweenery",
+    "zh_oneliner": "给它一个想法或一篇喜欢的帖子链接，AI 智能体就会帮你策划、撰写并设计好可直接发布的 Instagram 轮播图、TikTok 幻灯片或 LinkedIn 图片帖。",
+    "zh_title": "Tweenery：AI 社交媒体内容创作助手"
   },
   "https://twinclips.io": {
     "en_oneliner": "Create a video of yourself in three steps without filming — a handy try if you want to make videos without getting in front of a camera.",
@@ -14230,6 +14248,12 @@
     "en_title": "2027 New Year AI: New Year photo cards",
     "zh_oneliner": "一张照片变成 2027 新年贺卡，换个背景就是新年味。",
     "zh_title": "2027 New Year AI：新年 AI 贺卡"
+  },
+  "https://www.3d-editor.com": {
+    "en_oneliner": "A 3D editor that runs entirely in the browser, following Blender's UI and shortcuts — modeling, sculpting, UV editing, materials, animation and rendering, plus free tools for 3D printing.",
+    "en_title": "3D Editor – A Blender-style 3D editor that runs in the browser",
+    "zh_oneliner": "完全在浏览器里跑的 3D 编辑器，界面和快捷键都照着 Blender 来，建模、雕刻、UV、材质、动画、渲染都能做，还能打开 .blend 文件，附带免费的 3D 打印小工具。",
+    "zh_title": "3D Editor：浏览器里的 Blender 风格 3D 编辑器"
   },
   "https://www.abc.net.au/news/2026-11-16/anti-fascist-economics-isabella-weber-cost-of-living-essentials/107382064": {
     "en_oneliner": "Economist Isabella Weber argues that \"anti-fascist economics\" would lower the cost of basic essentials, as reported by the ABC.",
@@ -16888,23 +16912,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://tweenery.com": {
-    "zh_title": "Tweenery：AI 社交媒体内容创作助手",
-    "zh_oneliner": "给它一个想法或一篇喜欢的帖子链接，AI 智能体就会帮你策划、撰写并设计好可直接发布的 Instagram 轮播图、TikTok 幻灯片或 LinkedIn 图片帖。",
-    "en_title": "Tweenery",
-    "en_oneliner": "Give it an idea or a link to a post you like, and the AI agent plans, writes, and designs Instagram carousels, TikTok slideshows, or LinkedIn image posts ready to publish."
-  },
-  "https://magi2app.com": {
-    "en_oneliner": "Generate cinematic AI videos with the MAGI-2 model right in the browser — picture, dialogue, sound effects and music come out in sync, no local GPU needed.",
-    "en_title": "Magi2 – Cinematic MAGI-2 AI video generator with synced audio",
-    "zh_oneliner": "在浏览器里用 MAGI-2 模型生成电影级 AI 视频，画面与对白、音效、音乐一次同步生成，不用本地显卡也能出片。",
-    "zh_title": "Magi2：电影级 MAGI-2 AI 视频生成器"
-  },
-  "https://www.3d-editor.com": {
-    "en_oneliner": "A 3D editor that runs entirely in the browser, following Blender's UI and shortcuts — modeling, sculpting, UV editing, materials, animation and rendering, plus free tools for 3D printing.",
-    "en_title": "3D Editor – A Blender-style 3D editor that runs in the browser",
-    "zh_oneliner": "完全在浏览器里跑的 3D 编辑器，界面和快捷键都照着 Blender 来，建模、雕刻、UV、材质、动画、渲染都能做，还能打开 .blend 文件，附带免费的 3D 打印小工具。",
-    "zh_title": "3D Editor：浏览器里的 Blender 风格 3D 编辑器"
   }
 }
