@@ -2967,6 +2967,14 @@ BLOCKED_URLS = {
     # 口径拦；标题无通用可拦的说法，只拦这一条链接，不封整个域名
     "https://scrollusign.com",
     "https://www.scrollusign.com",
+    # 2026-11-29 03:07 CST 轮人工抽查封禁：DealTeacher 的 /fake-discounts
+    # 页是调查报道（正文为“51 of 232 'was' prices we can't back up”等
+    # 研究结论，带 Published/Updated 日期），主体是文章而非工具；页内虽
+    # 有“粘贴商品链接查价”小部件，但只是文章附带的查询框，链接本身指向
+    # 的是报道页，按“不收文章”口径拦；只拦这一条链接，不封
+    # dealteacher.com 整个域名（其查价工具本身可用）
+    "https://dealteacher.com/fake-discounts",
+    "https://www.dealteacher.com/fake-discounts",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
