@@ -1983,6 +1983,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 03:37 CST 轮人工抽查封禁：The Silent Healing Room
+    #（1heal.org/silent-healing-room.html）只是一个“和陌生人一起静坐”
+    # 的静默陪伴页，没有任何工具功能（无转换、无生成、无计算、无编辑），
+    # 属体验页而非工具站，按“只收能直接用的工具网站”口径拦；实测通过
+    # （页面能打开）属于语义泄漏；只拦这一条链接，不封 1heal.org 整个域名
+    "https://1heal.org/silent-healing-room.html",
+    "https://www.1heal.org/silent-healing-room.html",
     # 2026-11-29 02:37 CST 轮人工抽查封禁：Spot the Typo
     #（headlineredline.com/spot-the-typo）是找新闻标题错字的小游戏（标题
     # 自带 "(Game)" 后缀、页面带计时器比拼找错），除答题玩法外没有任何工具

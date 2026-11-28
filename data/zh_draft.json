@@ -16894,5 +16894,17 @@
     "zh_oneliner": "给它一个想法或一篇喜欢的帖子链接，AI 智能体就会帮你策划、撰写并设计好可直接发布的 Instagram 轮播图、TikTok 幻灯片或 LinkedIn 图片帖。",
     "en_title": "Tweenery",
     "en_oneliner": "Give it an idea or a link to a post you like, and the AI agent plans, writes, and designs Instagram carousels, TikTok slideshows, or LinkedIn image posts ready to publish."
+  },
+  "https://magi2app.com": {
+    "en_oneliner": "Generate cinematic AI videos with the MAGI-2 model right in the browser — picture, dialogue, sound effects and music come out in sync, no local GPU needed.",
+    "en_title": "Magi2 – Cinematic MAGI-2 AI video generator with synced audio",
+    "zh_oneliner": "在浏览器里用 MAGI-2 模型生成电影级 AI 视频，画面与对白、音效、音乐一次同步生成，不用本地显卡也能出片。",
+    "zh_title": "Magi2：电影级 MAGI-2 AI 视频生成器"
+  },
+  "https://www.3d-editor.com": {
+    "en_oneliner": "A 3D editor that runs entirely in the browser, following Blender's UI and shortcuts — modeling, sculpting, UV editing, materials, animation and rendering, plus free tools for 3D printing.",
+    "en_title": "3D Editor – A Blender-style 3D editor that runs in the browser",
+    "zh_oneliner": "完全在浏览器里跑的 3D 编辑器，界面和快捷键都照着 Blender 来，建模、雕刻、UV、材质、动画、渲染都能做，还能打开 .blend 文件，附带免费的 3D 打印小工具。",
+    "zh_title": "3D Editor：浏览器里的 Blender 风格 3D 编辑器"
   }
 }
