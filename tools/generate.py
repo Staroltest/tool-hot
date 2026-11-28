@@ -1983,6 +1983,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 04:07 CST 轮人工抽查封禁：Character Jam
+    #（characterjam.com）是 AI 角色聊天娱乐页（挑两个角色、AI 让他们你一言
+    # 我一语聊下去、边读边生成），除阅读消遣外没有任何工具产出（无转换、
+    # 无生成文件、无计算、无编辑），属娱乐玩具而非工具站，按“只收能直接用
+    # 的工具网站”口径拦；实测通过（页面能打开）属于语义泄漏；整站就是这
+    # 一个娱乐页，根域与 www 一起封
+    "https://characterjam.com",
+    "https://www.characterjam.com",
     # 2026-11-29 03:37 CST 轮人工抽查封禁：The Silent Healing Room
     #（1heal.org/silent-healing-room.html）只是一个“和陌生人一起静坐”
     # 的静默陪伴页，没有任何工具功能（无转换、无生成、无计算、无编辑），
