@@ -2009,6 +2009,11 @@ BLOCKED_URLS = {
     # 一个娱乐页，根域与 www 一起封
     "https://characterjam.com",
     "https://www.characterjam.com",
+    # 2026-11-29 06:37 CST 轮热点榜自查补封：Venndetta
+    #（trost.co/venndetta）是每日维恩图猜谜游戏（按真实数据猜集合大小），
+    # 纯游戏、无工具产出，按“纯游戏不算工具，一律拦下”口径拦；只拦这一条
+    # 链接，不封 trost.co 整个域名
+    "https://trost.co/venndetta",
     # 2026-11-29 03:37 CST 轮人工抽查封禁：The Silent Healing Room
     #（1heal.org/silent-healing-room.html）只是一个“和陌生人一起静坐”
     # 的静默陪伴页，没有任何工具功能（无转换、无生成、无计算、无编辑），

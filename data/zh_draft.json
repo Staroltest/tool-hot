@@ -725,6 +725,12 @@
     "zh_oneliner": "一份收藏在 Internet Archive 里的老手册，讲的是给 Atari ST 电脑做的多任务操作系统，复古计算爱好者可以翻翻。",
     "zh_title": "给 Atari ST 电脑的多任务通用操作系统"
   },
+  "https://archive95.net": {
+    "en_oneliner": "Search an independent archive of the early web for pages, discs and sites that mainstream archives missed.",
+    "en_title": "Archive95, an Independent Archive of the Early Web",
+    "zh_oneliner": "搜得到主流档案馆漏掉的早期网页、光盘和旧站内容，专挖 1995 年前后的互联网遗存。",
+    "zh_title": "Archive95：可搜索的早期网络独立档案馆"
+  },
   "https://archiveofourown.org/admin_posts/36761": {
     "en_oneliner": "AO3, the fanworks archive, celebrates its 17th anniversary, and the official post looks back at the volunteer-run nonprofit community's journey so far.",
     "en_title": "Celebrating AO3's 17th Anniversary",
@@ -7834,6 +7840,12 @@
     "en_title": "Show HN: Europeana \"Generous Interface\"",
     "zh_oneliner": "给 Europeana 欧洲数字馆藏换了个慷慨界面，不用搜关键词也能漫无目的地逛出好东西。",
     "zh_title": "Europeana 慷慨界面：换个方式逛欧洲数字馆藏"
+  },
+  "https://glitchbound-jobs.pages.dev/hiring-trends": {
+    "en_oneliner": "Track open roles on 925 US-listed companies' own career sites and see who's hiring faster — or pulling back — over 7, 30 and 90 days.",
+    "en_title": "Daily Open Job Postings for 925 US Stocks",
+    "zh_oneliner": "盯着 925 家美股公司官网的招聘页，数出每家在招岗位 7 天、30 天、90 天的变化，谁在扩招、谁在收缩一目了然。",
+    "zh_title": "美股招聘趋势：925 家上市公司招人速度一览"
   },
   "https://glthr.com/riven-graph": {
     "en_oneliner": "The Riven Graph, a project page worth a click, with the details left for the curious to explore firsthand.",
