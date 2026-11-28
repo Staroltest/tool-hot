@@ -10475,6 +10475,12 @@
     "zh_oneliner": "一张可交互的全球 AI 数据中心地图，收录 217 个站点的规模、位置、用水压力与电网碳强度，每个数据都标明来源与可信度。",
     "zh_title": "OpenButterfly：追踪 AI 生态环境影响的交互地图"
   },
+  "https://opendingo.com": {
+    "en_oneliner": "Enter any URL for a free security and privacy report card: it flags hijackable third-party domains, checks basic security settings, and shows whether trackers load before consent — no account, no ads.",
+    "en_title": "OpenDingo: Free Website Security and Privacy Check",
+    "zh_oneliner": "输入任意网址就能拿到一份免费的安全与隐私体检报告，查第三方代码里可被劫持的域名、基础安全配置和追踪器是否等用户拒绝后才加载，无需注册、没有广告。",
+    "zh_title": "OpenDingo：免费网站安全与隐私检查"
+  },
   "https://openedda.is": {
     "en_oneliner": "Read both Eddas side by side in Old Norse, Icelandic, and English, passage by passage, right in your browser.",
     "en_title": "Show HN: Open Edda – Both Eddas in Parallel Old Norse, Icelandic and English",
