@@ -7313,6 +7313,12 @@
   "zh_oneliner": "粘个链接，马上拿到 11 款 Pinterest 封面设计，挑一张就能发。",
   "zh_title": "GenPin：Pinterest 封面生成"
  },
+ "https://geo.modelfold.ai": {
+  "en_oneliner": "A free check of whether AI assistants mention your brand when answering related questions, so you can see how visible your brand is to AI.",
+  "en_title": "Show HN: Free check of whether AI assistants recommend your brand",
+  "zh_oneliner": "免费查一查各家 AI 助手在回答相关问题时会不会提到你的品牌，看看你的品牌在 AI 眼里有没有存在感。",
+  "zh_title": "Modelfold：免费查 AI 助手会不会推荐你的品牌"
+ },
  "https://geoecho.ai": {
   "en_oneliner": "AI search monitoring for your brand — see how AI search engines present you.",
   "en_title": "GeoEcho",
@@ -10480,6 +10486,12 @@
   "en_title": "Orelon: AI Cinematic Video Generator",
   "zh_oneliner": "输入文字或图片就能生成电影感视频，还能控制镜头运动和画面风格，适合做短视频和营销素材。",
   "zh_title": "Orelon：AI 电影感视频生成"
+ },
+ "https://orf.github.io/locksmith": {
+  "en_oneliner": "Analyze which locks your Postgres migrations will take, running a real Postgres right in the browser, so you can spot blocking changes before they hit production.",
+  "en_title": "Show HN: Analyze Postgres migration locks in the browser, with a real Postgres",
+  "zh_oneliner": "在浏览器里跑一个真正的 Postgres，分析数据库迁移会拿哪些锁，改表之前先看会不会把线上卡住。",
+  "zh_title": "Locksmith：浏览器里分析 Postgres 迁移锁"
  },
  "https://orthosetter.com": {
   "en_oneliner": "A typesetting tool built for Orthodox church music that turns your scores into consistently formatted sheet music pages.",

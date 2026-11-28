@@ -2936,6 +2936,26 @@ BLOCKED_URLS = {
     # 规则；只拦这一条链接，不封 farworlds.com 整个域名
     "https://farworlds.com/play",
     "https://www.farworlds.com/play",
+    # 2026-11-29 00:07 CST 轮热点榜自查补封（浏览器实测确认）：两条泄漏——
+    # StreetChallenge（guess.streetchallenge.uk）是每日地图竞猜纯游戏
+    # （猜伦敦公交线路或世界河流形状），按游戏口径一律拦；Netflix Prize
+    # 挑战复盘（mquan.github.io/netflix_challenge）是“用 Claude 和 Codex
+    # 打 Netflix Prize”的研究复盘长文，页面本身是文章不是能直接用的工具
+    # 站，按“不收文章”口径拦，实测通过属于语义泄漏；标题门同步加 guess
+    # 规则（只拦竞猜游戏这一条，Netflix 复盘标题无通用可拦的说法，只拦
+    # 精确链接）；两条都不封整个域名
+    "https://guess.streetchallenge.uk",
+    "https://www.guess.streetchallenge.uk",
+    "https://mquan.github.io/netflix_challenge",
+    "https://mquan.github.io/netflix_challenge/",
+    # 2026-11-29 00:07 CST 轮热点榜自查补封（浏览器实测确认）：Scrollusign
+    #（scrollusign.com）是电子签名服务的恶搞页，站方自述 "Scrollusign is
+    # a joke: a parody of e-signature services, and nothing signed here is
+    # binding"，首页只有 Title/Text 输入框与 Seal 按钮，没有上传合同、签名
+    # 与下载签署结果的功能，不是能直接用的签署工具，按“不收玩笑/着陆页”
+    # 口径拦；标题无通用可拦的说法，只拦这一条链接，不封整个域名
+    "https://scrollusign.com",
+    "https://www.scrollusign.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -3266,6 +3286,17 @@ _TITLE_BLOCK_RES = [
         # 全库 4831 条在库条目，只拦这一条，0 误伤；链接门同步封
         # wherecelebsgo.com/games）
         r"\bgeoguessr\b",
+        # “guess a/the …”（如“Show HN: Guess a London bus route or a
+        # World River from its shape on the map”）：猜谜/竞猜游戏的明确
+        # 说法，网页工具标题里不会出现
+        # （2026-11-29 00:07 CST 轮：StreetChallenge 猜公交线路/世界河流
+        # 混入热点榜，浏览器实测确认是每日地图竞猜纯游戏；离线验过全库
+        # 5648 条在库条目，命中 6 条全是纯竞猜游戏（另 5 条是 Askingprice
+        # 猜价、EarthChasers 猜地点、Infoboxing 猜维基条目、Distroguess
+        # 猜分布形态、Matinee 猜电影年份，其中 Matinee 已被域名门封禁），
+        # 0 误伤；在榜条目新拦 5 条；链接门同步封
+        # guess.streetchallenge.uk）
+        r"\bguess\s+(a|an|the)\b",
         # “daily … puzzle”（如“Show HN: NYT style daily word/logic
         # puzzle”）：每日解谜是 NYT Wordle 类纯游戏的明确说法，网页工具
         # 标题里不会出现
