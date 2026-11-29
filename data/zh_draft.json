@@ -17368,5 +17368,23 @@
   "en_oneliner": "Play with an optical computing simulator in your browser to see how LLM weights would run on optical hardware and get a feel for optical inference.",
   "zh_title": "Optical Weight Simulator：光学硬件上的 LLM 推理模拟",
   "zh_oneliner": "在浏览器里摆弄光学计算模拟器，看看大模型的权重如何跑在光学硬件上，直观感受光计算做推理的过程。"
+ },
+ "https://hamporaai.com": {
+  "en_title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+  "en_oneliner": "Paste your brand URL once and AI builds landing pages, short videos, outreach emails and ad campaigns for you — the whole growth stack run by one autonomous system.",
+  "zh_title": "Hampora AI：自主营销操作系统",
+  "zh_oneliner": "贴一次品牌网址，AI 就自动生成落地页、短视频、获客邮件和广告投放，营销全渠道交给一个自主系统打理。"
+ },
+ "https://imageedittext.com": {
+  "en_title": "ImageEditText",
+  "en_oneliner": "Click the words inside a picture and retype them — fonts, colors and backgrounds are redrawn to match the original, so price tags, screenshot copy and posters can be fixed without redoing the design.",
+  "zh_title": "ImageEditText：图片里的文字直接改",
+  "zh_oneliner": "点一下图片里的文字就能改，字体、颜色和背景自动还原成原样，改商品价签、截图文案和海报都不用重做设计。"
+ },
+ "https://vynyo.com": {
+  "en_title": "vynyo.com",
+  "en_oneliner": "Turn a product photo into a short video, or generate images with 29 AI models — ready-made material for listings and social posts.",
+  "zh_title": "Vynyo：产品照片一键变视频",
+  "zh_oneliner": "上传一张产品照片就能生成短视频，还能在 29 个 AI 绘画模型里换风格做图，给商品详情和社媒帖子配素材。"
  }
 }
