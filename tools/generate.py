@@ -1740,6 +1740,12 @@ BLOCKED_DOMAINS = {
     # “Local LLM with Monitoring”不露安装痕迹，实测放行，人工抽查
     # 封禁（2026-11-29 10:07 CST 轮：热点榜混入，curl 实测确认）
     "compunity.ai",
+    # seailife.com：AI 工具与科技产品发现目录站（Recent Launches /
+    # Top Projects / Archive 全是链出站外的产品清单与分类页），
+    # 是目录页不是能直接用的工具本身；标题“Seailife”不露目录痕迹，
+    # 实测放行，人工抽查封禁（2026-11-29 21:37 CST 轮：热点榜第 2 条
+    # 混入，浏览器实测确认）
+    "seailife.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

@@ -17266,5 +17266,11 @@
     "zh_oneliner": "上传一张房间照片，就能得到一本重新设计后的杂志版式效果图，换个角度看看自己的房间能怎么改。",
     "en_title": "Show HN: Roomzine – Turn a Photo of Your Room into a Redesign Magazine",
     "en_oneliner": "Upload a photo of your room and get a magazine-style redesign mockup — a fresh way to see how your space could change."
+  },
+  "https://meshsprout.com": {
+    "en_oneliner": "Upload concept art or a reference photo and get an AI-generated textured 3D model; inspect it from every angle in the browser, remesh to quads, auto-rig humanoids, and export GLB or FBX for game engines and Blender.",
+    "en_title": "MeshSprout: Turn Concept Art into Textured 3D Models",
+    "zh_oneliner": "上传概念图或参考照片，AI 直接生成带贴图的 3D 模型，在浏览器里检查各个角度，还能四边面重拓扑、给人物自动绑定骨骼，导出 GLB 或 FBX 给游戏引擎和 Blender 用。",
+    "zh_title": "MeshSprout：概念图一键转带贴图 3D 模型"
   }
 }
