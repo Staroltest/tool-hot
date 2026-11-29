@@ -213,6 +213,11 @@ BLOCKED_DOMAINS = {
     # 所指应用均为 Rust 原生桌面应用、须下载安装，不是浏览器里能直接用
     # 的工具（2026-11-26 13:37 CST 轮：热点榜第 1 条混入，实测确认）
     "artcraftguide.org",
+    # evon.tr：土耳其房地产 CRM SaaS 营销页（CRM/数字沙盘/演示文稿/
+    # 财务模块），站内只有演示申请与联系方式，没有访客点开能直接用
+    # 的工具，与 webless.ai 同类（只能预约演示的企业服务站）
+    # （2026-11-29 17:37 CST 轮：当日时间线混入，实测确认）
+    "evon.tr",
     # minsukim.io：个人 AI 引荐服务落地页（"I introduce people by email"），
     # 全站只有一句话介绍，没有访客点开能直接用的工具，不是工具网站
     # （2026-11-26 19:37 CST 轮：热点榜混入，实测确认）
@@ -2029,6 +2034,82 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 17:37 CST 轮热点榜/时间线自查补封（周日批量上新 48 条，
+    # 实测确认 11 个泄漏；标题均不露痕迹，人工抽查发现）：
+    # Slew（slew.games）是梗图游戏站（"Slew makes meme games"，6 款
+    # 浏览器小游戏 + 梗讲解），纯游戏，按游戏口径一律拦；只拦这一条
+    # 链接，不封 slew.games 整个域名
+    "https://slew.games",
+    "https://www.slew.games",
+    # Daily Dive Answers（dailydiveanswers.com）是 Krillion 每日问答
+    # 游戏的答案页（7 道提示 + 分级答案与分数），游戏附属内容页，
+    # 不是工具；只拦这一条链接，不封整个域名
+    "https://dailydiveanswers.com",
+    "https://www.dailydiveanswers.com",
+    # Quiet Moon（chengyue.netlify.app）是塔罗/每日抽牌占卜应用
+    # （"Draw a card"、每日牌/三牌/四牌解读，仅供娱乐与自我反思），
+    # 娱乐占卜、无工具产出；只拦这一条链接，不封 netlify.app
+    "https://chengyue.netlify.app",
+    # Kepigame（kepigame.co）是猜年龄浏览器游戏（"I Know Your Age"，
+    # 回答流行文化问题猜年龄），纯游戏，按游戏口径一律拦；只拦这一条
+    # 链接，不封整个域名
+    "https://kepigame.co",
+    "https://www.kepigame.co",
+    # I Know Your Age（iknowyourage.cc）是猜年龄小游戏（10 个互动挑战
+    # 得出三项年龄分数），与 Kepigame 同类，纯游戏，按游戏口径一律拦；
+    # 只拦这一条链接，不封整个域名
+    "https://iknowyourage.cc",
+    "https://www.iknowyourage.cc",
+    # Krillion Lab（krillionlab.com）是 Krillion 每日稀有答案问答游戏
+    # （7 道提示、25 秒一题、按稀有度计分），纯游戏，按游戏口径一律拦；
+    # 只拦这一条链接，不封整个域名
+    "https://krillionlab.com",
+    "https://www.krillionlab.com",
+    # Krillion Online（krilloon.com）是 Krillion 游戏的非官方接入页
+    # （嵌入 PlayDaily 玩家，七道问答、按稀有度计分），纯游戏，按游戏
+    # 口径一律拦；只拦这一条链接，不封整个域名
+    "https://krilloon.com",
+    "https://www.krilloon.com",
+    # House Pick News（housepicknews.com）是韩国房地产新闻/ 분양 정보
+    # 内容站（全国楼盘与样板房资讯），阅读型内容站，不是工具；只拦
+    # 这一条链接，不封整个域名
+    "https://housepicknews.com",
+    "https://www.housepicknews.com",
+    # Palmystique（palmystique.com）是掌纹占卜应用（"Palm Reading"，
+    # 掌纹解读），娱乐占卜、无工具产出，与 Quiet Moon 同类；只拦这一条
+    # 链接，不封整个域名
+    "https://palmystique.com",
+    "https://www.palmystique.com",
+    # IQTestMetric（iqtestmetric.com）是在线 IQ 测试/推理测验站
+    # （30 题、20 分钟、出一份推理能力报告），答题得分类测验，无工具
+    # 产出；只拦这一条链接，不封整个域名
+    "https://iqtestmetric.com",
+    "https://www.iqtestmetric.com",
+    # levsolbotturnkey（chainledger.jup7-ctrl-11e7d747.workers.dev）
+    # 是 Solana 交易机器人源码售卖页（JUP7 $20、SOL Sniper $25，
+    # 自托管源码、须下载安装到本机运行），售卖页 + 自托管工具，
+    # 不是浏览器里能直接用的工具；只拦这一条链接，不封 workers.dev
+    "https://chainledger.jup7-ctrl-11e7d747.workers.dev",
+    # Aide（aide.tinyapps.space）是 Mac 桌面活动监视器（菜单栏指示器，
+    # "Download demo"、"$9.99 license"、macOS 13+），须下载安装到 Mac
+    # 才能用，不是浏览器里能直接用的工具；标题 "Aide" 不露痕迹，实测
+    # 确认（2026-11-29 17:37 CST 轮：11-24 归档复查发现）；只拦这一条
+    # 链接，不封 tinyapps.space（ref 参数版与裸地址都拦）
+    "https://aide.tinyapps.space/?ref=producthunt",
+    "https://aide.tinyapps.space",
+    # SheetReply（sheetreply.netlify.app）是 $79 一次性付费的 Google
+    # 表格 + Apps Script 线索回复套件售卖页（Gumroad 结算），产品是装
+    # 进自己 Google 账号的表格模板与脚本，不是点开就能在网站上用的
+    # 工具，站内免费计算器只是附带；按售卖页拦（2026-11-29 17:37 CST
+    # 轮：当日时间线混入，实测确认）；只拦这一条链接，不封 netlify.app
+    "https://sheetreply.netlify.app",
+    # Trainwage（trainwage.com）是 AI 训练零工指南/盘点站（31 个
+    # 项目的手工核查：时薪、开放国家、风险提示 + 对比表），整站是
+    # 阅读型指南内容，没有访客能输入并得到结果的工具功能；只拦这一条
+    # 链接，不封整个域名（2026-11-29 17:37 CST 轮：当日时间线混入，
+    # 实测确认）
+    "https://trainwage.com",
+    "https://www.trainwage.com",
     # 2026-11-29 15:37 CST 轮热点榜自查补封：Cicada Kata
     #（cicadakata.com）标题自述 \"a match-3 game\"，是三消配对游戏加
     # 密码线索，除游玩外没有任何工具产出，纯游戏，按游戏口径一律拦；
