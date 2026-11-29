@@ -2019,6 +2019,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 13:07 CST 轮热点榜自查补封：hzn.jero.zone/50683627
+    # 是 Horizontal News 阅读器内某条 HN 帖子的深链，与榜内已有的
+    # hzn.jero.zone 根地址是同一工具，重复占位；只拦这一条深链，
+    # 不封 hzn.jero.zone 整个域名
+    "https://hzn.jero.zone/50683627",
+    "https://www.hzn.jero.zone/50683627",
     # 2026-11-29 08:07 CST 轮热点榜自查补封：Receiving End Game
     #（reg.dendroids.com）是模拟“奇点来临是什么感觉”的纯游戏，除游玩
     # 外没有任何工具产出，按游戏口径一律拦；只拦这一条链接，不封
