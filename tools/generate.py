@@ -2085,6 +2085,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 03:37 CST 轮热点榜自查补封：
+    # Lettersmash（lettersmash.app）是浏览器单词拼字游戏，纯游戏，按
+    # 游戏口径一律拦；只拦这一条链接，不封 lettersmash.app 整个域名
+    "https://lettersmash.app",
+    "https://www.lettersmash.app",
+    # ChessTopia（lusob.github.io/chesstopia）是 Polytopia 式策略棋盘
+    # 游戏（国际象棋解谜攻占地图），纯游戏，按游戏口径一律拦；只拦这
+    # 一条链接，不封 lusob.github.io 整个域名
+    "https://lusob.github.io/chesstopia",
+    "https://www.lusob.github.io/chesstopia",
     # 2026-11-30 03:07 CST 轮热点榜自查补封：
     # Tiberava（tiberava.online）是古代城市建造游戏，纯游戏，按游戏口径
     # 一律拦；标题门已同步加 city builder game 规则；只拦这一条链接，
@@ -3571,6 +3581,20 @@ _TITLE_BLOCK_RES = [
         # 混入热点榜；离线验过全库 5577 条在库条目，只拦这一条，0 误伤；
         # 域名门同步封 spidersolitaireworld.com）
         r"\bsolitaire\b",
+        # “word game”（如“Show HN: Lettersmash Word Game”）：单词游戏的
+        # 明确说法，网页工具标题里不会出现
+        # （2026-11-30 03:37 CST 轮：Lettersmash 单词游戏混入热点榜；
+        # 离线验过全库 5857 条在库条目，标题命中 3 条全是纯单词游戏
+        # （Crabble、Lexis World、Lettersmash），0 误伤；
+        # 链接门同步封 lettersmash.app）
+        r"\bword game\b",
+        # “chess puzzle”（如“Show HN: ChessTopia – Polytopia-like
+        # strategy, chess puzzles conquer the map”）：象棋解谜/棋盘策略
+        # 游戏的明确说法，网页工具标题里不会出现
+        # （2026-11-30 03:37 CST 轮：ChessTopia 纯策略棋盘游戏混入
+        # 热点榜；离线验过全库 5857 条在库条目，只拦这一条，0 误伤；
+        # 链接门同步封 lusob.github.io/chesstopia）
+        r"\bchess puzzles?\b",
         # “audiobook”（如“Show HN: Free audiobook and eBook with the story
         # of recent discoveries in math”）：有声书本身是音频内容，不是能
         # 直接用的工具，网页工具标题里不会出现
