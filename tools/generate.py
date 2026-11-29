@@ -2070,6 +2070,23 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 01:07 CST 轮热点榜自查补封：
+    # DungeonSlash（dungeonslash.noghartt.dev）是程序化生成的 Roguelike
+    # 地牢爬行浏览器游戏，纯游戏，按游戏口径一律拦；只拦这一条链接，
+    # 不封 noghartt.dev 整个域名
+    "https://dungeonslash.noghartt.dev",
+    "https://www.dungeonslash.noghartt.dev",
+    # Interactive GTA 6 Map（interactivegta6map.com）是 GTA 6 游戏世界
+    # 地图（赌场、赛道、销赃点），游戏附属内容页，不是能直接用的工具，
+    # 按游戏口径一律拦；只拦这一条链接，不封整个域名
+    "https://interactivegta6map.com",
+    "https://www.interactivegta6map.com",
+    # looz（looz.togoder.click，vibe-a-palooza）是浏览器小应用聚合目录
+    # （实测：App of the day、Top 5、Something to play 列表，站上本身
+    # 没有能直接用的工具功能，只链向别站），按“不收目录页”口径拦；
+    # 只拦这一条链接，不封 togoder.click 整个域名
+    "https://looz.togoder.click",
+    "https://www.looz.togoder.click",
     # 2026-11-30 00:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Rely（think-twice.me/public/rely）是自动化解谜游戏（站方自写 "An
     # automation puzzle game"、PLAY 开始、教程 + 三关场景），核心就是玩
