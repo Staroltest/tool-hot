@@ -246,6 +246,19 @@ BLOCKED_DOMAINS = {
     # 游戏内容，纯游戏按游戏口径一律拦（2026-11-27 07:37 CST 轮：热点榜
     # 第 1 条混入，实测确认）
     "probablystolenguide.com",
+    # dissnation.com：Diss Track 歌词与含义档案站（收录 diss 歌曲及
+    # 其隐藏含义解读），整站是浏览阅读型内容，不是点开能用的工具
+    # （2026-11-29 21:07 CST 轮：11-26 日报复查发现混入，人工核实后封）
+    "dissnation.com",
+    # firstreport.cc：新闻聚合站（Stories 页罗列各家媒体的新闻标题、
+    # 首发媒体与传播范围），纯新闻内容，不是点开能用的工具
+    # （2026-11-29 21:07 CST 轮：11-28 日报复查发现混入，人工核实后封）
+    "firstreport.cc",
+    # stacktrace.ai：AI 智能体实时护栏/管控台（面向组织已跑的智能体，
+    # 首页只有 Book a demo，Try now 进控制台须接入自家智能体），
+    # 没有访客点开能直接用的工具，与 webless.ai 同类
+    # （2026-11-29 21:07 CST 轮：11-28 日报复查发现混入，人工核实后封）
+    "stacktrace.ai",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具
