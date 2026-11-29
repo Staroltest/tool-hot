@@ -14075,6 +14075,12 @@
     "zh_oneliner": "在浏览器里直接转音频和视频格式，文件全程不上传服务器，也没有大小限制。",
     "zh_title": "Verto：浏览器本地媒体转换器"
   },
+  "https://vetal.dev/xray": {
+    "en_oneliner": "A voice-powered mock interview engine that quizzes you on your own repo, the job, system design, and coding — with a free 10-minute round to start.",
+    "en_title": "Vetal X-Ray: AI Voice Interview Simulator",
+    "zh_oneliner": "用语音模拟真实面试的工具，针对你的代码仓库和岗位要求出题，还有系统设计和编程轮次，免费先练十分钟。",
+    "zh_title": "Vetal X-Ray：AI 语音模拟面试"
+  },
   "https://vetoo.dev": {
     "en_oneliner": "AI code review that adapts to your team: it pulls context across repos and third-party tools, learns from your feedback, and lets you discuss its findings like you would with a teammate.",
     "en_title": "Vetoo",
@@ -14416,6 +14422,12 @@
     "en_title": "Show HN: Who Owns America – Largest US landholders from public tax rolls",
     "zh_oneliner": "用公开税务记录画出的美国大地主交互地图，放大看看你家周围的土地到底归谁所有。",
     "zh_title": "Who Owns America：美国最大地主一图看清"
+  },
+  "https://wideband.dev/app?promo=HACKERNEWS": {
+    "en_oneliner": "Flat-fee AI inference with no per-token charges — the faster the model runs, the more you can use, with a free day to try it first.",
+    "en_title": "Wideband: Flat-Fee AI Inference, Limited by Speed",
+    "zh_oneliner": "包月不限量用 AI 推理的服务，不按 Token 计费，速度越快用得越多，先免费试用一天再决定。",
+    "zh_title": "Wideband：不限 Token、按速度计费的 AI 推理应用"
   },
   "https://widefleet.com": {
     "en_oneliner": "A deployment platform for teams building internal apps with coding agents, with company login, sharing, and IT controls built in.",

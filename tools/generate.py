@@ -339,6 +339,11 @@ BLOCKED_DOMAINS = {
     # 标题“DirectoryGems”不露目录痕迹，实测放行，人工核实后封
     # （2026-11-25 02:07 CST 轮：热点榜混入，浏览器实测确认）
     "directorygems.com",
+    # buttertart.net：Markdown 网站目录站（自述“a directory of all the
+    # Markdown pages that I could find”，按 Yahoo 1996 式目录罗列 Markdown
+    # 页面、链向别站），是目录站不是能直接用的工具
+    # （2026-11-30 03:07 CST 轮：热点榜混入）
+    "buttertart.net",
     # clueffygame.com：游戏发现站（按短视频线索找游戏、链官方游玩链接与
     # 攻略），是游戏目录不是能直接用的工具，纯游戏按游戏口径一律拦
     # （2026-11-25 15:07 CST 轮：热点榜第 6 条混入，实测确认）
@@ -2080,6 +2085,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 03:07 CST 轮热点榜自查补封：
+    # Tiberava（tiberava.online）是古代城市建造游戏，纯游戏，按游戏口径
+    # 一律拦；标题门已同步加 city builder game 规则；只拦这一条链接，
+    # 不封 tiberava.online 整个域名
+    "https://tiberava.online",
+    "https://www.tiberava.online",
     # 2026-11-30 01:07 CST 轮热点榜自查补封：
     # DungeonSlash（dungeonslash.noghartt.dev）是程序化生成的 Roguelike
     # 地牢爬行浏览器游戏，纯游戏，按游戏口径一律拦；只拦这一条链接，
@@ -3493,6 +3504,11 @@ _TITLE_BLOCK_RES = [
         r"\barcade racer\b",
         r"\barcade game\b",
         r"\bracing game\b",
+        # “city builder game”（如“Show HN: Building an ancient city
+        # builder game”）：城市建造游戏的类型自述，网页工具标题里不会出现
+        # （2026-11-30 03:07 CST 轮：Tiberava 古代城市建造游戏混入热点榜；
+        # 离线验过全库 5849 条在库条目，只拦这一条，0 误伤）
+        r"\bcity builder game\b",
         # 纯游戏的明确说法（如“a browser game”“a daily tile puzzle”）：
         # browser game / tile puzzle 都是游戏类型自述，网页工具标题里
         # 不会出现
