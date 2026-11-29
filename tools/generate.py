@@ -2049,6 +2049,13 @@ BLOCKED_EXACT = {
     "www.agentwitch.com",
     "ph7builder.com",
     "www.ph7builder.com",
+    # 2026-11-30 00:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # AlchemistAI（alchemistai.cc）是 AI 产品展示目录站（"Showcase Your
+    # AI Products. Get Discovered."、48 个产品展示、分类浏览），访客只能
+    # 浏览产品列表，站上没有能直接用的工具功能，按“不收目录页”口径拦；
+    # 整站就是这一个目录，根域与 www 一起封
+    "alchemistai.cc",
+    "www.alchemistai.cc",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -2058,6 +2065,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 00:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Rely（think-twice.me/public/rely）是自动化解谜游戏（站方自写 "An
+    # automation puzzle game"、PLAY 开始、教程 + 三关场景），核心就是玩
+    # 游戏过关，纯游戏，按游戏口径一律拦；只拦这一条链接，不封
+    # think-twice.me 整个域名
+    "https://think-twice.me/public/rely",
+    "https://www.think-twice.me/public/rely",
     # 2026-11-29 22:07 CST 轮热点榜自查补封：
     # Can You Reach Heaven?（canyoureachheaven.com）是神秘叙事竞逐页
     # （"I was given a book"、"has entered the race"），纯游戏/解谜体验，

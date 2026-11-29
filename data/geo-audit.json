@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29",
+ "generated_at": "2026-11-30",
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
   "total": 9,
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 3023 条 URL，磁盘 3019 个 HTML 页全部在列"
+   "detail": "共 3025 条 URL，磁盘 3023 个 HTML 页全部在列"
   },
   {
    "key": "llms",

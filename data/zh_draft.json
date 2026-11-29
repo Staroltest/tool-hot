@@ -17290,5 +17290,17 @@
   "zh_title": "Looz：聚合各路应用的发现站",
   "zh_oneliner": "把各处新出的应用收在一起，用向量检索加发现算法按你的兴趣推荐，想找值得看的新应用可以来翻翻。",
   "en_oneliner": "An aggregator that indexes apps from many sources and uses vector search plus a discovery algorithm to surface ones worth your attention."
+ },
+ "https://interactivegta6map.com": {
+  "en_oneliner": "A fan-made interactive map of Leonida for GTA 6: pan and zoom in the browser to browse 20 marked casinos, racetracks and cash-out spots, no download or sign-up needed.",
+  "en_title": "Show HN: Interactive GTA 6 Map – casinos, racing and cash-out spots in Leonida",
+  "zh_oneliner": "GTA 6 粉丝做的 Leonida 互动地图，在浏览器里平移缩放，查看 20 个赌场、赛车场和销赃点的标注与说明，不用下载也不用注册。",
+  "zh_title": "GTA 6 互动地图：赌场、赛道与销赃点"
+ },
+ "https://www.onestoplinkedin.com/free/anonymous-linkedin-viewer": {
+  "en_oneliner": "Builds public-profile search queries from a name, company or city so you can check public LinkedIn profiles via search snippets or Private Mode — no scraping, no login.",
+  "en_title": "Show HN: I built a Anonymous LinkedIn Profile Viewer.Need suggestions to improve",
+  "zh_oneliner": "输入姓名、公司或城市生成公开档案搜索查询，帮你用搜索引擎片段或隐私模式查看 LinkedIn 公开档案，不抓取内容也不用登录。",
+  "zh_title": "匿名查看 LinkedIn 档案助手"
  }
 }
