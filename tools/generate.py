@@ -2081,6 +2081,15 @@ BLOCKED_EXACT = {
     # 整站就是这一个目录，根域与 www 一起封
     "alchemistai.cc",
     "www.alchemistai.cc",
+    # 2026-11-30 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Hampora AI（hamporaai.com）是自主营销操作系统营销落地页，主按钮
+    # “Sign In”“Launch App”全指向 app.hamporaai.com/login 登录墙，
+    # 真实应用在单独域名且须登录；站内演示只是标注“SENNA SIMULATION”
+    # 的分步模拟，不是可输入自己内容真实执行的工具；其余是功能介绍、
+    # 定价与预约演示，按“不收营销落地页/登录墙”口径拦；整站就是这一
+    # 个产品的营销页，根域与 www 一起封
+    "hamporaai.com",
+    "www.hamporaai.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
