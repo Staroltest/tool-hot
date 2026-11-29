@@ -204,6 +204,11 @@ BLOCKED_DOMAINS = {
     # 热点榜混入，实测确认为 Flatpak 桌面应用）
     "webless.ai",
     "get-aksh.com",
+    # voicehook.ai：浏览器语音房间，须在本地装 Claude Code/Codex/Cursor 等
+    # 支持 MCP 的智能体并复制配置才能真正用；每天约 10 分钟演示通话只是
+    # 试用，不是完全在网站上能用的工具（2026-11-30 00:15 CST 实测确认，
+    # 与 Hookr、Compunity 同类；11-28 日报归档与 AI 专题页混入）
+    "voicehook.ai",
     # dravyra.com：短剧（short drama）观看指南与剧情介绍站（去哪看、
     # 剧情梗概、演员信息），是阅读型内容站，不是点开就能用的工具
     # （2026-11-25 13:37 CST 轮：热点榜第 3 条混入，实测确认）
