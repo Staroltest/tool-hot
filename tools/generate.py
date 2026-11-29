@@ -498,6 +498,14 @@ BLOCKED_DOMAINS = {
     # 演示请求，不是浏览器里能直接用的工具），按 toklab.ai 纯 API 平台口径
     # 封整个域名
     "patentref.io",
+    # 2026-11-28 18:37 PST 轮热点榜自查补封：gaoxin.xin/hukou 是上海落户
+    # 问答文章库（38 篇文章、按日发布排期，点标题打开文章），是内容站、不
+    # 是能直接用的工具；整站是落户中介的内容获客页，按文章站口径封整个域名
+    "gaoxin.xin",
+    # 2026-11-28 18:37 PST 轮时间线自查补封：mathbrawlz.com 是 1v1 数学对决
+    # 多人游戏（找对手、实时竞速答题、机器人补位），核心体验就是玩游戏，
+    # 没有计算器/练习题生成之外的工具功能；按纯游戏口径封整个域名
+    "mathbrawlz.com",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
