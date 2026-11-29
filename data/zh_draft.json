@@ -1937,6 +1937,12 @@
   "zh_oneliner": "字数统计、格式整理、文本清洗一站搞定，都是处理文字时顺手的小工具。",
   "zh_title": "Copy Tango：免费文本工具箱"
  },
+ "https://copythatvideo.com": {
+  "en_oneliner": "Upload one photo to recreate viral TikTok AI video trends with you as the star — sound included.",
+  "en_title": "Copy That Video",
+  "zh_oneliner": "上传一张照片就能复刻 TikTok 上爆火的 AI 视频潮流，换成你当主角，还自带声音。",
+  "zh_title": "Copy That Video：用一张照片复刻爆款 AI 视频"
+ },
  "https://correodesechable.org": {
   "en_oneliner": "A free instant disposable email address with no registration, so your real inbox stays private.",
   "en_title": "Correo Desechable: Temporary Email",
@@ -8914,6 +8920,12 @@
   "en_title": "I built a free interactive atlas of India (500 BCE to today) with Claude Code",
   "zh_oneliner": "拖动时间轴穿越 2500 年印度历史，帝国更迭、旅程与事件都标在同一张互动地图上，点开就能逛。",
   "zh_title": "Bharat Itihaas：2500 年印度历史互动地图"
+ },
+ "https://kerox.ai": {
+  "en_oneliner": "Call Seedance, Seedream, Wan and more to generate images and videos right in your browser — no install, available on the web or via API.",
+  "en_title": "Kerox",
+  "zh_oneliner": "在浏览器里调用 Seedance、Seedream、Wan 等多个模型生成图片和视频，不用装软件，网页端或 API 都能用。",
+  "zh_title": "Kerox：多模型 AI 图片视频生成器"
  },
  "https://kettle.tools/riemann-hypothesis-explorer": {
   "en_oneliner": "Browse the 17-million-line Lean formalization of the Riemann Hypothesis in your browser, searching definitions and tracing proof structure.",
