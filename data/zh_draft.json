@@ -17356,5 +17356,17 @@
   "en_oneliner": "A website builder the author built from scratch — put pages together in the browser without writing code.",
   "zh_title": "Web8：自己搭的网站搭建器",
   "zh_oneliner": "作者自己动手写的网站搭建器，在浏览器里搭页面，不用写代码。"
+ },
+ "https://www.the7virtuestest.com": {
+  "en_title": "7 Virtues Test",
+  "en_oneliner": "Answer 28 everyday scenarios in about 2 minutes to score Humility, Charity, Diligence and the other classical virtues, and get a radar chart plus a shareable result card — all in your browser.",
+  "zh_title": "7 Virtues Test：七美德性格自测",
+  "zh_oneliner": "28 道日常情景题，2 分钟测出谦逊、仁慈、勤勉等七项美德得分，生成雷达图和可分享的结果卡片，全程在浏览器里完成。"
+ },
+ "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator": {
+  "en_title": "Show HN: On Simulating LLMs on Optical Hardware",
+  "en_oneliner": "Play with an optical computing simulator in your browser to see how LLM weights would run on optical hardware and get a feel for optical inference.",
+  "zh_title": "Optical Weight Simulator：光学硬件上的 LLM 推理模拟",
+  "zh_oneliner": "在浏览器里摆弄光学计算模拟器，看看大模型的权重如何跑在光学硬件上，直观感受光计算做推理的过程。"
  }
 }

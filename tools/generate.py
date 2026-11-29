@@ -269,6 +269,11 @@ BLOCKED_DOMAINS = {
     # 没有访客点开能直接用的工具，与 webless.ai 同类
     # （2026-11-29 21:07 CST 轮：11-28 日报复查发现混入，人工核实后封）
     "stacktrace.ai",
+    # loare.app：Mac 桌面应用下载页（"Download Loare / For Apple silicon
+    # and Intel Macs"），把书籍论文压成可对话出版物的功能须下载 Mac 应用
+    # 才能用，不是浏览器里能直接用的工具，与 get-aksh.com 同类
+    # （2026-11-30 04:38 CST 轮：新到 HN 条目混入热点榜第 11 条，实测确认）
+    "loare.app",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具
