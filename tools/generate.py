@@ -2103,6 +2103,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 07:37 CST 轮热点榜自查补封：
+    # Gully Cricket（varun.ca/gully-cricket）是浏览器街头板球游戏
+    # （选队、选难度、Play 开始），纯游戏，按游戏口径一律拦；只拦这
+    # 一条链接，不封 varun.ca 整个域名
+    "https://varun.ca/gully-cricket",
+    "https://www.varun.ca/gully-cricket",
     # 2026-11-30 03:37 CST 轮热点榜自查补封：
     # Lettersmash（lettersmash.app）是浏览器单词拼字游戏，纯游戏，按
     # 游戏口径一律拦；只拦这一条链接，不封 lettersmash.app 整个域名

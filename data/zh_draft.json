@@ -2033,6 +2033,12 @@
   "zh_oneliner": "用一句话说清想找的工作，Craoli 直接返回真实在招的岗位，不用再到各大招聘站来回翻找。",
   "zh_title": "Craoli：一句话描述想找的工作，它帮你找到真实招聘"
  },
+ "https://creatide.ai": {
+  "en_oneliner": "One account unlocks 20+ top AI models for video, images and music in a single studio — try the same prompt across models and keep the best take.",
+  "en_title": "Creatide AI: One Studio for 20+ Top AI Models",
+  "zh_oneliner": "一个账号打通 20 多个顶级 AI 模型，视频、图片和音乐都能在同一个工作室里做，同一条提示词可以换几个模型各试一次再挑最好的。",
+  "zh_title": "Creatide AI：20 多个顶级 AI 模型合一的创作工作室"
+ },
  "https://creatify.ai/ad-agent?ref=producthunt": {
   "en_oneliner": "Hand AI a product link or a one-liner and get ready-to-run ad creatives that keep optimizing as they perform.",
   "en_title": "Creatify Max",
@@ -7913,6 +7919,12 @@
   "zh_oneliner": "一个只有 1MB 的 Tenstorrent 驱动，让你用类似 PTX 的内核写法直接玩转这款 AI 芯片。",
   "zh_title": "Show HN：1MB 的 Tenstorrent 驱动，支持类似 PTX 的内核"
  },
+ "https://gitnoob.org": {
+  "en_oneliner": "Paste any GitHub or Hugging Face link and turn the web app, tool, or open-weight AI model behind it into a ready-to-run app, no coding needed.",
+  "en_title": "GitNoob: Paste a Link, Run Any GitHub App Without Coding",
+  "zh_oneliner": "粘贴任意 GitHub 或 Hugging Face 链接，不用写代码就能把上面的网页应用、工具或开源 AI 模型变成开箱即用的成品。",
+  "zh_title": "GitNoob：粘贴链接，不写代码跑起 GitHub 项目"
+ },
  "https://gitpulse.xyz": {
   "en_oneliner": "Helps developers find open-source projects and beginner-friendly issues, with 500+ curated issues, AI difficulty prediction, instant search, repo health scoring, commit heatmaps and multi-repo comparison in V2.",
   "en_title": "GitPulse V2",
@@ -8044,6 +8056,12 @@
   "en_title": "Greatai Review: Free AI Code Review for Open Source",
   "zh_oneliner": "贴上公开仓库地址，一分钟出 AI 快速扫描，还能让 AI 评审团队在看板上现场审代码，维护者也可以请真人专家帮忙看。",
   "zh_title": "Greatai Review：开源项目免费 AI 代码评审"
+ },
+ "https://greatcountry.org": {
+  "en_oneliner": "Ranks 180 countries by 51 uncorrelated indicators, so you can see where each country is strong or weak from a different angle.",
+  "en_title": "Greatcountry: 180 Countries Ranked by 51 Indicators",
+  "zh_oneliner": "把 180 个国家按 51 项互不相关的指标排个名，换个角度看看各国到底强在哪、弱在哪。",
+  "zh_title": "Greatcountry：180 个国家按 51 项指标排名"
  },
  "https://greenbackgroundremover.com": {
   "en_oneliner": "Remove green screens from videos and photos free in your browser, no install needed.",
@@ -8200,6 +8218,12 @@
   "en_title": "Hailbell",
   "zh_oneliner": "给应用加内置客服聊天和消息推送，iOS、安卓、网页都支持。",
   "zh_title": "Hailbell"
+ },
+ "https://hamporaai.com": {
+  "en_oneliner": "Paste your brand URL once and AI builds landing pages, short videos, outreach emails and ad campaigns for you — the whole growth stack run by one autonomous system.",
+  "en_title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
+  "zh_oneliner": "贴一次品牌网址，AI 就自动生成落地页、短视频、获客邮件和广告投放，营销全渠道交给一个自主系统打理。",
+  "zh_title": "Hampora AI：自主营销操作系统"
  },
  "https://handwritingtoocr.com": {
   "en_oneliner": "Turn handwritten notes, photos, and scans into editable text — it reads messy cursive, math equations, and table layouts in over 170 languages, with 5 free pages for new users.",
@@ -8453,6 +8477,12 @@
   "zh_oneliner": "把 AI 对话、文档、项目、邮件和日程收进同一个工作台，重复活交给智能体，关键步骤再由你放行。",
   "zh_title": "Pharen Hub：团队 AI 工作台"
  },
+ "https://hubvanta.com": {
+  "en_oneliner": "A browser-based AI workspace for generating images and videos, animating still photos, and enhancing visuals, with handy free tools to try daily.",
+  "en_title": "HubVanta: AI Image & Video Generation Workspace",
+  "zh_oneliner": "浏览器里的 AI 创作工作台，图片视频都能生成，还能让静态照片动起来，每天也有免费小工具可以试用。",
+  "zh_title": "HubVanta：AI 图片与视频生成工作台"
+ },
  "https://huggingface.co/drmhse/nano-edge-tts": {
   "en_oneliner": "A lightweight Kokoro-based text-to-speech model running at 70x realtime, try it on Hugging Face.",
   "en_title": "Show HN: Nano-Edge-TTS – 70x realtime, Lightweight Kokoro-based TTS model",
@@ -8464,6 +8494,12 @@
   "en_title": "Show HN: Doom inside a 39M-parameter neural network",
   "zh_oneliner": "一个只有 3900 万参数的神经网络实时生成 Doom 世界，直接在浏览器里就能开玩。",
   "zh_title": "Micro-Doom：在 3900 万参数神经网络里玩 Doom"
+ },
+ "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator": {
+  "en_oneliner": "Play with an optical computing simulator in your browser to see how LLM weights would run on optical hardware and get a feel for optical inference.",
+  "en_title": "Show HN: On Simulating LLMs on Optical Hardware",
+  "zh_oneliner": "在浏览器里摆弄光学计算模拟器，看看大模型的权重如何跑在光学硬件上，直观感受光计算做推理的过程。",
+  "zh_title": "Optical Weight Simulator：光学硬件上的 LLM 推理模拟"
  },
  "https://humandesignchart.online": {
   "en_oneliner": "Enter your birth details to get your Human Design chart instantly, free to generate online — fun to try if you're curious about Human Design.",
@@ -8590,6 +8626,12 @@
   "en_title": "ImageColorPicker AI – pick exact colors from any image",
   "zh_oneliner": "上传图片点一下就能取到精确颜色值，设计配色随手可取，全程在浏览器里完成。",
   "zh_title": "ImageColorPicker AI：图片取色工具"
+ },
+ "https://imageedittext.com": {
+  "en_oneliner": "Click the words inside a picture and retype them — fonts, colors and backgrounds are redrawn to match the original, so price tags, screenshot copy and posters can be fixed without redoing the design.",
+  "en_title": "ImageEditText",
+  "zh_oneliner": "点一下图片里的文字就能改，字体、颜色和背景自动还原成原样，改商品价签、截图文案和海报都不用重做设计。",
+  "zh_title": "ImageEditText：图片里的文字直接改"
  },
  "https://imagetexteditor.dev": {
   "en_oneliner": "Edit text inside images with AI — replace or remove a text block on posters, screenshots, menus and ads.",
@@ -14261,6 +14303,12 @@
   "zh_oneliner": "不用装 DAW，直接在浏览器里加载 VST/CLAP 乐器和效果器试音。",
   "zh_title": "VST.run：浏览器里玩 VST/CLAP 乐器与效果器"
  },
+ "https://vynyo.com": {
+  "en_oneliner": "Turn a product photo into a short video, or generate images with 29 AI models — ready-made material for listings and social posts.",
+  "en_title": "vynyo.com",
+  "zh_oneliner": "上传一张产品照片就能生成短视频，还能在 29 个 AI 绘画模型里换风格做图，给商品详情和社媒帖子配素材。",
+  "zh_title": "Vynyo：产品照片一键变视频"
+ },
  "https://vyroclipping.org": {
   "en_oneliner": "Enter your clip's view stats and see what each video actually earns, so clipping creators can see their real revenue.",
   "en_title": "Show HN: Vyro Clipping Calculator – what your views actually pay",
@@ -16643,6 +16691,12 @@
   "zh_oneliner": "Thales 发布 Sentinel Envelope Plus，用来保护软件免受借助 AI 发起的攻击，瞄准的是越来越自动化的软件破解手段。",
   "zh_title": "Thales 推出 Sentinel Envelope Plus，抵御 AI 辅助黑客攻击"
  },
+ "https://www.the7virtuestest.com": {
+  "en_oneliner": "Answer 28 everyday scenarios in about 2 minutes to score Humility, Charity, Diligence and the other classical virtues, and get a radar chart plus a shareable result card — all in your browser.",
+  "en_title": "7 Virtues Test",
+  "zh_oneliner": "28 道日常情景题，2 分钟测出谦逊、仁慈、勤勉等七项美德得分，生成雷达图和可分享的结果卡片，全程在浏览器里完成。",
+  "zh_title": "7 Virtues Test：七美德性格自测"
+ },
  "https://www.theatlantic.com/national-security/2026/10/elon-musk-ukraine-starlink-alternative/689192": {
   "en_oneliner": "The Atlantic on the turning point in Musk's relationship with Ukraine, and the fight over alternatives to Starlink.",
   "en_title": "Elon Musk Turned on Ukraine",
@@ -16900,6 +16954,12 @@
   "en_title": "I built a site that shows every satellite that passed over any location",
   "zh_oneliner": "输入地球上任意地点，看看有哪些成像、气象、雷达和载人卫星从它上空飞过。",
   "zh_title": "watched.earth：查任意地点上空飞过的卫星"
+ },
+ "https://www.web8.io": {
+  "en_oneliner": "A website builder the author built from scratch — put pages together in the browser without writing code.",
+  "en_title": "Web8: A Website Builder Built from Scratch",
+  "zh_oneliner": "作者自己动手写的网站搭建器，在浏览器里搭页面，不用写代码。",
+  "zh_title": "Web8：自己搭的网站搭建器"
  },
  "https://www.webless.ai/lp/producthunt?ref=producthunt": {
   "en_oneliner": "AI agents ready to face your customers, handling inquiries and questions without building a support system from scratch.",
@@ -17332,59 +17392,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://hubvanta.com": {
-  "en_title": "HubVanta: AI Image & Video Generation Workspace",
-  "en_oneliner": "A browser-based AI workspace for generating images and videos, animating still photos, and enhancing visuals, with handy free tools to try daily.",
-  "zh_title": "HubVanta：AI 图片与视频生成工作台",
-  "zh_oneliner": "浏览器里的 AI 创作工作台，图片视频都能生成，还能让静态照片动起来，每天也有免费小工具可以试用。"
- },
- "https://creatide.ai": {
-  "en_title": "Creatide AI: One Studio for 20+ Top AI Models",
-  "en_oneliner": "One account unlocks 20+ top AI models for video, images and music in a single studio — try the same prompt across models and keep the best take.",
-  "zh_title": "Creatide AI：20 多个顶级 AI 模型合一的创作工作室",
-  "zh_oneliner": "一个账号打通 20 多个顶级 AI 模型，视频、图片和音乐都能在同一个工作室里做，同一条提示词可以换几个模型各试一次再挑最好的。"
- },
- "https://greatcountry.org": {
-  "en_title": "Greatcountry: 180 Countries Ranked by 51 Indicators",
-  "en_oneliner": "Ranks 180 countries by 51 uncorrelated indicators, so you can see where each country is strong or weak from a different angle.",
-  "zh_title": "Greatcountry：180 个国家按 51 项指标排名",
-  "zh_oneliner": "把 180 个国家按 51 项互不相关的指标排个名，换个角度看看各国到底强在哪、弱在哪。"
- },
- "https://www.web8.io": {
-  "en_title": "Web8: A Website Builder Built from Scratch",
-  "en_oneliner": "A website builder the author built from scratch — put pages together in the browser without writing code.",
-  "zh_title": "Web8：自己搭的网站搭建器",
-  "zh_oneliner": "作者自己动手写的网站搭建器，在浏览器里搭页面，不用写代码。"
- },
- "https://www.the7virtuestest.com": {
-  "en_title": "7 Virtues Test",
-  "en_oneliner": "Answer 28 everyday scenarios in about 2 minutes to score Humility, Charity, Diligence and the other classical virtues, and get a radar chart plus a shareable result card — all in your browser.",
-  "zh_title": "7 Virtues Test：七美德性格自测",
-  "zh_oneliner": "28 道日常情景题，2 分钟测出谦逊、仁慈、勤勉等七项美德得分，生成雷达图和可分享的结果卡片，全程在浏览器里完成。"
- },
- "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator": {
-  "en_title": "Show HN: On Simulating LLMs on Optical Hardware",
-  "en_oneliner": "Play with an optical computing simulator in your browser to see how LLM weights would run on optical hardware and get a feel for optical inference.",
-  "zh_title": "Optical Weight Simulator：光学硬件上的 LLM 推理模拟",
-  "zh_oneliner": "在浏览器里摆弄光学计算模拟器，看看大模型的权重如何跑在光学硬件上，直观感受光计算做推理的过程。"
- },
- "https://hamporaai.com": {
-  "en_title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
-  "en_oneliner": "Paste your brand URL once and AI builds landing pages, short videos, outreach emails and ad campaigns for you — the whole growth stack run by one autonomous system.",
-  "zh_title": "Hampora AI：自主营销操作系统",
-  "zh_oneliner": "贴一次品牌网址，AI 就自动生成落地页、短视频、获客邮件和广告投放，营销全渠道交给一个自主系统打理。"
- },
- "https://imageedittext.com": {
-  "en_title": "ImageEditText",
-  "en_oneliner": "Click the words inside a picture and retype them — fonts, colors and backgrounds are redrawn to match the original, so price tags, screenshot copy and posters can be fixed without redoing the design.",
-  "zh_title": "ImageEditText：图片里的文字直接改",
-  "zh_oneliner": "点一下图片里的文字就能改，字体、颜色和背景自动还原成原样，改商品价签、截图文案和海报都不用重做设计。"
- },
- "https://vynyo.com": {
-  "en_title": "vynyo.com",
-  "en_oneliner": "Turn a product photo into a short video, or generate images with 29 AI models — ready-made material for listings and social posts.",
-  "zh_title": "Vynyo：产品照片一键变视频",
-  "zh_oneliner": "上传一张产品照片就能生成短视频，还能在 29 个 AI 绘画模型里换风格做图，给商品详情和社媒帖子配素材。"
  }
 }
