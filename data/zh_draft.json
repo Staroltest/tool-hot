@@ -13805,6 +13805,12 @@
   "zh_oneliner": "扫描 AI 搭建的应用，揪出泄漏的密钥和敞开的数据库表，上线前先查一遍。",
   "zh_title": "VibeVigil：AI 应用密钥泄漏扫描"
  },
+  "https://victoriasecretai.org": {
+  "en_oneliner": "Upload a photo and AI turns you into an angel runway video, wings, stage lights and crowd included.",
+  "en_title": "Victoria Secret AI",
+  "zh_oneliner": "上传一张照片，AI 就把你变成维密天使走秀视频，翅膀、灯光和观众一次生成。",
+  "zh_title": "Victoria Secret AI：AI 天使走秀视频生成器"
+  },
  "https://video-cutter.ai/?ref=smollaunch": {
   "en_oneliner": "Lets AI cut long videos, podcasts and webinars into share-ready Shorts automatically.",
   "en_title": "Video Cutter AI: Turn Long Videos into Viral Shorts",
