@@ -419,6 +419,16 @@ BLOCKED_DOMAINS = {
     # 能直接用的工具；标题门同步加 interactive course 规则
     # （2026-11-28 19:07 CST 轮：当日时间线混入，标题自述确认）
     "studio.sinapsdata.com.br",
+    # bantercamp.com：足球迷社交/调侃社区站（"Football. Friends.
+    # Rivalry."、"Meet fans. Talk football. Wind up rivals."），是球迷
+    # 社交内容站不是能直接用的工具
+    # （2026-11-30 02:07 CST 轮：新到 HN 条目混入热点榜，浏览器实测确认）
+    "bantercamp.com",
+    # david.alvarezrosa.com：个人主页/博客站（"my personal site, where
+    # I share notes on software and self-hosting"、Recent Posts），是
+    # 博客内容站不是能直接用的工具
+    # （2026-11-30 02:07 CST 轮：新到 HN 条目混入当日时间线，浏览器实测确认）
+    "david.alvarezrosa.com",
     "nytimes.com", "theguardian.com", "reuters.com", "washingtonpost.com",
     "cnn.com", "bbc.com", "bbc.co.uk", "economist.com", "ft.com", "wsj.com",
     "theatlantic.com", "newyorker.com", "thehill.com", "cnbc.com",

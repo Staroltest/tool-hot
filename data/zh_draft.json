@@ -10805,6 +10805,12 @@
     "zh_oneliner": "读懂交易员自己的行为模式，在违背交易计划前发出提醒，必要时自动暂停并锁定账户，帮你守住交易纪律。",
     "zh_title": "OX212：交易员心态预测系统"
   },
+  "https://p.migdal.pl/kanly": {
+    "en_oneliner": "Breaks kanji down by radicals and components, pairs them with mnemonics and spaced repetition, tests your level first and skips what you already know — all 2,136 joyo kanji free.",
+    "en_title": "Show HN: Learn Japanese kanji by understanding their parts",
+    "zh_oneliner": "按部首和部件拆解汉字，配联想记忆与间隔重复帮你学日语汉字，先测水平再跳过已掌握的字，2136 个常用汉字全免费。",
+    "zh_title": "Kanly：从部件入手学日语汉字"
+  },
   "https://p7mapri.zinobits.com": {
     "en_oneliner": "Open signed .p7m files in your browser, free.",
     "en_title": "P7mapri: Open .p7m Files Online",
