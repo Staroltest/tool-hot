@@ -198,7 +198,12 @@ BLOCKED_DOMAINS = {
     # webless.ai：面向企业官网的 AI 客服/搜索服务站（Agents + AI Search），
     # 只能预约演示，没有访客点开能直接用的工具（2026-11-22 归档复查：
     # 11-07 日报里的 Webless Agents；域名后缀匹配，www 子域一并拦）
+    # get-aksh.com：Aksh 是 Linux 桌面富文本编辑器（GTK + Chez Scheme），
+    # 官网首页即下载页（Download Aksh / flatpak install），须下载安装
+    # 才能用，不是浏览器里能直接用的工具（2026-11-29 16:37 CST 轮：
+    # 热点榜混入，实测确认为 Flatpak 桌面应用）
     "webless.ai",
+    "get-aksh.com",
     # dravyra.com：短剧（short drama）观看指南与剧情介绍站（去哪看、
     # 剧情梗概、演员信息），是阅读型内容站，不是点开就能用的工具
     # （2026-11-25 13:37 CST 轮：热点榜第 3 条混入，实测确认）
@@ -3624,6 +3629,10 @@ PROBE_SIGNALS = [
     # 2026-11-25 05:07 PST 轮补：Enano 首页用 pipx install 安装本地 CLI，
     # pipx 是 pip_install 之外的包管理器安装写法，之前信号表里漏了，补上
     ("pipx_install", r"\bpipx\s+install\b"),
+    # 2026-11-29 16:37 CST 轮补：Aksh 官网用 flatpak install 安装 Linux
+    # 桌面应用，信号表里只有 pipx/brew/cargo 等包管理器写法，漏了
+    # flatpak；与 brew_install 同类精确写法
+    ("flatpak_install", r"\bflatpak\s+install\b"),
     ("npm_install", r"\bnpm\s+(install|i)\s+\S"),
     ("npx_run", r"\bnpx\s+\S"),
     ("pnpm_add", r"\bpnpm\s+(add|install)\b"),

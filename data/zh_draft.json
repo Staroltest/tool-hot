@@ -17008,5 +17008,11 @@
     "zh_oneliner": "给 AI 智能体做运行时安全体检：十道题对照 OWASP 清单打分找缺口，还能算出加一道防护要多花多少延迟。",
     "en_title": "RuntimeGuardrails.ai",
     "en_oneliner": "A runtime security checkup for AI agents: ten questions scored against the OWASP checklist to surface gaps, plus a calculator for the latency cost of each guardrail."
+  },
+  "https://www.imgfreetoolkit.com": {
+    "zh_title": "IMG Free Toolkit：本地优先的图片处理套件",
+    "zh_oneliner": "图片压缩、裁剪、格式转换、去背景、OCR 识字全都在浏览器本地跑，不用上传、不用注册，还能把常用步骤存成可复用的处理流程。",
+    "en_title": "Show HN: A local-first image suite using WebAssembly and Web Workers",
+    "en_oneliner": "Compress, resize, convert, remove backgrounds, and run OCR on images entirely in your browser — no uploads, no sign-up — and save your favorite steps as a reusable pipeline."
   }
 }
