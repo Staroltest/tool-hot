@@ -254,6 +254,11 @@ BLOCKED_DOMAINS = {
     # 首发媒体与传播范围），纯新闻内容，不是点开能用的工具
     # （2026-11-29 21:07 CST 轮：11-28 日报复查发现混入，人工核实后封）
     "firstreport.cc",
+    # lessif.org：编程教材《Introduction to Programming》的学习伴侣站
+    # （章节摘要、代码示例索引、可编辑 SVG 图解），整站是阅读型学习
+    # 内容，没有访客输入并得到结果的工具功能，不是能直接用的工具
+    # （2026-11-29 22:07 CST 轮：新到 HN 条目混入热点榜，实测确认）
+    "lessif.org",
     # stacktrace.ai：AI 智能体实时护栏/管控台（面向组织已跑的智能体，
     # 首页只有 Book a demo，Try now 进控制台须接入自家智能体），
     # 没有访客点开能直接用的工具，与 webless.ai 同类
@@ -2053,6 +2058,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 22:07 CST 轮热点榜自查补封：
+    # Can You Reach Heaven?（canyoureachheaven.com）是神秘叙事竞逐页
+    # （"I was given a book"、"has entered the race"），纯游戏/解谜体验，
+    # 不是能直接用的工具，按游戏口径一律拦；只拦这一条链接
+    "https://canyoureachheaven.com",
+    "https://www.canyoureachheaven.com",
     # 2026-11-29 17:37 CST 轮热点榜/时间线自查补封（周日批量上新 48 条，
     # 实测确认 11 个泄漏；标题均不露痕迹，人工抽查发现）：
     # Slew（slew.games）是梗图游戏站（"Slew makes meme games"，6 款
