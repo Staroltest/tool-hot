@@ -16948,5 +16948,11 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://hzn.jero.zone/50683627": {
+    "en_title": "Show HN: I made Horizontal News, a column-based Hacker News reader",
+    "zh_title": "Show HN：我做了 Horizontal News，横向分栏的 Hacker News 阅读器",
+    "zh_oneliner": "把 Hacker News 排成横向多栏，像翻报纸一样左右滑动浏览，点开帖子就能边读边看评论。",
+    "en_oneliner": "A column-based Hacker News reader that lays stories out side by side like a newspaper, so you can swipe across columns and read comments alongside each post."
   }
 }
