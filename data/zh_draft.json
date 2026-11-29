@@ -1691,6 +1691,12 @@
     "zh_oneliner": "一款浏览器扩展阅读器，能在本地打开 ePub、Kindle、FB2、PDF 和漫画，不把你的书传上云。",
     "zh_title": "E-Reader：私密的浏览器内阅读器，支持 ePub、Kindle、FB2、PDF 与漫画"
   },
+  "https://circuitmill.com/en": {
+    "en_oneliner": "Design PCB milling toolpaths right in the browser — turn board layouts into machining instructions without installing CAM software.",
+    "en_title": "CircuitMill – Web-Based Tool for PCB Milling",
+    "zh_oneliner": "在浏览器里直接规划电路板铣削路径，不用装 CAM 软件就能把 PCB 图转成加工指令。",
+    "zh_title": "CircuitMill：浏览器里的 PCB 铣削工具"
+  },
   "https://citeably.app": {
     "en_oneliner": "Helps brands and agencies monitor how AI search engines mention and cite them — run prompts, inspect source links and share clear reports showing visibility over time.",
     "en_title": "Citeably: Monitor Brand Mentions in AI Search",
@@ -13265,6 +13271,12 @@
     "zh_oneliner": "用 AI 给邮件分流，回复还会经过人工复核，收件箱不再被淹没。",
     "zh_title": "InboxAI：AI 邮件分流与人工复核回复"
   },
+  "https://trylanes.com": {
+    "en_oneliner": "Run a team of AI outreach agents in your browser: they find people, verify emails, write in your voice, and send from your Gmail — then follow up and answer replies.",
+    "en_title": "Lanes: a go-to-market team of agents for founders",
+    "zh_oneliner": "在浏览器里指挥一支 AI 拓客团队：自己找人、验邮箱、按你的文风写邮件并从你的 Gmail 发出，还会跟进和回复。",
+    "zh_title": "Lanes：替创始人找首批用户的 AI 拓客团队"
+  },
   "https://tryluv.ai": {
     "en_oneliner": "Fall in love and chat with AI characters who live their own lives and remember every moment with you.",
     "en_title": "TryLuv: AI Characters With Their Own Lives",
@@ -14836,6 +14848,12 @@
     "en_title": "GDC November 2026 survey shows 40% of developers using generative AI",
     "zh_oneliner": "游戏开发者大会的最新调查显示，四成开发者已经在工作中使用生成式 AI，这篇文章看看这份数据背后还有哪些值得注意的变化。",
     "zh_title": "GDC 2026 年 11 月调查：40% 的开发者在用生成式 AI"
+  },
+  "https://www.gaoxin.xin/hukou": {
+    "en_oneliner": "Ask anything about Shanghai hukou policy — settlement requirements and points rules, answered in a Q&A.",
+    "en_title": "Dailisi Shanghai Hukou Q&A",
+    "zh_oneliner": "用问答的方式查上海户口政策，落户条件、积分规则有问就有答。",
+    "zh_title": "黛丽思：上海户口问答"
   },
   "https://www.gatherhq.com/a2aresearch?ref=producthunt": {
     "en_oneliner": "Connect your AI agent to a research panel so it answers survey questions from your permitted preferences, with evidence attached — and an honest \"I don't know\" when it lacks context.",
@@ -16930,11 +16948,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://trylanes.com": {
-    "zh_title": "Lanes：替创始人找首批用户的 AI 拓客团队",
-    "zh_oneliner": "在浏览器里指挥一支 AI 拓客团队：自己找人、验邮箱、按你的文风写邮件并从你的 Gmail 发出，还会跟进和回复。",
-    "en_title": "Lanes: a go-to-market team of agents for founders",
-    "en_oneliner": "Run a team of AI outreach agents in your browser: they find people, verify emails, write in your voice, and send from your Gmail — then follow up and answer replies."
   }
 }

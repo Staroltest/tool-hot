@@ -310,6 +310,10 @@ BLOCKED_DOMAINS = {
     # 攻略），是游戏目录不是能直接用的工具，纯游戏按游戏口径一律拦
     # （2026-11-25 15:07 CST 轮：热点榜第 6 条混入，实测确认）
     "clueffygame.com",
+    # game-found.com：37.5 万款游戏的目录站（按分类/平台罗列游戏、链官方
+    # 游玩链接），是游戏目录不是能直接用的工具，纯游戏按游戏口径一律拦
+    # （2026-11-29 08:07 CST 轮：热点榜第 9 条混入）
+    "game-found.com",
     # krillionhint.com：Krillion 每日潜水游戏（Daily Dive）的答案与提示站
     # （首页 "verified answers and spoiler-free hints for today's Daily
     # Dive"，按提示出分、按名次排名），是纯游戏的配套答案站不是工具；
@@ -2001,6 +2005,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 08:07 CST 轮热点榜自查补封：Receiving End Game
+    #（reg.dendroids.com）是模拟“奇点来临是什么感觉”的纯游戏，除游玩
+    # 外没有任何工具产出，按游戏口径一律拦；只拦这一条链接，不封
+    # dendroids.com 整个域名
+    "https://reg.dendroids.com",
+    "https://www.reg.dendroids.com",
     # 2026-11-29 07:07 CST 轮人工抽查封禁：SUMOMARKET
     #（moai.studio/SUMOMARKET）是寿司相扑实时预测市场游戏（下注猜胜负），
     # 纯游戏、无工具产出，按游戏口径一律拦；页面本身也加载失败（Arena
