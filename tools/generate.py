@@ -2019,6 +2019,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-29 15:37 CST 轮热点榜自查补封：Cicada Kata
+    #（cicadakata.com）标题自述 \"a match-3 game\"，是三消配对游戏加
+    # 密码线索，除游玩外没有任何工具产出，纯游戏，按游戏口径一律拦；
+    # 只拦这一条链接，不封 cicadakata.com 整个域名
+    "https://www.cicadakata.com",
+    "https://cicadakata.com",
+    # 2026-11-29 15:37 CST 轮热点榜自查补封：Halifax Kakuro
+    #（halifax-kakuro.com/puzzle）是数独类 Kakuro 谜题游玩站（作者自述
+    # 花一夏天做了百万道 Kakuro 谜题），除答题玩法外没有任何工具产出，
+    # 纯游戏，按游戏口径一律拦；只拦这一条链接，不封 halifax-kakuro.com
+    # 整个域名
+    "https://halifax-kakuro.com/puzzle",
+    "https://www.halifax-kakuro.com/puzzle",
     # 2026-11-29 13:07 CST 轮热点榜自查补封：hzn.jero.zone/50683627
     # 是 Horizontal News 阅读器内某条 HN 帖子的深链，与榜内已有的
     # hzn.jero.zone 根地址是同一工具，重复占位；只拦这一条深链，
