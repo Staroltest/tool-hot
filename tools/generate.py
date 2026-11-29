@@ -564,6 +564,10 @@ BLOCKED_DOMAINS = {
     # 沙箱与 MCP 服务器，均面向代码/客户端调用），站内没有点开就能直接用的
     # 浏览器工具；按 toklab.ai 纯 API 平台口径封整个域名
     "munito.ai",
+    # 2026-11-29 14:37 PST 轮热点榜自查补封：wideband.dev 是按速度计费的
+    # AI 推理 API 平台（/app 是 API key 管理页，需申请 key 调 API 用），站内
+    # 没有点开就能直接用的浏览器工具；按 toklab.ai 纯 API 平台口径封整个域名
+    "wideband.dev",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
