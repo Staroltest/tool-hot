@@ -1698,6 +1698,12 @@ BLOCKED_DOMAINS = {
     # 人工抽查封禁（2026-11-28 16:37 CST 轮：热点榜混入，浏览器实
     # 测确认）
     "curato.ai",
+    # compunity.ai：本地大模型运行与监控工具（站上写明“lädt offene
+    # KI-Modelle auf deinen Rechner”，把开源模型下载到本机运行并监控），
+    # 须下载安装到本机才能用，不是浏览器里能直接用的工具；标题
+    # “Local LLM with Monitoring”不露安装痕迹，实测放行，人工抽查
+    # 封禁（2026-11-29 10:07 CST 轮：热点榜混入，curl 实测确认）
+    "compunity.ai",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

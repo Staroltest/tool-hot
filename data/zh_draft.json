@@ -8393,6 +8393,18 @@
     "zh_oneliner": "AI 帮你审简历：投出去没回音的，看看问题出在哪儿。",
     "zh_title": "Hyred：AI 简历评审"
   },
+  "https://hzn.jero.zone": {
+    "en_oneliner": "Read Hacker News in side-by-side columns, browsing multiple threads at once instead of scrolling one long list.",
+    "en_title": "Horizontal News: A Column-Based Hacker News Reader",
+    "zh_oneliner": "把 Hacker News 改成横向多栏浏览，多个帖子并排看，刷新闻不用上下翻页。",
+    "zh_title": "Horizontal News：横向分栏的 Hacker News 阅读器"
+  },
+  "https://hzn.jero.zone/50683627": {
+    "en_oneliner": "A column-based Hacker News reader that lays stories out side by side like a newspaper, so you can swipe across columns and read comments alongside each post.",
+    "en_title": "Show HN: I made Horizontal News, a column-based Hacker News reader",
+    "zh_oneliner": "把 Hacker News 排成横向多栏，像翻报纸一样左右滑动浏览，点开帖子就能边读边看评论。",
+    "zh_title": "Show HN：我做了 Horizontal News，横向分栏的 Hacker News 阅读器"
+  },
   "https://i-cannot-let-you-in.nodolabs.co.uk": {
     "en_oneliner": "Play the doorkeeper in a Papers, Please-style browser game — check each visitor's papers and decide who gets in.",
     "en_title": "Show HN: I Cannot Let You In",
@@ -16948,11 +16960,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://hzn.jero.zone/50683627": {
-    "en_title": "Show HN: I made Horizontal News, a column-based Hacker News reader",
-    "zh_title": "Show HN：我做了 Horizontal News，横向分栏的 Hacker News 阅读器",
-    "zh_oneliner": "把 Hacker News 排成横向多栏，像翻报纸一样左右滑动浏览，点开帖子就能边读边看评论。",
-    "en_oneliner": "A column-based Hacker News reader that lays stories out side by side like a newspaper, so you can swipe across columns and read comments alongside each post."
   }
 }
