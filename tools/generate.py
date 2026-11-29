@@ -3193,6 +3193,11 @@ BLOCKED_URLS = {
     # dealteacher.com 整个域名（其查价工具本身可用）
     "https://dealteacher.com/fake-discounts",
     "https://www.dealteacher.com/fake-discounts",
+    # 2026-11-29 23:07 CST 轮热点榜自查补封（标题自述确认）：Break the 8
+    # Mirror Maze（arachnode-gateway.onrender.com/challenge）是“骗过守卫
+    # AI 智能体”的挑战游戏，纯游戏、不是能直接用的工具，按游戏口径一
+    # 律拦；只拦这一条链接，不封整个域名
+    "https://arachnode-gateway.onrender.com/challenge",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
