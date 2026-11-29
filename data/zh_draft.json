@@ -17014,5 +17014,11 @@
     "zh_oneliner": "图片压缩、裁剪、格式转换、去背景、OCR 识字全都在浏览器本地跑，不用上传、不用注册，还能把常用步骤存成可复用的处理流程。",
     "en_title": "Show HN: A local-first image suite using WebAssembly and Web Workers",
     "en_oneliner": "Compress, resize, convert, remove backgrounds, and run OCR on images entirely in your browser — no uploads, no sign-up — and save your favorite steps as a reusable pipeline."
+  },
+  "https://gesturesynth.org": {
+    "en_title": "Gesture Synth",
+    "en_oneliner": "Open your webcam and play live synth chords in the browser with hand gestures, or switch to the virtual guitar for open-chord strumming — no install, no sign-up.",
+    "zh_title": "Gesture Synth：用手势在浏览器里弹合成器",
+    "zh_oneliner": "打开摄像头，用双手手势在浏览器里实时弹奏合成器和弦、控制音量和滤波，还能切到虚拟吉他直接扫弦，不用安装、不用注册。"
   }
 }
