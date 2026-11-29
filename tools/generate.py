@@ -7391,7 +7391,7 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
             + f'<time>· {esc(fmt_cst_en(pub) if lang == "en" else fmt_cst(pub))}</time>'
             + (f'<span class="pick">{_L(lang, "精选", "Featured")}</span>' if is_selected else "")
             + f'<span class="sp">{score_pill(it["score"], lang)}</span>')
-    orig_html = (f'<p class="item-en-title">{_L(lang, "原文标题：", "Original title: ")}{esc(orig_title)}</p>' if orig_title else "")
+    orig_html = (f'<p class="item-en-title">{_L(lang, "原文标题：", "Original title: ")}{esc(orig_title)}</p>' if orig_title and not (lang == "en" and _CJK_RE.search(orig_title)) else "")
     # 导读：只显示本站自己写的一句话简介；没有简介时不展示任何源站摘要文字。
     guide_text = oneliner
     reason_html = (f'<section class="item-sec"><h2>{_L(lang, "推荐理由", "Why this matters")}</h2>'
