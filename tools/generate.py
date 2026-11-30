@@ -2256,6 +2256,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 01:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # LinkedIn 免费工具合集（linkedinlikes.com/linkedin-free-tools）
+    # 是 24 个工具的合集/目录页：本页没有可直接用的工具功能，点开
+    # 只能看到工具列表与介绍、再点进各工具子页；另掺“点赞互换/互关
+    # 社群”推广，按“不收目录页”口径拦；该站各工具子页本身是真工具
+    # （如 post preview、character counter），所以只拦这一条链接，
+    # 不封 linkedinlikes.com 整个域名
+    "https://linkedinlikes.com/linkedin-free-tools",
+    "https://www.linkedinlikes.com/linkedin-free-tools",
     # 2026-12-01 00:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Stated（stated-lang.github.io）是受控英语转 Go 代码的编程语言
     # 首页（文档 + 示例，无在线编辑器/试玩入口），编译器须本地安装、
