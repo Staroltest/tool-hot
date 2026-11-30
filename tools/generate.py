@@ -1752,6 +1752,10 @@ BLOCKED_DOMAINS = {
     # 每日谜题、换牌桌背景），纯游戏，按游戏口径一律拦；标题门同步加
     # solitaire 规则
     "spidersolitaireworld.com",
+    # euchreonlinecardgame.com 是免费在线 Euchre 纸牌游戏（在线打牌、
+    # 换牌桌背景），纯游戏，按游戏口径一律拦；标题门同步加 card game
+    # 规则（2026-11-30 20:07 CST 轮：热点榜混入，实测确认）
+    "euchreonlinecardgame.com",
     # playimposter.com 是 Imposter / Spyfall 派对游戏生成器（分发暗号词、
     # 投票找内鬼，另有 Spyfall），整站就是这个派对游戏，纯游戏，按游戏
     # 口径一律拦
@@ -3730,6 +3734,12 @@ _TITLE_BLOCK_RES = [
         # （Crabble、Lexis World、Lettersmash），0 误伤；
         # 链接门同步封 lettersmash.app）
         r"\bword game\b",
+        # “card game”（如“Euchre Online Card Game”）：纸牌游戏的明确
+        # 说法，网页工具标题里不会出现
+        # （2026-11-30 20:07 CST 轮：Euchre 在线纸牌游戏混入热点榜；
+        # 离线验过全库 6031 条在库条目，只拦这一条，0 误伤；
+        # 域名门同步封 euchreonlinecardgame.com）
+        r"\bcard game\b",
         # “chess puzzle”（如“Show HN: ChessTopia – Polytopia-like
         # strategy, chess puzzles conquer the map”）：象棋解谜/棋盘策略
         # 游戏的明确说法，网页工具标题里不会出现
