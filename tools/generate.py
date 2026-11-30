@@ -2187,6 +2187,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 17:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # KeepSurviv /001（keepsurviv.eu/001）是俄语离线避难所备忘页
+    # （地下室/ укрытии 求生指南：灯光、灰尘、寒冷、小伤口、通讯、
+    # 被埋压时怎么办），静态资讯页，没有可交互的工具功能，按“不收
+    # 文章/指南页”口径拦；只拦这一条链接，不封 keepsurviv.eu 整个域名
+    "https://keepsurviv.eu/001",
+    "https://www.keepsurviv.eu/001",
     # 2026-11-30 15:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Moon Quest（cyberhx-spacectf.vercel.app）是像素太空平台游戏
     # （方向键移动、空格跳跃、X 发射激光、打外星人升级武器、LEVEL 1 /
