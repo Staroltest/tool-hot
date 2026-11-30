@@ -17470,5 +17470,11 @@
     "en_oneliner": "Upload a photo and see what you'd look like as the opposite gender — a playful face-swap toy.",
     "zh_title": "Gender Swap AI 性别互换",
     "zh_oneliner": "上传一张照片，一键看看换个性别会是什么样子，好玩的换脸小工具。"
+  },
+  "https://magi2.info": {
+    "zh_title": "Magi2 Workbench AI 视频工作台",
+    "zh_oneliner": "用文字或图片提示词生成 4 到 30 秒的 1080p AI 视频，支持多风格切换与同步音效。",
+    "en_title": "Magi2 Workbench",
+    "en_oneliner": "Generate 4–30 second 1080p AI videos from text or image prompts, with multiple styles and synchronized sound."
   }
 }
