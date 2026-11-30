@@ -17860,5 +17860,11 @@
     "en_oneliner": "A fast, modern web reader for Hacker News stories, Ask, Show and comments, with keyboard shortcuts.",
     "zh_title": "MHN：现代版 Hacker News 阅读器",
     "zh_oneliner": "快而现代的 Hacker News 网页阅读器：看头条、Ask、Show 和评论都行，还支持键盘快捷键。"
+  },
+  "https://withfudge.com/tools/similar-font-finder": {
+    "en_title": "Show HN: Find similar fonts by comparing glyph shapes",
+    "en_oneliner": "Type in a font and see the typefaces that look most like it, matched by comparing the shapes of their glyphs — handy for finding a free alternative to a paid font.",
+    "zh_title": "相似字体查找器：按字形比对找相近字体",
+    "zh_oneliner": "输入一种字体，按字形比对找出长得最像的字体，还能按授权筛选免费替代品，找平替很方便。"
   }
 }

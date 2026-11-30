@@ -1900,6 +1900,20 @@ BLOCKED_DOMAINS = {
     # 推荐书、每本 100 条 AI 洞察），是图书内容浏览站，不是能直接用
     # 的工具
     "books.opendb.app",
+    # citadel5.com：GS-Calc 是 Windows 桌面电子表格软件（站上写明
+    # File size 8.25MB、System Windows 7-11 64-bit、winget install），
+    # 须下载安装到本机才能用，不是浏览器里能直接用的工具；标题
+    # “Edit 4GB+ CSV and multi-million-row XLSX files”不露安装痕迹，
+    # 标题门拦不住，人工抽查封禁（2026-11-30 22:37 CST 轮：新到 HN
+    # 条目混入当日时间线，浏览器实测确认）
+    "citadel5.com",
+    # superintelligence-plugins.com：MCP 服务器与智能体插件排行榜站
+    # （246 tools scored、按分类罗列评分与用户数），是目录/排行榜不是
+    # 能直接用的工具本身，与此前已封的 aitoolmix.com 同类；标题
+    # “Rankings of MCP servers and agent plugins”不露目录痕迹，人工
+    # 抽查封禁（2026-11-30 22:37 CST 轮：新到 HN 条目混入当日时间线，
+    # 浏览器实测确认）
+    "superintelligence-plugins.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
