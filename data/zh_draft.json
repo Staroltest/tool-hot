@@ -17482,5 +17482,185 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://addrbase.com": {
+    "zh_title": "AddrBase：美英加日四国随机地址生成器",
+    "zh_oneliner": "给测试用的随机地址生成器，美英加日四国的街道、邮编、区号都按当地邮政规则配对，还能批量导出 JSON、CSV 或 SQL。",
+    "en_title": "AddrBase",
+    "en_oneliner": "A random address generator for testing, matching streets, postal codes and area codes to US, UK, Canadian and Japanese postal rules, with bulk export to JSON, CSV or SQL."
+  },
+  "https://techverio.com": {
+    "zh_title": "TechVerio：CPU/GPU 瓶颈速查",
+    "zh_oneliner": "输入 CPU 和 GPU 型号，几秒钟就告诉你哪块是瓶颈、瓶颈有多大，附 110 多款硬件的对照指南。",
+    "en_title": "TechVerio",
+    "en_oneliner": "Enter your CPU and GPU to find out in seconds which part bottlenecks your games and by how much, with comparison guides for 110+ parts."
+  },
+  "https://sievana.com": {
+    "zh_title": "Sievana：发件前验邮箱",
+    "zh_oneliner": "群发之前先验一遍邮箱列表，直接问对方邮件服务器这个邮箱存不存在，不发一封邮件，坏地址、一次性邮箱都标出来。",
+    "en_title": "Sievana",
+    "en_oneliner": "Verify an email list before you send: it asks the receiving mail server whether each mailbox exists, without sending any email, and flags invalid and disposable addresses."
+  },
+  "https://nordtally.com": {
+    "zh_title": "Nordtally：无 Cookie 网站统计",
+    "zh_oneliner": "不写 Cookie 的网站统计，数据只存欧盟服务器，访客标识每天午夜销毁，附各国合规模式与合规文件。",
+    "en_title": "Nordtally",
+    "en_oneliner": "Cookieless web analytics hosted in the EU: visitor identifiers are destroyed at midnight, with per-country compliance modes and ready-made compliance documents."
+  },
+  "https://realscaner.com": {
+    "zh_title": "RealScaner：手机拍照扫成 PDF",
+    "zh_oneliner": "手机拍张纸，浏览器里就能纠正透视、裁边、调亮度，多页拼成一份干净的 PDF 或图片，还能顺手签个名。",
+    "en_title": "RealScaner",
+    "en_oneliner": "Photograph a page with your phone and fix perspective, crop and brightness right in the browser, then export a clean multi-page PDF or image, signature included."
+  },
+  "https://clippingai.org": {
+    "zh_title": "Clipping AI：长视频一键剪短视频",
+    "zh_oneliner": "把播客或长视频丢进去，AI 挑出最值得发的片段，按句子切好、竖屏重构、逐词加字幕，视频全程不离开你的电脑。",
+    "en_title": "Clipping AI",
+    "en_oneliner": "Drop in a long video and AI picks the moments worth posting, cuts them on sentence boundaries, reframes to vertical and adds word-by-word captions, without your video ever leaving your device."
+  },
+  "https://footballplayboard.com": {
+    "zh_title": "Football Play Board：橄榄球战术画板",
+    "zh_oneliner": "拖球员、画跑位路线，5v5 到 11v11 的战术图几分钟画好，免费导出 PNG 或打印成 PDF，不用注册。",
+    "en_title": "Football Play Board",
+    "en_oneliner": "Drag players and draw routes to sketch football plays from 5v5 to 11v11 in minutes, then export a PNG or print-ready PDF for free, no sign-up."
+  },
+  "https://textremover.video": {
+    "zh_title": "TextRemover.video：抹掉视频里的字幕",
+    "zh_oneliner": "上传视频，AI 把烧录的字幕、标题或水印文字去掉并补全背景，保留原始分辨率，新账号有 30 秒免费额度。",
+    "en_title": "TextRemover.video",
+    "en_oneliner": "Upload a video and AI removes burned-in subtitles, titles or watermarks while reconstructing the background, keeping the original resolution; new accounts get 30 free seconds."
+  },
+  "https://bassbooster.online": {
+    "zh_title": "Bass Booster：浏览器里给歌曲加低音",
+    "zh_oneliner": "丢一首歌进来，拖动滑块加重低频，防削波保护开着不会爆音，处理全在本地，免费下载 WAV 成品。",
+    "en_title": "Bass Booster",
+    "en_oneliner": "Drop in a song and boost its low end with a slider, with anti-clipping protection keeping it clean; everything runs locally and the WAV download is free."
+  },
+  "https://www.plancaliber.com": {
+    "zh_title": "PlanCaliber：手绘草图转 2D/3D 平面图",
+    "zh_oneliner": "上传手绘草图或 PDF，几秒生成可编辑的 2D 平面图和 3D 漫游，带真实尺寸网格与规范检查，浏览器里免费起草。",
+    "en_title": "PlanCaliber",
+    "en_oneliner": "Upload a hand sketch or PDF and get an editable 2D floor plan with a 3D walkthrough in seconds, on a true-scale grid with building-code checks; drafting is free in the browser."
+  },
+  "https://toolomy.com": {
+    "zh_title": "Toolomy：年龄日期计算器合集",
+    "zh_oneliner": "一组免费的年龄与日期计算器，算周岁、倒推出生日期、数生日倒计时，全部在浏览器本地跑，不上传数据。",
+    "en_title": "Toolomy",
+    "en_oneliner": "A set of free age and date calculators for exact age, reverse birthday lookup and birthday countdowns, all computed locally in your browser with nothing uploaded."
+  },
+  "https://harmoniumlab.top": {
+    "zh_title": "Harmonium Lab：浏览器里的风琴",
+    "zh_oneliner": "点开就能弹的在线风琴，真实录制的簧片音色、一个八度，带持续低音 drone 和调音，手机上也能练。",
+    "en_title": "Harmonium Lab",
+    "en_oneliner": "A free online harmonium you can play instantly, with real recorded reed sound across one octave, a drone and tuning, on phone or desktop."
+  },
+  "https://opus55video.si": {
+    "zh_title": "Opus 5.5 Video Generator：提示词生成动态视频",
+    "zh_oneliner": "写一句话，Claude 帮你写动画代码，浏览器直接渲染成清晰的动态视频，文字全程不糊，新账号可免费做一条。",
+    "en_title": "Opus 5.5 Video Generator",
+    "en_oneliner": "Describe a video in a sentence and Claude writes the animation code, rendered by your browser into crisp motion graphics where every word stays sharp; new accounts can make one video free."
+  },
+  "https://starinterview.org": {
+    "zh_title": "StarInterview：STAR 面试回答陪练",
+    "zh_oneliner": "写下你的面试回答，AI 按 STAR 结构逐项打分、告诉你哪里要加数字和细节，免费练，不用注册。",
+    "en_title": "StarInterview",
+    "en_oneliner": "Write your interview answer and AI scores it against the STAR structure, showing exactly where to add numbers and detail; free to practice, no sign-up."
+  },
+  "https://phiratio.app": {
+    "zh_title": "PhiRatio：黄金比例面部测量",
+    "zh_oneliner": "上传一张正面照片，在脸上标 17 个点，对照黄金比例网格逐项量面部比例，照片只在浏览器里处理，不上传。",
+    "en_title": "PhiRatio",
+    "en_oneliner": "Upload a front-facing photo, place 17 landmarks and measure facial proportions against a golden ratio grid; your photo never leaves the browser."
+  },
+  "https://markdownfileviewer.com": {
+    "zh_title": "Markdown File Viewer：在线看 Markdown 文件",
+    "zh_oneliner": "在浏览器里直接打开并渲染 Markdown 文件，不用装编辑器，读文档、看排版都方便。",
+    "en_title": "Markdown File Viewer",
+    "en_oneliner": "Open and render Markdown files right in your browser, no editor install needed, for a quick read with proper formatting."
+  },
+  "https://randomanimalgenerator.one": {
+    "zh_title": "Random Animal Generator：随机动物抽取器",
+    "zh_oneliner": "按一下出一种随机动物，配实拍图、英文名和一句冷知识，可按哺乳类、鸟类、海洋等分类抽，适合当绘画或写作提示。",
+    "en_title": "Random Animal Generator",
+    "en_oneliner": "One click draws a random animal with a licensed photo, its English name and a short fact; filter by mammals, birds, ocean and more, handy as a drawing or writing prompt."
+  },
+  "https://restorephoto.org": {
+    "zh_title": "RestorePhoto：AI 修复老照片人脸",
+    "zh_oneliner": "上传模糊褪色的老照片，AI 把人脸修清晰，前后对比着看效果，Google 登录每月可免费修一张。",
+    "en_title": "RestorePhoto",
+    "en_oneliner": "Upload a faded old photo and AI restores the faces, with a before-and-after comparison; sign in with Google for one free restoration a month."
+  },
+  "https://meloletter.com": {
+    "zh_title": "MeloLetter：把故事写成一首歌",
+    "zh_oneliner": "把名字、回忆和想说的话填进去，AI 做成一首专属歌曲当礼物送人，先免费听 30 秒试听再决定。",
+    "en_title": "MeloLetter",
+    "en_oneliner": "Turn names, memories and things you want to say into a custom song gift; preview the first 30 seconds free before unlocking the full track."
+  },
+  "https://shipsite-site-prj-c8076862-926-slowed-reverb-n.dennis-donght.workers.dev": {
+    "zh_title": "Slowed and Reverb：慢速混响歌曲制作",
+    "zh_oneliner": "丢一首歌进来，一键做成 slowed + reverb、nightcore 或 daycore 版本，速度、音调、混响都能细调，全程本地处理。",
+    "en_title": "Slowed and Reverb",
+    "en_oneliner": "Drop in a song and make a slowed + reverb, nightcore or daycore version in one click, with speed, pitch and reverb to fine-tune; everything runs locally."
+  },
+  "https://www.colainsight.com": {
+    "zh_title": "COLA Insight：2027 社保 COLA 计算器",
+    "zh_oneliner": "输入每月社保金，按官方 2027 年 3.6% 的 COLA 上调幅度算出涨后金额，附 CPI-W 原始数据与官方来源。",
+    "en_title": "COLA Insight",
+    "en_oneliner": "Enter your monthly Social Security benefit to estimate the 2027 amount under the official 3.6% COLA increase, with the underlying CPI-W data and official sources."
+  },
+  "https://tattooletter.site": {
+    "zh_title": "Tattoo Lettering Generator：纹身字体预览",
+    "zh_oneliner": "输入名字或短句，在 20 多种纹身字体里实时预览效果，免费复制文字或下载透明 PNG 给纹身师看。",
+    "en_title": "Tattoo Lettering Generator",
+    "en_oneliner": "Type a name or phrase and preview it live in 20+ tattoo lettering styles, then copy the text or download a transparent PNG to show your artist."
+  },
+  "https://toolzen.cloud": {
+    "zh_title": "Toolzen：156 个免费在线小工具",
+    "zh_oneliner": "图片压缩、PDF 合并拆分、JSON 格式化、二维码生成等 156 个工具都在浏览器里跑，不用注册，文件不上传。",
+    "en_title": "Toolzen",
+    "en_oneliner": "156 free online tools — image compression, PDF merge and split, JSON formatting, QR codes and more — all running in your browser, no sign-up, files never uploaded."
+  },
+  "https://shipsite-site-prj-604fb6eb-ea7-image-composite.wbo861496.workers.dev": {
+    "zh_title": "StitchPano：浏览器里拼全景照片",
+    "zh_oneliner": "上传 2 到 10 张有重叠的照片，浏览器自动对齐并融合接缝，拼成一张完整全景图免费下载，无水印、不上传。",
+    "en_title": "StitchPano",
+    "en_oneliner": "Upload 2 to 10 overlapping photos and the browser aligns and blends them into one seamless panorama, free to download with no watermark and nothing uploaded."
+  },
+  "https://echora.audio": {
+    "zh_title": "Echora Audio：AI 音频工作室",
+    "zh_oneliner": "文字转语音、声音克隆、语音转文字、人声分离都在一个站里，注册后有试用额度，适合做配音和播客。",
+    "en_title": "Echora Audio",
+    "en_oneliner": "Text to speech, voice cloning, speech to text and vocal isolation in one AI audio studio; trial credits on sign-up, handy for voiceovers and podcasts."
+  },
+  "https://stlwiz.com": {
+    "zh_title": "StlWiz：3D 文件格式转换",
+    "zh_oneliner": "STL、STEP、3MF、OBJ、GLB 等 3D 文件格式互转，还能修破损网格，每次都给出面数、体积保留率等质量指标。",
+    "en_title": "StlWiz",
+    "en_oneliner": "Convert 3D files between STL, STEP, 3MF, OBJ, GLB and more, or repair a broken mesh, with quality metrics like face count and volume preservation on every job."
+  },
+  "https://renewflow.net": {
+    "zh_title": "RenewFlow：证照续期提醒管家",
+    "zh_oneliner": "把执照、合同、证书的到期日都记在一个地方，提前发邮件催对方更新材料，逾期未交的自动跟进提醒。",
+    "en_title": "RenewFlow",
+    "en_oneliner": "Track every license, contract and certificate deadline in one place; it emails the right person for updated paperwork before expiry and follows up automatically."
+  },
+  "https://exp-apparel-wholesale-packs.pages.dev": {
+    "zh_title": "Buyer Packs：服装批发订货单生成器",
+    "zh_oneliner": "上传服装目录 CSV，一键给每个买手店生成配套的款式图册与按尺码颜色排布的订货单 PDF，全部在浏览器里完成。",
+    "en_title": "Buyer Packs",
+    "en_oneliner": "Upload an apparel catalog CSV and generate a matching line sheet plus a size-by-color order form for each boutique buyer, all in the browser."
+  },
+  "https://aipolicylog.com": {
+    "zh_title": "AI Opt-Out Checker：查 AI 工具拿不拿你的数据训练",
+    "zh_oneliner": "勾选你用的 AI 工具，一张清单告诉你哪些默认拿你的输入去训练、去哪里关掉，25 个工具的政策都引自官方页面。",
+    "en_title": "AI Opt-Out Checker",
+    "en_oneliner": "Tick the AI tools you use and get one checklist showing which train on your data by default and the official opt-out steps for each, with policies quoted from vendors' own pages."
+  },
+  "https://trybuzzcut.com": {
+    "zh_title": "Buzz Cut Filter：寸头效果预览",
+    "zh_oneliner": "上传一张自拍，看看自己留 #0 到 #8 不同卡尺的寸头是什么样子，五官胡子眼镜都不动，只换头发。",
+    "en_title": "Buzz Cut Filter",
+    "en_oneliner": "Upload a selfie and see yourself with a buzz cut at every guard length from #0 to #8; your face, beard and glasses stay untouched, only the hair changes."
   }
 }

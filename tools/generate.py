@@ -1799,6 +1799,58 @@ BLOCKED_DOMAINS = {
     # 数据在付费墙后），售卖页不是点开能用的工具（2026-11-30 09:07 CST 轮：
     # 同上，浏览器实测确认）
     "truckinginsuranceleads.xyz",
+    # 2026-11-30 15:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # gta6ending.site 是 GTA 6 结局指南站（7 条结局分支 walkthrough +
+    # 结局选择模拟计算器），GTA 6 尚未发售、内容为推测性游戏攻略，
+    # 游戏指南不是工具，按游戏口径一律拦
+    "gta6ending.site",
+    # boundlessblack2guide.com 是宝可梦 Black 2 改版 ROM  hack 的
+    # 玩家指南站（图鉴查询、等级上限、活图鉴追踪），附 ROM + 模拟器
+    # 安装步骤，游戏指南 + 须下载安装，按游戏与下载口径一律拦
+    "boundlessblack2guide.com",
+    # outlierduel.com 是每日稀有答案问答对决游戏（5 道题、30 秒一题、
+    # 稀有度计分、挑战好友），纯游戏，按游戏口径一律拦
+    "outlierduel.com",
+    # arrowaway.com 是浏览器弯曲箭头解谜游戏（点击箭头移出棋盘、
+    # 三颗心、每日谜题与排行榜），纯游戏，按游戏口径一律拦
+    "arrowaway.com",
+    # flagdrill.com 是国旗问答练习站（看旗猜国家、四选一计时、
+    # 每日一旗），纯问答游戏，按游戏口径一律拦
+    "flagdrill.com",
+    # footyquanta.com 是足球数据 API 平台（curl + API Key 调用、
+    # 端点文档与套餐定价），纯 API 平台、浏览器里没有能直接用的
+    # 工具，按 API 平台口径拦，与此前已封的 TokLab 同类
+    "footyquanta.com",
+    # translatorprices.com 是翻译耳机/手持机硬件比价表站（按首年
+    # 成本排行、链官方商店购买），是导购价格目录不是能直接用的
+    # 工具，按目录口径拦，与此前已封的 aipccompare.com 同类
+    "translatorprices.com",
+    # cyberwisdom.com.hk：UpLearn 7.0 企业学习管理系统（LMS）产品/
+    # 营销页（了解产品、请求演示、联系团队三种入口，无直接可用的
+    # 学习或管理工具界面），按“不收营销落地页/预约演示”口径拦
+    # （2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
+    "cyberwisdom.com.hk",
+    # attachduo.com 是依恋风格测试问答站（12 道题、焦虑/回避打分、
+    # $9.9 深度报告），站方自写“仅供自我反思与娱乐”，是问答测试不
+    # 是能直接用的工具，按问答游戏口径拦，与此前已封的 Flag Drill
+    # 同类（2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
+    "attachduo.com",
+    # zecview.com 是 Zcash 价格/屏蔽供应量/ETF 数据看板 + 研究文章站
+    # （价格表、历史数据表、指南与新闻摘要），是数据内容站不是能直
+    # 接用的工具，按数据目录口径拦，与此前已封的 tcg95.com 同类
+    # （2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
+    "zecview.com",
+    # aicodewith.ai 是 Claude Code / Codex API 中转聚合平台（买额度、
+    # 拿 API Key、接自己的编程工具调用），纯 API 平台、浏览器里没有
+    # 能直接用的工具，按 API 平台口径拦，与此前已封的 TokLab 同类
+    # （2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
+    "aicodewith.ai",
+    # echo.gmportal.net 是 Google Voice 替代界面 Echo 的产品营销页
+    # （Chrome 扩展 + Windows 伴侣应用，Kickstarter 众筹中），核心
+    # 功能须安装扩展/桌面应用才能用，网站本身只是营销页，按下载与
+    # 营销落地页口径拦；只拦 echo 这一个子域，不封 gmportal.net
+    # （2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
+    "echo.gmportal.net",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2122,6 +2174,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-11-30 15:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Moon Quest（cyberhx-spacectf.vercel.app）是像素太空平台游戏
+    # （方向键移动、空格跳跃、X 发射激光、打外星人升级武器、LEVEL 1 /
+    # 红心 / 金币 HUD），纯游戏，按游戏口径一律拦；标题门同步加
+    # platformer 规则；只拦这一条链接，绝不封 vercel.app 整个域名
+    "https://cyberhx-spacectf.vercel.app",
+    "https://www.cyberhx-spacectf.vercel.app",
+    # platform.ikawn.com/signin 是 Show HN 条目链到的登录页（/signin），
+    # 登录墙不是能直接用的工具，按“不收登录墙”口径拦；只拦这一条
+    # 链接，不封 ikawn.com 整个域名
+    "https://platform.ikawn.com/signin",
+    "https://www.platform.ikawn.com/signin",
     # 2026-11-30 07:37 CST 轮热点榜自查补封：
     # Gully Cricket（varun.ca/gully-cricket）是浏览器街头板球游戏
     # （选队、选难度、Play 开始），纯游戏，按游戏口径一律拦；只拦这
@@ -3638,6 +3702,13 @@ _TITLE_BLOCK_RES = [
         # 热点榜；离线验过全库 5857 条在库条目，只拦这一条，0 误伤；
         # 链接门同步封 lusob.github.io/chesstopia）
         r"\bchess puzzles?\b",
+        # “platformer”（如“Show HN: Moon Quest – pixel space platformer
+        # in one HTML file”）：平台跳跃游戏的类型自述，网页工具标题里
+        # 不会出现
+        # （2026-11-30 15:07 CST 轮：Moon Quest 像素太空平台游戏混入
+        # 当日时间线；离线验过在榜条目，只拦这一条，0 误伤；
+        # 链接门同步封 cyberhx-spacectf.vercel.app）
+        r"\bplatformer\b",
         # “audiobook”（如“Show HN: Free audiobook and eBook with the story
         # of recent discoveries in math”）：有声书本身是音频内容，不是能
         # 直接用的工具，网页工具标题里不会出现
