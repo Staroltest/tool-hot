@@ -284,6 +284,11 @@ BLOCKED_DOMAINS = {
     # 口径拦（与 TokLab、modelflare.dev 同类处理；2026-11-30 18:37 CST
     # 轮：新到 HN 条目混入当日时间线，浏览器实测确认）
     "invora.dev",
+    # greasyfork.org：用户脚本（userscript）目录站，每条脚本页都是安装页，
+    # 须先装 Tampermonkey/Violentmonkey 等脚本管理器扩展才能用，不是浏览
+    # 器里能直接用的工具，与浏览器扩展同类处理（2026-11-30 20:07 CST 轮：
+    # MS Teams 主题替换用户脚本混入热点榜，实测确认）
+    "greasyfork.org",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具
@@ -3675,6 +3680,12 @@ _TITLE_BLOCK_RES = [
         r"\bapp\s+store\b",
         r"\bgoogle\s+play\b",
         r"\b(chrome|firefox|edge|safari|browser|vscode)\s+extension\b",
+        # 用户脚本（如“Browser Userscript”）：须先装 Tampermonkey 等脚本
+        # 管理器扩展才能用，不是浏览器里能直接用的工具，与浏览器扩展
+        # 同类处理（2026-11-30 20:07 CST 轮：MS Teams 主题替换用户脚本
+        # 混入热点榜；离线验过全库 2387 条过门条目，只多拦这一条，0 误伤）
+        r"\buserscript\b",
+        r"\buser\s*script\b",
         # 插件（如“Claude Code plugin”）：插件要装进宿主应用里才能用，
         # 不是“在网站上就能用”的工具（2026-11-17 03:37 CST 轮：Chisle）
         r"\bplugin\b",
