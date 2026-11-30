@@ -398,6 +398,29 @@ BLOCKED_DOMAINS = {
     # 测验不是能直接用的工具
     # （2026-11-25 15:07 CST 轮：当日时间线混入，实测确认）
     "vicelet.com",
+    # dailydle.org：每日解谜游戏目录站（"Your Daily Puzzle Directory"，
+    # 按分类罗列 Wordle 类每日游戏、链官方游玩链接），是游戏目录不是
+    # 能直接用的工具，纯游戏按游戏口径一律拦
+    # （2026-12-01 02:07 CST 轮：当日时间线新到，实测确认）
+    "dailydle.org",
+    # rift-runner.app：暗黑幻想跑步 RPG 游戏（"A free dark-fantasy
+    # running RPG. That gamifies your runs!"），纯游戏按游戏口径一律拦
+    # （2026-12-01 02:07 CST 轮：当日时间线新到，摘要确认）
+    "rift-runner.app",
+    # shiporsplit.com：独立开发者 12 应用挑战社区（Directory/Scoreboard/
+    # Hall of fame，须申请席位），是社区目录不是能直接用的工具；解析
+    # 后跳转到 shippibility.com/buddies
+    # （2026-12-01 02:07 CST 轮：当日时间线新到，实测确认）
+    "shiporsplit.com",
+    # brandpush.co：新闻稿分发售卖站（Pricing/Order Now，按套餐卖发稿
+    # 服务上 Business Insider 等媒体），是售卖页不是点开能用的工具
+    # （2026-12-01 02:07 CST 轮：当日时间线新到，实测确认）
+    "brandpush.co",
+    # supaaah.com：新产品发现/发布目录站（自述 "A curated directory for
+    # makers"，按分类罗列产品、链外部产品页），是目录不是能直接用的
+    # 工具本身，与已封的 aitoolfinder.org 同类
+    # （2026-12-01 02:07 CST 轮：当日时间线新到，实测确认）
+    "supaaah.com",
     # gettradelatch.com：承包商漏接电话短信回拨服务（须接电话系统、按
     # 服务收费），是业务服务售卖页不是点开能用的工具
     # （2026-11-25 15:07 CST 轮：当日时间线混入，实测确认）

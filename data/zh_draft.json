@@ -15042,10 +15042,10 @@
   "zh_title": "Reaktiv Workbook：每个单元格都是 Python 的电子表格"
  },
  "https://workingremote.pl/en": {
-  "en_oneliner": "Look up B2B rates for remote tech roles by city and compare direct hiring with agency hiring across Poland and Central and Eastern Europe.",
-  "en_title": "WorkingRemote B2B Calculator: Remote Tech Rates in Poland & CEE",
-  "zh_oneliner": "按岗位和城市查波兰及中东欧远程技术岗的 B2B 费率，对比直聘和中介两种雇佣方式的成本分成。",
-  "zh_title": "WorkingRemote B2B 计算器：波兰远程技术岗费率对照"
+  "en_oneliner": "Compare European contractor take-home pay, Polish taxes and engineering rates to see what a B2B contract is really worth.",
+  "en_title": "WorkingRemote B2B Calculator",
+  "zh_oneliner": "对比欧洲承包商到手收入、波兰税制与工程师时薪，算清 B2B 合作到底能拿多少。",
+  "zh_title": "WorkingRemote：欧洲 B2B 净收入计算器"
  },
  "https://workiq.xyz": {
   "en_oneliner": "A collection of 78 free tools for PDFs, images, text and calculations — no signup, just open and use.",
@@ -17896,5 +17896,77 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://magi-2.si": {
+  "en_title": "Magi 2",
+  "zh_title": "Magi 2：30 秒生成 1080p AI 视频",
+  "zh_oneliner": "输入一句话提示，30 秒生成带原生音效的 1080p AI 视频。",
+  "en_oneliner": "Type a prompt and get a 30-second 1080p AI video with native sound."
+ },
+ "https://tickerhood.adityakarad.com": {
+  "en_title": "Tickerhood – Stock Returns Mapped to Where You Live",
+  "zh_title": "Tickerhood：按居住地查看股市回报",
+  "zh_oneliner": "输入你住的地方，看看当地股市这些年的回报表现，用地图直观呈现。",
+  "en_oneliner": "Enter where you live and see how local stock markets have performed over the years, shown on a map."
+ },
+ "https://singularitycurve.com": {
+  "en_title": "SingularityCurve – 26 Years of Progress on Science's Biggest Questions",
+  "zh_title": "SingularityCurve：26 年科学大问题进展追踪",
+  "zh_oneliner": "用交互图表追踪 26 年来科学重大开放问题的进展，看人类离答案还有多远。",
+  "en_oneliner": "Track 26 years of progress on science's biggest open questions with interactive charts."
+ },
+ "https://www.bugpit.dev": {
+  "en_title": "Bugpit – Find Where Your Backend Falls Over",
+  "zh_title": "Bugpit：定位后端崩溃的流量来源",
+  "zh_oneliner": "分析后端流量，找出让服务扛不住的请求来源，帮你定位性能瓶颈。",
+  "en_oneliner": "Analyze your backend traffic to find the requests that bring your service down and pinpoint the bottleneck."
+ },
+ "https://kodlo.ai?ref=smollaunch": {
+  "en_title": "kōdlo – AI GTM Engine",
+  "zh_title": "kōdlo：AI 获客引擎",
+  "zh_oneliner": "把市场调研、找客户、深度研究和外联都放在一个 AI 引擎里，用统一上下文帮你跑通获客全流程。",
+  "en_oneliner": "One AI engine for market research, lead discovery, deep research and outreach, with unified context across your whole go-to-market flow."
+ },
+ "https://getcosmiq.app/?ref=smollaunch": {
+  "en_title": "COSMIQ – Voice-Driven AI Tutor",
+  "zh_title": "COSMIQ：语音 AI 家教",
+  "zh_oneliner": "免费的语音 AI 家教，8 位专家教授轮流讲课，配智能白板、作业批改和个性化学习计划。",
+  "en_oneliner": "A free voice-driven AI tutor with 8 expert professors, a smart whiteboard, homework help and personalized study plans."
+ },
+ "https://www.geoflux.ai?ref=smollaunch": {
+  "en_title": "GEOflux – Track Your Brand Across AI Engines",
+  "zh_title": "GEOflux：AI 搜索里的品牌提及追踪",
+  "zh_oneliner": "追踪 ChatGPT、Gemini、Perplexity 等 8 个 AI 引擎如何提及你的品牌，看清 AI 搜索时代的曝光情况。",
+  "en_oneliner": "See how ChatGPT, Gemini, Perplexity and 5 more AI engines mention your brand, and track your visibility in AI search."
+ },
+ "https://workingremote.pl/en/?ref=smollaunch": {
+  "en_title": "WorkingRemote B2B Calculator",
+  "zh_title": "WorkingRemote：欧洲 B2B 净收入计算器",
+  "zh_oneliner": "对比欧洲承包商到手收入、波兰税制与工程师时薪，算清 B2B 合作到底能拿多少。",
+  "en_oneliner": "Compare European contractor take-home pay, Polish taxes and engineering rates to see what a B2B contract is really worth."
+ },
+ "https://instantjobs.com?ref=smollaunch": {
+  "en_title": "InstantJobs Reality Checker",
+  "zh_title": "InstantJobs：招聘薪资现实核查",
+  "zh_oneliner": "交互式核查招聘启事与技术薪资是否真实，帮招聘团队看清岗位描述与市场行情的差距。",
+  "en_oneliner": "An interactive checker that tests whether job descriptions and tech salaries match market reality, for hiring teams."
+ },
+ "https://beamprobe.com?ref=smollaunch": {
+  "en_title": "Beamprobe – Track Investor Activity on Your Files",
+  "zh_title": "Beamprobe：投资人尽调文件追踪",
+  "zh_oneliner": "分享尽调文件给投资人，并按页追踪他们看了什么、看了多久，融资沟通心里有数。",
+  "en_oneliner": "Share due diligence files with investors and track what they read page by page."
+ },
+ "https://learngine.de/en/?ref=smollaunch": {
+  "en_title": "Learngine – Turn Lectures into Study Plans",
+  "zh_title": "Learngine：课件变学习计划",
+  "zh_oneliner": "把讲义幻灯片和笔记变成学习目标、练习题、学习播客和个人学习计划，复习不用从头翻课件。",
+  "en_oneliner": "Turn lecture slides and notes into learning goals, exercises, study podcasts and a personal study plan."
+ },
+ "https://www.nextcard.com/tools/united-renowned-hotels?ref=smollaunch": {
+  "en_title": "United Renowned Hotels Map",
+  "zh_title": "United Renowned 酒店地图",
+  "zh_oneliner": "在地图上一次找全 1500 多家 United Renowned 酒店，按位置挑住处。",
+  "en_oneliner": "Find all 1500+ United Renowned hotels on one map and pick your stay by location."
  }
 }
