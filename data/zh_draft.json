@@ -9215,6 +9215,12 @@
   "zh_oneliner": "上传一段音频，轻量模型当场把它转成 MIDI，还能直接下载结果，在浏览器里就能试。",
   "zh_title": "Dettato：把音频转成 MIDI 的在线演示"
  },
+ "https://kopi.video": {
+  "en_oneliner": "Paste a reference video you're allowed to use, approve the plan first, and get an original 9:16 vertical product ad.",
+  "en_title": "Kopi: Turn a Reference Video into an Original 9:16 Product Ad",
+  "zh_oneliner": "粘贴一段有授权的参考视频，Kopi 会先给出生成方案等你确认，再把它变成一条原创的 9:16 竖版产品广告。",
+  "zh_title": "Kopi：参考视频一键生成竖版产品广告"
+ },
  "https://korybko.substack.com/p/the-southern-african-bi-oceanic-railway": {
   "en_oneliner": "A railway linking both coasts of southern Africa could rewrite the region's freight routes — this analysis explains why it matters.",
   "en_title": "The Southern African Bi-Oceanic Railway Could Be a Game-Changer",
