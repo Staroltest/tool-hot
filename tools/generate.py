@@ -1883,6 +1883,23 @@ BLOCKED_DOMAINS = {
     # 点开即用的免费工具，按服务营销落地页口径拦（2026-11-30 19:37
     # CST 轮：当日热点榜第 6 位混入，浏览器实测确认）
     "artisanclo.com",
+    # 2026-11-30 21:37 CST 轮热点榜/当日时间线自查补封（curl 实测确认）：
+    # nylon.grandtheorem.com 是树莓派机器人 SDK（Baremetal on Pi、
+    # Linux-Free），官网主推 Download，要下载安装到树莓派上才能用，
+    # 不是浏览器里能直接用的工具；标题门同步加 sdk 规则
+    "nylon.grandtheorem.com",
+    # gh-stats.com 是自托管 GitHub 资料卡（站方自述 self-hostable SVG
+    # card），站本身只是说明页，功能要自己托管才能用；标题门同步加
+    # self-hostable 规则
+    "gh-stats.com",
+    # symphony.stavros.io 是自托管编码代理 Web UI（站方自述 self-hosted
+    # web UI，runs on your own machine），要在自己的机器上跑，不是在
+    # 网站上就能用的工具
+    "symphony.stavros.io",
+    # books.opendb.app（BooksFly）是图书发现/听书应用（15,000 本 HN
+    # 推荐书、每本 100 条 AI 洞察），是图书内容浏览站，不是能直接用
+    # 的工具
+    "books.opendb.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -3619,6 +3636,20 @@ _TITLE_BLOCK_RES = [
         # 自托管：除 self-hosted / self hosted 外，还有“(self) hosted”
         # 这种带括号的写法（2026-11-16 22:00 轮：Ivy）
         r"\bself[\)\s\-]*hosted\b",
+        # “self-hostable”（如“Show HN: gh-stats – one self-hostable SVG
+        # card for a GitHub profile README”）：自托管的另一种说法，功能
+        # 要自己托管才能用，不是“在网站上就能用的工具”
+        # （2026-11-30 21:37 CST 轮：gh-stats 已进当日时间线；离线验过
+        # 全库 6048 条在库条目，只拦这一条，0 误伤；域名门同步封
+        # gh-stats.com）
+        r"\bself[\s\-]*hostable\b",
+        # “SDK”（如“Show HN: Nylon Robotics SDK (Baremetal on Pi,
+        # Linux-Free)”）：软件开发包要下载安装、写代码接入才能用，不是
+        # “在网站上就能用的工具”
+        # （2026-11-30 21:37 CST 轮：Nylon 已进热点榜第 9 条；离线验过
+        # 全库 6048 条在库条目，只拦这一条，0 误伤；域名门同步封
+        # nylon.grandtheorem.com）
+        r"\bsdk\b",
         # 游戏 mod（如“a Factorio mod for GPU nerds”）：mod 要下载安装到游戏
         # 里才能用，不是“在网站上就能用”的工具；域名门同步封 mods.factorio.com
         r"\bmod\b",

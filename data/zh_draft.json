@@ -17824,5 +17824,41 @@
     "en_oneliner": "Describe a mechanism or upload a sketch and get an editable, publication-ready scientific figure.",
     "zh_title": "Scientific Figure AI：科研配图生成",
     "zh_oneliner": "一句话描述机制或上传草图，AI 画出能直接放论文里的科研配图，标签和箭头都能再改。"
+  },
+  "https://linkedinlikes.com/linkedin-free-tools": {
+    "en_title": "My Free LinkedIn Tools for Growing Post Reach",
+    "en_oneliner": "24 free LinkedIn tools that run in the browser: preview posts, count characters, resize images and measure reach, no signup needed.",
+    "zh_title": "LinkedIn 免费工具合集：涨帖文曝光的 24 个小工具",
+    "zh_oneliner": "24 个免费 LinkedIn 小工具都在浏览器里直接用：预览帖文、数字符、改图片尺寸、测曝光，不用注册。"
+  },
+  "https://restoreoldphotos.org": {
+    "en_title": "Restore Old Photos: AI Photo Repair in the Browser",
+    "en_oneliner": "Upload a scratched, faded or blurry old family photo and AI repairs it, colorizes it and sharpens it, right in the browser.",
+    "zh_title": "老照片修复：AI 修补划痕与折痕",
+    "zh_oneliner": "把有划痕、褪色或模糊的老照片传上去，AI 在浏览器里修好它，还能给黑白照片上色、锐化细节。"
+  },
+  "https://newsstand.email": {
+    "en_title": "Newsstand: Read Your Newsletters on Kindle and Web",
+    "en_oneliner": "Your subscribed newsletters arrive as one book on your Kindle every morning, or read them on the web and any eReader.",
+    "zh_title": "Newsstand：订阅邮件每天早上送上 Kindle",
+    "zh_oneliner": "订阅的邮件每天早上汇成一本书送到 Kindle 上，也能在网页和任意电子书阅读器里读，重要内容先排前面。"
+  },
+  "https://goldprice.cafe": {
+    "en_title": "GoldPrice.Cafe: Live Gold Prices and Relative-Value Dashboard",
+    "en_oneliner": "A live dashboard for gold and precious-metal prices with interactive charts, historical ratios and portfolio tools.",
+    "zh_title": "GoldPrice.Cafe：金价实时看板与比价工具",
+    "zh_oneliner": "黄金与贵金属价格实时看板：交互图表、历史比价、投资组合工具一应俱全，对照股票、通胀、油价看黄金贵不贵。"
+  },
+  "https://www.onesize.media": {
+    "en_title": "OneSize: One Image, Every Social Size",
+    "en_oneliner": "Crop and resize one picture for every social network at once, entirely in the browser, then download all sizes in one ZIP.",
+    "zh_title": "OneSize：一张图裁出所有社交平台尺寸",
+    "zh_oneliner": "一张图一次裁出所有社交平台要的尺寸，全程在浏览器里完成，打包成一个 ZIP 下载，图片不上传服务器。"
+  },
+  "https://myhn.dev": {
+    "en_title": "MHN: A Modern Reader for Hacker News",
+    "en_oneliner": "A fast, modern web reader for Hacker News stories, Ask, Show and comments, with keyboard shortcuts.",
+    "zh_title": "MHN：现代版 Hacker News 阅读器",
+    "zh_oneliner": "快而现代的 Hacker News 网页阅读器：看头条、Ask、Show 和评论都行，还支持键盘快捷键。"
   }
 }
