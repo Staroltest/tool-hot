@@ -1914,6 +1914,17 @@ BLOCKED_DOMAINS = {
     # 抽查封禁（2026-11-30 22:37 CST 轮：新到 HN 条目混入当日时间线，
     # 浏览器实测确认）
     "superintelligence-plugins.com",
+    # opencommerce.sh：MCP 购物服务（让 Muse 跨店比价下单），站上只有
+    # “Add to Muse”接入指引与营销文案，访客点开没有任何浏览器里能直接
+    # 用的工具功能，与 Hookr、voicehook.ai 同类；域名后缀匹配，try/shop
+    # 子域一并拦（2026-12-01 00:07 CST 轮：新到 HN 条目混入热点榜第 1
+    # 条，浏览器实测确认）
+    "opencommerce.sh",
+    # non-ai-hacker-news.maxharrison.me：过滤掉 AI 帖子的 Hacker News
+    # 信息流（带 AI 占比统计的 HN 标题列表），是新闻聚合/阅读内容，不
+    # 是点开能用的工具，与 firstreport.cc 同类
+    # （2026-12-01 00:07 CST 轮：新到 HN 条目混入热点榜，浏览器实测确认）
+    "non-ai-hacker-news.maxharrison.me",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2245,6 +2256,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 00:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Stated（stated-lang.github.io）是受控英语转 Go 代码的编程语言
+    # 首页（文档 + 示例，无在线编辑器/试玩入口），编译器须本地安装、
+    # 生成代码要“用普通工具链编译”，不是浏览器里能直接用的工具，
+    # 与 tyruslang.org 同类；github.io 是共享域名，只拦这一条链接，
+    # 不封整个域名
+    "https://stated-lang.github.io",
+    "https://www.stated-lang.github.io",
     # 2026-11-30 17:37 CST 轮热点榜自查补封（curl 实测确认）：
     # KeepSurviv /001（keepsurviv.eu/001）是俄语离线避难所备忘页
     # （地下室/ укрытии 求生指南：灯光、灰尘、寒冷、小伤口、通讯、
