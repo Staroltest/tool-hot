@@ -17812,5 +17812,11 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://sharek.app": {
+    "zh_title": "Sharek：AI 社交内容助手",
+    "zh_oneliner": "告诉 AI 助手 Samy 你想说什么，它帮你想点子、写文案、做图片视频并排好发布时间，一次坐下来就能备好一周内容。",
+    "en_title": "Sharek",
+    "en_oneliner": "Tell the AI agent Samy what you want to say and it brainstorms ideas, writes captions, creates images and video, and schedules your posts — a week of content in one sitting."
   }
 }

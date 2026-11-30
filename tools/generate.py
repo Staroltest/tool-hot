@@ -2197,6 +2197,14 @@ BLOCKED_EXACT = {
     # 个产品的营销页，根域与 www 一起封
     "hamporaai.com",
     "www.hamporaai.com",
+    # 2026-11-30 20:37 CST 轮热点榜自查补封（信源摘要确认）：
+    # Terraria Wiki Fieldbook（terrariawiki.site）是 Terraria 游戏的
+    # 粉丝自制攻略站（站方自述 "fan-made gaming blog"：配方、Boss、
+    # 战利品等玩家查阅内容），是游戏指南/博客内容站，不是能直接用
+    # 的工具；按“不收文章/博客”与游戏口径（纯游戏内容一律拦）封禁；
+    # 整站就是这一个攻略站，根域与 www 一起封
+    "terrariawiki.site",
+    "www.terrariawiki.site",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
