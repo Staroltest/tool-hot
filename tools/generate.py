@@ -573,6 +573,19 @@ BLOCKED_DOMAINS = {
     # 站内 /canvas/ 无限画布虽可在浏览器打开，但真正生成仍需已购 API key，
     # 访客在首页用不到任何工具），按 toklab.ai 纯 API 平台口径封整个域名
     "beiluoxi.xyz",
+    # 2026-11-30 00:07 PST 轮自查补封：xtikapi.com 是社交媒体数据 API 平台
+    # （19 个平台、一个 API key，按调用计费，访客须申请 key 调 API 用），
+    # 按 toklab.ai 纯 API 平台口径封整个域名；deskfit.ai 是 AI 运动提醒
+    # 移动应用（首页即“Download now on iOS”），按手机应用口径封整个域名；
+    # adctrl.ai 是 Google/Meta 广告 MCP 服务器（供 ChatGPT/Claude 调用），
+    # 按 Hookr MCP 工具集口径封整个域名；trophy.so 是客户互动 B2B 平台
+    # （只留“Book a demo”，无自助可用的浏览器工具），按 fast.io B2B 服务
+    # 口径封整个域名
+    "xtikapi.com", "deskfit.ai", "adctrl.ai", "trophy.so",
+    # 2026-11-30 00:07 PST 轮热点榜自查补封：freellmapi.net 是免费 LLM API
+    # 目录站（罗列 30 个免费 API、按模型对比筛选，本身不是能直接用的
+    # 工具），按目录页口径封整个域名
+    "freellmapi.net",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
