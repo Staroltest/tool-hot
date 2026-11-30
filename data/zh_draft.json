@@ -17866,5 +17866,29 @@
     "en_oneliner": "Type in a font and see the typefaces that look most like it, matched by comparing the shapes of their glyphs — handy for finding a free alternative to a paid font.",
     "zh_title": "相似字体查找器：按字形比对找相近字体",
     "zh_oneliner": "输入一种字体，按字形比对找出长得最像的字体，还能按授权筛选免费替代品，找平替很方便。"
+  },
+  "https://synthetic.aryaman.club": {
+    "en_oneliner": "Ask 10 AI customers what they think of your product idea for free, no sign-in; every answer is scored by meaning into a 1-to-5 likelihood-to-buy rating.",
+    "en_title": "Show HN: Ask 100 AI customers if they'd buy your product idea",
+    "zh_oneliner": "免费问 10 位 AI 顾客对你的产品点子怎么看，不用注册；每条回答都会按语义打成 1 到 5 分的购买意愿评分。",
+    "zh_title": "AI 顾客调研：先问 100 位 AI 顾客会不会买你的点子"
+  },
+  "https://onlinescripteditor.com": {
+    "en_oneliner": "A screenwriting editor that runs in the browser — open it and start writing, with scenes and dialogue formatted for you, nothing to install.",
+    "en_title": "Show HN: Online Script Editor – Start Screenwriting Instantly",
+    "zh_oneliner": "浏览器里直接写剧本的编辑器，打开就能开始，分场、对话格式都帮你排好，不用装软件。",
+    "zh_title": "在线剧本编辑器：打开就能写剧本"
+  },
+  "https://fruitlens.app": {
+    "en_oneliner": "Point your camera at a fruit to identify it and look up its nutrition — everything runs on-device in the browser, nothing uploaded or installed.",
+    "en_title": "Show HN: Fruitlens. A hobby web app that identifies fruits and nutrition",
+    "zh_oneliner": "打开摄像头对准水果就能认出品种、查到营养成分，全程在设备本地运行，不上传、不安装。",
+    "zh_title": "Fruitlens：拍照认水果、查营养"
+  },
+  "https://godric.io": {
+    "en_oneliner": "Bitcoin market data in the browser: live price, liquidation maps, funding rates and on-chain stats from its own node, no sign-up.",
+    "en_title": "Godric",
+    "zh_oneliner": "比特币行情数据站：实时价格、爆仓分布图、合约资金费率和链上数据都在浏览器里直接看，不用注册。",
+    "zh_title": "Godric：比特币行情与爆仓数据"
   }
 }

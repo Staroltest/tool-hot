@@ -3450,6 +3450,19 @@ BLOCKED_URLS = {
     # AI 智能体”的挑战游戏，纯游戏、不是能直接用的工具，按游戏口径一
     # 律拦；只拦这一条链接，不封整个域名
     "https://arachnode-gateway.onrender.com/challenge",
+    # 2026-11-30 23:37 CST 轮热点榜自查补封（浏览器实测确认）：三条泄漏——
+    # DappBuilder 的 /launchpadbot 页是“免代码创建 Telegram 发射台机
+    # 器人”的配置页，成品是 Telegram 里的机器人、工具本身不在浏览器里
+    # 用，按“工具必须完全在网站上就能用”口径拦；AdAce 的 demo 页是广
+    # 告后台的演示站（自述 Demo、数据是编造的），只是产品展示、不是能直
+    # 接用的工具；Folio（usefolio.ai）首页是纯营销页（通篇介绍文案＋
+    # Start free 入口），产品本体在需注册的 core.usefolio.ai，点开首页
+    # 用不了任何工具，按“不收售卖页/着陆页”口径拦；三条都只拦精确链
+    # 接，不封整个域名
+    "https://dappbuilder.org/launchpadbot",
+    "https://demo.adace.website/?lang=en",
+    "https://www.usefolio.ai",
+    "https://usefolio.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -3470,6 +3483,11 @@ ARTICLE_PATH_SEGMENTS = {
     # benchmarks/dabstep-haiku 是“给 AI 智能体加业务上下文有没有用”的
     # 评测长文，不是能直接用的工具；全库仅此 1 条含 benchmarks 路径段）
     "benchmarks",
+    # “writings”写作页：个人写作/随笔栏目下的文章页（2026-11-30 23:37 CST
+    # 轮：balajmarius.com/writings/hacking-the-casio-f-91w 是“改装卡西欧
+    # F-91W 手表”的长文，却进了热点榜；离线验过全库 6076 条历史条目，
+    # 含 writings 路径段的仅此 1 条，0 误伤）
+    "writings",
     # 共享对比结果页（2026-11-22 02:07 CST 轮：keepplain.com/b/... 是
     # “Codex 与 Claude 各建一个 Three.js 章鱼逃出玻璃罐”的四路对比展示页，
     # 点开是别人的会话结果展示，不是能直接用的工具；keepplain.com 首页
