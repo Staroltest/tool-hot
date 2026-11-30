@@ -2284,6 +2284,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 05:07 CST 轮热点榜自查补封（curl 实测确认）：
+    # HumanDex（humandex.ai/hn）是“3 个 AI 如何评价 HN 求职帖作者”的
+    # 研究结果页（逐人对照 AI 回答与本人自述，可按 HN 用户名查询），
+    # 本质是分析报告/文章页，不是能直接用的工具；humandex.ai 根站
+    # 本身是“让 AI 找得到你的资料”工具，所以只拦 /hn 这一条链接，
+    # 不封 humandex.ai 整个域名
+    "https://humandex.ai/hn",
+    "https://www.humandex.ai/hn",
+    # 2026-12-01 05:07 CST 轮热点榜自查补封（curl 实测确认）：
+    # MergeLock（darkvectorcognition.ai/mergelock）是“确定性 PR 与远程
+    # MCP 完整性引擎”的营销/售卖页（Starter 试用起价、商业服务、在线
+    # 购买产品），本身是装进仓库的 PR 门禁服务 + MCP 门禁，点开用不
+    # 了工具；与已封的 Hookr、TokLab 等纯 API/MCP 平台同类；只拦这
+    # 一条链接，不封 darkvectorcognition.ai 整个域名
+    "https://darkvectorcognition.ai/mergelock",
+    "https://www.darkvectorcognition.ai/mergelock",
     # 2026-12-01 01:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # LinkedIn 免费工具合集（linkedinlikes.com/linkedin-free-tools）
     # 是 24 个工具的合集/目录页：本页没有可直接用的工具功能，点开

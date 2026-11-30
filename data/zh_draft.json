@@ -9491,6 +9491,12 @@
     "zh_oneliner": "查查你的网站有没有暴露在 PHP2Shell 这类严重漏洞之下。",
     "zh_title": "LASTGAP：网站漏洞速查"
   },
+  "https://launchroulette.io": {
+    "en_title": "Show HN: Launch Roulette – Head-to-head product launches, paired randomly",
+    "en_oneliner": "Randomly pairs same-day product launches head-to-head for community voting, giving every new launch equal exposure.",
+    "zh_title": "Launch Roulette：随机配对的产品发布对决",
+    "zh_oneliner": "把同一天发布的产品随机两两配对，由大家投票选出胜者，每个新产品都能获得同等的曝光机会。"
+  },
   "https://laundromatscout.com": {
     "en_oneliner": "Research a laundromat market before you buy or open — check whether the location is worth the investment.",
     "en_title": "LaundromatScout",
@@ -12305,6 +12311,12 @@
     "zh_oneliner": "AI 质检 agent：给它需求、用户故事或一段白话描述，它就规划测试用例、跨 Web、移动端、API 与桌面跑测试，失败时定位根因，UI 变了还会自动修复测试。",
     "zh_title": "Robonito：给需求描述就自动跑测试的 AI 质检员"
   },
+  "https://robotype.vercel.app": {
+    "en_title": "Show HN: Robotype – visual touch typing tutor",
+    "en_oneliner": "Practice touch typing on a visual keyboard with live feedback on finger placement and speed.",
+    "zh_title": "Robotype：可视化盲打练习",
+    "zh_oneliner": "在可视化键盘上练盲打，实时看到手指落点和打字速度，边打边纠正指法。"
+  },
   "https://rocketcrab.com": {
     "en_oneliner": "Vibe-code a little game from a prompt and play it with friends instantly, right in the browser.",
     "en_title": "Show HN: Rocketcrab Nova – vibe code a little game, play with friends instantly",
@@ -14662,6 +14674,12 @@
     "en_title": "Vetoo",
     "zh_oneliner": "适应团队的 AI 代码评审，几分钟接好、跨仓库拉第三方工具的上下文、从团队反馈里学习，还能像同事一样对话追问评审意见。",
     "zh_title": "Vetoo：会跟团队一起成长的 AI 代码评审"
+  },
+  "https://vexflow.com": {
+    "en_title": "Show HN: VexFlow 5.11 released – Music notation rendering API",
+    "en_oneliner": "Render sheet music in the browser by writing code, with a live editable demo and a plain-text notation tool included.",
+    "zh_title": "VexFlow：浏览器里的乐谱渲染",
+    "zh_oneliner": "在浏览器里直接写代码渲染五线谱，改完立刻看到效果，还附带纯文本写谱的小工具。"
   },
   "https://vibesmatrix.com": {
     "en_oneliner": "Turns a tangled life decision into a clear comparison — free, no sign-up, right in the browser.",
