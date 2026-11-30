@@ -1874,6 +1874,11 @@ BLOCKED_DOMAINS = {
     # 营销落地页口径拦；只拦 echo 这一个子域，不封 gmportal.net
     # （2026-11-30 15:07 CST 轮：当日时间线混入，浏览器实测确认）
     "echo.gmportal.net",
+    # artisanclo.com 是付费广告流量过滤/伪装（cloaking）服务营销页：
+    # 核心功能须在自己的服务器上接一行代码或一个文件才能用，站内无
+    # 点开即用的免费工具，按服务营销落地页口径拦（2026-11-30 19:37
+    # CST 轮：当日热点榜第 6 位混入，浏览器实测确认）
+    "artisanclo.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

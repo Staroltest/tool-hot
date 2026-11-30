@@ -731,6 +731,12 @@
     "zh_oneliner": "把 3D 模型变成能在网页里互动查看、还能用 AR 呈现的产品展示页。",
     "zh_title": "Zyvolab 3D：3D 模型变网页 AR 展示"
   },
+  "https://appareldiary.com": {
+    "en_oneliner": "A free set of garment factory calculators — SMV, AQL, yarn count conversion, fabric GSM and more — each with its formula and a worked example.",
+    "en_title": "Apparel Diary",
+    "zh_oneliner": "服装厂的免费计算器合集：SMV、AQL、纱支换算、面料克重都能在线算，每页都附公式和实例。",
+    "zh_title": "Apparel Diary：服装厂计算器合集"
+  },
   "https://appleinsider.com/articles/26/11/15/lightweight-apple-glasses-rumored-for-wwdc-2027-reveal": {
     "en_oneliner": "A new rumor puts Apple's lightweight AR glasses at WWDC 2027 — worth bookmarking if you follow Apple's wearables roadmap.",
     "en_title": "Lightweight Apple Glasses rumored for WWDC 2027",
@@ -856,6 +862,12 @@
     "en_title": "Show HN: AI Infra Finance tracker (Data-vis project)",
     "zh_oneliner": "一张实时更新的 AI 基建金融风险仪表盘，盯着大厂资本开支、借贷成本、GPU 租赁价和二手芯片行情这些早期预警信号，帮你判断这轮 AI 建设潮是不是跑得太快了。",
     "zh_title": "Artificial Liabilities：追踪 AI 基建泡沫风险的数据仪表盘"
+  },
+  "https://artisanclo.com": {
+    "en_oneliner": "Traffic filtering for paid ads, with a reason for every click.",
+    "en_title": "ArtisanClo",
+    "zh_oneliner": "给付费广告流量把关的工具，机器人、审广告的人和间谍工具都拦在外面，每一次放行或拦截都写明原因，还能按转化效果越学越准。",
+    "zh_title": "ArtisanClo：付费广告流量过滤"
   },
   "https://ashareeri.tinkeringdao.dev": {
     "en_oneliner": "An open-source civic, road and live radar map for Kerala you can explore right in your browser.",
@@ -2182,6 +2194,12 @@
     "en_title": "Curve: a free open-source SVG editor that works offline",
     "zh_oneliner": "免费开源的 SVG 编辑器，离线也能用，画矢量图、改图标直接在浏览器里完成。",
     "zh_title": "Curve：离线可用的免费开源 SVG 编辑器"
+  },
+  "https://cuteoutfitsai.com": {
+    "en_oneliner": "Upload your own photo and try on clothes and outfits right in the browser — preview the look before you get dressed or buy something new.",
+    "en_title": "Cute Outfits AI",
+    "zh_oneliner": "上传自己的照片，在浏览器里试穿衣服、搭配造型，出门前先看效果，买衣服前先比一比。",
+    "zh_title": "Cute Outfits AI：AI 穿搭试衣间"
   },
   "https://cutoutvideo.com": {
     "en_oneliner": "Upload a video to remove its background and export a transparent WebM or green-screen MP4 — no software to install.",
@@ -6995,6 +7013,12 @@
     "zh_oneliner": "上传图片或输入文字、表情，一键生成全套多尺寸 Favicon，还能检测现有网站的 Favicon 是否规范。",
     "zh_title": "Favicon.one：免费 Favicon 生成、检测与下载"
   },
+  "https://faxvio.com": {
+    "en_oneliner": "Send a fax online from any browser. First page free, pay per page, no subscription.",
+    "en_title": "Faxvio",
+    "zh_oneliner": "不用装软件也不用订套餐，在浏览器里上传 PDF、填号码就能发传真，第一页免费，之后按页付费，送达失败自动退回页数。",
+    "zh_title": "Faxvio：浏览器里在线发传真"
+  },
   "https://featurestream-prototype.vercel.app": {
     "en_oneliner": "Import lost deals, tickets and agent logs as evidence, decide feature by feature what to build, order the roadmap, then track progress and expected impact.",
     "en_title": "Show HN: Prototype of a product management tool for AI agent companies",
@@ -9725,6 +9749,12 @@
     "zh_oneliner": "给 SaaS 团队的邮件服务：营销群发与欢迎、邀请、收据这类应用邮件共用一套模板，拖拽设计或写 HTML，一次 REST 调用就能发。",
     "zh_title": "LuneaMail：营销邮件与应用邮件共用一套模板"
   },
+  "https://luroa.ai": {
+    "en_oneliner": "A browser-based AI creative studio for unlimited videos with native sound and sharp 2K images, with no per-generation credits to ration.",
+    "en_title": "Luroa AI",
+    "zh_oneliner": "浏览器里的 AI 创作室，不限量生成带原生声音的视频和 2K 图片，不用再为每次生成数着额度。",
+    "zh_title": "Luroa AI：AI 视频图片创作室"
+  },
   "https://luvvoice.com/?ref=smollaunch": {
     "en_oneliner": "Create multilingual voiceovers from text and download the MP3 when it sounds right.",
     "en_title": "Luvvoice: multilingual voiceovers",
@@ -10150,6 +10180,12 @@
     "en_title": "MeshSprout: Turn Concept Art into Textured 3D Models",
     "zh_oneliner": "上传概念图或参考照片，AI 直接生成带贴图的 3D 模型，在浏览器里检查各个角度，还能四边面重拓扑、给人物自动绑定骨骼，导出 GLB 或 FBX 给游戏引擎和 Blender 用。",
     "zh_title": "MeshSprout：概念图一键转带贴图 3D 模型"
+  },
+  "https://mesitos.com": {
+    "en_oneliner": "A rental marketplace from BC where tenants and landlords connect directly, with the rental relationship documented for Canada and the US.",
+    "en_title": "Mesitos",
+    "zh_oneliner": "加拿大 BC 的租房平台，租客和房东直接对接，租房关系全程留档，覆盖加拿大和美国。",
+    "zh_title": "Mesitos：加拿大租房直连平台"
   },
   "https://metaclean.sivepro.com": {
     "en_oneliner": "Scrub metadata and personal info from files entirely in memory — zero retention, nothing uploaded.",
@@ -12431,6 +12467,12 @@
     "zh_oneliner": "Seedance 3.0 的在线入口：新一代视频模型，先睹为快。",
     "zh_title": "Seedance 3.0：AI 视频生成"
   },
+  "https://seedance3ai.video": {
+    "en_oneliner": "Turn text or images into cinematic 4K videos with the Seedance 3.0 model — multi-shot storytelling, consistent characters, and native audio.",
+    "en_title": "Seedance 3.0",
+    "zh_oneliner": "用 Seedance 3.0 模型把文字或图片变成 4K 电影感视频，多镜头叙事、角色一致，还自带原生音频。",
+    "zh_title": "Seedance 3.0：4K AI 视频生成"
+  },
   "https://seedreamx.com": {
     "en_oneliner": "Make and edit images with Seedream 5 in your browser — no install, just open and create.",
     "en_title": "SeedreamX",
@@ -12755,6 +12797,12 @@
     "zh_oneliner": "17 个免费交易计算器一次给齐，算仓位、风险和收益都不用注册，打开网页直接用。",
     "zh_title": "Softytools：17 个免费交易计算器，免注册"
   },
+  "https://solederlego8-a11y.github.io/fers": {
+    "en_oneliner": "Convert sick leave using the U.S. Office of Personnel Management's Chart 2 to estimate your federal retirement annuity.",
+    "en_title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
+    "zh_oneliner": "按美国人事管理局 Chart 2 换算病假，算出联邦雇员退休年金的数额。",
+    "zh_title": "Show HN：FERS 年金计算器：病假折算"
+  },
   "https://somaai.earth/ai-footprint/llm-api-cost-calculator": {
     "en_oneliner": "Calculate the cost and carbon footprint of LLM API calls for your own token mix.",
     "en_title": "LLM API Cost and Carbon Calculator",
@@ -13036,6 +13084,12 @@
     "en_title": "StockRip – Trading Cards, Literally",
     "zh_oneliner": "开盲盒收集万亿市值公司的卡牌，组自己的投资组合，边玩边赚 Ripcoins。",
     "zh_title": "StockRip：像收集球星卡一样收集上市公司"
+  },
+  "https://stopscroll.io": {
+    "en_oneliner": "Generate eye-catching YouTube thumbnails with AI, with free resizing and live previews.",
+    "en_title": "StopScroll",
+    "zh_oneliner": "用 AI 生成吸睛的 YouTube 封面，还能免费调整尺寸、实时预览效果。",
+    "zh_title": "StopScroll：AI YouTube 封面制作"
   },
   "https://storagebits.github.io/ttlm": {
     "en_oneliner": "A tiny language model with just 22k ternary weights, running on an 8-bit computer built from 30 logic chips and no CPU — chat with it right in your browser.",
@@ -15371,6 +15425,12 @@
     "zh_oneliner": "把客户从 Slack 或邮件里发来的需求贴进来，Daybranch 对照合同逐条判断哪些已包含、哪些要另报价、哪些得先问清楚。",
     "zh_title": "Daybranch：客户这个需求，在合同范围内吗？"
   },
+  "https://www.decodedbuyer.com": {
+    "en_oneliner": "PDF and shopping utilities that run entirely in your browser — nothing is ever uploaded, so your files stay private.",
+    "en_title": "Show HN: Zero-upload client-side privacy, PDF, and buyer utilities",
+    "zh_oneliner": "文件不上传、全部在浏览器本地处理的 PDF 与购物小工具，隐私不离手。",
+    "zh_title": "Show HN：DecodedBuyer：不上传文件的本地 PDF 与购物工具"
+  },
   "https://www.delibora.com": {
     "en_oneliner": "Let multiple AI personas debate, review pitches, and simulate focus groups, so product decisions get stress-tested from every angle before you commit.",
     "en_title": "Delibora",
@@ -15988,6 +16048,12 @@
     "en_title": "Witches, vampires, ancient aliens–you'll find them all in Malta",
     "zh_oneliner": "跟着《国家地理》去马耳他探访女巫、吸血鬼与远古外星人的民间传说，旅行灵感满满。",
     "zh_title": "马耳他民间传说之旅：女巫、吸血鬼与远古外星人"
+  },
+  "https://www.nereo.io": {
+    "en_oneliner": "An AI canvas where agents and top video models work together to create marketing videos fast.",
+    "en_title": "Nereo",
+    "zh_oneliner": "在 AI 画布上让智能体和顶级视频模型协作，快速做出营销视频。",
+    "zh_title": "Nereo：AI 营销视频画布"
   },
   "https://www.newyorker.com/magazine/2026/11/16/can-american-socialism-survive-its-success": {
     "en_oneliner": "A New Yorker long read asking how far American socialism can go after its successes.",
@@ -16925,6 +16991,12 @@
     "zh_oneliner": "边敲真实公式边学 Google Sheets，打字练习里把表格学会。",
     "zh_title": "Sheets Bootcamp：表格公式训练"
   },
+  "https://www.similartube.co": {
+    "en_oneliner": "Paste a YouTube channel link or @handle you already love, and AI finds similar channels by content, niche, and audience — no keyword guessing needed.",
+    "en_title": "SimilarTube",
+    "zh_oneliner": "贴一个喜欢的 YouTube 频道链接或 @handle，AI 按内容、领域和受众帮你找到风格相近的频道，不用再猜关键词。",
+    "zh_title": "SimilarTube：相似 YouTube 频道发现器"
+  },
   "https://www.slotifybot.com/?ref=producthunt": {
     "en_oneliner": "Schedule game nights without leaving Discord — everyone votes on a time and the session is set.",
     "en_title": "Slotify",
@@ -17740,71 +17812,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://mesitos.com": {
-    "en_title": "Mesitos",
-    "en_oneliner": "A rental marketplace from BC where tenants and landlords connect directly, with the rental relationship documented for Canada and the US.",
-    "zh_title": "Mesitos：加拿大租房直连平台",
-    "zh_oneliner": "加拿大 BC 的租房平台，租客和房东直接对接，租房关系全程留档，覆盖加拿大和美国。"
-  },
-  "https://stopscroll.io": {
-    "en_title": "StopScroll",
-    "zh_title": "StopScroll：AI YouTube 封面制作",
-    "en_oneliner": "Generate eye-catching YouTube thumbnails with AI, with free resizing and live previews.",
-    "zh_oneliner": "用 AI 生成吸睛的 YouTube 封面，还能免费调整尺寸、实时预览效果。"
-  },
-  "https://seedance3ai.video": {
-    "en_title": "Seedance 3.0",
-    "zh_title": "Seedance 3.0：4K AI 视频生成",
-    "en_oneliner": "Turn text or images into cinematic 4K videos with the Seedance 3.0 model — multi-shot storytelling, consistent characters, and native audio.",
-    "zh_oneliner": "用 Seedance 3.0 模型把文字或图片变成 4K 电影感视频，多镜头叙事、角色一致，还自带原生音频。"
-  },
-  "https://www.decodedbuyer.com": {
-    "en_title": "Show HN: Zero-upload client-side privacy, PDF, and buyer utilities",
-    "zh_title": "Show HN：DecodedBuyer：不上传文件的本地 PDF 与购物工具",
-    "en_oneliner": "PDF and shopping utilities that run entirely in your browser — nothing is ever uploaded, so your files stay private.",
-    "zh_oneliner": "文件不上传、全部在浏览器本地处理的 PDF 与购物小工具，隐私不离手。"
-  },
-  "https://solederlego8-a11y.github.io/fers": {
-    "en_title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
-    "zh_title": "Show HN：FERS 年金计算器：病假折算",
-    "en_oneliner": "Convert sick leave using the U.S. Office of Personnel Management's Chart 2 to estimate your federal retirement annuity.",
-    "zh_oneliner": "按美国人事管理局 Chart 2 换算病假，算出联邦雇员退休年金的数额。"
-  },
-  "https://www.nereo.io": {
-    "en_title": "Nereo",
-    "zh_title": "Nereo：AI 营销视频画布",
-    "en_oneliner": "An AI canvas where agents and top video models work together to create marketing videos fast.",
-    "zh_oneliner": "在 AI 画布上让智能体和顶级视频模型协作，快速做出营销视频。"
-  },
-  "https://cuteoutfitsai.com": {
-    "en_title": "Cute Outfits AI",
-    "zh_title": "Cute Outfits AI：AI 穿搭试衣间",
-    "zh_oneliner": "上传自己的照片，在浏览器里试穿衣服、搭配造型，出门前先看效果，买衣服前先比一比。",
-    "en_oneliner": "Upload your own photo and try on clothes and outfits right in the browser — preview the look before you get dressed or buy something new."
-  },
-  "https://luroa.ai": {
-    "en_title": "Luroa AI",
-    "zh_title": "Luroa AI：AI 视频图片创作室",
-    "zh_oneliner": "浏览器里的 AI 创作室，不限量生成带原生声音的视频和 2K 图片，不用再为每次生成数着额度。",
-    "en_oneliner": "A browser-based AI creative studio for unlimited videos with native sound and sharp 2K images, with no per-generation credits to ration."
-  },
-  "https://www.similartube.co": {
-    "en_title": "SimilarTube",
-    "zh_title": "SimilarTube：相似 YouTube 频道发现器",
-    "zh_oneliner": "贴一个喜欢的 YouTube 频道链接或 @handle，AI 按内容、领域和受众帮你找到风格相近的频道，不用再猜关键词。",
-    "en_oneliner": "Paste a YouTube channel link or @handle you already love, and AI finds similar channels by content, niche, and audience — no keyword guessing needed."
-  },
-  "https://artisanclo.com": {
-    "en_title": "ArtisanClo",
-    "en_oneliner": "Traffic filtering for paid ads, with a reason for every click.",
-    "zh_title": "ArtisanClo：付费广告流量过滤",
-    "zh_oneliner": "给付费广告流量把关的工具，机器人、审广告的人和间谍工具都拦在外面，每一次放行或拦截都写明原因，还能按转化效果越学越准。"
-  },
-  "https://faxvio.com": {
-    "en_title": "Faxvio",
-    "en_oneliner": "Send a fax online from any browser. First page free, pay per page, no subscription.",
-    "zh_title": "Faxvio：浏览器里在线发传真",
-    "zh_oneliner": "不用装软件也不用订套餐，在浏览器里上传 PDF、填号码就能发传真，第一页免费，之后按页付费，送达失败自动退回页数。"
   }
 }
