@@ -2284,6 +2284,41 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Launch Roulette（launchroulette.io）是产品发布捉对投票游戏
+    # （"Head-to-head product launches, paired randomly"，攒够 8 个
+    # 发布才开局、用户投票定胜负），核心玩法是投票对决、娱乐向，
+    # 不是能用来完成任务的工具，与本轮已封的 Rinderr 滑动投票同
+    # 类，按口径拦
+    "https://launchroulette.io",
+    "https://www.launchroulette.io",
+    # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Win the Minute（wintheminute.com）是玩票 BTC 预测市场游戏
+    # （"How to play"：每分钟一局，买 UP/DOWN 份额、赢了得 1 credit、
+    # 今日盈利排行榜），纯游戏，按游戏口径一律拦
+    "https://wintheminute.com",
+    "https://www.wintheminute.com",
+    # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # L'Eco di Turing（il-quotidiano.web.app）是 AI alignment 主题的
+    # 每日简报/资讯站（"Autonomous daily briefing"，附卖书推广），
+    # 只有可读内容、没有可直接用的工具功能，按“不收文章/新闻”口
+    # 径拦
+    "https://il-quotidiano.web.app",
+    "https://www.il-quotidiano.web.app",
+    # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # PuzzleSpree（puzzlespree.com）是“和亲友竞技解谜游戏”
+    # （Competitive puzzle games），纯游戏，按游戏口径一律拦
+    "http://puzzlespree.com",
+    "https://puzzlespree.com",
+    "http://www.puzzlespree.com",
+    "https://www.puzzlespree.com",
+    # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Rinderr（rinderr.com/en/swipe）是订婚戒指滑动投票站
+    # （swipe deck、740K votes），核心玩法是刷戒指投票、娱乐向，
+    # 不是能用来完成任务的工具，按口径拦；只拦这一条链接，不封
+    # rinderr.com 整个域名
+    "https://rinderr.com/en/swipe",
+    "https://www.rinderr.com/en/swipe",
     # 2026-12-01 05:07 CST 轮热点榜自查补封（curl 实测确认）：
     # HumanDex（humandex.ai/hn）是“3 个 AI 如何评价 HN 求职帖作者”的
     # 研究结果页（逐人对照 AI 回答与本人自述，可按 HN 用户名查询），

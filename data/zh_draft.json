@@ -18034,5 +18034,17 @@
     "zh_oneliner": "上传一张自拍，一分钟生成 GTA 6 风格加载屏插画、角色肖像或 30 秒告别视频，高清无水印出图。",
     "en_title": "GTA Maker",
     "en_oneliner": "Upload one selfie and get GTA 6-style loading-screen art, character portraits, or a 30-second farewell video in about a minute, watermark-free in high resolution."
+  },
+  "https://abster121.github.io/agora": {
+    "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
+    "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
+    "zh_title": "Agora：记录社交媒体如何影响你的反思笔记本",
+    "zh_oneliner": "把刷社交媒体时的所见、所想和感受记下来，帮你看清信息如何影响自己的情绪与判断，笔记只保存在本地。"
+  },
+  "https://playground.archlang.uk": {
+    "en_title": "ArchLang – Floor Plans as Code, Compiled to SVG/DXF/PDF",
+    "en_oneliner": "Write ArchLang code in your browser and compile it into a dimensioned floor plan, with linting and geometric analysis built in.",
+    "zh_title": "ArchLang：用代码画户型图，编译成 SVG/DXF/PDF",
+    "zh_oneliner": "在浏览器里写 ArchLang 代码，直接编译出带尺寸标注的户型图，还能做 lint 和几何分析。"
   }
 }
