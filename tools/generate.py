@@ -568,6 +568,11 @@ BLOCKED_DOMAINS = {
     # AI 推理 API 平台（/app 是 API key 管理页，需申请 key 调 API 用），站内
     # 没有点开就能直接用的浏览器工具；按 toklab.ai 纯 API 平台口径封整个域名
     "wideband.dev",
+    # 2026-11-29 21:37 PST 轮热点榜自查补封：beiluoxi.xyz 是多模型 API 中转/
+    # 网关平台（一个 API key 调多个模型，需登录创建 key 供外部客户端调用；
+    # 站内 /canvas/ 无限画布虽可在浏览器打开，但真正生成仍需已购 API key，
+    # 访客在首页用不到任何工具），按 toklab.ai 纯 API 平台口径封整个域名
+    "beiluoxi.xyz",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
