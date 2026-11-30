@@ -1953,6 +1953,11 @@ BLOCKED_DOMAINS = {
     # 是点开能用的工具，与 firstreport.cc 同类
     # （2026-12-01 00:07 CST 轮：新到 HN 条目混入热点榜，浏览器实测确认）
     "non-ai-hacker-news.maxharrison.me",
+    # moatdaily.com：AI 财经新闻站（首页是每日简报、个股分析、财报解读等
+    # 49 篇故事，核心是阅读内容），虽带交互式 3D 市场图，本质仍是新闻站，
+    # 不是点开能用的工具，与 financialcrimes.fyi 同类
+    # （2026-12-01 07:37 CST 轮：新到 HN 条目混入热点榜第 4 条，浏览器实测确认）
+    "moatdaily.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

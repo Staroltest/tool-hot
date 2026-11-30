@@ -18046,5 +18046,11 @@
     "en_oneliner": "Write ArchLang code in your browser and compile it into a dimensioned floor plan, with linting and geometric analysis built in.",
     "zh_title": "ArchLang：用代码画户型图，编译成 SVG/DXF/PDF",
     "zh_oneliner": "在浏览器里写 ArchLang 代码，直接编译出带尺寸标注的户型图，还能做 lint 和几何分析。"
+  },
+  "https://changetextinimage.org": {
+    "en_oneliner": "Upload an image, box the words to change and type the replacement — AI matches the original font, color and style, so the edit looks like it was always there.",
+    "en_title": "Change Text in Image",
+    "zh_oneliner": "上传图片、圈出要改的文字、输入新文案，AI 按原字体、颜色和风格直接替换，改完像原本就印在上面一样，不用打开 Photoshop。",
+    "zh_title": "Change Text in Image：AI 改图片里的文字"
   }
 }
