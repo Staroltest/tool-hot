@@ -17818,5 +17818,11 @@
     "zh_oneliner": "告诉 AI 助手 Samy 你想说什么，它帮你想点子、写文案、做图片视频并排好发布时间，一次坐下来就能备好一周内容。",
     "en_title": "Sharek",
     "en_oneliner": "Tell the AI agent Samy what you want to say and it brainstorms ideas, writes captions, creates images and video, and schedules your posts — a week of content in one sitting."
+  },
+  "https://scientificfigureai.com": {
+    "en_title": "Scientific Figure AI",
+    "en_oneliner": "Describe a mechanism or upload a sketch and get an editable, publication-ready scientific figure.",
+    "zh_title": "Scientific Figure AI：科研配图生成",
+    "zh_oneliner": "一句话描述机制或上传草图，AI 画出能直接放论文里的科研配图，标签和箭头都能再改。"
   }
 }
