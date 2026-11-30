@@ -419,6 +419,12 @@
   "zh_oneliner": "传一张静态图、一段参考视频，就能把视频里的动作、运镜和表情完整搬到你的图上，生成 1080p 动效短片。",
   "zh_title": "AI Motion Control"
  },
+ "https://aimusixer.me": {
+  "en_oneliner": "Turn a short prompt into a full song — a music-making tool that needs no instrument and no composing skills.",
+  "en_title": "AIMusixer",
+  "zh_oneliner": "写一句提示词就能生成一首完整的歌，带工具属性的音乐制作玩法，不用乐器也不用编曲基础。",
+  "zh_title": "AIMusixer：一句话生成整首歌"
+ },
  "https://ainews.ninja/blog/icloud-key-value-store-sync": {
   "en_oneliner": "Full sync in under 1 MB of iCloud space — NewsNinja keeps sync feather-light with key-value storage.",
   "en_title": "How NewsNinja Syncs All Its Data in Less Than 1 MB of iCloud",
@@ -616,6 +622,12 @@
   "en_title": "AnyoneHiring.today",
   "zh_oneliner": "一张世界招聘地图，看看哪里在招人，「去任何地方」从此有了计划。",
   "zh_title": "AnyoneHiring.today：世界招聘地图"
+ },
+ "https://anyredact.app": {
+  "en_oneliner": "AI finds the sensitive information hiding in your documents first, then redacts it in one click — no line-by-line checking needed.",
+  "en_title": "AnyRedact",
+  "zh_oneliner": "让 AI 先找出文档里藏着的敏感信息，再一键涂黑，不用逐行人工检查。",
+  "zh_title": "AnyRedact：AI 自动找出的内容涂黑工具"
  },
  "https://anyscript.app": {
   "en_oneliner": "Turn YouTube and social videos into transcripts with source links, so you can read along and verify every claim while researching.",
@@ -7025,6 +7037,12 @@
   "zh_oneliner": "输入一个行业或商家，就能找到竞争对手并放在一个工作区里比评分、定位、定价与口碑。",
   "zh_title": "FindRivals：免费竞品查找与分析工具"
  },
+ "https://fireply.ai": {
+  "en_oneliner": "Writes replies on X in your own voice, so you never have to agonize over wording when you want to respond.",
+  "en_title": "Fireply AI",
+  "zh_oneliner": "在 X 上按你的说话风格自动写回复，刷到想回的帖子不用再绞尽脑汁想措辞。",
+  "zh_title": "Fireply AI：替你回帖的 X 助手"
+ },
  "https://firstreport.cc": {
   "en_oneliner": "Tracks breaking news across outlets, showing who published first and each outlet's bias on a publication timeline.",
   "en_title": "First Report",
@@ -9041,6 +9059,12 @@
   "zh_oneliner": "访客管理与会议智能平台：大堂签到、到访提醒、会议室看板和 Teams 会议记录集成在一个平台里。",
   "zh_title": "Kahrbon"
  },
+ "https://kamero.ai": {
+  "en_oneliner": "Event guests take a selfie and instantly find their own photos, instead of scrolling through hundreds of group shots.",
+  "en_title": "Kamero – AI Event Photo Sharing",
+  "zh_oneliner": "活动嘉宾自拍一张就能立刻找到自己的照片，不用在几百张合影里慢慢翻。",
+  "zh_title": "Kamero：活动照片自拍速查"
+ },
  "https://kanadash.com/?hiragana=all": {
   "en_oneliner": "A free online drill for hiragana and katakana: quiz yourself by row, race the clock, and practice stroke order and real sentences.",
   "en_title": "Kana Dash: hiragana and katakana practice",
@@ -9928,6 +9952,12 @@
   "en_title": "Memeo – Turn Static Photos into Lip-Synced AI Meme Videos",
   "zh_oneliner": "传一张照片，选个梗场景，人物或宠物就能开口对词、演起短剧，几分钟做出能发群聊的梗视频。",
   "zh_title": "Memeo：静态照片一键变成对口型梗视频"
+ },
+ "https://memorablecontact.com": {
+  "en_oneliner": "Log people you meet with your voice, a photo, or a sentence, then find them later by name, place, or what you talked about.",
+  "en_title": "Memorable Contact",
+  "zh_oneliner": "用语音、照片或一句话记下刚认识的人，之后按名字、地点或聊过的话题随时翻出来。",
+  "zh_title": "Memorable Contact：随身携带的人脉备忘"
  },
  "https://memoryworks.app/?ref=producthunt": {
   "en_oneliner": "A shared company memory that both your team and your AI agents can draw on anytime.",
@@ -10888,6 +10918,12 @@
   "en_title": "Pageree",
   "zh_oneliner": "用 ChatGPT 或 Claude 对话生成落地页，不用写代码就能做出能直接上线的页面。",
   "zh_title": "Pageree：AI 落地页生成器"
+ },
+ "https://pagerush.online": {
+  "en_oneliner": "Build a fast, search-friendly website without writing code — everyday people can get their own page online quickly.",
+  "en_title": "PageRush",
+  "zh_oneliner": "不用写代码也能搭出打开快、利于搜索排名的网站，普通人也能很快上线自己的页面。",
+  "zh_title": "PageRush：人人都能用的建站工具"
  },
  "https://paleonerdish.wordpress.com/2026/10/30/halloween-special-xiv-the-fossils-that-haunted-lovecraft": {
   "en_oneliner": "A Halloween special on the fossils that haunted H.P. Lovecraft's imagination.",
@@ -11992,6 +12028,12 @@
   "en_title": "SaaS Emailer",
   "zh_oneliner": "给 SaaS 产品做的简单邮件营销工具，发营销邮件、管理订阅用户，不用搭复杂的邮件系统。",
   "zh_title": "SaaS Emailer：简单好用的 SaaS 邮件营销"
+ },
+ "https://safe-outreach.com": {
+  "en_oneliner": "Check in one click whether LinkedIn can detect your Chrome extension, so your account doesn't get flagged before you even send a message.",
+  "en_title": "Safe Outreach",
+  "zh_oneliner": "一键查查你的 Chrome 插件会不会被 LinkedIn 发现，免得账号还没发消息就先被盯上。",
+  "zh_title": "Safe Outreach：LinkedIn 插件检测查询"
  },
  "https://salars.net/survival/freedom/a-home-that-can-say-no": {
   "en_oneliner": "An essay on building a home that can say no — self-reliance, boundaries, and designing a life with real freedom.",

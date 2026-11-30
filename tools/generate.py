@@ -1780,6 +1780,20 @@ BLOCKED_DOMAINS = {
     # 实测放行，人工抽查封禁（2026-11-29 21:37 CST 轮：热点榜第 2 条
     # 混入，浏览器实测确认）
     "seailife.com",
+    # capylaunch.com：Product Hunt 替代品，新品发布目录站（浏览目录、
+    # 投票、提交产品），本身不是能直接用的工具（2026-11-30 09:07 CST 轮：
+    # ListBulb 周日批量上新，热点榜混入，浏览器实测确认）
+    "capylaunch.com",
+    # resourceshunt.com：资源目录站（合集、提交、投票找资源），目录站不
+    # 是工具本身（2026-11-30 09:07 CST 轮：同上，浏览器实测确认）
+    "resourceshunt.com",
+    # untoldstartups.com：创业故事新闻站（Top stories、文章列表），
+    # 新闻/文章站不是工具（2026-11-30 09:07 CST 轮：同上，浏览器实测确认）
+    "untoldstartups.com",
+    # truckinginsuranceleads.xyz：货运保险线索售卖页（$499/年订阅，
+    # 数据在付费墙后），售卖页不是点开能用的工具（2026-11-30 09:07 CST 轮：
+    # 同上，浏览器实测确认）
+    "truckinginsuranceleads.xyz",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
