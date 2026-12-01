@@ -18526,5 +18526,17 @@
   "en_title": "Tally",
   "zh_oneliner": "拍张收据或发条短信，AI 就帮你记好这笔开支、分好税目，报税季直接导出就能用。",
   "zh_title": "Tally：发短信记账的 AI 记账助手"
+ },
+ "https://dripraven.com/?ref=producthunt": {
+  "en_oneliner": "Run WhatsApp and SMS drip campaigns from Claude or ChatGPT — schedule messages around your launch and bring registrants back.",
+  "en_title": "DripRaven",
+  "zh_oneliner": "在 Claude 或 ChatGPT 里直接指挥 WhatsApp 和短信 drip 营销，按时间表自动推送，帮一场发布会把报名者拉回现场。",
+  "zh_title": "DripRaven WhatsApp drip 营销工具"
+ },
+ "https://adlab.ai/?ref=producthunt": {
+  "en_oneliner": "Track every click back to the ad that earned it, and ask your AI assistant how your campaigns are doing.",
+  "en_title": "AdLab AI",
+  "zh_oneliner": "把每次转化归到真正带来它的那条广告上，还能在 Claude 或 ChatGPT 里直接问它投放数据。",
+  "zh_title": "AdLab AI 广告追踪器"
  }
 }
