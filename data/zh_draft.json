@@ -6767,6 +6767,12 @@
   "zh_oneliner": "拍一张孩子的画，AI 把它变成 8 秒动画，不用写提示词。",
   "zh_title": "Drawing to Animation：儿童画变动画"
  },
+ "https://drawmeridiancharts.com": {
+  "en_oneliner": "Describe what you need in plain words and let AI generate PlantUML diagrams — no hand-writing diagram code.",
+  "en_title": "Show HN: Meridian Charts – Generate PlantUML Diagrams Using AI",
+  "zh_oneliner": "用自然语言描述需求，让 AI 直接生成 PlantUML 图表，画架构图、流程图不用再手写代码。",
+  "zh_title": "Meridian Charts：用 AI 生成 PlantUML 图表"
+ },
  "https://drawmode.ai": {
   "en_oneliner": "Software diagrams for developers, teams and agents: UML, C4 and 29 diagram types in one shared visual workspace, with MCP support so AI agents can design, analyze and refactor alongside you.",
   "en_title": "DrawMode",
@@ -8422,6 +8428,12 @@
   "en_title": "GitPulse V2",
   "zh_oneliner": "帮开发者找开源项目和新手友好的 issue，V2 新增 500 多个精选 issue、AI 难度预测、即时搜索、仓库健康评分、提交热力图与多仓库对比。",
   "zh_title": "GitPulse：帮新手找到好上手的开源项目"
+ },
+ "https://gitpushandpray.com": {
+  "en_oneliner": "A live GitHub status board styled like an airport departures display, refreshed every minute — plus a one-click excuse when things go down.",
+  "en_title": "Show HN: Wow github is down",
+  "zh_oneliner": "用航班出发牌的形式实时显示 GitHub 各项服务的运行状态，宕机时还能一键复制一条借口。",
+  "zh_title": "Git Push and Pray：GitHub 实时状态看板"
  },
  "https://gizmodo.com/theres-a-burgeoning-stand-with-jensen-movement-2000840178": {
   "en_oneliner": "Gizmodo reports that voices rallying behind Nvidia CEO Jensen Huang are growing into a burgeoning \"Stand with Jensen\" movement.",
@@ -10984,6 +10996,12 @@
   "en_title": "MP4toMP3",
   "zh_oneliner": "把视频文件转成 MP3 音频，简单免费，在线就能转。",
   "zh_title": "MP4toMP3：视频转 MP3 音频"
+ },
+ "https://muenzewerfen.online": {
+  "en_oneliner": "Tap once and the coin flips in 3D right in your browser, with cryptographically secure randomness keeping heads and tails at exactly 50/50 — guess a side first, track your stats, or run multiple flips in auto mode.",
+  "en_title": "Münze Werfen: Flip a Coin Online in 3D",
+  "zh_oneliner": "点一下，硬币就在浏览器里 3D 翻转落定，用密码学级随机数保证正反面各占一半，还能先猜边、看统计、连抛多轮。",
+  "zh_title": "Münze Werfen 在线抛硬币"
  },
  "https://murer.ai": {
   "en_oneliner": "One platform, multiple AI models — switch and compare without juggling tabs.",
@@ -14861,6 +14879,12 @@
   "zh_oneliner": "传一张自拍、挑一个热门模板，就能生成竖屏短视频，直接发 TikTok、Reels 或 Shorts，按点数付费不过期。",
   "zh_title": "TrendClip AI：自拍变热门短视频"
  },
+ "https://trendswap.app": {
+  "en_oneliner": "Upload a single photo and let AI turn it into a trending short video — no filming or editing needed.",
+  "en_title": "TrendSwap – AI Trend Videos from One Photo",
+  "zh_oneliner": "上传一张照片，AI 帮你做成当下流行的潮流短视频，不用拍也不用剪。",
+  "zh_title": "TrendSwap：一张照片生成 AI 潮流视频"
+ },
  "https://trichroma.namirsab.dev": {
   "en_oneliner": "Light the world with red, green and blue lamps: bridges and thorns exist only where their color falls, in a puzzle platformer with 11 chapters and 63 levels.",
   "en_title": "Trichroma, a Puzzle Platformer of Light",
@@ -15748,6 +15772,12 @@
   "en_title": "ClearFrame",
   "zh_oneliner": "用 AI 去掉自己视频上的水印，创作者处理素材更省事。",
   "zh_title": "ClearFrame：AI 去除视频水印"
+ },
+ "https://wavetinker.com": {
+  "en_oneliner": "Drop an audio file into your browser and start tinkering — 39 effects to chain, from slowed reverb and nightcore to bass boost, 8D audio, and pitch and speed shifts, all processed locally with nothing uploaded.",
+  "en_title": "WaveTinker – 39 Audio Tools That Run in the Browser",
+  "zh_oneliner": "把音频文件拖进浏览器就能用，39 种效果随便叠加——慢速混响、夜核、低音增强、8D 环绕、变调变速，全部本地处理不上传。",
+  "zh_title": "WaveTinker：39 个浏览器内音频工具"
  },
  "https://weartryon.com": {
   "en_oneliner": "A client-side virtual try-on tool for e-commerce: upload a photo and try on clothes right in the browser, no data leaves your device.",
@@ -16960,6 +16990,12 @@
   "en_title": "Kitsune AI: Agentic AI Foundry",
   "zh_oneliner": "以智能体为卖点的 AI 开发平台，帮你搭建能自主干活的 AI 助手，具体玩法点开一看便知。",
   "zh_title": "Kitsune AI：智能体 AI 工坊"
+ },
+ "https://www.klongpy.org/2.0/playground": {
+  "en_oneliner": "Write and run Klong array-language code right in the browser, executed locally in WebAssembly, with examples and a static compile preview.",
+  "en_title": "KlongPy 2: Klong Array Language in the Browser",
+  "zh_oneliner": "在浏览器里直接编写运行 Klong 数组语言代码，WebAssembly 本地执行，还带示例与静态编译预览。",
+  "zh_title": "KlongPy 2：浏览器内运行的 Klong 数组语言"
  },
  "https://www.lalal.ai": {
   "en_oneliner": "Split vocals and instruments out of any song with AI, right in the browser — no software to install.",
@@ -18988,29 +19024,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://muenzewerfen.online": {
-  "en_oneliner": "Tap once and the coin flips in 3D right in your browser, with cryptographically secure randomness keeping heads and tails at exactly 50/50 — guess a side first, track your stats, or run multiple flips in auto mode.",
-  "en_title": "Münze Werfen: Flip a Coin Online in 3D",
-  "zh_oneliner": "点一下，硬币就在浏览器里 3D 翻转落定，用密码学级随机数保证正反面各占一半，还能先猜边、看统计、连抛多轮。",
-  "zh_title": "Münze Werfen 在线抛硬币"
- },
- "https://wavetinker.com": {
-  "zh_title": "WaveTinker：39 个浏览器内音频工具",
-  "zh_oneliner": "把音频文件拖进浏览器就能用，39 种效果随便叠加——慢速混响、夜核、低音增强、8D 环绕、变调变速，全部本地处理不上传。",
-  "en_title": "WaveTinker – 39 Audio Tools That Run in the Browser",
-  "en_oneliner": "Drop an audio file into your browser and start tinkering — 39 effects to chain, from slowed reverb and nightcore to bass boost, 8D audio, and pitch and speed shifts, all processed locally with nothing uploaded."
- },
- "https://trendswap.app": {
-  "zh_title": "TrendSwap：一张照片生成 AI 潮流视频",
-  "zh_oneliner": "上传一张照片，AI 帮你做成当下流行的潮流短视频，不用拍也不用剪。",
-  "en_title": "TrendSwap – AI Trend Videos from One Photo",
-  "en_oneliner": "Upload a single photo and let AI turn it into a trending short video — no filming or editing needed."
- },
- "https://www.klongpy.org/2.0/playground": {
-  "zh_title": "KlongPy 2：浏览器内运行的 Klong 数组语言",
-  "zh_oneliner": "在浏览器里直接编写运行 Klong 数组语言代码，WebAssembly 本地执行，还带示例与静态编译预览。",
-  "en_title": "KlongPy 2: Klong Array Language in the Browser",
-  "en_oneliner": "Write and run Klong array-language code right in the browser, executed locally in WebAssembly, with examples and a static compile preview."
  }
 }
