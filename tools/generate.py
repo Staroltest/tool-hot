@@ -2375,6 +2375,37 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 19:07 CST 轮自查补封（浏览器实测确认）：
+    # Xiaomi-Lens-0（xiaomi-research.github.io/xiaomi-lens-0）是
+    # 小米 4B 视觉定位模型的项目介绍页（能力说明、录制的样本回
+    # 放、方法、评测分数与引用格式），页上没有能直接试用的工具，
+    # 模型本身需下载 checkpoint 后微调使用；按“不收模型页、不收
+    # 需下载安装的工具”口径拦；只拦这一条精确链接
+    "https://xiaomi-research.github.io/xiaomi-lens-0/?ref=producthunt",
+    "https://xiaomi-research.github.io/xiaomi-lens-0",
+    # 2026-12-01 19:07 CST 轮自查补封（浏览器实测确认）：
+    # Age of Empires II browser port（shellbear.me/aoe2）是纯游戏
+    # （\"Free demo: Random-map games against the computer on
+    # Yucatan\"，浏览器里打帝国时代 II 遭遇战），点开只能玩游戏、
+    # 没有能用来完成任务的工具功能，纯游戏，按游戏口径一律拦；
+    # 只拦这一条精确链接，不封 shellbear.me 整个域名
+    "https://shellbear.me/aoe2",
+    "https://www.shellbear.me/aoe2",
+    # 2026-12-01 19:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Dense-Armor stats 页（tatopenn-cell.github.io/Dense-Armor/
+    # stats/stable_variance）是深度学习库 stable_var 的基准测试
+    # 说明/文档页（通篇讲方差公式、论文对照与 TPU/GPU 测试数据），
+    # 本页没有可直接用的工具功能，库本身需安装使用；按“不收文
+    # 章/文档页、不收需下载安装的工具”口径拦；只拦这一条精确
+    # 链接，不封 tatopenn-cell.github.io 整个域名
+    "https://tatopenn-cell.github.io/Dense-Armor/stats/stable_variance",
+    # 2026-12-01 19:07 CST 轮自查补封（浏览器实测确认）：
+    # Apple Music Replay（replay.music.apple.com）是 Apple Music
+    # 年度回顾页（按国家/地区选入口、需登录后看个人年度听歌
+    # 总结），属于内容回顾页、没有可直接用的工具功能，按口径
+    # 拦；只拦这一条精确链接
+    "https://replay.music.apple.com/?ref=producthunt",
+    "https://replay.music.apple.com",
     # 2026-12-01 12:37 CST 轮热点榜自查补封（浏览器实测确认）：
     # Cribbage Online（cribbageonline.site）是纯克里比奇纸牌游戏
     # （"Play a full game of six-card cribbage online, free, against
