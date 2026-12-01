@@ -313,6 +313,11 @@ BLOCKED_DOMAINS = {
     # 直接用的工具，与 webless.ai 同类（2026-12-01 11:37 CST 轮：新到
     # HN 条目混入热点榜，浏览器实测确认）
     "derrickcpp.com",
+    # sanctuarysocial.org：实名安静社交网络，访客入口是邀请链接
+    # （/invite/hackernews），须邀请/注册才能进，不是点开能直接用的
+    # 工具网站；首页实测是 1.7KB 的 JS 空壳，无工具功能
+    # （2026-12-01 22:37 CST 轮：新到 HN 条目混入当日时间线，实测确认）
+    "sanctuarysocial.org",
     # gpacalculator.website：GPA 计算器指南文章站（首页即《GPA Calculator
     # Guide》长文，全站是各校 GPA 指南文章，无成绩/学分输入框、无计算
     # 按钮、无通往计算器的链接），是阅读型内容站不是工具（2026-12-01
