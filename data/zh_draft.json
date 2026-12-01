@@ -9815,6 +9815,12 @@
   "zh_oneliner": "一门编译到 WASM 的小语言，自带网页 IDE，可以直接在浏览器里改编译器或者写个小游戏。",
   "zh_title": "LO：一门跑在 WASM 上的语言，附带网页 IDE"
  },
+ "https://localena.com": {
+  "en_oneliner": "Automated review requests and AI replies for local businesses, with Google Maps ranking and sentiment tracking — try the live demo dashboard in your browser, no sign-up needed.",
+  "en_title": "Localena",
+  "zh_oneliner": "帮本地小店自动邀评、AI 回复各平台评价，还能盯着 Google 地图排名和口碑舆情，免注册可先点开演示版仪表盘试试。",
+  "zh_title": "Localena：本地商家评价与口碑全自动管理"
+ },
  "https://longbinlai.github.io/riemann-atlas/?lang=en&step=reflection&view=overview": {
   "en_oneliner": "An interactive star map of the Riemann Hypothesis proof — zoom through its chapters and follow how the argument fits together.",
   "en_title": "Riemann Atlas – An interactive map of the Riemann Hypothesis proof",

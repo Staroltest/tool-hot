@@ -646,6 +646,16 @@ BLOCKED_DOMAINS = {
     # 估算器只是营销页上的小组件），点开不能直接用工具；按 trophy.so
     # B2B 服务平台口径封整个域名
     "trustaria.co",
+    # 2026-12-01 06:37 CST 轮热点榜自查补封：bulkrouter.com 是统一 LLM
+    # API 平台（一把 key 调 Claude/GPT/Gemini/DeepSeek 等多个模型，低于
+    # 官方价按量计费；站内是模型价目与 key 管理页，没有点开就能直接用的
+    # 浏览器工具），按 toklab.ai 纯 API 平台口径封整个域名
+    "bulkrouter.com",
+    # 2026-12-01 06:37 CST 轮热点榜自查补封：yikonglu.com（一孔录）是
+    # 《论语》等经典的在线阅读站（按篇按章排原文、配读法与注本说明，另有
+    # 读音速查与年历小功能），核心是读内容、不是能直接用的工具；按
+    # samsara.pauoliver.net 文章站口径封整个域名
+    "yikonglu.com",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
