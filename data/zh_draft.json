@@ -13313,6 +13313,12 @@
   "zh_oneliner": "面向 AI 搜索时代的 SEO 审计平台：查技术 SEO、测 llms.txt 与 AI 爬虫放行情况，还能全站爬链接找 404 和重定向链。",
   "zh_title": "SEOApp by Sustenta Web"
  },
+ "https://serpup.app": {
+  "en_oneliner": "An SEO analytics tool that shows what moved in your search traffic, tests why with evidence, and ranks the next fix — then verifies it worked.",
+  "en_title": "SerpUp",
+  "zh_oneliner": "搜索流量变了什么、为什么变、下一步修什么，都有证据可查的 SEO 分析工具，修完还会回头验证效果。",
+  "zh_title": "SerpUp：搜索流量变动分析，找原因、排修复、验效果"
+ },
  "https://setenforce.org": {
   "en_oneliner": "Scan any domain for free across DNS, mail, web and registration, with 110+ checks mapped to 14 security standards.",
   "en_title": "SetEnforce: free domain security and compliance check",
