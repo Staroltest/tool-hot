@@ -327,6 +327,13 @@ BLOCKED_DOMAINS = {
     # 也无安装信号，人工抽查封禁（2026-11-23 16:07 CST 轮：新到 HN
     # 条目混入当日时间线）
     "modelflare.dev",
+    # orthogonal.com：面向 AI 智能体的数据与 API 聚合平台（110 个 API、
+    # 2683 个端点，按调用付费，须拿 API key 后经 MCP/API/终端调用），
+    # 站上只是 API 目录与定价，没有访客点开能直接用的工具，按“纯 API
+    # 平台不收”口径拦（与 TokLab、invora.dev、modelflare.dev、vexflow.com
+    # 同类；2026-12-01 16:07 CST 轮：新到 Product Hunt 条目混入热点榜
+    # 第 5 条，浏览器实测确认）
+    "orthogonal.com",
     # crux.quest：iPhone/iPad 游戏应用 Crux 的官网，全站都是每日单词、
     # 逻辑、数字、地理等小游戏（如 Borderdraw 画国界线游戏），纯游戏，
     # 按游戏口径一律拦；标题“Show HN: Borderdraw (Web Mini-Game)”

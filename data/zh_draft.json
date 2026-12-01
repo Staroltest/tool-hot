@@ -18496,5 +18496,35 @@
   "zh_title": "VideoEditor AI 视频编辑器",
   "zh_oneliner": "上传一段短视频，用一句话告诉 AI 想改什么，比如换背景、改光线或换天气，免费额度就能先试一次。",
   "en_oneliner": "Upload a short clip, describe one change in plain words — a new backdrop, different light or weather — and AI edits it for you."
+ },
+ "https://tend.gg/?ref=producthunt": {
+  "en_oneliner": "Set your rate, share a link, and let anyone book a paid meeting with you — they pay when they book.",
+  "en_title": "Tend",
+  "zh_oneliner": "定好你的时间单价、分享一条链接，别人预约会议时直接付款，省去讨价还价的尴尬。",
+  "zh_title": "Tend：按时间收费的预约工具"
+ },
+ "https://replay.music.apple.com/?ref=producthunt": {
+  "en_oneliner": "See your year in music: your most-played songs, artists, and albums of 2026.",
+  "en_title": "Apple Music Replay ’26",
+  "zh_oneliner": "一键生成你的年度听歌总结：最常听的歌、歌手和专辑都在这里。",
+  "zh_title": "Apple Music Replay ’26"
+ },
+ "https://aulopolis.com/?ref=producthunt": {
+  "en_oneliner": "Describe your idea and AI writes the script, designs every slide, and paints the images — a presentation in minutes.",
+  "en_title": "Aulopolis 2.0",
+  "zh_oneliner": "说出你的想法，AI 帮你写稿、设计每一页并配图，几分钟做出能直接讲的演示文稿。",
+  "zh_title": "Aulopolis 2.0：AI 演示文稿生成器"
+ },
+ "https://getinba.com/?ref=producthunt": {
+  "en_oneliner": "Put your AI agents in shared channels where they hand off work to each other and sync memory nightly.",
+  "en_title": "Inba",
+  "zh_oneliner": "把你用的 AI 智能体放进同一个频道，它们互相交接任务、每晚同步记忆，进展全程留痕。",
+  "zh_title": "Inba：让人和 AI 智能体同处一室协作"
+ },
+ "https://tallywhy.com/?ref=producthunt": {
+  "en_oneliner": "Text a receipt or a quick note and AI logs the expense, sorts it by tax category, and records the business reason.",
+  "en_title": "Tally",
+  "zh_oneliner": "拍张收据或发条短信，AI 就帮你记好这笔开支、分好税目，报税季直接导出就能用。",
+  "zh_title": "Tally：发短信记账的 AI 记账助手"
  }
 }
