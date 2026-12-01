@@ -2094,6 +2094,11 @@ BLOCKED_DOMAINS = {
     # like folktales”，The Wire/Features/BND 指数均为新闻内容），不
     # 是能直接用的工具；两站均按整站口径封域名
     "familyviewed.wiki", "bignews.day",
+    # glittermap.io：滑稽戏/歌舞表演活动目录站（自称 "The directory of
+    # tease"，190 个演出按地图与时间罗列），是活动目录页不是能直接用的
+    # 工具，目录页按收录标准一律拦（2026-12-02 04:07 CST 轮：新到 HN
+    # 条目混入当日时间线与热点榜，浏览器实测确认）
+    "glittermap.io",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

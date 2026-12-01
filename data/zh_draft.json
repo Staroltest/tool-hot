@@ -7025,6 +7025,12 @@
     "zh_oneliner": "覆盖 IRS 三门 SEE 考试的独立模拟题库，在线刷题备考，考前先摸清自己的水平。",
     "zh_title": "Enrolled Agent Practice Exam：美国税务师模拟考"
   },
+  "https://envs.ai": {
+    "en_oneliner": "Hands AI agents and CI jobs short-lived, read-only credentials for only the environment variables one job needs, revoked when the job ends.",
+    "en_title": "Show HN: EnvsAI – give AI agents only the env vars they need, for one job",
+    "zh_oneliner": "给 AI 智能体和 CI 任务发有时效、只读的环境变量凭证，一次任务只给当次要用的密钥，用完即废。",
+    "zh_title": "EnvsAI：只给 AI 智能体当次任务所需的环境变量"
+  },
   "https://epoxyplanner.com": {
     "en_oneliner": "An online epoxy resin calculator: enter dimensions to estimate pour volume, kit size and cost, with separate planners for river tables, floors, coatings and more.",
     "en_title": "Epoxy Planner: Epoxy Resin Calculator",
@@ -10415,6 +10421,12 @@
     "zh_oneliner": "在浏览器里画像素画、做角色动画、拼地图图块，导出直接进 Godot、Unity 或 Tiled，不用装任何东西。",
     "zh_title": "MakePixel：浏览器像素画编辑器"
   },
+  "https://maliboo.social": {
+    "en_oneliner": "Describe the feed you want in one plain-English sentence, and it mixes people and open-web blogs to match, explaining why every post appears.",
+    "en_title": "Show HN: Maliboo – Write your feed algorithm in one plain-English sentence",
+    "zh_oneliner": "用一句大白话定好想看什么，信息流就按这句话混排熟人和开放网络的博客，每条出现的原因都讲得清清楚楚。",
+    "zh_title": "Maliboo：一句话写出你的信息流算法"
+  },
   "https://manufact.com/?ref=producthunt": {
     "en_oneliner": "Deploy your MCP server to the cloud, run publishing checks for every plugin marketplace, generate the submission pack, and test releases in real clients with MCP-first analytics.",
     "en_title": "Manufact – ship and test your MCP plugins",
@@ -11788,6 +11800,12 @@
     "en_title": "PasteQuill",
     "zh_oneliner": "粘贴 YouTube、TikTok 或 Instagram 视频链接，几秒钟拿到干净的文字稿，还能一键复制或下载 TXT、SRT，基础功能免费免注册。",
     "zh_title": "PasteQuill：视频转文字稿"
+  },
+  "https://patchkit.app": {
+    "en_oneliner": "Free checks for your domain's SPF, DKIM and DMARC records, explaining what's wrong and how to fix it, plus DMARC report monitoring to catch impersonators.",
+    "en_title": "Show HN: Patchkit – Free DMARC/SPF/DKIM tools and report monitoring",
+    "zh_oneliner": "免费检查域名的 SPF、DKIM 和 DMARC 记录，指出哪里错了、该怎么修，还能接管 DMARC 报告监控冒充者。",
+    "zh_title": "Patchkit：免费 SPF/DKIM/DMARC 检查与报告监控"
   },
   "https://pausecrew.com": {
     "en_oneliner": "A set of free tools for everyday decisions, from what to eat to household routines.",
@@ -13282,6 +13300,12 @@
     "en_title": "SeedreamX",
     "zh_oneliner": "在浏览器里用 Seedream 5 生成和编辑图片，不用装软件，打开就能画。",
     "zh_title": "SeedreamX：浏览器里用 Seedream 5 作图"
+  },
+  "https://seeingml.com": {
+    "en_oneliner": "Thirty-eight visual guides from linear regression to LLMs with 154 interactive labs — drag regression lines and tune parameters to learn machine learning by touching it.",
+    "en_title": "Show HN: SeeingML – 38 interactive visual guides to ML, from OLS to LLMs",
+    "zh_oneliner": "从线性回归到大模型，38 个可视化指南配 154 个交互实验，拖动回归线、调超参数，亲手摸着学机器学习。",
+    "zh_title": "SeeingML：38 个机器学习交互式可视化指南"
   },
   "https://sekilliad.com.tr": {
     "en_oneliner": "Type a nickname and apply one of 198 fancy text styles in a single click — copy and paste it into games or social profiles, free.",
