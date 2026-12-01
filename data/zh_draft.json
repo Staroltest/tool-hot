@@ -18538,5 +18538,29 @@
   "en_title": "AdLab AI",
   "zh_oneliner": "把每次转化归到真正带来它的那条广告上，还能在 Claude 或 ChatGPT 里直接问它投放数据。",
   "zh_title": "AdLab AI 广告追踪器"
+ },
+ "https://xutil.in": {
+  "en_oneliner": "135 developer tools that run entirely in your browser — JSON, JWT, Base64 and more, with nothing you paste ever leaving the tab.",
+  "en_title": "Show HN: Developer tools that run in the browser, nothing uploaded",
+  "zh_oneliner": "　135 个开发小工具全在浏览器里跑，JSON、JWT、Base64 随手可用，粘贴的内容不会离开当前标签页。",
+  "zh_title": "XUtil：135 个浏览器端开发工具，数据不出本机"
+ },
+ "https://fitrail.lyfmail.com": {
+  "en_oneliner": "A local-first fitness and sleep tracker that encrypts your workouts on your own device and hides your home address from shared routes.",
+  "en_title": "Show HN: Fitrail – Local-first fitness and sleep tracker with route privacy",
+  "zh_oneliner": "运动、睡眠和心率数据加密存在自己设备上，跑步轨迹能藏住家庭住址，只分享成绩不分享路线。",
+  "zh_title": "Fitrail：本地优先的运动睡眠记录，轨迹隐私自己说了算"
+ },
+ "https://0xtalks.org": {
+  "en_oneliner": "On-chain end-to-end encrypted messaging on Ethereum — unlock your messaging keys with a username and passphrase.",
+  "en_title": "Show HN: On-chain E2E encrypted messaging on Ethereum",
+  "zh_oneliner": "以太坊链上的端到端加密聊天工具，消息加密传输，用用户名和口令解锁聊天密钥。",
+  "zh_title": "0xTalks：以太坊上的端到端加密聊天"
+ },
+ "https://variation.app": {
+  "en_oneliner": "A real-time audio compression web app — tweak any setting and hear the result instantly, with files staying on your machine and bulk export supported.",
+  "en_title": "Show HN: Real-time audio converter on the web",
+  "zh_oneliner": "在网页上实时试听音频压缩效果的工具，改参数立刻能听到变化，文件不出本机，还支持批量导出。",
+  "zh_title": "Variation：浏览器里的实时音频压缩工具"
  }
 }
