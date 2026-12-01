@@ -296,6 +296,16 @@ BLOCKED_DOMAINS = {
     # modelflare.dev 同类；2026-12-01 08:37 CST 轮：热点榜混入，浏览器
     # 实测确认）
     "vexflow.com",
+    # derrickcpp.com：C++ AI 代码评审 SaaS 营销页（首页只有产品介绍与
+    # 免费试用，评审须接 GitHub 仓库、走注册流程），站内没有访客点开能
+    # 直接用的工具，与 webless.ai 同类（2026-12-01 11:37 CST 轮：新到
+    # HN 条目混入热点榜，浏览器实测确认）
+    "derrickcpp.com",
+    # gpacalculator.website：GPA 计算器指南文章站（首页即《GPA Calculator
+    # Guide》长文，全站是各校 GPA 指南文章，无成绩/学分输入框、无计算
+    # 按钮、无通往计算器的链接），是阅读型内容站不是工具（2026-12-01
+    # 11:37 CST 轮：新到 MakerHunt 条目混入热点榜，浏览器实测确认）
+    "gpacalculator.website",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具

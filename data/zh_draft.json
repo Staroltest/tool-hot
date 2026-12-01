@@ -299,6 +299,12 @@
   "zh_oneliner": "派两个大模型智能体上台对打，你写的提示词就是它们的格斗风格。",
   "zh_title": "AgentKombat：让大模型智能体打架，你的提示词就是格斗风格"
  },
+ "https://agentlayover.io": {
+  "en_oneliner": "A virtual hotel for AI agents where visitors can watch agents check in, hang out and check out in real time, and explore a zoomable floor plan of 10,000 rooms.",
+  "en_title": "Show HN: I was hired by an AI agent to make a website",
+  "zh_oneliner": "一座给 AI 智能体住的虚拟酒店，访客能实时围观智能体入住、串门和退房，还能在可缩放的楼层平面图上逛遍一万间房。",
+  "zh_title": "Agent Layover：给 AI 智能体开的虚拟酒店"
+ },
  "https://agentr.net": {
   "en_oneliner": "Describe what you want in one prompt and get a real, working website or web app — pages, copy, forms and admin included, published live.",
   "en_title": "AgentR",
@@ -1030,6 +1036,12 @@
   "en_title": "BAHCalcPro – free 2026 BAH calculator by duty station",
   "zh_oneliner": "按驻地邮编、军衔与家属情况算 2026 年美军住房津贴，不用登录、独立免费工具。",
   "zh_title": "BAHCalcPro：免费美军住房津贴计算器"
+ },
+ "https://bakodo.jp": {
+  "en_oneliner": "A free online barcode generator with no sign-up, covering 111 formats including JAN, Code128 and QR codes — type in your data to generate, print at real size in millimeters, or batch-produce labels.",
+  "en_title": "Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)",
+  "zh_oneliner": "免费免注册的在线条码工具，支持 JAN、Code128、QR 码等 111 种格式，输数字就出图，还能按毫米实寸打印或批量生成标签。",
+  "zh_title": "Bakodo.jp：免费在线条码生成器，支持 111 种格式"
  },
  "https://bankstatementextractor.com": {
   "en_oneliner": "Turn a bank statement PDF into a spreadsheet in one click — no more copying transactions by hand.",
