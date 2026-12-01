@@ -2070,6 +2070,13 @@ BLOCKED_DOMAINS = {
     "enginillion.net", "onlineadventcalendar.org", "loommy.app",
     "totpbox.com", "onehop.ai", "agenticforbusiness.com",
     "banalo.business", "why4.app",
+    # 2026-12-01 23:37 CST 轮自查补封（浏览器实测确认）：
+    # familyviewed.wiki 是每日维基百科浏览量竞猜游戏（每天一题、猜哪
+    # 个词条浏览量最高），整站只有游戏玩法，纯游戏按游戏口径一律拦；
+    # bignews.day 是新闻站（“a news site that catalogs talking points
+    # like folktales”，The Wire/Features/BND 指数均为新闻内容），不
+    # 是能直接用的工具；两站均按整站口径封域名
+    "familyviewed.wiki", "bignews.day",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2401,6 +2408,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 23:37 CST 轮自查补封（浏览器实测确认）：
+    # WINQPen（turyon-tech-labs.github.io/winqpen/player.html）是
+    # WebGL 故事播放器演示（播技术讲解故事、播放/暂停/字幕），页上
+    # 没有能用来完成任务的工具功能，底层 winqpen.js 需 git clone +
+    # npm 安装才能用；按“不收演示页、不收需下载安装的工具”口径拦；
+    # 只拦这一条精确链接（含/不含查询参数各一），不封整个域名
+    "https://turyon-tech-labs.github.io/winqpen/player.html?s=winqpen-architecture",
+    "https://turyon-tech-labs.github.io/winqpen/player.html",
     # 2026-12-01 22:37 CST 轮自查补封：
     # BoldBoi（boldboi.com）是纯格斗游戏（浏览器里的火柴人
     # beat-'em-up，WASD 移动、P 出拳、O 踢腿、J 跳跃），点开只能
