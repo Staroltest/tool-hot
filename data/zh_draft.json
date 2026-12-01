@@ -599,6 +599,12 @@
   "zh_oneliner": "把日语漫画页上传上去，自动识别对话框里的文字并翻译成英文或简体中文，再排版回原图里。",
   "zh_title": "AI 漫画翻译"
  },
+ "https://aivideowatch.com": {
+  "en_oneliner": "Compare real per-second prices across 53 AI video platforms and 31 models, then estimate your actual monthly spend from your own usage.",
+  "en_title": "AIVideoWatch",
+  "zh_oneliner": "横向对比 53 个 AI 视频平台、31 个模型的真实单价，输入用量就能算出每月实际花费，帮你找到最便宜的出片方式。",
+  "zh_title": "AIVideoWatch：AI 视频生成定价对比"
+ },
  "https://aivirtualtry-on.org": {
   "en_oneliner": "Upload your photo and a garment photo, and AI shows the outfit on you before you buy.",
   "en_title": "AI Virtual Try-On",
