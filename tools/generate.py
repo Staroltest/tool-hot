@@ -1844,6 +1844,11 @@ BLOCKED_DOMAINS = {
     # breakthroughs on a timeline”不露游戏痕迹，实测放行，人工抽查封
     # 禁（2026-11-28 14:07 CST 轮：热点榜第 20 条混入，实测确认）
     "youraitimelines.com",
+    # inotherwords.fun：每日文字游戏（In Other Words，标题自述
+    # "a daily wordplay game"），点开只能玩猜词游戏、没有能用来完成
+    # 任务的工具功能，纯游戏按游戏口径一律拦；整站就是这一个游戏，
+    # 根域封禁（2026-12-02 00:37 CST 轮：热点榜第 6 条混入）
+    "inotherwords.fun",
     # werenota.com：Renota 是 Chrome 扩展 + Zotero 插件 + Android 应用
     # 组成的 AI 阅读助手（官网自述“Three apps”：browser、Zotero、
     # Android），核心功能须下载安装扩展/应用才能用，网站本身只是营销
@@ -2415,6 +2420,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 00:37 CST 轮自查补封：
+    # intro-to-cerny（empath-nirvana.github.io/intro-to-cerny）是
+    # 自动机与 Černý 猜想的互动讲解页（标题自述 "A playful
+    # introduction to automata and the Černý conjecture"），本质是
+    # 一篇带交互演示的科普文章，页上没有能用来完成任务的工具功能；
+    # 按“不收文章”口径拦；只拦这一条精确链接，不封整个域名
+    "https://empath-nirvana.github.io/intro-to-cerny",
     # 2026-12-01 23:37 CST 轮自查补封（浏览器实测确认）：
     # WINQPen（turyon-tech-labs.github.io/winqpen/player.html）是
     # WebGL 故事播放器演示（播技术讲解故事、播放/暂停/字幕），页上

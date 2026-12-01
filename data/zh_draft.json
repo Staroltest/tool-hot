@@ -797,6 +797,12 @@
     "zh_oneliner": "给远程团队的虚拟办公室，同事都在同一层楼上，走过去就能聊两句，不用约会。",
     "zh_title": "TinyFloor 线上虚拟办公室"
   },
+  "https://app.trykilter.com/demo/us": {
+    "en_oneliner": "Run 2,000 financial simulations in your browser to see what an IPO, a market crash, or early retirement would mean for your money.",
+    "en_title": "Kilter: Model Life's Financial What-Ifs — IPOs, Crashes, Early Retirement",
+    "zh_oneliner": "在浏览器里跑两千次模拟，算算公司上市、市场崩盘或提前退休对你的财务意味着什么。",
+    "zh_title": "Kilter：模拟人生财务假设，公司上市、股市崩盘、提前退休会怎样"
+  },
   "https://app.y2down.to/en": {
     "en_oneliner": "A free online tool for downloading YouTube videos in up to 4K quality, right from the browser.",
     "en_title": "Y2Down",
@@ -1439,6 +1445,12 @@
     "zh_oneliner": "查 Blox Fruits 宠物与物品的交易价值，帮你判断一笔交换划不划算。",
     "zh_title": "Blox Fruits 交易计算器"
   },
+  "https://blurcast.com/tools/video-privacy-check": {
+    "en_oneliner": "Blur faces and sensitive details in videos right in your browser, and scan what metadata your MP4 files carry — all processed locally.",
+    "en_title": "Blurcast: Anonymize Video in Your Browser and Scan MP4 Metadata Locally",
+    "zh_oneliner": "在浏览器本地给视频里的人脸和敏感画面打码，顺手扫一遍 MP4 文件藏了哪些元数据。",
+    "zh_title": "Blurcast：浏览器里给视频打码，本地扫描 MP4 元数据"
+  },
   "https://blurimage.app": {
     "en_oneliner": "Blur, pixelate or black out parts of a photo online — draw over faces, plates or text, tune the effect, then download the result.",
     "en_title": "Blur Image",
@@ -1666,6 +1678,12 @@
     "en_title": "Calligraphy Font Generator",
     "zh_oneliner": "输入文字就能生成各种书法风格的字体效果，复制或下载都能用。",
     "zh_title": "书法字体生成器"
+  },
+  "https://callsantaclaus.app": {
+    "en_oneliner": "Open your browser and have a real-time voice or video chat with an AI Santa — a festive toy for kids, with open-source code.",
+    "en_title": "Call Santa: Real-Time Video Calls with an AI Santa",
+    "zh_oneliner": "打开就能和 AI 圣诞老人实时语音视频聊天，圣诞季逗孩子玩的小应用，代码还开源。",
+    "zh_title": "Call Santa：和 AI 圣诞老人实时视频通话"
   },
   "https://cancommander.com/switch-2-tesla": {
     "en_oneliner": "Someone hooked a Nintendo Switch 2 up to a Tesla Model 3 — a cross-device hardware hack worth a look for tinkerers.",
@@ -2164,6 +2182,12 @@
     "en_title": "ContentIn for Agents",
     "zh_oneliner": "让 AI 智能体直接在 LinkedIn 上发内容、做互动，面向用 AI 运营账号的团队。",
     "zh_title": "ContentIn for Agents：AI 智能体的 LinkedIn 内容工具"
+  },
+  "https://contextpropagation.io": {
+    "en_oneliner": "A test harness that measures how well AI coding agents pass context to each other, and publishes the results for comparison.",
+    "en_title": "Context Propagation Test Harness: Measure How Much Context AI Coding Agents Lose in Handoff",
+    "zh_oneliner": "给 AI 编程助手做上下文传递测试，量一量多智能体交接时信息丢了多少，并公开对比结果。",
+    "zh_title": "Context Propagation Test Harness：测测 AI 编程助手交接时会丢多少上下文"
   },
   "https://controlata.com": {
     "en_oneliner": "An inventory management system for manufacturers that tracks stock in real time, plans production, calculates costs and manages purchasing and sales, all in the browser.",
@@ -8825,6 +8849,12 @@
     "zh_oneliner": "开源智能体，替你在手机上操作各种应用完成任务。",
     "zh_title": "Mode：替你操作手机应用的开源智能体"
   },
+  "https://highworth.ai": {
+    "en_oneliner": "Community reviews and worth-it scores for AI models — check whether a model is worth paying for before you subscribe.",
+    "en_title": "Highworth AI: Are AI Models Worth the Price? Community Scores Decide",
+    "zh_oneliner": "汇总社区对各家 AI 模型的真实评价和性价比打分，付费之前先看看它到底值不值。",
+    "zh_title": "Highworth AI：AI 模型值不值这个价，看看社区的打分"
+  },
   "https://hiitbuilder.app": {
     "en_oneliner": "Generates no-equipment HIIT workout plans for your time and goals, with 3D-to-2D SVG exercise figures and a built-in interval timer.",
     "en_title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
@@ -9022,6 +9052,12 @@
     "en_title": "HuntMonitor",
     "zh_oneliner": "实时看 Product Hunt 今天的榜单：分数、速度和排名变化，产品冲榜全程直播。",
     "zh_title": "HuntMonitor：实时追踪 Product Hunt 今日榜单"
+  },
+  "https://hxhtranslator.com/?open=read": {
+    "en_oneliner": "A tiny OCR that reads the fictional alphabet from Hunter x Hunter — small enough to run on a Nintendo DSi.",
+    "en_title": "Hunter x Hunter Alphabet OCR: Small Enough to Run on a Nintendo DSi",
+    "zh_oneliner": "识别《全职猎人》里虚构文字的轻量 OCR，模型小到能在任天堂 DSi 上运行。",
+    "zh_title": "Hunter x Hunter 字母 OCR：全职猎人文字识别，小到能跑在任天堂 DSi 上"
   },
   "https://hxu129.github.io/scholarcraft-tools/promptshield/index.html": {
     "en_oneliner": "Swap emails, API keys and other sensitive bits in your prompts for placeholders before sending them to an AI, then restore them in the reply — everything runs locally in your browser.",
@@ -10450,6 +10486,12 @@
     "en_title": "Matikiri: discover music and generate beats with AI",
     "zh_oneliner": "在线听歌加 AI 编曲的音乐平台，发现新歌、按流派浏览，还能直接用 AI 生成属于自己的节拍和旋律。",
     "zh_title": "Matikiri：AI 音乐发现与编曲"
+  },
+  "https://matrust.dev/try": {
+    "en_oneliner": "A MATLAB-compatible computation engine written from scratch in Rust — open it in your browser and try running MATLAB code.",
+    "en_title": "MatRust: A MATLAB-Compatible Engine Written Entirely in Rust",
+    "zh_oneliner": "用 Rust 从零写的 MATLAB 兼容计算引擎，在浏览器里打开就能跑 MATLAB 代码试效果。",
+    "zh_title": "MatRust：用 Rust 写的 MATLAB 兼容计算引擎，浏览器里直接试"
   },
   "https://matthorn.io/posts/2026-11-14-little-red-dog": {
     "en_oneliner": "The author shares building a pixel-art TV screensaver starring a little red dog by the sea — for readers who like pixel art and small hands-on projects.",
@@ -12989,6 +13031,12 @@
     "zh_oneliner": "给 AI 智能体配一个收件箱和 WhatsApp 号码，让它能收发消息、像真人助手一样工作。",
     "zh_title": "Samva"
   },
+  "https://sanctuarysocial.org/invite/hackernews": {
+    "en_oneliner": "A quiet, real-names social network with no feeds and no ads — stay in touch with people you know, without the noise.",
+    "en_title": "Sanctuary: A Quiet Real-Names Social Network Without Feeds or Ads",
+    "zh_oneliner": "一个没有信息流、没有广告的实名社交网络，只和认识的人安静地保持联系。",
+    "zh_title": "Sanctuary：没有信息流和广告的实名安静社交网络"
+  },
   "https://santaphoto.app": {
     "en_oneliner": "Upload your photos, pick a Christmas scene, and get a festive portrait, greeting card or seasonal avatar in about a minute, merging up to 4 photos into one family shot.",
     "en_title": "SantaPhoto",
@@ -13204,6 +13252,12 @@
     "en_title": "Selixer",
     "zh_oneliner": "接上店铺和广告账户，算清每个订单、每条广告到底赚了多少，还能顺手揪出九种利润漏洞。",
     "zh_title": "Selixer：电商利润操作系统"
+  },
+  "https://sensaro.ai": {
+    "en_oneliner": "A lightweight web analytics tool built by someone fed up with GA4 — connect Stripe to see which pages and channels actually bring in revenue.",
+    "en_title": "Sensaro: A GA4 Alternative Built Out of Frustration",
+    "zh_oneliner": "对 GA4 忍无可忍后做出来的轻量网站分析，连上 Stripe 就能看到哪些页面和渠道真正带来了收入。",
+    "zh_title": "Sensaro：嫌 GA4 难用，我自己做了个替代品"
   },
   "https://seoapp.sustentaweb.cl": {
     "en_oneliner": "An SEO audit platform built for the AI-search era: check technical SEO, test llms.txt and AI crawler access, and crawl a whole site for 404s and redirect chains.",
@@ -15580,6 +15634,12 @@
     "en_title": "Show HN: Warmy – keeps Claude's prompt cache warm while you're away",
     "zh_oneliner": "人不在时定时轻量调用，让 Claude 的提示缓存始终处于热状态，回来就不用等冷启动。",
     "zh_title": "Warmy：让 Claude 的提示缓存一直保持热度"
+  },
+  "https://warnthecanary.com": {
+    "en_oneliner": "A tracker that collects WARN Act layoff notices filed across US states, so you can see which companies recently planned major layoffs.",
+    "en_title": "Warn the Canary: Track Recent WARN Act Layoff Notices",
+    "zh_oneliner": "汇总美国各州按 WARN 法案提交的裁员预警通知，看看哪些公司最近提交了大规模裁员计划。",
+    "zh_title": "Warn the Canary：追踪美国各州 WARN 法案裁员预警"
   },
   "https://watari.ai/?ref=producthunt": {
     "en_oneliner": "Turn support tickets into draft PRs and customer updates automatically.",
