@@ -2401,6 +2401,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 21:37 CST 轮自查补封（浏览器实测确认）：
+    # 10decoders 企业现代化页（10decoders.com/enterprise-modernization）
+    # 是外包服务商的营销页（评估、重构、迁移服务介绍、客户证言、FAQ、
+    # 联系方式），页上没有任何能直接用的工具功能；按“不收营销/服务
+    # 介绍页”口径拦；只拦这一条精确链接，不封 10decoders.com 整个域名
+    "https://10decoders.com/enterprise-modernization",
+    "https://www.10decoders.com/enterprise-modernization",
     # 2026-12-01 19:07 CST 轮自查补封（浏览器实测确认）：
     # Xiaomi-Lens-0（xiaomi-research.github.io/xiaomi-lens-0）是
     # 小米 4B 视觉定位模型的项目介绍页（能力说明、录制的样本回
