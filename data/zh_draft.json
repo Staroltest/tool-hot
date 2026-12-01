@@ -18466,5 +18466,35 @@
   "en_title": "LeanProofs",
   "zh_oneliner": "在浏览器里读证明、验算证明。",
   "zh_title": "LeanProofs 数学证明检查"
+ },
+ "https://videoscriptextractor.com": {
+  "en_title": "Video Script Extractor",
+  "zh_title": "Instagram 视频文案提取器",
+  "zh_oneliner": "粘贴公开的 Instagram 视频链接，自动转写出带时间戳的逐字文案，还能导出 TXT、SRT、VTT 字幕文件。",
+  "en_oneliner": "Paste a public Instagram video link and get a timestamped transcript you can export as TXT, SRT or VTT subtitles."
+ },
+ "https://heavytoolz.com": {
+  "en_title": "HeavyToolz",
+  "zh_title": "HeavyToolz 免费在线工具箱",
+  "zh_oneliner": "PDF 压缩合并、图片处理、文本格式化、计算器等几十个小工具全在浏览器本地运行，不上传文件，不用注册。",
+  "en_oneliner": "Dozens of free PDF, image, text and calculator tools that all run locally in your browser — no uploads, no sign-up."
+ },
+ "https://ipsewa.com": {
+  "en_title": "IP Sewa",
+  "zh_title": "IP Sewa 尼泊尔商标查询",
+  "zh_oneliner": "免费检索尼泊尔 7 万多个已公开商标，还能在线提交商标、专利与外观设计申请并跟踪进度。",
+  "en_oneliner": "Search 71,500+ published trademarks in Nepal for free, and file and track trademark, patent and design applications online."
+ },
+ "https://petsignal.ai": {
+  "en_title": "PetSignal AI",
+  "zh_title": "PetSignal AI 宠物肢体语言分析",
+  "zh_oneliner": "上传猫狗照片或短视频，AI 对照 20 种有文献依据的肢体语言信号，帮你早发现宠物的压力与不适。",
+  "en_oneliner": "Upload a photo or short video of your dog or cat and AI checks it against 20 documented body-language signals to spot stress early."
+ },
+ "https://videoeditorai.app": {
+  "en_title": "VideoEditor AI",
+  "zh_title": "VideoEditor AI 视频编辑器",
+  "zh_oneliner": "上传一段短视频，用一句话告诉 AI 想改什么，比如换背景、改光线或换天气，免费额度就能先试一次。",
+  "en_oneliner": "Upload a short clip, describe one change in plain words — a new backdrop, different light or weather — and AI edits it for you."
  }
 }

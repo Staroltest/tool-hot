@@ -494,6 +494,11 @@ BLOCKED_DOMAINS = {
     # 博客内容站不是能直接用的工具
     # （2026-11-30 02:07 CST 轮：新到 HN 条目混入当日时间线，浏览器实测确认）
     "david.alvarezrosa.com",
+    # gta6wikia.app：GTA 6 游戏维基/攻略站（互动地图、任务攻略、奖杯清单、
+    # 秘籍问答与游戏新闻），是游戏内容站不是能直接用的工具；互动地图
+    # 与清单只是游戏攻略的附属内容，按标准不收
+    # （2026-12-01 15:37 CST 轮：热点榜第 3 条混入，浏览器实测确认）
+    "gta6wikia.app",
     "nytimes.com", "theguardian.com", "reuters.com", "washingtonpost.com",
     "cnn.com", "bbc.com", "bbc.co.uk", "economist.com", "ft.com", "wsj.com",
     "theatlantic.com", "newyorker.com", "thehill.com", "cnbc.com",
