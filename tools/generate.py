@@ -289,6 +289,13 @@ BLOCKED_DOMAINS = {
     # 器里能直接用的工具，与浏览器扩展同类处理（2026-11-30 20:07 CST 轮：
     # MS Teams 主题替换用户脚本混入热点榜，实测确认）
     "greasyfork.org",
+    # vexflow.com：VexFlow 音乐记谱渲染库/JS API 的官网（"VexFlow 5.11
+    # released – Music notation rendering API"），站上只是改 JS 代码渲染
+    # 乐谱的库演示与文档，须把库集成进自己项目才能用，不是点开能直接用
+    # 的工具网站，按“纯 API/库不收”口径拦（与 TokLab、invora.dev、
+    # modelflare.dev 同类；2026-12-01 08:37 CST 轮：热点榜混入，浏览器
+    # 实测确认）
+    "vexflow.com",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具
