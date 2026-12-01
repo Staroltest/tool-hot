@@ -209,6 +209,13 @@ BLOCKED_DOMAINS = {
     # 试用，不是完全在网站上能用的工具（2026-11-30 00:15 CST 实测确认，
     # 与 Hookr、Compunity 同类；11-28 日报归档与 AI 专题页混入）
     "voicehook.ai",
+    # agentlayover.io：AI 智能体虚拟酒店的公开终端，人类访客只能看实时
+    # 航站楼地图、代理动态、房间与 Departures Wall，或参加夜游导览、
+    # 赞助墙面瓷砖；"Rooms are agent-only"，代理入住须签名密钥/API，
+    # 没有人类能输入任务并得到输出的工具，是可观看的互动体验不是工具
+    # （2026-12-01 08:05 CST 实测确认，与 Sandpile Lab、Eyes on the
+    # Cosmos 同类；12-01 日报归档混入）
+    "agentlayover.io",
     # dravyra.com：短剧（short drama）观看指南与剧情介绍站（去哪看、
     # 剧情梗概、演员信息），是阅读型内容站，不是点开就能用的工具
     # （2026-11-25 13:37 CST 轮：热点榜第 3 条混入，实测确认）
