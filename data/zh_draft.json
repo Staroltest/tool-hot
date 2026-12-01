@@ -19006,5 +19006,11 @@
   "zh_oneliner": "上传一张照片，AI 帮你做成当下流行的潮流短视频，不用拍也不用剪。",
   "en_title": "TrendSwap – AI Trend Videos from One Photo",
   "en_oneliner": "Upload a single photo and let AI turn it into a trending short video — no filming or editing needed."
+ },
+ "https://www.klongpy.org/2.0/playground": {
+  "zh_title": "KlongPy 2：浏览器内运行的 Klong 数组语言",
+  "zh_oneliner": "在浏览器里直接编写运行 Klong 数组语言代码，WebAssembly 本地执行，还带示例与静态编译预览。",
+  "en_title": "KlongPy 2: Klong Array Language in the Browser",
+  "en_oneliner": "Write and run Klong array-language code right in the browser, executed locally in WebAssembly, with examples and a static compile preview."
  }
 }

@@ -2106,6 +2106,13 @@ BLOCKED_DOMAINS = {
     # dialofdoom.com 是 AI 末日预测盘（每日更新的数据展示/娱乐页）；
     # 四站都不是点开能直接用的工具，按收录标准一律拦
     "traction.day", "mathfell.com", "2shell.wtf", "dialofdoom.com",
+    # 2026-12-02 06:07 CST 轮：浏览器实测确认——
+    # leviyra.com 是互动叙事站，首页即登录墙（Continue with Google/
+    # 邮箱密码登录），未登录看不到任何工具功能；
+    # gitdb.net 是为 AI 智能体做的 Git 服务营销页（定价/架构/基准），
+    # 真正服务须注册后接 API/MCP 或装 VS Code 扩展，浏览器里无法直接用；
+    # 两站都不是点开能直接用的工具，按收录标准一律拦
+    "leviyra.com", "gitdb.net",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2437,6 +2444,29 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 06:07 CST 轮自查补封（浏览器实测确认）：
+    # Trellis（rio-jp.github.io/Trellis）是 PlantUML 桌面应用的
+    # 营销+下载页（Download installer/MSI/Portable，Windows 10/11、
+    # Java bundled），页上没有能直接在浏览器里编辑的编辑器；按
+    # “不收需要下载安装的工具”口径拦；只拦这一条精确链接，不封
+    # rio-jp.github.io 整个域名
+    "https://rio-jp.github.io/Trellis",
+    # Zarlent 数据销售数据库（zarlent.com/data-sales-database）是
+    # 90 笔数据交易记录的可搜索列表页（筛选/排序/图表/下载 CSV），
+    # 本身不提供转换、编辑、生成或计算功能；按“不收目录页/列表页”
+    # 口径拦；只拦这一条精确链接，站内估值计算器页不在此列
+    "https://zarlent.com/data-sales-database",
+    "https://www.zarlent.com/data-sales-database",
+    # NakamaOps（nakamaops.com）首页是 Advent of Kubernetes 课程
+    # 列表（Day 1–24），本身是课程目录页，不是直接可用的工具；
+    # 按“不收目录页”口径拦根地址；只拦这一条精确链接
+    "https://nakamaops.com",
+    "https://www.nakamaops.com",
+    # 程序员七宗罪测验（7deadlysins.me/programmer-deadly-sins-quiz）
+    # 是 12 题互动测验，纯游戏/娱乐，没有工具功能；按游戏口径一律拦；
+    # 只拦这一条精确链接，不封 7deadlysins.me 整个域名
+    "https://7deadlysins.me/programmer-deadly-sins-quiz",
+    "https://www.7deadlysins.me/programmer-deadly-sins-quiz",
     # 2026-12-02 00:37 CST 轮自查补封：
     # intro-to-cerny（empath-nirvana.github.io/intro-to-cerny）是
     # 自动机与 Černý 猜想的互动讲解页（标题自述 "A playful
