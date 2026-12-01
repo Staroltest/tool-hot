@@ -2329,6 +2329,23 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 12:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Cribbage Online（cribbageonline.site）是纯克里比奇纸牌游戏
+    # （"Play a full game of six-card cribbage online, free, against
+    # a computer opponent"，先到 121 分获胜），点开只能打牌、没有
+    # 能用来完成任务的工具功能，纯游戏，按游戏口径一律拦；只拦
+    # 这一条精确链接
+    "https://cribbageonline.site",
+    "https://www.cribbageonline.site",
+    # 2026-12-01 12:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Gantta-Claus（dawnofthe.dad/gantta-claus）是圣诞玩具工厂排程
+    # 游戏（"Your Objective: Finish every toy before the red Ship
+    # line"，拖步骤分给精灵、找 Mrs. Claus 要提示、Call Ganttalf
+    # 拿通关路线），核心是过关玩法、不是能用来管真实项目的甘特
+    # 工具，纯游戏，按游戏口径一律拦；只拦这一条精确链接，不封
+    # dawnofthe.dad 整个域名
+    "https://dawnofthe.dad/gantta-claus",
+    "https://www.dawnofthe.dad/gantta-claus",
     # 2026-12-01 11:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Dominoes Game Online（dominoesgame.online）是纯多米诺骨牌
     # 游戏（"Free dominoes vs the computer in your browser"，

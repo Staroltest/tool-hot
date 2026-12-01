@@ -18208,5 +18208,11 @@
   "en_title": "AstroWise",
   "zh_oneliner": "免费星盘计算器，输入出生时间地点就能看行星、宫位与相位，还能测两人合盘与速配。",
   "zh_title": "AstroWise"
+ },
+ "https://adversarialfeed.com": {
+  "en_oneliner": "A fresh pack of 100 adversarial tests for AI agents every month, probing prompt injection, jailbreaks and tool misuse — with free sample tests you can read right on the site.",
+  "en_title": "Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month",
+  "zh_oneliner": "每月给 AI 智能体出 100 道对抗测试，专测提示注入、越狱、工具滥用这些翻车点，站内能直接看免费样题。",
+  "zh_title": "Adversarial Feed：每月 100 道 AI 智能体对抗测试"
  }
 }
