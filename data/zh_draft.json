@@ -18190,5 +18190,11 @@
   "zh_title": "QRDial",
   "zh_oneliner": "在线生成旋转四次、每次扫出不同内容的四向多义二维码，转盘拖一拖就能预览，还能导出雕刻图纸。",
   "en_oneliner": "Generate 4-way rotary polyglot QR codes in your browser — one disk, a different message every quarter turn, with engraving files ready to export."
+ },
+ "https://astrowise.app": {
+  "en_oneliner": "A free birth chart calculator: enter your birth time and place to see planets, houses and aspects, plus synastry and compatibility checks for two charts.",
+  "en_title": "AstroWise",
+  "zh_oneliner": "免费星盘计算器，输入出生时间地点就能看行星、宫位与相位，还能测两人合盘与速配。",
+  "zh_title": "AstroWise"
  }
 }

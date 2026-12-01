@@ -2319,6 +2319,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 11:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Dominoes Game Online（dominoesgame.online）是纯多米诺骨牌
+    # 游戏（"Free dominoes vs the computer in your browser"，
+    # Draw/Block 两种玩法、三档电脑难度、先到 100 分获胜），点开
+    # 只能玩牌、没有能用来完成任务的工具功能，纯游戏，按游戏口
+    # 径一律拦；只拦这一条精确链接
+    "https://dominoesgame.online",
+    "https://www.dominoesgame.online",
     # 2026-12-01 10:07 CST 轮自查补封：
     # DevHunt API 占位条目“New Item 27”，标题是占位符、摘要是
     # “Some text”重复填充、链接是 devhunt.org 首页（工具目录站
