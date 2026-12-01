@@ -2401,6 +2401,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 22:37 CST 轮自查补封：
+    # BoldBoi（boldboi.com）是纯格斗游戏（浏览器里的火柴人
+    # beat-'em-up，WASD 移动、P 出拳、O 踢腿、J 跳跃），点开只能
+    # 玩游戏、没有能用来完成任务的工具功能，纯游戏，按游戏口径
+    # 一律拦；只拦这一条精确链接，不封 boldboi.com 整个域名
+    "https://boldboi.com",
+    "https://www.boldboi.com",
     # 2026-12-01 21:37 CST 轮自查补封（浏览器实测确认）：
     # 10decoders 企业现代化页（10decoders.com/enterprise-modernization）
     # 是外包服务商的营销页（评估、重构、迁移服务介绍、客户证言、FAQ、
