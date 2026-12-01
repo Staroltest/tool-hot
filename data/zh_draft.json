@@ -119,6 +119,12 @@
     "zh_oneliner": "让 Linux 笔记本跑 AI 辅助开发更顺手，从系统调校到工具配置都讲到了。",
     "zh_title": "为 AI 辅助开发调校 Linux 笔记本"
   },
+  "https://abster121.github.io/agora": {
+    "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
+    "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
+    "zh_oneliner": "把刷社交媒体时的所见、所想和感受记下来，帮你看清信息如何影响自己的情绪与判断，笔记只保存在本地。",
+    "zh_title": "Agora：记录社交媒体如何影响你的反思笔记本"
+  },
   "https://acrpacket.com/check": {
     "en_oneliner": "Checks VPAT accessibility conformance reports for free and flags the problems, handy for writing or reviewing a report.",
     "en_title": "ACR Packet: free red-flag checker for VPAT accessibility reports",
@@ -658,6 +664,12 @@
     "en_title": "AnyScript",
     "zh_oneliner": "把 YouTube 和社媒视频转成带出处链接的文字稿，边读边核对来源，适合做内容研究的学生和创作者。",
     "zh_title": "AnyScript：视频转文字稿与溯源研究"
+  },
+  "https://api-real-test.lovable.app": {
+    "en_oneliner": "Test your APIs the way real users hit them — interactive chat, images and scenarios — with instant analytics on what breaks.",
+    "en_title": "ApiRealTest: API testing with real-user simulation",
+    "zh_oneliner": "像真实用户那样测你的 API：聊天、图片、各种场景轮着来，哪儿坏了一眼就能看到。",
+    "zh_title": "ApiRealTest：模拟真实用户的 API 测试"
   },
   "https://api.sonojs.com": {
     "en_oneliner": "Free mock REST APIs with live JSON, an in-browser playground, a JSON workbench and fake data and image generators — prototype a frontend without setting up a backend.",
@@ -1661,6 +1673,12 @@
     "zh_oneliner": "用文字描述想要的图标，AI 按不同风格生成并转成矢量图，缺哪个图标补哪个，还能分享给别人用。",
     "zh_title": "Chameleon Icons：AI 图标生成器"
   },
+  "https://changetextinimage.org": {
+    "en_oneliner": "Upload an image, box the words to change and type the replacement — AI matches the original font, color and style, so the edit looks like it was always there.",
+    "en_title": "Change Text in Image",
+    "zh_oneliner": "上传图片、圈出要改的文字、输入新文案，AI 按原字体、颜色和风格直接替换，改完像原本就印在上面一样，不用打开 Photoshop。",
+    "zh_title": "Change Text in Image：AI 改图片里的文字"
+  },
   "https://characterjam.com": {
     "en_oneliner": "Pick two characters and let AI write their conversation as it unfolds — free to start, no account needed.",
     "en_title": "Show HN: Character Jam – Chats Between Characters",
@@ -1852,6 +1870,12 @@
     "en_title": "Why the Wind Swirls: A Weather Simulation You Can Tilt into 3D",
     "zh_oneliner": "拖动视角，把平面天气模拟倾斜成 3D，直观看到风是怎样卷起来的。",
     "zh_title": "风为何打旋：可以倾斜成 3D 的天气模拟"
+  },
+  "https://cleanbleep.com": {
+    "en_oneliner": "An online profanity censor for video and audio — swear words are found automatically and bleeped or muted in minutes.",
+    "en_title": "CleanBleep: online profanity censor",
+    "zh_oneliner": "视频、音频里的脏话自动找出来哔掉：传上去，几分钟就拿到能播的干净版本，不用重新剪片。",
+    "zh_title": "CleanBleep：在线消音审查"
   },
   "https://cleantract.com": {
     "en_oneliner": "Before bidding a cleaning job, work out what price wins and what profit it leaves — free online calculators, no sign-up.",
@@ -8267,6 +8291,12 @@
     "zh_oneliner": "一个给 GTA6 做的电台转盘网站，喜欢 GTA 电台的玩家可以先收藏起来。",
     "zh_title": "GTA6 电台转盘"
   },
+  "https://gtamaker.com": {
+    "en_oneliner": "Upload one selfie and get GTA 6-style loading-screen art, character portraits, or a 30-second farewell video in about a minute, watermark-free in high resolution.",
+    "en_title": "GTA Maker",
+    "zh_oneliner": "上传一张自拍，一分钟生成 GTA 6 风格加载屏插画、角色肖像或 30 秒告别视频，高清无水印出图。",
+    "zh_title": "GTA Maker：用一张自拍生成 GTA 风格照片和视频"
+  },
   "https://gummytype.com": {
     "en_oneliner": "Turn any short phrase into glossy 3D bubble letters with six shapes and nine finishes, and export a transparent PNG — free, no sign-up, everything stays in your browser.",
     "en_title": "Show HN: GummyType – Free bubble letter generator with transparent PNG export",
@@ -8500,6 +8530,12 @@
     "en_title": "HelpCard",
     "zh_oneliner": "一分钟做一张急救卡：血型、过敏、常用药和紧急联系人全写进二维码里，扫码就能看，信息不上传到网上。",
     "zh_title": "HelpCard：免费急救二维码卡"
+  },
+  "https://hexby.ai": {
+    "en_oneliner": "Design and refine the UI of your real, coded product — connect the codebase and iterate visually with your AI coding agents.",
+    "en_title": "Hexby: visual design workspace for your codebase",
+    "zh_oneliner": "直接在代码库上改界面：连上项目，和 AI 编程助手一起可视化打磨真实产品的 UI 细节。",
+    "zh_title": "Hexby：代码产品的可视化设计台"
   },
   "https://heyarlo.co/?ref=producthunt": {
     "en_oneliner": "Add an AI assistant to your website that chats with visitors, demos your product and follows up on leads, with a no-sign-up demo to try first.",
@@ -9125,6 +9161,12 @@
     "zh_oneliner": "传一张照片，AI 就把它变成一段 15 秒竖屏说唱视频，还能顺带比较配乐、配音与画面工具。",
     "zh_title": "JME Freestyle AI：一张照片生成说唱短视频"
   },
+  "https://jobseveryhour.com": {
+    "en_oneliner": "A free job search engine that reads open roles every hour straight from employers' own hiring systems — closed jobs disappear at the next read.",
+    "en_title": "Jobs Every Hour: job search, refreshed hourly",
+    "zh_oneliner": "每小时直接从雇主招聘系统里抓最新职位，关掉的岗位立刻下架，点申请就跳到雇主自己的页面。",
+    "zh_title": "Jobs Every Hour：每小时更新的招聘搜索"
+  },
   "https://jon.bo/posts/outdoor-computing-101": {
     "en_oneliner": "A beginner's guide to taking your computing outdoors, from gear choices to the real-world experience.",
     "en_title": "Outdoor Computing 101",
@@ -9492,10 +9534,10 @@
     "zh_title": "LASTGAP：网站漏洞速查"
   },
   "https://launchroulette.io": {
-    "en_title": "Show HN: Launch Roulette – Head-to-head product launches, paired randomly",
     "en_oneliner": "Randomly pairs same-day product launches head-to-head for community voting, giving every new launch equal exposure.",
-    "zh_title": "Launch Roulette：随机配对的产品发布对决",
-    "zh_oneliner": "把同一天发布的产品随机两两配对，由大家投票选出胜者，每个新产品都能获得同等的曝光机会。"
+    "en_title": "Show HN: Launch Roulette – Head-to-head product launches, paired randomly",
+    "zh_oneliner": "把同一天发布的产品随机两两配对，由大家投票选出胜者，每个新产品都能获得同等的曝光机会。",
+    "zh_title": "Launch Roulette：随机配对的产品发布对决"
   },
   "https://laundromatscout.com": {
     "en_oneliner": "Research a laundromat market before you buy or open — check whether the location is worth the investment.",
@@ -10504,6 +10546,12 @@
     "en_title": "Show HN: PaulStretch Editor",
     "zh_oneliner": "上传一段音频，用 PaulStretch 算法拉伸成空灵的氛围音景，调几个旋钮就能导出 WAV 直接用到制作里。",
     "zh_title": "PaulStretch Editor：在线拉伸音频做空灵音景"
+  },
+  "https://musicsong.io": {
+    "en_oneliner": "Type a description or paste lyrics and get a sung song right in your browser — pick the genre, voice and tempo, then compare two takes.",
+    "en_title": "MusicSong: AI music generator",
+    "zh_oneliner": "写句话或贴段歌词，AI 就在浏览器里唱出带人声的歌，还能挑风格、音色和速度，一次比两版。",
+    "zh_title": "MusicSong：AI 音乐生成"
   },
   "https://myclaw.ai/?ref=producthunt": {
     "en_oneliner": "Build a team of AI teammates in the cloud — each with its own role for research, writing or coding — that works in your tools around the clock.",
@@ -11597,6 +11645,12 @@
     "zh_oneliner": "挑个主题、填 24 条内容，一键生成能打印、能分享的定制宾果卡，课堂派对都好用。",
     "zh_title": "BingoBloom：宾果卡片生成器"
   },
+  "https://playground.archlang.uk": {
+    "en_oneliner": "Write ArchLang code in your browser and compile it into a dimensioned floor plan, with linting and geometric analysis built in.",
+    "en_title": "ArchLang – Floor Plans as Code, Compiled to SVG/DXF/PDF",
+    "zh_oneliner": "在浏览器里写 ArchLang 代码，直接编译出带尺寸标注的户型图，还能做 lint 和几何分析。",
+    "zh_title": "ArchLang：用代码画户型图，编译成 SVG/DXF/PDF"
+  },
   "https://playrisca.com/en": {
     "en_oneliner": "Draw a single straight cut to split a shape into the exact target percentages — a steady-hand puzzle game where precision scores.",
     "en_title": "Risca: draw one line to split two shapes into target percentages",
@@ -12191,6 +12245,12 @@
     "zh_oneliner": "盯着真实用户在你的应用里卡住的瞬间，自动复现并定位问题根因，生成一份能直接交给编程智能体去修的缺陷报告。",
     "zh_title": "Replay QA 自愈模式"
   },
+  "https://reply200.com": {
+    "en_oneliner": "AI moderation and auto-replies for Facebook, Instagram, TikTok and YouTube — spam gets hidden, real questions get answered in your voice.",
+    "en_title": "Reply200: AI comment moderation",
+    "zh_oneliner": "Facebook、Instagram、TikTok、YouTube 的评论交给它：垃圾广告自动藏起来，真问题用你主页的语气回过去。",
+    "zh_title": "Reply200：AI 评论管理"
+  },
   "https://repmates.com": {
     "en_oneliner": "Log strength workouts by voice and see your progress visualized automatically.",
     "en_title": "RepMates",
@@ -12312,10 +12372,10 @@
     "zh_title": "Robonito：给需求描述就自动跑测试的 AI 质检员"
   },
   "https://robotype.vercel.app": {
-    "en_title": "Show HN: Robotype – visual touch typing tutor",
     "en_oneliner": "Practice touch typing on a visual keyboard with live feedback on finger placement and speed.",
-    "zh_title": "Robotype：可视化盲打练习",
-    "zh_oneliner": "在可视化键盘上练盲打，实时看到手指落点和打字速度，边打边纠正指法。"
+    "en_title": "Show HN: Robotype – visual touch typing tutor",
+    "zh_oneliner": "在可视化键盘上练盲打，实时看到手指落点和打字速度，边打边纠正指法。",
+    "zh_title": "Robotype：可视化盲打练习"
   },
   "https://rocketcrab.com": {
     "en_oneliner": "Vibe-code a little game from a prompt and play it with friends instantly, right in the browser.",
@@ -13115,6 +13175,12 @@
     "zh_oneliner": "查搜索词的 SEO 和 AI 搜索（GEO）表现，看看你的内容在搜索引擎和 AI 回答里排第几。",
     "zh_title": "sqseo.com：搜索词 SEO 与 GEO 研究工具"
   },
+  "https://srebox.tech": {
+    "en_oneliner": "Monitoring, metrics and logs for your services in one workspace — dashboards, quieter alerts, on-call and a public status page.",
+    "en_title": "SREbox: service monitoring and status pages",
+    "zh_oneliner": "网站、API、服务器的监控、指标和日志收在一个工作台：看板、降噪告警、值班和对外状态页全有。",
+    "zh_title": "SREbox：服务监控与状态页"
+  },
   "https://stackpulse.app/?ref=producthunt": {
     "en_oneliner": "Check the live status of GitHub, AWS, Stripe and 9,700+ more services in one place, and spot outages right away.",
     "en_title": "Stackpulse",
@@ -13462,6 +13528,12 @@
     "en_title": "Show HN: Free Website Feedback Tool with Screenshots",
     "zh_oneliner": "在网站上直接收集带截图的用户反馈，不用装插件也不用写代码，点开就能用。",
     "zh_title": "Tackshot：带截图的免费网站反馈工具"
+  },
+  "https://tailcove.dev": {
+    "en_oneliner": "Search logs in seconds with a field-aware query language, watch new lines stream in live, and group exceptions into issues.",
+    "en_title": "Tailcove: hosted log management",
+    "zh_oneliner": "日志秒级可查：按字段搜、实时滚动看新行，异常自动归成问题，还能推到 Slack 或 PagerDuty。",
+    "zh_title": "Tailcove：托管日志管理"
   },
   "https://talira.ai": {
     "en_oneliner": "Describe the problem you're facing and it finds the software that actually solved it for people who kept using it, and it plugs straight into your AI assistant.",
@@ -14676,10 +14748,10 @@
     "zh_title": "Vetoo：会跟团队一起成长的 AI 代码评审"
   },
   "https://vexflow.com": {
-    "en_title": "Show HN: VexFlow 5.11 released – Music notation rendering API",
     "en_oneliner": "Render sheet music in the browser by writing code, with a live editable demo and a plain-text notation tool included.",
-    "zh_title": "VexFlow：浏览器里的乐谱渲染",
-    "zh_oneliner": "在浏览器里直接写代码渲染五线谱，改完立刻看到效果，还附带纯文本写谱的小工具。"
+    "en_title": "Show HN: VexFlow 5.11 released – Music notation rendering API",
+    "zh_oneliner": "在浏览器里直接写代码渲染五线谱，改完立刻看到效果，还附带纯文本写谱的小工具。",
+    "zh_title": "VexFlow：浏览器里的乐谱渲染"
   },
   "https://vibesmatrix.com": {
     "en_oneliner": "Turns a tangled life decision into a clear comparison — free, no sign-up, right in the browser.",
@@ -15761,6 +15833,12 @@
     "zh_oneliner": "FarmDash 想给 DeFi 智能体做一个不用托管资产的情报与控制层，让自动化策略在不交出资金控制权的前提下运行。",
     "zh_title": "FarmDash：面向 DeFi 智能体的零托管情报与控制层"
   },
+  "https://www.fasthook.io": {
+    "en_oneliner": "Connect the apps your team already uses and let work flow between them — new sheet rows land in Slack, contacts sync themselves.",
+    "en_title": "FastHook: workflow automation",
+    "zh_oneliner": "把团队常用的应用连起来：表格新请求自动推到 Slack，表单、邮件、CRM 之间自己跑流程。",
+    "zh_title": "FastHook：工作流自动化"
+  },
   "https://www.fastseofix.com": {
     "en_oneliner": "Helps developers with SEO: AI analyzes your website, finds SEO opportunities, and automatically publishes optimized blog posts to your site every day.",
     "en_title": "Fast SEO Fix",
@@ -15953,6 +16031,12 @@
     "zh_oneliner": "一篇文章用《波士顿法律》的风格复盘烟草诉讼的结案陈词，把庭审辩论写得像电视剧一样精彩，法学生和剧迷都能看。",
     "zh_title": "烟草巨头的结案陈词，波士顿法律风"
   },
+  "https://www.hintwise.ai": {
+    "en_oneliner": "Follow source-linked company developments and keep the context your team needs in one place — explore 2M+ companies.",
+    "en_title": "Hintwise: company developments tracker",
+    "zh_oneliner": "盯着公司的最新动向：每条消息都带来源，团队要的背景信息收在一个地方。",
+    "zh_title": "Hintwise：公司动态追踪"
+  },
   "https://www.hntrends.com/2026/november.html": {
     "en_oneliner": "HN hiring-trend data shows job postings near 12-year lows while AI now reaches half of all jobs.",
     "en_title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
@@ -16079,6 +16163,12 @@
     "zh_oneliner": "给电商品牌的广告操作系统：把广告当成数学问题来解，按利润、获客成本和市场规模自动投放，还能优化 Listing、管库存、盯竞品。",
     "zh_title": "Laurence：电商广告的操作系统"
   },
+  "https://www.legesgpt.com": {
+    "en_oneliner": "An AI legal assistant for everyday legal issues — verified answers, contract review, case search and custom agreements.",
+    "en_title": "LegesGPT: AI legal assistant",
+    "zh_oneliner": "日常法律问题问它：查合同、搜判例、起草协议，一次搞定。",
+    "zh_title": "LegesGPT：AI 法律助手"
+  },
   "https://www.lesswrong.com/posts/CzZR4ZcJoCNi2zqFn/the-oldest-text-in-the-training-data": {
     "en_oneliner": "Tracing the oldest text found in training data and how it survived all the way to the present.",
     "en_title": "The Oldest Text in the Training Data",
@@ -16108,6 +16198,12 @@
     "en_title": "Show HN: Liora Tools – 100% client-side browser utilities in 6 languages",
     "zh_oneliner": "一整套完全在浏览器本地运行的实用小工具，数据不出本机，还支持 6 种语言，打开即用。",
     "zh_title": "Liora Tools：100% 本地运行的浏览器工具合集，支持 6 种语言"
+  },
+  "https://www.livetranslate.app": {
+    "en_oneliner": "Real-time AI voice translation for meetings, classes and events — everyone listens in their own language, on any device.",
+    "en_title": "LiveTranslate: real-time voice translation",
+    "zh_oneliner": "开会、讲座、活动里的说话声实时翻成 78 种语言，每个人用自己的设备听自己懂的那种。",
+    "zh_title": "LiveTranslate：实时语音翻译"
   },
   "https://www.loanessy.com": {
     "en_oneliner": "75 free US loan calculators for car loans, mortgages, student debt and credit-card payoff — no sign-up needed.",
@@ -18028,29 +18124,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://gtamaker.com": {
-    "zh_title": "GTA Maker：用一张自拍生成 GTA 风格照片和视频",
-    "zh_oneliner": "上传一张自拍，一分钟生成 GTA 6 风格加载屏插画、角色肖像或 30 秒告别视频，高清无水印出图。",
-    "en_title": "GTA Maker",
-    "en_oneliner": "Upload one selfie and get GTA 6-style loading-screen art, character portraits, or a 30-second farewell video in about a minute, watermark-free in high resolution."
-  },
-  "https://abster121.github.io/agora": {
-    "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
-    "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
-    "zh_title": "Agora：记录社交媒体如何影响你的反思笔记本",
-    "zh_oneliner": "把刷社交媒体时的所见、所想和感受记下来，帮你看清信息如何影响自己的情绪与判断，笔记只保存在本地。"
-  },
-  "https://playground.archlang.uk": {
-    "en_title": "ArchLang – Floor Plans as Code, Compiled to SVG/DXF/PDF",
-    "en_oneliner": "Write ArchLang code in your browser and compile it into a dimensioned floor plan, with linting and geometric analysis built in.",
-    "zh_title": "ArchLang：用代码画户型图，编译成 SVG/DXF/PDF",
-    "zh_oneliner": "在浏览器里写 ArchLang 代码，直接编译出带尺寸标注的户型图，还能做 lint 和几何分析。"
-  },
-  "https://changetextinimage.org": {
-    "en_oneliner": "Upload an image, box the words to change and type the replacement — AI matches the original font, color and style, so the edit looks like it was always there.",
-    "en_title": "Change Text in Image",
-    "zh_oneliner": "上传图片、圈出要改的文字、输入新文案，AI 按原字体、颜色和风格直接替换，改完像原本就印在上面一样，不用打开 Photoshop。",
-    "zh_title": "Change Text in Image：AI 改图片里的文字"
   }
 }

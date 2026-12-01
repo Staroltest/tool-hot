@@ -1958,6 +1958,29 @@ BLOCKED_DOMAINS = {
     # 不是点开能用的工具，与 financialcrimes.fyi 同类
     # （2026-12-01 07:37 CST 轮：新到 HN 条目混入热点榜第 4 条，浏览器实测确认）
     "moatdaily.com",
+    # 2026-12-01 08:07 CST 轮：DevHunt 11-24 周批次晚到 25 条，人工审
+    # 描述后封禁 13 个非工具站（zh_title 为空才暴露，其余 12 条另补翻译）：
+    # crow.rs 是原生桌面控制面板（自述 native desktop control plane，
+    # 走 SSH 管 Linux 服务器），须下载安装到本机；interodin.com 是
+    # Odin 模型的 LLM API（OpenAI/Anthropic 兼容接口供代码调用）；
+    # openstarterkit.dev 是 Next.js SaaS 起手模板（代码模板，需下载）；
+    # octen.ai 是实时搜索 API，本轮链接是其 API 订阅套餐定价页；
+    # claudefa.st 是 Claude Code 的开发流程配置（本地 CLI 工具配置）；
+    # kernstra.com 是嵌进自家网站的 PDF 查看/编辑组件（供开发者嵌入）；
+    # messagingme.fr 是开发者 WhatsApp API + MCP 服务器 + Claude Code
+    # 插件（域名后缀匹配，app 子域一并拦）；mirrorfly.com 是 AI 语音
+    # 助手平台（CPaaS API/SDK，可自托管，本轮链接是 B2B 营销页）；
+    # hockeysticky.com 是代运营的品牌曝光剧本服务（替你跑内容与 outreach）；
+    # listingbott.com 是目录提交代办服务（替你向各目录提交、回报告）；
+    # eeny.io 是 Slack 随机点名机器人（工具在 Slack 里，不在网站上）；
+    # signalvault.io 是 AI 请求代理/SDK（改 base URL + 加 header 供代码
+    # 调用）；lumicloud.ai 是给 AI 智能体跑的沙箱（E2B 兼容 API）；
+    # 均按此前已封的同类口径（桌面应用 / 纯 API 平台 / 代码模板 /
+    # 组件库 / 代办服务 / Slack 机器人）封整个域名
+    "crow.rs", "interodin.com", "openstarterkit.dev", "octen.ai",
+    "claudefa.st", "kernstra.com", "messagingme.fr", "mirrorfly.com",
+    "hockeysticky.com", "listingbott.com", "eeny.io", "signalvault.io",
+    "lumicloud.ai",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
