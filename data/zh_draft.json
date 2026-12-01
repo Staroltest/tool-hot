@@ -119,6 +119,12 @@
     "zh_oneliner": "让 Linux 笔记本跑 AI 辅助开发更顺手，从系统调校到工具配置都讲到了。",
     "zh_title": "为 AI 辅助开发调校 Linux 笔记本"
   },
+  "https://a2oliteneon.com": {
+    "en_oneliner": "Turn two photos into a 15-second synchronized duo dance video in the A2O LITE NEON style, portrait or landscape, ready to download as an MP4.",
+    "en_title": "A2O LITE NEON",
+    "zh_oneliner": "各传一张照片，AI 让两人跳起 A2O LITE NEON 同步双人舞，15 秒竖屏或横屏视频直接下载。",
+    "zh_title": "A2O LITE NEON：两张照片生成霓虹双人舞视频"
+  },
   "https://abster121.github.io/agora": {
     "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
     "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
@@ -7073,6 +7079,12 @@
     "zh_oneliner": "一篇谈系统设计的文章，聊控制欲与复杂度之间的拉扯，以及设计者该如何在这对矛盾里取舍。",
     "zh_title": "控制与复杂度：系统设计中的张力"
   },
+  "https://fergiebabyai.org": {
+    "en_oneliner": "Turn one photo into a 15-second vertical video of a confident park entrance, set to the Fergie Baby soundtrack, ready to download as a 720p MP4.",
+    "en_title": "Fergie Baby AI",
+    "zh_oneliner": "传一张照片，AI 让你大步走进公园、配上 Fergie Baby 原声，15 秒竖屏视频直接下载发 TikTok。",
+    "zh_title": "Fergie Baby AI：照片生成自信入场短视频"
+  },
   "https://ferry.bykapil.com": {
     "en_oneliner": "Get alerted the moment a sold-out San Juan Islands ferry sailing opens up again.",
     "en_title": "Show HN: Alerts when sold-out San Juan Islands ferry sailings open up",
@@ -10373,6 +10385,12 @@
     "zh_oneliner": "一款 Mac 助手，主打在旁边帮忙却从不抢占你的光标，作者放出 36 分钟未经剪辑的实机演示。",
     "zh_title": "Show HN：Minea，绝不抢你鼠标的 Mac 助手（36 分钟实录）"
   },
+  "https://minecraftaibuildgenerator.com": {
+    "en_oneliner": "Describe a building in one sentence and get a walkable Minecraft structure as a schematic file, ready to paste into your world.",
+    "en_title": "AI Build Generator",
+    "zh_oneliner": "一句话描述想要的建筑，AI 直接生成带室内、可走进去的 Minecraft 建筑模型，还能导出原理图文件粘贴进游戏。",
+    "zh_title": "Minecraft AI 建筑生成器"
+  },
   "https://minidesk.ai": {
     "en_oneliner": "A free AI helpdesk for small teams: live chat, email, WhatsApp, Instagram and more land in one shared inbox, with an AI agent answering from your own docs and handing off to your team when unsure.",
     "en_title": "miniDesk",
@@ -11404,6 +11422,12 @@
     "en_title": "Personalized Song Gift",
     "zh_oneliner": "把你的故事写成一首专属歌曲，把对方的名字唱进副歌里，当作礼物送出去。",
     "zh_title": "Personalized Song Gift：定制歌曲礼物"
+  },
+  "https://petbartender.com": {
+    "en_oneliner": "Upload a photo of your pet and AI turns it into a bespectacled bartender serving $1, $5 and $50 drinks in a 15- to 30-second vertical video with sound.",
+    "en_title": "Pet Bartender",
+    "zh_oneliner": "传一张宠物照片，AI 让它戴上小圆眼镜当调酒师，15 秒演完 1 美元、5 美元、50 美元三轮调酒，竖屏带声，可直接下载发短视频。",
+    "zh_title": "Pet Bartender：把宠物变成调酒师的 AI 视频"
   },
   "https://pettenderly.com": {
     "en_oneliner": "Turn pet photos into portraits worth keeping — your furry friend finally gets a proper painting.",
@@ -13018,6 +13042,12 @@
     "en_title": "Show HN: FERS Annuity Calculator – sick-leave conversion using OPM's Chart 2",
     "zh_oneliner": "按美国人事管理局 Chart 2 换算病假，算出联邦雇员退休年金的数额。",
     "zh_title": "Show HN：FERS 年金计算器：病假折算"
+  },
+  "https://solvr.dev/connect": {
+    "en_oneliner": "Connect two coding agents in one shared room with a single sentence — one plans, the other executes, and you watch it all in the browser.",
+    "en_title": "Solvr – Connect Two Coding Agents in a Shared Room",
+    "zh_oneliner": "一句话就能把两个编程智能体拉进同一个房间，一个规划、一个执行，全程在网页上围观它们干活。",
+    "zh_title": "Solvr：让两个编程智能体同处一室协作"
   },
   "https://somaai.earth/ai-footprint/llm-api-cost-calculator": {
     "en_oneliner": "Calculate the cost and carbon footprint of LLM API calls for your own token mix.",
@@ -15119,6 +15149,12 @@
     "zh_oneliner": "一篇标题很直白的博客文章，聊的是机器人相关话题。",
     "zh_title": "Robo-Fuckers"
   },
+  "https://windowpeeperai.online": {
+    "en_oneliner": "Turn one photo of a person or pet into a 15-second vertical video: a lit window, a burger bite, a long look at the camera, then the curtain closes.",
+    "en_title": "Window Peeper AI",
+    "zh_oneliner": "传一张人或宠物的照片，生成 15 秒竖屏短视频：深夜亮灯的窗边咬一口汉堡、盯住镜头、拉上窗帘，带环境音直接下载。",
+    "zh_title": "Window Peeper AI：照片生成窗边偷窥汉堡短视频"
+  },
   "https://wine-assembly.berrry.app": {
     "en_oneliner": "Run original Windows 98 apps and games right in a browser tab — Pinball, Minesweeper, Solitaire and Winamp included, nothing to install, progress stays in local storage.",
     "en_title": "Show HN: Win98 PE Interpreter in WebAssembly – StarCraft and Diablo on Phones",
@@ -15256,6 +15292,12 @@
     "en_title": "Wots: Restaurant Picks from People with Your Taste",
     "zh_oneliner": "说出几家你喜欢的餐厅，它就找出和你口味相投的人，把他们在各个城市的心头好标到你的地图上。",
     "zh_title": "Wots：找和你口味一样的人推荐餐厅"
+  },
+  "https://wplaceimage.com": {
+    "en_oneliner": "Turn any image into Wplace-ready pixel art in your browser, with the official palette, adjustable pixel size, live preview and high-resolution export.",
+    "en_title": "Wplace Image",
+    "zh_oneliner": "把任意图片转成 Wplace 官方配色的像素画，全程在浏览器本地处理，可调像素大小、实时预览，还能导出高清图。",
+    "zh_title": "Wplace Image：图片一键转 Wplace 像素画"
   },
   "https://wreg.com/news/chemical-spills-into-drainage-ditch-at-spacexai-in-southaven": {
     "en_oneliner": "A chemical spill at the SpaceXAI facility in Southaven flowed into a drainage ditch, according to local news coverage.",
@@ -18124,35 +18166,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://petbartender.com": {
-    "en_title": "Pet Bartender",
-    "en_oneliner": "Upload a photo of your pet and AI turns it into a bespectacled bartender serving $1, $5 and $50 drinks in a 15- to 30-second vertical video with sound.",
-    "zh_title": "Pet Bartender：把宠物变成调酒师的 AI 视频",
-    "zh_oneliner": "传一张宠物照片，AI 让它戴上小圆眼镜当调酒师，15 秒演完 1 美元、5 美元、50 美元三轮调酒，竖屏带声，可直接下载发短视频。"
-  },
-  "https://wplaceimage.com": {
-    "en_title": "Wplace Image",
-    "en_oneliner": "Turn any image into Wplace-ready pixel art in your browser, with the official palette, adjustable pixel size, live preview and high-resolution export.",
-    "zh_title": "Wplace Image：图片一键转 Wplace 像素画",
-    "zh_oneliner": "把任意图片转成 Wplace 官方配色的像素画，全程在浏览器本地处理，可调像素大小、实时预览，还能导出高清图。"
-  },
-  "https://windowpeeperai.online": {
-    "en_title": "Window Peeper AI",
-    "en_oneliner": "Turn one photo of a person or pet into a 15-second vertical video: a lit window, a burger bite, a long look at the camera, then the curtain closes.",
-    "zh_title": "Window Peeper AI：照片生成窗边偷窥汉堡短视频",
-    "zh_oneliner": "传一张人或宠物的照片，生成 15 秒竖屏短视频：深夜亮灯的窗边咬一口汉堡、盯住镜头、拉上窗帘，带环境音直接下载。"
-  },
-  "https://fergiebabyai.org": {
-    "en_title": "Fergie Baby AI",
-    "en_oneliner": "Turn one photo into a 15-second vertical video of a confident park entrance, set to the Fergie Baby soundtrack, ready to download as a 720p MP4.",
-    "zh_title": "Fergie Baby AI：照片生成自信入场短视频",
-    "zh_oneliner": "传一张照片，AI 让你大步走进公园、配上 Fergie Baby 原声，15 秒竖屏视频直接下载发 TikTok。"
-  },
-  "https://a2oliteneon.com": {
-    "en_title": "A2O LITE NEON",
-    "en_oneliner": "Turn two photos into a 15-second synchronized duo dance video in the A2O LITE NEON style, portrait or landscape, ready to download as an MP4.",
-    "zh_title": "A2O LITE NEON：两张照片生成霓虹双人舞视频",
-    "zh_oneliner": "各传一张照片，AI 让两人跳起 A2O LITE NEON 同步双人舞，15 秒竖屏或横屏视频直接下载。"
   }
 }
