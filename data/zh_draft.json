@@ -2285,6 +2285,12 @@
   "zh_oneliner": "以卢布计价，模拟比特币买入金额与持仓价值，算算这笔投资现在值多少。",
   "zh_title": "CryptoShep：卢布计价比特币模拟"
  },
+ "https://cubeyay.com": {
+  "en_oneliner": "Learn to solve the 3x3 cube for free: practise on a 3D cube, follow a seven-step beginner course, or scan your own cube to see the solving moves.",
+  "en_title": "Cubeyay",
+  "zh_oneliner": "免费学解三阶魔方：3D 魔方随手练、七步新手课，还能扫自己的魔方看解法步骤。",
+  "zh_title": "Cubeyay 魔方求解器"
+ },
  "https://cupofsugar.social/?ref=producthunt": {
   "en_oneliner": "Share a dream, let AI break it into small steps, and watch neighbors chip in with time, skills, or something to lend.",
   "en_title": "Cup of Sugar",
@@ -7913,6 +7919,12 @@
   "zh_oneliner": "把截图和图片快速压小，分享前顺手处理一下，打开就能用。",
   "zh_title": "SnapShrink：截图压缩"
  },
+ "https://getstellaris.com/tools": {
+  "en_oneliner": "Check how much real money stands behind a prediction-market price: paste a Polymarket link to read live order-book depth, or review your own wallet's profit and pricing.",
+  "en_title": "Stellaris Tools",
+  "zh_oneliner": "查预测市场价格背后有多少真金白银：粘贴 Polymarket 链接看订单簿深度，也能复盘自己钱包的盈亏与定价水平。",
+  "zh_title": "Stellaris 预测市场核查工具"
+ },
  "https://getswiftapi.com": {
   "en_oneliner": "A strange, reproducible behavior in frontier LLMs where generation stalls instead of continuing, with a link to EOS logit gating.",
   "en_title": "Show HN: Noncontinuation (\"\") reproducible in frontier LLMs and EOS logit gate",
@@ -8416,6 +8428,12 @@
   "en_title": "graffiti generator",
   "zh_oneliner": "免费在线涂鸦文字生成器，输入文字就能做出气泡、狂野、标签、3D 等街头风格涂鸦字，设计完可直接下载。",
   "zh_title": "Graffiti Generator：免费涂鸦字体生成器"
+ },
+ "https://graffiti-letters.com": {
+  "en_oneliner": "Generate graffiti-style lettering online for free and export it as PNG or SVG, no sign-up needed.",
+  "en_title": "Graffiti Letters",
+  "zh_oneliner": "免费在线生成涂鸦风格文字，导出 PNG 或 SVG 图片，不用注册。",
+  "zh_title": "涂鸦字体生成器"
  },
  "https://grandtreasureisland.vercel.app": {
   "en_oneliner": "Drive, explore, and take on missions across a real island modeled by AI — a GTA-style game that runs right in the browser.",
@@ -17992,6 +18010,12 @@
   "en_title": "Trfyx: Privacy-Friendly Web Analytics",
   "zh_oneliner": "保护隐私的网站分析工具，把流量、访客行为和收入归因连起来看。",
   "zh_title": "Trfyx：隐私友好网站分析"
+ },
+ "https://www.truedraftcad.com/?ref=producthunt": {
+  "en_oneliner": "Open-source floor-plan CAD that runs in your browser: draw walls to scale, trace a hand sketch, walk through in 3D, and export true-to-scale blueprints and AutoCAD files.",
+  "en_title": "TrueDraft CAD",
+  "zh_oneliner": "开源的浏览器里画户型图工具：按比例画墙、描手绘草图、三维漫游看房，还能导出标准蓝图 PDF 和 AutoCAD 文件。",
+  "zh_title": "TrueDraft CAD 在线户型图设计"
  },
  "https://www.tryanvil.dev": {
   "en_oneliner": "Describe what you want in plain words and it designs, checks, and publishes a live website or app — shops, booking systems, and dashboards included.",

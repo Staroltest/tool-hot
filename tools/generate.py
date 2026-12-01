@@ -388,6 +388,32 @@ BLOCKED_DOMAINS = {
     # 页面、链向别站），是目录站不是能直接用的工具
     # （2026-11-30 03:07 CST 轮：热点榜混入）
     "buttertart.net",
+    # catalog.cool：Shopify 店铺设计案例陈列站（438 个精选 Shopify 品牌
+    # 的截图与简介、按品牌浏览），是设计案例目录不是能直接用的工具；
+    # 标题“Shopify Store Design Examples”不露目录痕迹，实测放行，
+    # 人工核实后封（2026-12-01 19:37 CST 轮：新到 MakerHunt 条目混入
+    # 热点榜第 11 条，浏览器实测确认）
+    "catalog.cool",
+    # roadiecalling.com：免费摇滚乐队经营网页游戏（雇佣乐队、排练演出、
+    # 104 周经营成摇滚巨星），纯游戏，按游戏口径一律拦（2026-12-01
+    # 19:37 CST 轮：新到 HN 条目混入当日时间线，浏览器实测确认）
+    "roadiecalling.com",
+    # litmusnvr.com：免费 AI NVR/摄像头搜索软件，须在 Windows/Mac/
+    # Linux/树莓派本机安装或跑 Docker/Home Assistant 插件才能用，是
+    # 须下载安装的自托管软件，不是浏览器里能直接用的工具；标题“Local
+    # AI NVR”不露安装痕迹，实测放行，人工核实后封（2026-12-01 19:37
+    # CST 轮：新到 HN 条目混入热点榜，浏览器实测确认）
+    "litmusnvr.com",
+    # papaya.fyi：AI 智能体优化服务（读生产 trace、给改进建议、开 PR），
+    # 须接自家智能体 SDK 或预约演示才能用，访客点开没有能直接用的工具，
+    # 与 webless.ai、stacktrace.ai 同类（2026-12-01 19:37 CST 轮：
+    # 归档复查发现 11-28 日报里的 Papaya，浏览器实测确认）
+    "papaya.fyi",
+    # gojinko.com：面向 AI 智能体的旅行基础设施/API（机票酒店库存接
+    # 口，供智能体调用订票），没有访客点开能直接用的工具，按“纯 API
+    # 平台不收”口径拦，与 TokLab、invora.dev 同类（2026-12-01 19:37
+    # CST 轮：归档复查发现 11-28 日报里的 Jinko，浏览器实测确认）
+    "gojinko.com",
     # clueffygame.com：游戏发现站（按短视频线索找游戏、链官方游玩链接与
     # 攻略），是游戏目录不是能直接用的工具，纯游戏按游戏口径一律拦
     # （2026-11-25 15:07 CST 轮：热点榜第 6 条混入，实测确认）
