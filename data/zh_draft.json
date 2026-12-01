@@ -89,6 +89,12 @@
   "zh_oneliner": "选一个时长，按下开始，就能在静默中打坐冥想，全程有人静静陪伴，帮你放松神经、沉淀内心。",
   "zh_title": "The Silent Healing Room：静默疗愈室"
  },
+ "https://2shell.wtf": {
+  "en_oneliner": "A catalog of every named remote-code-execution vulnerability of the AI era, with the fix, the exposure, and who found it.",
+  "en_title": "Show HN: 2shell – catalog of named AI-era RCE vulns",
+  "zh_oneliner": "收录 AI 时代所有带名字的远程代码执行漏洞：修复情况、影响范围、发现者，一目了然。",
+  "zh_title": "2shell AI 时代远程执行漏洞名录"
+ },
  "https://3dfile.app": {
   "en_oneliner": "Open and view 3D models right in the browser, and convert between formats — no modelling software needed.",
   "en_title": "3dfile – free online 3D model viewer and converter",
@@ -568,6 +574,12 @@
   "en_title": "AI Stem Splitter | Split Songs Into 12 Stems, WAV & MIDI",
   "zh_oneliner": "把一首歌拆成主唱、和声、鼓、贝斯等最多 12 条音轨，浏览器里混音试听，还能导出 WAV 和 MIDI。",
   "zh_title": "AI Stem Splitter：一首歌拆成 12 条音轨"
+ },
+ "https://aisubtitleremover.com": {
+  "en_oneliner": "Remove subtitles from videos right in the browser — strip selectable subtitle tracks or erase burned-in captions with AI, so you start editing from a clean clip.",
+  "en_title": "AI Subtitle Remover",
+  "zh_oneliner": "在线去掉视频里的字幕：可选字幕轨直接剥离，烧录进画面的字幕用 AI 擦除，剪辑前先拿一份干净素材。",
+  "zh_title": "AI 字幕去除工具"
  },
  "https://aiteam.space/?ref=producthunt": {
   "en_oneliner": "An AI team where every agent has its own computer, so they can get real work done on their own.",
@@ -2098,6 +2110,12 @@
   "en_title": "CodeTranslator",
   "zh_oneliner": "免费的在线摩斯电码翻译工具，文字和摩斯码互转，瞬间完成。",
   "zh_title": "摩斯电码翻译器"
+ },
+ "https://cohesive-colors.com": {
+  "en_oneliner": "Generate cohesive colour palettes of 3 to 10 swatches, all blended around one shared key colour in OKLab, ready to paste into CSS or Tailwind.",
+  "en_title": "Cohesive Colors",
+  "zh_oneliner": "按你想要的数量生成 3 到 10 个颜色的和谐配色，同一主色在 OKLab 里调和，直接导出 CSS 和 Tailwind 代码。",
+  "zh_title": "Cohesive Colors 和谐配色生成器"
  },
  "https://collecto.rs/?ref=producthunt": {
   "en_oneliner": "Catalog anything you collect — Pokémon cards, vinyl, LEGO, plants — by snapping a photo for AI identification, then display and share it beautifully, free with no item limit.",
@@ -6556,6 +6574,12 @@
   "en_title": "Dialect",
   "zh_oneliner": "用一句话告诉摄像头该盯着什么，就能得到一个实时 API，软件和智能体直接调用，不用训练任何模型。",
   "zh_title": "Dialect：给现实世界接 API"
+ },
+ "https://dialofdoom.com": {
+  "en_oneliner": "Asks the top 7 AI models for their predictions about the future, charting 8 potential outcomes and a timeline of AI and robotics milestones.",
+  "en_title": "Show HN: Dial of Doom – AI predictions about the future",
+  "zh_oneliner": "问 7 个顶级 AI 模型对未来的预测，8 种可能结局画成图表，还有 AI 与机器人里程碑的时间线。",
+  "zh_title": "Dial of Doom 末日预测盘"
  },
  "https://didistutter.dev": {
   "en_oneliner": "Paste an argument and it flags 23 kinds of logical fallacy in 40ms on CPU, right in your browser.",
@@ -11675,6 +11699,12 @@
   "zh_oneliner": "按部首和部件拆解汉字，配联想记忆与间隔重复帮你学日语汉字，先测水平再跳过已掌握的字，2136 个常用汉字全免费。",
   "zh_title": "Kanly：从部件入手学日语汉字"
  },
+ "https://p2p.convex.io": {
+  "en_oneliner": "A virtual café for peer-to-peer voice and text chat — sit down and start talking with the people around you.",
+  "en_title": "Show HN: P2P Café",
+  "zh_oneliner": "一个虚拟咖啡馆，点对点语音加文字聊天，坐下来就能和附近的人聊起来。",
+  "zh_title": "P2P Café 点对点语音聊天室"
+ },
  "https://p7mapri.zinobits.com": {
   "en_oneliner": "Open signed .p7m files in your browser, free.",
   "en_title": "P7mapri: Open .p7m Files Online",
@@ -14734,6 +14764,12 @@
   "en_title": "Show HN: Top10Q – a to-do list app that does not create more work for you",
   "zh_oneliner": "每天只盯最重要的十件事的待办应用，自动理清任务、简化日程，清单本身不再是负担。",
   "zh_title": "Top10Q：不添乱的待办清单应用"
+ },
+ "https://traction.day": {
+  "en_oneliner": "A daily leaderboard that ranks new products by real signups and purchases, so you can see what's actually gaining traction.",
+  "en_title": "Show HN: traction.day, a daily leaderboard ranked by signups and purchases",
+  "zh_oneliner": "每天按注册量和实际购买数给新产品排个名，看哪些产品是真的有人在用、有人在买。",
+  "zh_title": "traction.day 每日产品人气榜"
  },
  "https://tradecontextiq.com": {
   "en_oneliner": "A daily US options watchlist with key levels to watch.",
