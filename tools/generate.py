@@ -2319,6 +2319,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-01 10:07 CST 轮自查补封：
+    # DevHunt API 占位条目“New Item 27”，标题是占位符、摘要是
+    # “Some text”重复填充、链接是 devhunt.org 首页（工具目录站
+    # 本身），三项全中、不是能直接用的工具；只拦这一条精确链接，
+    # devhunt.org 的其他工具页（经 API 正常返回的）不受影响
+    "https://devhunt.org",
+    "https://www.devhunt.org",
     # 2026-12-01 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Launch Roulette（launchroulette.io）是产品发布捉对投票游戏
     # （"Head-to-head product launches, paired randomly"，攒够 8 个
@@ -4855,6 +4862,10 @@ def parse_devhunt(body, source):
             name = (raw.get("name") or "").strip()
             link = norm_link(raw.get("link") or "")
             if not name or not link:
+                continue
+            # DevHunt API 偶尔返回占位条目（如 "New Item 27"，摘要为
+            # "Some text" 填充），不是真实工具，直接跳过
+            if re.match(r"^new item \d+$", name, re.I):
                 continue
             desc = strip_html(raw.get("description") or "")
             summary = shorten(desc)
