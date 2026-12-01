@@ -216,6 +216,11 @@ BLOCKED_DOMAINS = {
     # （2026-12-01 08:05 CST 实测确认，与 Sandpile Lab、Eyes on the
     # Cosmos 同类；12-01 日报归档混入）
     "agentlayover.io",
+    # callsantaclaus.app：儿童 AI 圣诞老人角色聊天娱乐页（"让孩子和 AI
+    # 圣诞老人实时语音视频聊天"），没有工具产出，不是能直接用的工具
+    # （2026-12-01 09:25 CST 流量检查浏览器实测确认，按 Character Jam
+    # AI 角色聊天娱乐页口径；热点第 8 位混入）
+    "callsantaclaus.app",
     # dravyra.com：短剧（short drama）观看指南与剧情介绍站（去哪看、
     # 剧情梗概、演员信息），是阅读型内容站，不是点开就能用的工具
     # （2026-11-25 13:37 CST 轮：热点榜第 3 条混入，实测确认）
