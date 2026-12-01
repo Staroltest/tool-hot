@@ -2099,6 +2099,13 @@ BLOCKED_DOMAINS = {
     # 工具，目录页按收录标准一律拦（2026-12-02 04:07 CST 轮：新到 HN
     # 条目混入当日时间线与热点榜，浏览器实测确认）
     "glittermap.io",
+    # 2026-12-02 04:37 CST 轮：热点榜混入 4 个非工具站，浏览器实测确认——
+    # traction.day 是每日产品人气排行榜（按注册/购买数排名的产品目录），
+    # mathfell.com 是 AI 数学难题说法核查账本（参考性内容页），
+    # 2shell.wtf 是 AI 时代远程执行漏洞名录（参考目录），
+    # dialofdoom.com 是 AI 末日预测盘（每日更新的数据展示/娱乐页）；
+    # 四站都不是点开能直接用的工具，按收录标准一律拦
+    "traction.day", "mathfell.com", "2shell.wtf", "dialofdoom.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
