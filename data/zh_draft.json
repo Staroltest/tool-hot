@@ -18124,5 +18124,35 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://petbartender.com": {
+    "en_title": "Pet Bartender",
+    "en_oneliner": "Upload a photo of your pet and AI turns it into a bespectacled bartender serving $1, $5 and $50 drinks in a 15- to 30-second vertical video with sound.",
+    "zh_title": "Pet Bartender：把宠物变成调酒师的 AI 视频",
+    "zh_oneliner": "传一张宠物照片，AI 让它戴上小圆眼镜当调酒师，15 秒演完 1 美元、5 美元、50 美元三轮调酒，竖屏带声，可直接下载发短视频。"
+  },
+  "https://wplaceimage.com": {
+    "en_title": "Wplace Image",
+    "en_oneliner": "Turn any image into Wplace-ready pixel art in your browser, with the official palette, adjustable pixel size, live preview and high-resolution export.",
+    "zh_title": "Wplace Image：图片一键转 Wplace 像素画",
+    "zh_oneliner": "把任意图片转成 Wplace 官方配色的像素画，全程在浏览器本地处理，可调像素大小、实时预览，还能导出高清图。"
+  },
+  "https://windowpeeperai.online": {
+    "en_title": "Window Peeper AI",
+    "en_oneliner": "Turn one photo of a person or pet into a 15-second vertical video: a lit window, a burger bite, a long look at the camera, then the curtain closes.",
+    "zh_title": "Window Peeper AI：照片生成窗边偷窥汉堡短视频",
+    "zh_oneliner": "传一张人或宠物的照片，生成 15 秒竖屏短视频：深夜亮灯的窗边咬一口汉堡、盯住镜头、拉上窗帘，带环境音直接下载。"
+  },
+  "https://fergiebabyai.org": {
+    "en_title": "Fergie Baby AI",
+    "en_oneliner": "Turn one photo into a 15-second vertical video of a confident park entrance, set to the Fergie Baby soundtrack, ready to download as a 720p MP4.",
+    "zh_title": "Fergie Baby AI：照片生成自信入场短视频",
+    "zh_oneliner": "传一张照片，AI 让你大步走进公园、配上 Fergie Baby 原声，15 秒竖屏视频直接下载发 TikTok。"
+  },
+  "https://a2oliteneon.com": {
+    "en_title": "A2O LITE NEON",
+    "en_oneliner": "Turn two photos into a 15-second synchronized duo dance video in the A2O LITE NEON style, portrait or landscape, ready to download as an MP4.",
+    "zh_title": "A2O LITE NEON：两张照片生成霓虹双人舞视频",
+    "zh_oneliner": "各传一张照片，AI 让两人跳起 A2O LITE NEON 同步双人舞，15 秒竖屏或横屏视频直接下载。"
   }
 }
