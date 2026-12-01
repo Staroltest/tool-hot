@@ -2013,6 +2013,25 @@ BLOCKED_DOMAINS = {
     "claudefa.st", "kernstra.com", "messagingme.fr", "mirrorfly.com",
     "hockeysticky.com", "listingbott.com", "eeny.io", "signalvault.io",
     "lumicloud.ai",
+    # 2026-12-01 15:07 CST 轮：Ignlab/MakerHunt/HN 新到 50 条人工审描述后
+    # 封禁 12 个非工具站（其余 38 条补翻译后上榜）：
+    # whichsin.org 是七宗罪性格测验（答 14 道题出分、分享结果），纯娱乐
+    # 问卷不是工具；dlenow.com 是每日 dle 类解谜游戏目录站（目录+游戏）；
+    # toolcenter.ai 是 AI 工具目录站（3,700+ 工具罗列）；wordpuzzleworld.com
+    # 是单词解谜游戏站，纯游戏按游戏口径拦；enginillion.net 是每日工程冷
+    # 知识竞答（问答游戏）；onlineadventcalendar.org 是数字降临节日历
+    # （每天开一扇门，季节性新奇页不是工具）；loommy.app 是桌面应用
+    # （desktop island，计时/任务/听写须下载安装）；totpbox.com 是 Chrome
+    # 扩展 2FA 验证器（浏览器扩展不收）；onehop.ai 是纯 LLM API 平台
+    # （One API for frontier LLMs，拿 key 调接口）；agenticforbusiness.com
+    # 是 AI 员工 Eva 的企业服务营销页（跟进/CRM/预约代办，无访客可直接用
+    # 的工具）；banalo.business 是 AI 联合创始人代建服务（替 D2C 品牌配
+    # 方、找供应商、开店）；why4.app 是人才测评 SaaS 营销页（首页只有
+    # 产品介绍与 Login，无访客可直接用的工具，与 webless.ai 同类）
+    "whichsin.org", "dlenow.com", "toolcenter.ai", "wordpuzzleworld.com",
+    "enginillion.net", "onlineadventcalendar.org", "loommy.app",
+    "totpbox.com", "onehop.ai", "agenticforbusiness.com",
+    "banalo.business", "why4.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
