@@ -18220,5 +18220,17 @@
   "en_title": "GTAVIclipper",
   "zh_oneliner": "给 GTA 6 创作者做的剪辑工具箱：AI 剪 Shorts、做封面、写开场钩子，还能查下架风险、算播放收益，站内直接用。",
   "zh_title": "GTAVIclipper：GTA 6 短视频剪辑工具箱"
+ },
+ "https://remotedevwork.com": {
+  "en_oneliner": "A job search tool for remote developer roles, filterable by skill and location.",
+  "en_title": "RemoteDevWork – a remote dev job search tool",
+  "zh_oneliner": "专搜远程开发岗位的求职工具，按技能和地点筛选，点开就能查。",
+  "zh_title": "RemoteDevWork：远程开发岗位搜索工具"
+ },
+ "https://yikonglu.com/lunyu": {
+  "en_oneliner": "An online edition of the Analects where every chapter links to a scan of its source page.",
+  "en_title": "The Analects, every chapter linked to a scan of its source page",
+  "zh_oneliner": "《论语》在线读本，每章都链接到原文页面的扫描图，查出处、对照原文都很方便。",
+  "zh_title": "《论语》：每章都链向原文扫描页"
  }
 }
