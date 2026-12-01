@@ -3828,6 +3828,12 @@ ARTICLE_PATH_SEGMENTS = {
     # F-91W 手表”的长文，却进了热点榜；离线验过全库 6076 条历史条目，
     # 含 writings 路径段的仅此 1 条，0 误伤）
     "writings",
+    # “blog-posts / blog-post”文章页（2026-12-02 03:07 CST 轮：
+    # priorlabs.ai/blog-posts/tabpfn-4 是 TabPFN-4 模型发布博文，却进了
+    # 当日归档和详情页；连字符拼成的单段不在 blog/blogs/posts 之列才漏网；
+    # 离线验过全库 6553 条历史条目，blog-posts 仅此 1 条，blog-post 仅
+    # science.org 一篇讲 LLM 的文章，0 误伤）
+    "blog-posts", "blog-post",
     # 共享对比结果页（2026-11-22 02:07 CST 轮：keepplain.com/b/... 是
     # “Codex 与 Claude 各建一个 Three.js 章鱼逃出玻璃罐”的四路对比展示页，
     # 点开是别人的会话结果展示，不是能直接用的工具；keepplain.com 首页
