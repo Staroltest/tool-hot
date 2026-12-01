@@ -18214,5 +18214,11 @@
   "en_title": "Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month",
   "zh_oneliner": "每月给 AI 智能体出 100 道对抗测试，专测提示注入、越狱、工具滥用这些翻车点，站内能直接看免费样题。",
   "zh_title": "Adversarial Feed：每月 100 道 AI 智能体对抗测试"
+ },
+ "https://gtaviclipper.com": {
+  "en_oneliner": "A toolkit for GTA 6 creators: AI-clip Shorts, make thumbnails, write opening hooks, check takedowns and estimate what views pay, all in the browser.",
+  "en_title": "GTAVIclipper",
+  "zh_oneliner": "给 GTA 6 创作者做的剪辑工具箱：AI 剪 Shorts、做封面、写开场钩子，还能查下架风险、算播放收益，站内直接用。",
+  "zh_title": "GTAVIclipper：GTA 6 短视频剪辑工具箱"
  }
 }

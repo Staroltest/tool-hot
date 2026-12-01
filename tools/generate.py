@@ -641,6 +641,11 @@ BLOCKED_DOMAINS = {
     # 目录站（罗列 30 个免费 API、按模型对比筛选，本身不是能直接用的
     # 工具），按目录页口径封整个域名
     "freellmapi.net",
+    # 2026-11-30 21:37 PST 轮热点榜自查补封：trustaria.co（Aria Ads）是
+    # AI 应用广告网络（发布者/广告主注册接入、集成展示广告赚钱；站内收益
+    # 估算器只是营销页上的小组件），点开不能直接用工具；按 trophy.so
+    # B2B 服务平台口径封整个域名
+    "trustaria.co",
     "publishyoursaas.com", "listmaro.com", "secretpass.com",
     "myzucoins.org", "fundraisebase.com", "importz.fi", "gpt288.com",
     "pluginpeer.com", "alook.ai", "applylah.com", "fast.io",
