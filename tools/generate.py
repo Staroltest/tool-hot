@@ -2515,6 +2515,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 22:37 CST 轮自查补封（浏览器实测确认）：
+    # Mastery Arcade（masteryarcade.com）是儿童数学学习游戏平台
+    # （35 个游戏、乘法表 Boss 战、全球排行榜、家庭订阅 $39/年，
+    # “Play on the web, iPhone and iPad”），纯游戏、不是能直接用的
+    # 工具，按游戏口径一律拦；只拦根地址这一条精确链接，不封整个域名
+    "https://www.masteryarcade.com",
+    "https://masteryarcade.com",
     # 2026-12-02 21:37 CST 轮自查补封（curl 实测确认）：
     # Omi X（x.builditomi.com）已于 2026-11-29 退役（“Omi X has been
     # retired… The app no longer works”，实测跳转到 /retired），链接已死；
@@ -4058,6 +4065,16 @@ ARTICLE_PATH_SEGMENTS = {
     # F-91W 手表”的长文，却进了热点榜；离线验过全库 6076 条历史条目，
     # 含 writings 路径段的仅此 1 条，0 误伤）
     "writings",
+    # “writing”单数写作页（2026-12-02 22:37 CST 轮：
+    # showerthoughts.dev/writing/3d-shower-shelf-threejs 是“用 Three.js
+    # 做 3D 淋浴架”的开发长文，真正的互动架子在首页，文章页本身不是
+    # 能直接用的工具，却进了当日归档；离线验过全库 6794 条历史条目，
+    # 含 writing 路径段的共 3 条，另两条 rorz.io/writing/
+    # semicircle-packing（写比赛参赛经历的长文，工具在 puzzles.rorz.io）
+    # 与 thinkingground.net/writing/claude-code-helped-me-save-130-
+    # on-an-ipad-battery-repair（修 iPad 电池省钱经历的文章）也都是文章，
+    # 0 误伤）
+    "writing",
     # “blog-posts / blog-post”文章页（2026-12-02 03:07 CST 轮：
     # priorlabs.ai/blog-posts/tabpfn-4 是 TabPFN-4 模型发布博文，却进了
     # 当日归档和详情页；连字符拼成的单段不在 blog/blogs/posts 之列才漏网；

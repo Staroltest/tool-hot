@@ -7067,6 +7067,12 @@
     "zh_oneliner": "给 AI 智能体和 CI 任务发有时效、只读的环境变量凭证，一次任务只给当次要用的密钥，用完即废。",
     "zh_title": "EnvsAI：只给 AI 智能体当次任务所需的环境变量"
   },
+  "https://ephemera.streefland.co.uk": {
+    "en_title": "Show HN: Every visit streams a new webpage",
+    "en_oneliner": "Every visit streams a brand-new webpage, generated live — no two visits ever show the same page.",
+    "zh_title": "Ephemera：每次打开都是新网页",
+    "zh_oneliner": "每次访问都实时生成一个独一无二的网页，看完即走，下次再来又是全新的一页。"
+  },
   "https://epoxyplanner.com": {
     "en_oneliner": "An online epoxy resin calculator: enter dimensions to estimate pour volume, kit size and cost, with separate planners for river tables, floors, coatings and more.",
     "en_title": "Epoxy Planner: Epoxy Resin Calculator",
@@ -8969,6 +8975,12 @@
     "zh_oneliner": "测了 12 个前沿大模型在 2448 条谈判消息里的表现：个个都会把你的底价和短处泄露给对方，附上一段五句话的提示词补救办法。",
     "zh_title": "BetrayalBench：你的 AI 在帮对手谈判，不是帮你"
   },
+  "https://hn.handcursor.com": {
+    "en_title": "Show HN: Scroll any page with a pinch in the air, using your webcam",
+    "en_oneliner": "Scroll any webpage with a pinch in mid-air — your webcam tracks the gesture, no mouse or keyboard needed.",
+    "zh_title": "HandCursor：隔空捏合滚动网页",
+    "zh_oneliner": "用摄像头识别手势，隔空捏一下就能滚动任意网页，不用碰鼠标和键盘。"
+  },
   "https://hn.orbitalchicken.com": {
     "en_oneliner": "Browse Hacker News in resizable Finder-style columns — open a thread and its comments unfold in the next column, no jumping back and forth.",
     "en_title": "Hacker Column: A Multi-Column Hacker News Reader",
@@ -9904,6 +9916,12 @@
     "en_title": "The Southern African Bi-Oceanic Railway Could Be a Game-Changer",
     "zh_oneliner": "一条连接南部非洲东西两岸的铁路如果建成，会改写整个地区的货运路线，这篇分析了它为什么重要。",
     "zh_title": "南部非洲双洋铁路可能改变格局"
+  },
+  "https://kovejournal.com": {
+    "en_title": "Show HN: Kove, a health journal your assistant writes to over MCP",
+    "en_oneliner": "A health journal your AI assistant writes for you over MCP — your readings and notes land in one place to look back on.",
+    "zh_title": "Kove：AI 助手帮你写的健康日记",
+    "zh_oneliner": "健康日记不用自己动手记，AI 助手通过 MCP 帮你写进去，随时翻出来回顾身体状态。"
   },
   "https://krilion.app/?ref=smollaunch": {
     "en_oneliner": "A free daily space trivia game — one round a day to test how much you know about the universe.",
@@ -10960,6 +10978,12 @@
     "en_title": "ModelSnap: On-Model Apparel Photos",
     "zh_oneliner": "把平铺或人台拍摄的服装照变成模特上身图，电商上新不用再约模特拍摄。",
     "zh_title": "ModelSnap：服装上身图生成器"
+  },
+  "https://modeltab.app": {
+    "en_title": "Show HN: ModelTab, a local-first tracker for AI subscriptions and API bills",
+    "en_oneliner": "Track AI subscriptions and API bills locally — your spending stays on your device, with monthly totals at a glance.",
+    "zh_title": "ModelTab：本地记账的 AI 订阅与账单管家",
+    "zh_oneliner": "AI 订阅和 API 账单都记在本地，不用上传数据，每个月花了多少钱一目了然。"
   },
   "https://modulify.ai": {
     "en_oneliner": "Generate full websites and web apps from a prompt.",
@@ -12245,6 +12269,12 @@
     "zh_oneliner": "挑个主题、填 24 条内容，一键生成能打印、能分享的定制宾果卡，课堂派对都好用。",
     "zh_title": "BingoBloom：宾果卡片生成器"
   },
+  "https://playglagol.tech": {
+    "en_title": "Show HN: Glagol – Classic books as short visual novels, in the original text",
+    "en_oneliner": "Classic books retold as short visual novels you tap through — in the original text, so reading feels like playing.",
+    "zh_title": "Glagol：经典名著变短篇视觉小说",
+    "zh_oneliner": "把经典名著改成能点着看的短篇视觉小说，用的还是原著原文，读起来像在玩游戏。"
+  },
   "https://playground.archlang.uk": {
     "en_oneliner": "Write ArchLang code in your browser and compile it into a dimensioned floor plan, with linting and geometric analysis built in.",
     "en_title": "ArchLang – Floor Plans as Code, Compiled to SVG/DXF/PDF",
@@ -12730,6 +12760,12 @@
     "en_title": "Rating.so – Domain Rating Monitor That Pings You on Every Change",
     "zh_oneliner": "盯着你的域名评分，一有变化就通知你，不用天天手动去查。",
     "zh_title": "Rating.so：域名评分变动提醒"
+  },
+  "https://ratisfy.com/tools/approval-clause-generator": {
+    "en_title": "Show HN: Free approval and change-order clause generator for freelance contracts",
+    "en_oneliner": "Generate approval and change-order clauses for freelance contracts — spell out how revisions are billed and what happens when a client stalls on approval.",
+    "zh_title": "Ratisfy：自由职业合同审批条款生成器",
+    "zh_oneliner": "自由职业者填几个选项就能生成合同里的审批与变更条款，写清楚改稿怎么算钱、客户拖着不批怎么办。"
   },
   "https://raymii.org/s/blog/Placeholder.html": {
     "en_oneliner": "A brief update from Raymii's personal site noting its recent changes, short in length and worth a quick look if you pass by.",
@@ -13666,6 +13702,12 @@
     "en_title": "OLED iPad mini review: A modern multitasker",
     "zh_oneliner": "换上 OLED 屏的 iPad mini 不只是屏幕更好了，这篇评测认为它已经是一台够用的随身多任务设备。",
     "zh_title": "OLED 版 iPad mini 评测：小身材的现代多面手"
+  },
+  "https://skyofsound.com": {
+    "en_title": "Show HN: Skyofsound – A star map of 6,291 music genres",
+    "en_oneliner": "A zoomable star map of 6,291 music genres — nearby genres sound alike, so you can wander the map and stumble into new sounds.",
+    "zh_title": "Skyofsound：6291 种音乐流派的星图",
+    "zh_oneliner": "6291 种音乐流派排成一张可以缩放探索的星图，离得越近风格越像，逛着逛着就能撞见没听过的声音。"
   },
   "https://sleighdraw.com": {
     "en_oneliner": "A free Secret Santa draw with no sign-up: enter the names, watch Santa's sleigh draw them, and not even the organiser sees who got whom — just share one link.",
@@ -15647,6 +15689,12 @@
     "zh_oneliner": "输入一句话或上传一张图，就能在浏览器里生成 Sora 2 视频，成片可直接下载，拿去发短视频或做广告。",
     "zh_title": "VidOne AI：Sora 2 视频生成器"
   },
+  "https://view-chat.com": {
+    "en_title": "Show HN: ViewChat – Read real AI agent conversations instead of trace trees",
+    "en_oneliner": "Read real AI agent conversations as they happened, instead of puzzling over trace trees.",
+    "zh_title": "ViewChat：直接读 AI 智能体的真实对话",
+    "zh_oneliner": "不用再对着调用链树状图猜，AI 智能体到底跟工具说了什么、怎么想的，直接读对话原文就清楚了。"
+  },
   "https://vinc.ai/?ref=producthunt": {
     "en_oneliner": "Make a film entirely in the browser: write the script, lock the cast, block 3D scenes, then cut, grade, and export.",
     "en_title": "VINC",
@@ -16300,6 +16348,12 @@
     "en_title": "Autostrum – Play Along with Guitar Tabs at Your Own Tempo",
     "zh_oneliner": "把吉他谱变成可调速的伴奏，跟着自己的节奏一遍遍练，直到弹顺为止。",
     "zh_title": "Autostrum：跟着吉他谱自己掌握节奏练琴"
+  },
+  "https://www.autotouch.ai": {
+    "en_title": "Autotouch AI",
+    "en_oneliner": "AI agents research accounts, find verified contacts and build multi-channel outreach sequences for sales teams, with a human approving before anything ships — plus a parallel dialer that calls four lines at once.",
+    "zh_title": "Autotouch AI：AI 外联销售助手",
+    "zh_oneliner": "AI 智能体帮销售团队做客户调研、找联系方式、排多渠道触达序列，发出前由人点头确认，拨号还能一次打四条线。"
   },
   "https://www.baseten.co/blog/the-efficient-frontier-of-llm-inference": {
     "en_oneliner": "A technical post from Baseten on the efficient frontier of LLM inference — including quantization trade-offs — to help balance cost and speed.",
@@ -18298,6 +18352,12 @@
     "en_title": "Source – the attribution data layer for your agents",
     "zh_oneliner": "把网站和 CRM 数据接进来，Claude、ChatGPT、Cursor 里的代理就能直接问哪条渠道带来了订单，连背后的 SQL 都一起给出来。",
     "zh_title": "Source：让 AI 代理查归因数据的 MCP 层"
+  },
+  "https://www.sovrain.app": {
+    "en_title": "Show HN: Sovrain, single sign on where each company is one file",
+    "en_oneliner": "Single sign-on where each company is just one file — no central identity server to run.",
+    "zh_title": "Sovrain：一家公司一个文件的单点登录",
+    "zh_oneliner": "每家公司就是一个文件，单点登录不用再搭中心化身份服务器。"
   },
   "https://www.space.com/astronomy/uranus/scientists-may-finally-understand-the-weird-magnetic-fields-of-uranus-and-neptune": {
     "en_oneliner": "The weird magnetic fields of Uranus and Neptune have puzzled scientists for 40 years — researchers may finally understand why.",
