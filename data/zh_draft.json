@@ -19726,5 +19726,23 @@
   "en_oneliner": "Pick your van and plan the whole camper conversion in 3D — 58 guided build steps with drawings, a cut list and a budget for the entire build.",
   "zh_title": "Claudedvan：3D 露营车改装规划器",
   "zh_oneliner": "选好车型就能在 3D 里一步步规划露营车改装，从地板到电路共 58 步，带图纸、切割清单和预算，改装方案直接照着做。"
+ },
+ "https://airoommakeover.com": {
+  "en_title": "AI Room Makeover",
+  "en_oneliner": "Upload a photo of your room and let AI preview new furniture, colors, and layouts before you spend a cent on the makeover.",
+  "zh_title": "AI 房间改造预览",
+  "zh_oneliner": "上传一张房间照片，告诉 AI 想换什么家具、改什么配色，动工花钱之前先看到改造后的样子。"
+ },
+ "https://www.webminal.org/static/kernellab": {
+  "en_title": "Write your first Linux kernel module only using a browser",
+  "en_oneliner": "A Linux kernel runs inside your browser tab — write, build, and load your first kernel module without installing anything.",
+  "zh_title": "Kernel Lab：只用浏览器写第一个 Linux 内核模块",
+  "zh_oneliner": "Linux 直接跑在浏览器标签页里，写代码、编译、加载你的第一个内核模块，全程不用在本机装任何东西。"
+ },
+ "https://adventcalendarforfriends.org": {
+  "en_title": "Merry Doors – an advent calendar your friends fill",
+  "en_oneliner": "Make a free online advent calendar in a minute, share one link, and let friends fill the 24 doors with notes, photos, and songs — no app, no account.",
+  "zh_title": "Merry Doors：朋友一起填的在线圣诞倒数日历",
+  "zh_oneliner": "一分钟做好免费在线圣诞倒数日历，发一个链接给朋友们，24 扇门由他们填上纸条、照片和歌，每天开一扇，不用装应用也不用注册。"
  }
 }

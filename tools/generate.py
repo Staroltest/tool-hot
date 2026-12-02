@@ -4071,6 +4071,24 @@ BLOCKED_URLS = {
     "https://modernstunts.com",
     "https://emaostudio.top",
     "https://quizveya.com",
+    # 2026-12-03 01:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # LaunchSaaS 是 99 美元一次性付费的 SaaS 代码库售卖页（登录、
+    # 计费等 16 个可复制代码包），站上没有任何能直接在浏览器里用
+    # 的工具，买到的是要下载进自己项目里的代码，按“不收售卖页 /
+    # 需要下载的工具”口径拦；只拦这一条链接，不封域名
+    "https://launchsaas.dev",
+    # 2026-12-03 01:37 CST 轮当日归档自查补封（标题自述确认）：
+    # Play4row 是“chess.com-style site for Connect Four”，即四子棋
+    # 对弈游戏站，纯游戏、不是能直接用的工具，按游戏口径一律拦；
+    # 只拦这一条链接，不封域名
+    "https://play4row.com",
+    # 2026-12-03 01:37 CST 轮当日归档自查补封（浏览器实测确认）：
+    # niceunderground.xyz 是新媒体艺术家 Antonio Pezzella 的个人作
+    # 品集站，主页是被动播放的生成艺术粒子画布，访客只能按住“呼
+    # 吸”、开关声音、浏览 18 件作品列表，没有任何创建、编辑、保存
+    # 或导出功能，不是能直接用的工具，按“只收工具网站”口径拦；
+    # 只拦这一条链接，不封域名
+    "https://niceunderground.xyz",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
