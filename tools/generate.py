@@ -2474,6 +2474,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 17:07 CST 轮自查补封（浏览器实测确认）：
+    # Warren Through the Years（warren.shiptiffin.app/play）是巴菲特
+    # 生平互动影片（页标题 "The film"，1930–2026），叙事性观赏内容，
+    # 不是能用来完成任务的工具；按“不收文章/影视内容”口径拦；
+    # 只拦这一条精确链接
+    "https://warren.shiptiffin.app/play",
+    "https://www.warren.shiptiffin.app/play",
     # 2026-12-02 10:07 CST 轮自查补封（curl 实测确认）：
     # XFast 免费工具页（xfast.me/free-tools）是“Free X tools”工具
     # 清单页（生成器/计数器/计算器列表），本身不是单个能直接用的
