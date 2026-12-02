@@ -2162,6 +2162,12 @@ BLOCKED_DOMAINS = {
     # Advent 小游戏，整站是观赏模拟与游戏娱乐，没有工具产出，纯游戏按
     # 游戏口径一律拦；两条本轮都已混入当日时间线，页面/HN 摘要实测确认
     "warpgate.null.page", "fishoid.net",
+    # box2unlock.github.io：Look 极简 CSS 框架的官网（整页是框架样式
+    # 演示与文档，框架须下载集成进自己项目才能用），不是点开能直接用
+    # 的工具网站，按“代码框架/库不收”口径封整个域名；标题门同步加
+    # framework 规则（2026-12-03 07:37 CST 轮：Look 已进热点榜第 3 条，
+    # 浏览器实测确认）
+    "box2unlock.github.io",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -4388,6 +4394,16 @@ _TITLE_BLOCK_RES = [
         # 全库 6048 条在库条目，只拦这一条，0 误伤；域名门同步封
         # nylon.grandtheorem.com）
         r"\bsdk\b",
+        # “framework”（如“Show HN: Look – Minimalistic CSS Framework”）：
+        # 代码框架/库要下载安装、集成进自己项目才能用，官网只是演示与
+        # 文档站，不是点开能直接用的工具；标题带“runs in your browser”
+        # 等豁免词的浏览器内框架演练场不拦
+        # （2026-12-03 07:37 CST 轮：Look 已进热点榜第 3 条，浏览器实测
+        # 确认整页是框架样式演示与文档；离线验过全库 6896 条在库条目、
+        # 2353 条过门条目，新拦 5 条全是代码框架/库（Look、Solarian、
+        # Kibi、LbDMF、Fleetlayer），0 误伤；域名门同步封
+        # box2unlock.github.io）
+        r"\bframework\b",
         # 游戏 mod（如“a Factorio mod for GPU nerds”）：mod 要下载安装到游戏
         # 里才能用，不是“在网站上就能用”的工具；域名门同步封 mods.factorio.com
         r"\bmod\b",
