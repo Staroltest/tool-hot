@@ -2449,6 +2449,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 08:37 CST 轮自查补封（浏览器实测确认）：
+    # TinyTPA（tinytpa.com）是坦帕国际机场的实时迷你模型
+    # （"Tampa International Airport, live"，看真航班在微缩地图上
+    # 起降、查天气与 ATIS），纯观赏性可视化、没有能用来完成任务
+    # 的工具功能；按游戏/娱乐口径一律拦；只拦这一条精确链接
+    "https://tinytpa.com",
+    "https://www.tinytpa.com",
     # 2026-12-02 06:07 CST 轮自查补封（浏览器实测确认）：
     # Trellis（rio-jp.github.io/Trellis）是 PlantUML 桌面应用的
     # 营销+下载页（Download installer/MSI/Portable，Windows 10/11、
