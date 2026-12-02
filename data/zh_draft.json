@@ -11105,6 +11105,12 @@
     "zh_oneliner": "20 轮选出吸引你的虚拟肖像，测出你的视觉偏好类型，不用上传照片，结果免费。",
     "zh_title": "MyTypeFYI：视觉偏好测试"
   },
+  "https://myvalentinewebsite.com": {
+    "en_oneliner": "Type a name to create a Valentine's proposal page with a runaway 'No' button, then see their reply and date plan once they say yes.",
+    "en_title": "My Valentine Website",
+    "zh_oneliner": "填个名字就能生成带会躲的「拒绝」按钮的情人节表白页，对方点头后还能看到回复和约会计划。",
+    "zh_title": "My Valentine Website：30 秒生成情人节表白链接"
+  },
   "https://nameok.app": {
     "en_oneliner": "Check a business name everywhere at once — domains, social profiles and app-store listings — before you commit to it.",
     "en_title": "NameOk: business name checker",
@@ -14884,6 +14890,12 @@
     "en_title": "Show HN: Top10Q – a to-do list app that does not create more work for you",
     "zh_oneliner": "每天只盯最重要的十件事的待办应用，自动理清任务、简化日程，清单本身不再是负担。",
     "zh_title": "Top10Q：不添乱的待办清单应用"
+  },
+  "https://tourofpython.dev": {
+    "en_oneliner": "Brush up on Python in your browser, Go Tour style: short lessons plus debugging, performance, algorithms and system design challenges — free, open source, no account needed.",
+    "en_title": "Show HN: Open-Source Tour of Python",
+    "zh_oneliner": "像 Go Tour 一样在浏览器里刷 Python：短课加调试、性能、算法与系统设计挑战，免费开源，不用注册。",
+    "zh_title": "开源 Python 之旅"
   },
   "https://traction.day": {
     "en_oneliner": "A daily leaderboard that ranks new products by real signups and purchases, so you can see what's actually gaining traction.",
@@ -19096,11 +19108,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://myvalentinewebsite.com": {
-    "zh_title": "My Valentine Website：30 秒生成情人节表白链接",
-    "zh_oneliner": "填个名字就能生成带会躲的「拒绝」按钮的情人节表白页，对方点头后还能看到回复和约会计划。",
-    "en_title": "My Valentine Website",
-    "en_oneliner": "Type a name to create a Valentine's proposal page with a runaway 'No' button, then see their reply and date plan once they say yes."
   }
 }
