@@ -19840,5 +19840,23 @@
     "zh_title": "Show HN：AdventForMe：朋友帮你填的在线倒数日历",
     "zh_oneliner": "做一份 24 扇门的在线倒数日历发到群里，朋友们轮流在门后藏一句祝福，每天早上开一扇，不用装应用也不用注册。",
     "en_oneliner": "Make a free online advent calendar with 24 doors — friends hide notes behind them and you unwrap one each morning until Christmas Eve."
+  },
+  "https://advent-with-friend.app": {
+    "zh_title": "Advent With Friends：和朋友一起做的在线倒数日历",
+    "zh_oneliner": "10 秒建一个圣诞倒数日历发给朋友，每天开一扇门，留言、涂鸦、猜猜我是谁，全程免费不用注册。",
+    "en_title": "Advent With Friends",
+    "en_oneliner": "Build a shared advent calendar in ten seconds and let friends fill a door a day with notes, doodles and Guess Who clues — free, no sign-up."
+  },
+  "https://aperocky.com/projects/hydrosim": {
+    "zh_title": "HydroSim：水文与生物群系模拟器",
+    "zh_oneliner": "在浏览器里调地形大小和降雨强度，实时模拟水流冲刷出的河流、湖泊与生物群系，像上帝视角一样摆弄一片大陆。",
+    "en_title": "Show HN: Hydrology and Biome Simulator",
+    "en_oneliner": "Tweak terrain size and rainfall in your browser and watch rivers, lakes and biomes form in real time — a god-mode sandbox for hydrology."
+  },
+  "https://scene.p10node.org/en": {
+    "zh_title": "Scene：电影镜头语言互动手册",
+    "zh_oneliner": "158 种电影拍摄技法配小模拟器，景别、角度、运镜、光线一次讲清，拍片前先来这里试试机位。",
+    "en_title": "Show HN: Scene — A handbook of camera angles, shots and film technique",
+    "en_oneliner": "An interactive handbook of 158 filmmaking techniques, each with a small simulation — shot sizes, angles, moves, lenses and light, explained by feel."
   }
 }
