@@ -3886,6 +3886,12 @@ BLOCKED_URLS = {
     "https://demo.adace.website/?lang=en",
     "https://www.usefolio.ai",
     "https://usefolio.ai",
+    # 2026-12-02 13:37 CST 轮热点榜自查补封（标题自述确认）：Spire
+    # Survivors（spire-survivors.slay-spire-survivo.workers.dev）是
+    # Slay the Spire × Vampire Survivors 的浏览器克隆游戏，纯游戏、
+    # 不是能直接用的工具，按游戏口径一律拦；只拦这一条链接，不封
+    # 整个 workers.dev 域名
+    "https://spire-survivors.slay-spire-survivo.workers.dev",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
