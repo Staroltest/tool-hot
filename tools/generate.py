@@ -2523,6 +2523,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-03 02:37 CST 轮自查补封：
+    # The Royal Game of Ur（goarcade.games/ur）是 4500 年历史的乌尔王棋
+    # 3D 浏览器版，纯游戏、不是能直接用的工具，按游戏口径一律拦；
+    # Machete（machetetools.com）是八个 Mac 小工具合一的开源桌面应用，
+    # 需要下载安装，不是浏览器里能直接用的工具，按收录标准一律拦；
+    # 各只拦这一条精确链接，不封整个域名
+    "https://goarcade.games/ur",
+    "https://www.goarcade.games/ur",
+    "https://machetetools.com",
+    "https://www.machetetools.com",
     # 2026-12-03 02:07 CST 轮自查补封：
     # Poker Practice Simulator（pokerpracticesimulator.com）是免费
     # 在线德州扑克游戏（“Play free Texas Hold'em with live odds”，

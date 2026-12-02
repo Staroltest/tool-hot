@@ -19744,5 +19744,77 @@
   "en_oneliner": "Make a free online advent calendar in a minute, share one link, and let friends fill the 24 doors with notes, photos, and songs — no app, no account.",
   "zh_title": "Merry Doors：朋友一起填的在线圣诞倒数日历",
   "zh_oneliner": "一分钟做好免费在线圣诞倒数日历，发一个链接给朋友们，24 扇门由他们填上纸条、照片和歌，每天开一扇，不用装应用也不用注册。"
+ },
+ "https://aeoapi.dev": {
+  "en_title": "AEO API",
+  "en_oneliner": "Check how visible your brand is in AI answers, via API.",
+  "zh_title": "AEO API：查你的品牌在 AI 回答里的可见度",
+  "zh_oneliner": "用 API 查品牌在 AI 搜索回答里的曝光情况，看哪些问题提到了你、排名如何，给做 AI 搜索优化的人用。"
+ },
+ "https://clientjoy.io": {
+  "en_title": "Clientjoy",
+  "en_oneliner": "Manage client work from first lead to final invoice, in one place.",
+  "zh_title": "Clientjoy：从线索到收款的客户工作管理",
+  "zh_oneliner": "自由职业者和小型工作室用的客户管理工具，从接线索、跟进项目到开发票都在一个地方，不用再来回切换表格和邮件。"
+ },
+ "https://hitto.ai": {
+  "en_title": "Hitto",
+  "en_oneliner": "Turn a text prompt into an AI song with a music video.",
+  "zh_title": "Hitto：输入一句话生成 AI 歌曲和 MV",
+  "zh_oneliner": "写一句话就能生成带音乐视频的 AI 歌曲，旋律、歌词和画面一次给齐，想做歌不用懂乐器。"
+ },
+ "https://costperseat.com": {
+  "en_title": "CostPerSeat",
+  "en_oneliner": "See what software really costs your team, per seat.",
+  "zh_title": "CostPerSeat：查一款工具一个团队到底要花多少钱",
+  "zh_oneliner": "按人头算软件的真实成本，输入团队人数就能对比各家工具的实际开销，选型之前先算清账。"
+ },
+ "https://pumpup.com": {
+  "en_title": "Pump Up",
+  "en_oneliner": "Build fully agentic workflows to grow your startup, no code needed.",
+  "zh_title": "Pump Up：给初创团队搭全自动 AI 工作流",
+  "zh_oneliner": "不用写代码就能搭起全自动的 AI 工作流，帮初创团队把重复运营活交给智能体去跑。"
+ },
+ "https://lets1up.com/big-brain": {
+  "en_title": "Big Brain",
+  "en_oneliner": "Host a retro TV game show from your browser, built for living-room gatherings.",
+  "zh_title": "Big Brain：浏览器里主持一场复古电视竞答秀",
+  "zh_oneliner": "在浏览器里开一场复古电视风格的竞答游戏秀，朋友聚会时投到大屏幕上就能玩，不用每人盯着自己的手机。"
+ },
+ "https://agentdebugger.sh": {
+  "en_title": "Agent Debugger",
+  "en_oneliner": "Review and compare your AI agents' logs, side by side.",
+  "zh_title": "Agent Debugger：回看并对比 AI 智能体的运行日志",
+  "zh_oneliner": "把智能体的运行日志收在一起，方便回看它每一步干了什么、哪里跑偏了，还能并排对比两次运行找差别。"
+ },
+ "https://developer.puter.com/labs/wine-web": {
+  "en_title": "Wine Web",
+  "en_oneliner": "Try Windows apps right in your browser, no install needed.",
+  "zh_title": "Wine Web：在浏览器里直接跑 Windows 应用",
+  "zh_oneliner": "不用装虚拟机也不用装 Windows，在浏览器标签页里就能打开 Windows 程序试一试，底层靠快速内核重编译实现。"
+ },
+ "https://wefthours.com": {
+  "en_title": "Weft",
+  "en_oneliner": "Pay-once time tracking and invoicing that works offline, no account needed.",
+  "zh_title": "Weft：一次性买断的离线记时与开票工具",
+  "zh_oneliner": "记工时、开票据一次付费就能一直用，数据存在本地、离线也能跑，不用注册账号。"
+ },
+ "https://benchpdf.com": {
+  "en_title": "BenchPDF",
+  "en_oneliner": "Convert and redact PDFs in your browser — nothing gets uploaded.",
+  "zh_title": "BenchPDF：浏览器里转格式、打码 PDF，文件不上传",
+  "zh_oneliner": "PDF 转换和涂黑遮盖都在浏览器本地完成，文件不会传到服务器，处理敏感文档也放心。"
+ },
+ "https://sitechristmastree.com": {
+  "en_title": "Site Christmas Tree",
+  "en_oneliner": "Add a Christmas tree to your website.",
+  "zh_title": "Site Christmas Tree：给网站加一棵圣诞树",
+  "zh_oneliner": "往网站上贴一棵可互动的圣诞树，访客能点灯、挂装饰，节日气氛一键拉满。"
+ },
+ "https://viewoo.co": {
+  "en_title": "Viewoo",
+  "en_oneliner": "View public TikTok profiles without logging in.",
+  "zh_title": "Viewoo：不用登录也能看公开 TikTok 主页",
+  "zh_oneliner": "不用注册 TikTok 账号也能浏览公开主页和视频，搜一下用户名就能看。"
  }
 }
