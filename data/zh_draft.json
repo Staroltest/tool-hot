@@ -19486,5 +19486,17 @@
     "en_oneliner": "A 45M-parameter world model that imagines every frame live in your browser — steer through four worlds with your arrow keys, nothing to install.",
     "zh_title": "TinyRealm：浏览器里跑的 4500 万参数世界模型",
     "zh_oneliner": "一个 4500 万参数的世界模型在浏览器里实时想象画面，按方向键就能驾驶飞越四个世界，不用装任何东西。"
+  },
+  "https://pfind.pro": {
+    "en_oneliner": "Enter a part number to search heavy-equipment and engine parts across suppliers, compare prices, and check stock and photos.",
+    "en_title": "pFind.pro",
+    "zh_oneliner": "输入配件编号，一次搜遍多家供应商的重型机械与发动机配件，比价格、看库存和实物图。",
+    "zh_title": "pFind.pro：重型机械配件一站式比价"
+  },
+  "https://wisho.world": {
+    "en_oneliner": "Describe what you need in your own words and it finds matching products and services, then shows how the options differ.",
+    "en_title": "Wisho",
+    "zh_oneliner": "用自己的话说出想要什么、在哪买、预算多少，它会在商品与服务目录里帮你找到并对比各家选择。",
+    "zh_title": "Wisho：用大白话找商品和服务"
   }
 }
