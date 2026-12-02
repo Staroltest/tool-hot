@@ -4111,6 +4111,16 @@ BLOCKED_URLS = {
     # 或导出功能，不是能直接用的工具，按“只收工具网站”口径拦；
     # 只拦这一条链接，不封域名
     "https://niceunderground.xyz",
+    # 2026-12-03 05:07 CST 轮热点榜自查补封：Claude Gaia DR4 这一条
+    # 链到的是 claude.ai 上的一份实验记录 transcript（帖子自述
+    # “Linked is the transcript”），主体是“Claude 找黑洞候选体”
+    # 的故事/文章，不是能直接用的工具，按“不收文章”口径拦；
+    # Commonwealth（commonwealth.ochre.works）是 Wikimedia Commons
+    # 照片驱动的生成式视听拼贴艺术品，访客只能看、听、调声音引擎，
+    # 没有创建、编辑、保存或导出功能，与 01:37 轮 niceunderground
+    # 同类，按“只收工具网站”口径拦；两条都只拦精确链接，不封域名
+    "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+    "https://commonwealth.ochre.works",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
