@@ -3892,6 +3892,30 @@ BLOCKED_URLS = {
     # 不是能直接用的工具，按游戏口径一律拦；只拦这一条链接，不封
     # 整个 workers.dev 域名
     "https://spire-survivors.slay-spire-survivo.workers.dev",
+    # 2026-12-02 14:37 CST 轮热点榜人工抽查补封（逐站实测确认）：
+    # Every Last Grain Unblocked 是第一人称 3D 沙漠挖沙纯游戏（非工
+    # 具属性的游戏化工具），按游戏口径一律拦；DataXAPI 是纯 API 平
+    # 台（250+ 端点、按调用付费，无浏览器内可直接用的工具）；Rokkhe
+    # 是 AI 渗透测试服务的售卖页（每轮 3500 美元起、需销售报价，页
+    # 面上没有任何能直接用的工具）；CamAtlas（turng.top）是 85 个
+    # 直播摄像头的内容目录站（看直播、无工具功能）；OpenRSI Physics
+    # 是科研项目介绍页（页上只有 GitHub/Hugging Face 外链）；Sublyx
+    # 是 AI API 聚合网关（纯 API 中转平台，同 DataXAPI 口径）；Wolha
+    # 是韩语 BL AI 角色聊天站（陪伴聊天、非工具）；Modern Stunts 是
+    # 1990 年赛车游戏 Stunts 的 Godot 重制版（纯游戏，且需下载安装）；
+    # 三视库（emaostudio.top）是二游角色三视图参考图库（浏览＋下载
+    # PNG 素材包，无交互工具功能）；QuizVeya 是趣味性格测试站（娱乐
+    # 内容、无制作用途）；十条都只拦精确链接，不封域名
+    "https://everylastgrainunblocked.com",
+    "https://dataxapi.com",
+    "https://rokkhe.com",
+    "https://www.turng.top",
+    "https://openrsi.foundation/openrsi-physics",
+    "https://sublyx.org",
+    "https://wolha.app",
+    "https://modernstunts.com",
+    "https://emaostudio.top",
+    "https://quizveya.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
