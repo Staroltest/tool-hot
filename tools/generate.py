@@ -2473,6 +2473,24 @@ BLOCKED_EXACT = {
     # 整站就是这一个注册表，根域与 www 一起封
     "mcpstation.net",
     "www.mcpstation.net",
+    # 2026-12-02 20:07 CST 轮自查补封（浏览器实测确认）：
+    # MacRelay（macrelay.io）是 macOS 桌面通知中心替代应用（站方自述
+    # “macOS 14 Sonoma or later”“Download it”、须 Full Disk Access 等
+    # 系统权限），须下载安装才能用，不是浏览器里能直接用的工具；整站
+    # 就是这一个桌面应用的营销页，根域与 www 一起封；
+    # Asset Tycoon（assettycoon.com）是免费投资管理游戏（站方自述
+    # “the free investing game”“It is a game”），纯游戏，按游戏口径
+    # 一律拦；整站就是这一个游戏，根域与 www 一起封；
+    # KeyTone（keytone.ravixstudio.com）是 macOS 菜单栏机械键盘音效
+    # 应用（“Download for Mac”“Open the downloaded DMG”），须下载安装
+    # 才能用；标题“Native macOS … sound app”未被标题门拦下（“macOS”
+    # 后跟的不是 app 类词），标题门同步加 native + 平台规则；只拦这
+    # 一个 host
+    "macrelay.io",
+    "www.macrelay.io",
+    "assettycoon.com",
+    "www.assettycoon.com",
+    "keytone.ravixstudio.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -2489,6 +2507,32 @@ BLOCKED_URLS = {
     # 不封整个 netlify.app 域名
     "https://elementile.netlify.app",
     "https://www.elementile.netlify.app",
+    # 2026-12-02 20:07 CST 轮自查补封（浏览器实测确认）：
+    # Oystro（oystro.com）是 AI 代码开发流程协议工具，产品本身是须下载
+    # 安装的本地 CLI（“download the CLI from your account portal”、
+    # “runs the agreed test commands fresh on your machine”），浏览器里
+    # 只能看本地控制台的验证摘要；按“不收需要下载安装的工具”口径拦；
+    # 实测探查未拦下（页上是 download the CLI 写法，探查信号只有
+    # install … cli），只拦这一条精确链接，oystro.com 域名本身不封；
+    # Speclore（speclore.com）是工程参考站（2,277 篇文章、数据表、
+    # 公式与图表，工具只有单位换算等 2 个），首页本身是参考内容与工具
+    # 的索引页，不是单个能直接用的工具，按“不收目录页/内容站”口径拦
+    # （与 xfast.me/free-tools 同类）；只拦根地址这一条精确链接，站内
+    # 各单个计算器页不在此列
+    "https://oystro.com",
+    "https://www.oystro.com",
+    "https://speclore.com",
+    "https://www.speclore.com",
+    # 2026-12-02 20:07 CST 轮自查补封（浏览器实测确认）：
+    # Permit Software Factory Security（permit.io/software-factory-security）
+    # 是 Permit 平台的营销长文页（讲 AI 编码 Agent 安全治理的理念、
+    # 案例与合规映射，附产品功能介绍），页上没有能直接在浏览器里用的
+    # 工具功能，按“不收文章/营销落地页”口径拦；只拦这一条精确链接，
+    # permit.io 域名本身不封
+    "https://www.permit.io/software-factory-security?ref=producthunt",
+    "https://www.permit.io/software-factory-security",
+    "https://permit.io/software-factory-security?ref=producthunt",
+    "https://permit.io/software-factory-security",
     # 2026-12-02 17:07 CST 轮自查补封（浏览器实测确认）：
     # Warren Through the Years（warren.shiptiffin.app/play）是巴菲特
     # 生平互动影片（页标题 "The film"，1930–2026），叙事性观赏内容，
@@ -4107,6 +4151,13 @@ _TITLE_BLOCK_RES = [
         # 中间隔了 Mini，上面那条拦不住；Mac Mini 只能指苹果硬件，网页工具
         # 标题里不会出现（2026-11-17 02:40 CST 轮：View）
         r"\bmac\s+mini\b",
+        # “Native + 平台”（如“Native macOS mechanical keyboard sound
+        # app”）：“native”后跟平台名只会指原生桌面/手机应用，网页工具
+        # 标题里不会这样写；KeyTone 的“macOS”后跟的是 mechanical、
+        # 不是 app 类词，上面那条拦不住（2026-12-02 20:07 CST 轮；
+        # 离线验过全库 6742 条，只多拦 SwiphtNum、AgentDE、Shotbox、
+        # Nox、KeyTone 5 条桌面应用，0 误伤）
+        r"\bnative\s+(macos|mac|windows|ios|android|linux)\b",
         r"\b(desktop|mobile)\s+(app|application|version|edition|client|software)\b",
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
