@@ -19684,5 +19684,47 @@
   "en_oneliner": "Turn a text prompt or a still image into a short AI video clip, with the model, duration and credit cost shown upfront, then preview and download the result.",
   "zh_title": "magi2ai.live：文字或图片生成 AI 短视频",
   "zh_oneliner": "输入一句话或一张图就能生成短视频片段，模型、时长和点数都明码标价，生成完直接预览下载。"
+ },
+ "https://regentis.ai": {
+  "en_title": "Show HN: Regentis – A self-learning process mining model",
+  "en_oneliner": "A self-learning model that studies how your business actually operates, spots improvement opportunities with numbers attached, and builds the workflows to capture them.",
+  "zh_title": "Regentis：自学习流程挖掘模型",
+  "zh_oneliner": "连上邮箱、CRM 和工单系统，它就自己学你公司的运转方式，找出能改进的环节并估算收益，还能帮你把流程跑起来。"
+ },
+ "https://radarbg.com": {
+  "en_title": "Show HN: RadarBG – EU bank statement, e-invoice (XRechnung/ZUGFeRD) & VAT tools",
+  "en_oneliner": "Convert EU bank statements and e-invoices to Excel and run VAT, IBAN and compliance checks right in the browser — free for everyday files, no sign-up.",
+  "zh_title": "RadarBG：欧洲银行对账单与电子发票工具",
+  "zh_oneliner": "银行对账单、电子发票转 Excel，欧盟增值税、IBAN 合规检查都能在浏览器里直接做，普通文件免费，不用注册。"
+ },
+ "https://www.timbreai.net": {
+  "en_title": "Show HN: Timbre – Make your AI agents sound like you",
+  "en_oneliner": "A ten-minute conversation and a few samples of your writing teach any AI your voice — every rule shows its evidence and exports to ChatGPT, Claude or plain text.",
+  "zh_title": "Timbre：让 AI 智能体说出你的语气",
+  "zh_oneliner": "聊十分钟、给几段你写的东西，它就能总结出你的写作风格规则，导出给 ChatGPT 或 Claude 用，还有盲测场帮你验证像不像你。"
+ },
+ "https://getpanelpass.com/calc": {
+  "en_title": "Show HN: PanelPass, free NEC load calculations for EV chargers and heat pumps",
+  "en_oneliner": "A free residential load calculator that checks NEC rules as you type — EV chargers, heat pumps, solar and standby generators included, with a permit-ready report.",
+  "zh_title": "PanelPass：免费住宅 NEC 负荷计算器",
+  "zh_oneliner": "给电工用的免费住宅负荷计算器，边填边按 NEC 规范校验，充电桩、热泵、光伏和备用发电机都能算，还能出许可证报告。"
+ },
+ "https://0xruangsak.github.io/financial-document-sorter/demo.html": {
+  "en_title": "Show HN: Clerkbox – Drop a client's document pile, get a shareable vault",
+  "en_oneliner": "Drop a client's pile of documents and watch it sort them into records and folders, then share the result as a vault — the demo runs entirely in your browser.",
+  "zh_title": "Clerkbox：客户文件堆一键分拣成共享资料库",
+  "zh_oneliner": "把客户发来的一堆文件丢进去，它按你的规则自动归档成记录和文件夹，还能生成客户可查看的共享资料库，演示版直接在浏览器里跑。"
+ },
+ "https://nextpart.arsalandev.studio": {
+  "en_title": "Show HN: NextPart – ordered pages for multi-part Reels, TikToks and Shorts",
+  "en_oneliner": "Give your multi-part Reels, TikToks and Shorts one ordered page — viewers watch in order from a single link and pick up where they left off.",
+  "zh_title": "NextPart：多集短视频合集页",
+  "zh_oneliner": "把分多集发的 Reels、TikTok 和 Shorts 排成一个有序合集页，观众一个链接就能按顺序看完，还能记住上次看到哪。"
+ },
+ "https://claudedvan.com": {
+  "en_title": "Show HN: Claudedvan – a camper van build designed by Claude, in 3D",
+  "en_oneliner": "Pick your van and plan the whole camper conversion in 3D — 58 guided build steps with drawings, a cut list and a budget for the entire build.",
+  "zh_title": "Claudedvan：3D 露营车改装规划器",
+  "zh_oneliner": "选好车型就能在 3D 里一步步规划露营车改装，从地板到电路共 58 步，带图纸、切割清单和预算，改装方案直接照着做。"
  }
 }

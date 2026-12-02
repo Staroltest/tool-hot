@@ -2149,6 +2149,14 @@ BLOCKED_DOMAINS = {
     # “Instant Free API Key”），产品本身是供代码调用的 API，Playground
     # 只是 API 演示，不是访客能直接用的工具；按纯 API 平台口径封整个域名
     "caelix.tech",
+    # 2026-12-03 00:37 CST 轮：Warpgate（warpgate.null.page）是开源
+    # SSH/RDP/K8s 堡垒机/PAM，官网明写“a single binary (or a Docker image)
+    # that you download and run locally on your own infrastructure”，须下载
+    # 部署到自己服务器上才能用，是自托管工具，按“自托管工具不收”口径封
+    # 整个域名；Fishoid（fishoid.net）是虚拟鱼缸模拟 + 圣诞树装饰 +
+    # Advent 小游戏，整站是观赏模拟与游戏娱乐，没有工具产出，纯游戏按
+    # 游戏口径一律拦；两条本轮都已混入当日时间线，页面/HN 摘要实测确认
+    "warpgate.null.page", "fishoid.net",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
