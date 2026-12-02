@@ -2134,6 +2134,21 @@ BLOCKED_DOMAINS = {
     # MCP 端点，同已封的 Hookr、TokLab 等纯 API/MCP 平台，浏览器里
     # 无法直接用；两条本轮都已混入热点榜，域名封禁
     "aboutamazon.com", "ateliersocial.io",
+    # 2026-12-02 21:37 CST 轮：9 条未翻译新到条目逐站实测（curl 拉首页正文），
+    # 5 个泄漏——withvibe.dev 是自托管 AI 开发环境（简介与首页均明写
+    # Self-hosted / Runs on your infrastructure），按自托管口径拦；
+    # landbase.com 是给 AI 智能体用的企业数据平台（MCP/CLI/API 供智能体
+    # 调用），纯 API 平台，浏览器里没有能直接用的工具；
+    # buildrship.xyz 是新品发布目录站（按周罗列待发布产品），目录页一律拦；
+    # thrivea.com 是 HRIS SaaS 营销页（只有产品介绍/定价/登录注册，没有
+    # 访客点开能直接用的工具，与 webless.ai、evon.tr 同类）；
+    # 四站均按整站口径封域名
+    "withvibe.dev", "landbase.com", "buildrship.xyz", "thrivea.com",
+    # 2026-12-02 21:37 CST 轮：Caelix（caelix.tech）是 OpenGraph 社交卡片
+    # 渲染 API（“Deterministic OpenGraph & Social Card Rendering API”、
+    # “Instant Free API Key”），产品本身是供代码调用的 API，Playground
+    # 只是 API 演示，不是访客能直接用的工具；按纯 API 平台口径封整个域名
+    "caelix.tech",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2500,6 +2515,32 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 21:37 CST 轮自查补封（curl 实测确认）：
+    # Omi X（x.builditomi.com）已于 2026-11-29 退役（“Omi X has been
+    # retired… The app no longer works”，实测跳转到 /retired），链接已死；
+    # 只拦这一条精确链接，builditomi.com 域名本身不封（站方其他产品仍在）；
+    # GWork（gptbots.ai/products/gwork）是企业 AI 工作台营销页
+    # （Book a Demo，“work starts right on the desktop”须装桌面端），
+    # 不是浏览器里能直接用的工具；只拦这一条精确链接，gptbots.ai
+    # 域名本身不封
+    "https://x.builditomi.com/?ref=producthunt",
+    "https://x.builditomi.com",
+    "https://www.gptbots.ai/products/gwork?ref=producthunt",
+    "https://www.gptbots.ai/products/gwork",
+    "https://gptbots.ai/products/gwork?ref=producthunt",
+    "https://gptbots.ai/products/gwork",
+    # 2026-12-02 21:37 CST 轮自查补封（curl 实测确认）：
+    # Tug 演示页（tughq.com/demo）是 Tug 激活分析 SaaS 的脚本化互动演示
+    # （“The whole loop on Lumen, a fictional analytics product”），
+    # 访客只能看演示流程，不能拿自己的数据用工具本身；只拦这一条精确链接，
+    # tughq.com 域名本身不封；
+    # MCP Health Index（itsxwang.github.io/mcp-health）是 MCP 服务器
+    # 烟雾测试结果的榜单/报告页（359 个服务器测过、99 个通过），是数据
+    # 展示不是访客能输入并得到结果的工具；只拦这一条精确链接
+    "https://tughq.com/demo",
+    "https://www.tughq.com/demo",
+    "https://itsxwang.github.io/mcp-health",
+    "https://www.itsxwang.github.io/mcp-health",
     # 2026-12-02 18:07 CST 轮热点榜自查补封（标题自述确认）：Elementile
     # （elementile.netlify.app）是每日单词解谜游戏（用元素周期表符号拼
     # 单词），纯游戏、不是能直接用的工具，按游戏口径一律拦；标题门
@@ -4543,6 +4584,11 @@ _SUMMARY_BLOCK_RES = [
 ]
 
 
+# 注：简介门未收“self-hosted / self-hostable”规则（2026-12-02 21:37 CST
+# 轮离线验过 2662 条过门条目：新拦 5 条，其中 Spendgap.ai 是误伤——
+# 其简介只是说“也想发布一个 self-hosted 版本”，产品本身是免费的
+# 在线发票收集工具；故只靠域名门封 withvibe.dev 这类整站自托管产品，
+# 不把 self-hosted 写进简介门，避免误拦带自托管选项的在线工具）
 def summary_gate(*texts):
     """简介收录判定：返回 (通过, 原因)。简介透露出要下载安装的不要。
 

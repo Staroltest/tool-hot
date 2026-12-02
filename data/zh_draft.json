@@ -19528,5 +19528,59 @@
     "en_title": "Stlify – photo to watertight, printable STL",
     "zh_oneliner": "传一张宠物、汽车或人像照片，几分钟就能得到可直接 3D 打印的 STL 模型，还能调尺寸、加底座。",
     "zh_title": "Stlify：照片一键转可打印 3D 模型"
+  },
+  "https://atelier.drippy3d.com/?ref=producthunt": {
+    "en_oneliner": "A browser-based 3D creative studio for streetwear brands: generate graphics with AI, drape them on 3D blanks, and export photorealistic campaign lookbooks without opening Photoshop.",
+    "en_title": "Atelier by Drippy",
+    "zh_oneliner": "在浏览器里打开的 3D 创意工作室，用 AI 生成图案、给潮牌服装做 3D 试穿效果，再导出成逼真的 campaign 大片，不用开 Photoshop。",
+    "zh_title": "Atelier：为街头潮牌做的 AI 3D 创意工作室"
+  },
+  "https://sokal.app/?ref=producthunt": {
+    "en_oneliner": "A shared calendar for friends, partners and family: see who's free, plan together, and let Claude, ChatGPT or Gemini help arrange it — right in the browser.",
+    "en_title": "SoKal: Shared Calendar",
+    "zh_oneliner": "和朋友、伴侣、家人共用一个日历，看谁有空、约时间，还能让 Claude、ChatGPT 或 Gemini 帮忙安排，浏览器里直接能用。",
+    "zh_title": "SoKal：和朋友家人共享的日历"
+  },
+  "https://wellows.com/?ref=producthunt": {
+    "en_oneliner": "Check whether and how AI answers cite your brand in ChatGPT and Google AI, with 14 free AI visibility tools to run in the browser.",
+    "en_title": "Wellows 2.0",
+    "zh_oneliner": "查你的品牌在 ChatGPT 和 Google AI 的回答里有没有被提到、被怎么说，站内还有 14 个免费的 AI 可见度小工具可以直接跑。",
+    "zh_title": "Wellows：让品牌在 AI 回答里被引用"
+  },
+  "https://bytescrub.com": {
+    "en_oneliner": "Strip C2PA, XMP and AI prompts from JPG, PNG and WebP photos right in your browser — no upload, no recompression.",
+    "en_title": "ByteScrub",
+    "zh_oneliner": "在浏览器本地去掉照片里的 C2PA、XMP 和 AI 提示词，不上传、不重新压缩，JPG、PNG、WebP 都能直接拖进来处理。",
+    "zh_title": "ByteScrub：免费去掉照片里的 AI 元数据"
+  },
+  "https://drawdy.io": {
+    "en_oneliner": "A fast, extensible whiteboard in the browser, built for people and AI to draw and collaborate on together.",
+    "en_title": "Drawdy",
+    "zh_oneliner": "在浏览器里打开的白板，又快又能扩展，人和 AI 可以一起在上面画、一起协作。",
+    "zh_title": "Drawdy：给人和 AI 用的免费在线白板"
+  },
+  "https://www.resflows.online": {
+    "en_oneliner": "Paste in your resume and a job description to get an instant match score, skill gaps and fixes — one free scan, no sign-up needed.",
+    "en_title": "ResFlows",
+    "zh_oneliner": "把简历和招聘启事贴进来，马上得到匹配分、技能缺口和修改建议，免费试一次不用注册。",
+    "zh_title": "ResFlows：简历和岗位描述匹配器"
+  },
+  "https://adventwithfriends.app": {
+    "en_oneliner": "A 24-door advent calendar you build with friends: everyone writes a note into a door, then you open one together each day in December — free, no app needed.",
+    "en_title": "Friends Advent Calendar",
+    "zh_oneliner": "和朋友们一起做的 24 格降临节日历，每人往格子里写小纸条，12 月每天一起开一格，免费、不用装 App。",
+    "zh_title": "Advent with Friends：好友降临节日历"
+  },
+  "https://www.sselmo.com/en/vocal-remover": {
+    "en_oneliner": "Remove vocals from any song right in the browser to make karaoke tracks, and turn audio into sheet music — no download needed.",
+    "en_title": "Vocal Remover",
+    "zh_oneliner": "在浏览器里直接去掉歌曲里的人声、做卡拉 OK 伴奏，还能把音频转成乐谱，不用下载。",
+    "zh_title": "Vocal Remover：免费在线人声分离"
+  },
+  "https://orangestudiocn.top/en/code-space": {
+    "en_oneliner": "Learn to code by building real projects in an online VS Code workspace, with a Socratic AI tutor guiding you step by step — lesson one is free.",
+    "en_title": "Orange Code Space",
+    "zh_oneliner": "在浏览器里的 VS Code 工作间里做真实项目学编程，苏格拉底式 AI 老师在旁边一步步带你做，第一节课免费。",
+    "zh_title": "Orange Code Space：边做项目边学编程"
   }
 }
