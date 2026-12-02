@@ -19456,5 +19456,17 @@
   "en_title": "FloorAI",
   "zh_oneliner": "拍张旧平面图或随手画个草图，一分钟生成干净可编辑的户型图，还能在浏览器里拖墙改尺寸、换家具，免费试用不用绑卡。",
   "zh_title": "FloorAI：AI 平面图生成器"
+ },
+ "https://alsobuilt.pages.dev": {
+  "en_title": "Show HN: AlsoBuilt – Open-source radar to see who's building your idea",
+  "en_oneliner": "Paste a one-line pitch and see which open-source projects already overlap with your idea, what they cover, and what makes yours distinct.",
+  "zh_title": "AlsoBuilt：开源创意撞车雷达",
+  "zh_oneliner": "粘贴一句话创意，立刻查到有哪些开源项目已经在做类似的东西，对比各自覆盖的能力，看看自己的想法到底新在哪。"
+ },
+ "https://gleaming0427.github.io/videotex-ui": {
+  "en_title": "Show HN: I built a Minitel 1B protocol emulator and React UI kit (1200 baud)",
+  "en_oneliner": "A Minitel terminal emulator in the browser, with a mosaic photo converter and a live camera-to-Minitel view, plus a React kit to build your own Videotex service.",
+  "zh_title": "Minitel 1B 模拟器与 React 界面套件",
+  "zh_oneliner": "在浏览器里玩一台 1200 波特率的 Minitel 终端，还能把照片和摄像头画面转成复古马赛克字画，顺带一套能自己搭 Videotex 服务的 React 组件。"
  }
 }
