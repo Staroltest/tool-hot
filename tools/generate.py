@@ -2523,6 +2523,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-03 02:07 CST 轮自查补封：
+    # Poker Practice Simulator（pokerpracticesimulator.com）是免费
+    # 在线德州扑克游戏（“Play free Texas Hold'em with live odds”，
+    # 与电脑对手打完整牌局、练牌技），纯游戏、不是能直接用的工具，
+    # 按游戏口径一律拦；只拦根地址这一条精确链接，不封整个域名
+    "https://pokerpracticesimulator.com",
+    "https://www.pokerpracticesimulator.com",
     # 2026-12-03 01:07 CST 轮自查补封（curl 实测确认）：
     # Glagol（playglagol.tech）是名著改编的短篇视觉小说（“Short visual
     # novels made from the books themselves… the first is free”），
