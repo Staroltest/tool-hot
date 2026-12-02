@@ -2449,6 +2449,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 10:07 CST 轮自查补封（curl 实测确认）：
+    # XFast 免费工具页（xfast.me/free-tools）是“Free X tools”工具
+    # 清单页（生成器/计数器/计算器列表），本身不是单个能直接用的
+    # 工具，按“不收目录页”口径拦；只拦这一条精确链接，站内各单个
+    # 工具页不在此列
+    "https://xfast.me/free-tools",
+    "https://www.xfast.me/free-tools",
     # 2026-12-02 08:37 CST 轮自查补封（浏览器实测确认）：
     # TinyTPA（tinytpa.com）是坦帕国际机场的实时迷你模型
     # （"Tampa International Airport, live"，看真航班在微缩地图上
