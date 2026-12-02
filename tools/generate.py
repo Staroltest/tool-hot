@@ -2124,6 +2124,16 @@ BLOCKED_DOMAINS = {
     # （2026-12-02 11:07 CST 轮：新到 MakerHunt 条目混入热点榜第 12 条，
     # 浏览器实测确认）
     "sidedoorreview.com",
+    # 2026-12-02 16:07 CST 轮：浏览器实测确认——
+    # aboutamazon.com 是亚马逊官方新闻站（/amazon-ergo 是
+    # “Introducing Amazon Ergo”5 分钟新闻稿，模型本身是开源权重、
+    # 须下载自托管或经 Bedrock 调用；同站还有 AWS Quick Docs 新闻稿），
+    # 全站页面都是文章不是工具；ateliersocial.io/ai-agents 是
+    # Atelier Social 的 MCP 服务器页（“MCP server for AI agents”、
+    # 安装须在终端跑 claude mcp add），成品是供 AI 客户端调用的
+    # MCP 端点，同已封的 Hookr、TokLab 等纯 API/MCP 平台，浏览器里
+    # 无法直接用；两条本轮都已混入热点榜，域名封禁
+    "aboutamazon.com", "ateliersocial.io",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
