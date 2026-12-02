@@ -2118,6 +2118,12 @@ BLOCKED_DOMAINS = {
     # 真正服务须注册后接 API/MCP 或装 VS Code 扩展，浏览器里无法直接用；
     # 两站都不是点开能直接用的工具，按收录标准一律拦
     "leviyra.com", "gitdb.net",
+    # sidedoorreview.com：职业背书档案平台（收集同事/客户的五星评价与
+    # 视频推荐，建成可分享的职业档案），是个人档案托管服务不是工具，
+    # 没有访客输入并得到结果的工具功能；与 webless.ai 同类
+    # （2026-12-02 11:07 CST 轮：新到 MakerHunt 条目混入热点榜第 12 条，
+    # 浏览器实测确认）
+    "sidedoorreview.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

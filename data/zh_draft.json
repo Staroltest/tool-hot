@@ -19072,5 +19072,17 @@
     "zh_title": "Get HN Jobs：筛出匹配你的 HN 招聘帖",
     "en_oneliner": "Skip the 900-comment threads and filter Hacker News hiring posts by role, stack, remote policy and salary, then save your search as a daily alert.",
     "zh_oneliner": "不用翻 900 条评论，直接按岗位、技术栈、远程与薪资筛选 Hacker News 招聘帖，还能保存成每日提醒。"
+  },
+  "https://listingvirtualstaging.com": {
+    "en_title": "Listing Virtual Staging",
+    "en_oneliner": "Upload a vacant room photo and get a 4K virtually staged image in 15 seconds, with California AB 723 disclosure stamps included — try it free in your browser.",
+    "zh_title": "Listing Virtual Staging：AI 房产虚拟布景，4K 出图还合规",
+    "zh_oneliner": "上传空房照片，AI 按 22 种风格摆好家具，15 秒出 4K 图，还自带加州 AB 723 合规标注，浏览器里免费试玩。"
+  },
+  "https://resumematchlab.com": {
+    "en_title": "Match Your Resume to Any Job Description",
+    "en_oneliner": "Paste your resume and a job description to get a match score, missing keywords, and ATS risks in 30 seconds — free, no signup.",
+    "zh_title": "Resume Match Lab：简历和岗位描述匹配度一测便知",
+    "zh_oneliner": "把简历和招聘启事贴进去，30 秒算出匹配分，缺哪些关键词、ATS 哪里可能卡住一目了然，免注册免费测。"
   }
 }
