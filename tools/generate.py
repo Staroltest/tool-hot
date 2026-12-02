@@ -258,6 +258,11 @@ BLOCKED_DOMAINS = {
     # 是数据集目录、按报价成交），不是点开能用的工具（2026-11-22 归档复查：
     # 11-15 日报与 W46/W47 周报、11 月月报里的 Perit Marketplace）
     "perit.ai",
+    # aeoapi.dev：纯 API 平台（AEO API），整站是 REST API 快速上手、curl、
+    # TypeScript/Python SDK 与 MCP 接入说明，没有访客点开能直接用的网页
+    # 工具，须拿 API key 写代码调用；按收录标准纯 API 平台一律拦
+    # （2026-12-03 03:07 CST 轮：热点榜第 8 条混入，实测确认）
+    "aeoapi.dev",
     # probablystolenguide.com：游戏《Probably Stolen》（像素风赛博朋克
     # 店主模拟）的 Wiki 与攻略站（272 件物品价格、机制指南），整站都是
     # 游戏内容，纯游戏按游戏口径一律拦（2026-11-27 07:37 CST 轮：热点榜
