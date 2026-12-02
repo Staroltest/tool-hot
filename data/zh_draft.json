@@ -19498,5 +19498,35 @@
     "en_title": "Wisho",
     "zh_oneliner": "用自己的话说出想要什么、在哪买、预算多少，它会在商品与服务目录里帮你找到并对比各家选择。",
     "zh_title": "Wisho：用大白话找商品和服务"
+  },
+  "https://briproof.com": {
+    "en_oneliner": "A client portal for designers: clients open one link to fill the brief, upload files, pin feedback right on the design and approve a version — no account needed.",
+    "en_title": "Briproof",
+    "zh_oneliner": "给设计师的客户协作工具：客户点一个链接就能填 brief、传文件、在图上钉反馈并确认版本，全程不用注册。",
+    "zh_title": "Briproof：设计稿的 brief、反馈与确认一站搞定"
+  },
+  "https://writtenfor.me": {
+    "en_oneliner": "Take a short quiz to find how you understand ideas best, then get a system prompt tuned to the way your mind works.",
+    "en_title": "Create a system prompt tailored for how your mind works",
+    "zh_oneliner": "先做个小测验，摸清你最容易理解的讲解方式，再据此生成一份专属的 AI 系统提示词。",
+    "zh_title": "Written for Me：按你的理解方式定制 AI 系统提示词"
+  },
+  "https://aisignalhq.com/api-pricing": {
+    "en_oneliner": "Compare LLM API prices across providers row by row, each linked to the official pricing page with its verification date, plus a calculator for your actual monthly cost.",
+    "en_title": "LLM API prices, each with the quote, page and date it was read from",
+    "zh_oneliner": "把各家大模型 API 的输入输出价、缓存价和上下文逐行对照，每行都附官方定价页来源和核实日期，还能按用量算实际花销。",
+    "zh_title": "AI Signal：各家大模型 API 价格对照表"
+  },
+  "https://eventhen.pages.dev": {
+    "en_oneliner": "A timer stripped down to the essentials — open it and take one small step, right now.",
+    "en_title": "EvenThen – Yet Another Timer",
+    "zh_oneliner": "一个干净到只有倒计时的极简计时器，打开就能专注做下一件小事。",
+    "zh_title": "EvenThen：极简计时器"
+  },
+  "https://stlify.ai": {
+    "en_oneliner": "Upload one photo of a pet, car or face and get a watertight, print-ready STL in minutes — set the size, add a flat base, and download.",
+    "en_title": "Stlify – photo to watertight, printable STL",
+    "zh_oneliner": "传一张宠物、汽车或人像照片，几分钟就能得到可直接 3D 打印的 STL 模型，还能调尺寸、加底座。",
+    "zh_title": "Stlify：照片一键转可打印 3D 模型"
   }
 }

@@ -4044,6 +4044,15 @@ DOC_PATH_SEGMENTS = {
     # 只多拦这一条，0 误伤）
     "doc",
 }
+# 注册/登录味路径段：链到注册、登录页的是账号入口，不是能在浏览器里
+# 直接用的工具本身（2026-12-02 21:07 CST 轮：AlgebrixIdentity 链到
+# identity.algebrix.co/signup/free 注册表单页，却进了热点榜；离线验过
+# 全库 6753 条历史条目，这组段只多拦 5 条——1 条 signup、4 条
+# sign-in/login，全是账号入口页，0 误伤）
+AUTH_PATH_SEGMENTS = {
+    "signup", "sign-up", "register", "registration",
+    "create-account", "signin", "sign-in", "login", "log-in",
+}
 # 下载/安装味路径段：链到下载页、安装页、发布包、扩展页的都不是在线工具
 DOWNLOAD_PATH_SEGMENTS = {
     "download", "downloads", "dl", "installer", "install", "setup",
@@ -4107,6 +4116,9 @@ def tool_gate(url):
     # 文档/API 参考页：API 文档、开发者文档不是能直接用的工具站
     if any(s in DOC_PATH_SEGMENTS for s in segs):
         return False, "doc_path"
+    # 注册/登录页：账号入口页不是能直接用的工具站
+    if any(s in AUTH_PATH_SEGMENTS for s in segs):
+        return False, "auth_page"
     # 日期路径（/2026/11/14/、/2023/08/20/、/2014/february.htm 等）几乎只
     # 出现在博客/新闻文章链接上；工具站首页或功能页不会用年份做路径段
     for s in segs:
