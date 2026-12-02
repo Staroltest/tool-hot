@@ -19450,5 +19450,11 @@
   "en_title": "Show HN: Daftak – Share a doc; readers follow any part and see what changed",
   "zh_oneliner": "把文档分享出去，读者可以只跟读自己关心的段落，文档一改就能看到哪里变了。",
   "zh_title": "Show HN：Daftak：分享文档，读者跟读任意段落"
+ },
+ "https://www.floorai.ai": {
+  "en_oneliner": "Turn a sketch or a photo of an old plan into a clean, editable floor plan in about a minute, right in the browser — free to try, no card required.",
+  "en_title": "FloorAI",
+  "zh_oneliner": "拍张旧平面图或随手画个草图，一分钟生成干净可编辑的户型图，还能在浏览器里拖墙改尺寸、换家具，免费试用不用绑卡。",
+  "zh_title": "FloorAI：AI 平面图生成器"
  }
 }
