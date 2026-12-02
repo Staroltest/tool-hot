@@ -2465,6 +2465,14 @@ BLOCKED_EXACT = {
     # 文章，根域与 www 一起封
     "spendwarrenbuffettmoney.com",
     "www.spendwarrenbuffettmoney.com",
+    # 2026-12-02 19:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # MCP Station（mcpstation.net）是官方 MCP 注册表里远程服务器的
+    # 目录/注册表站（47,905/50,885 个服务器可达、每日巡检、按规则排
+    # 序筛选），访客只能浏览筛选服务器列表，站上没有任何能直接用的
+    # 工具功能；按 Hookr 纯 MCP 平台先例与“不收目录页”标准封禁；
+    # 整站就是这一个注册表，根域与 www 一起封
+    "mcpstation.net",
+    "www.mcpstation.net",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
