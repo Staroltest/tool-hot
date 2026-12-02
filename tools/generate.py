@@ -2446,6 +2446,15 @@ BLOCKED_EXACT = {
     # 整站就是这一个攻略站，根域与 www 一起封
     "terrariawiki.site",
     "www.terrariawiki.site",
+    # 2026-12-02 11:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Spend Warren Buffett Money（spendwarrenbuffettmoney.com）是
+    # “花掉巴菲特 1600 亿美元”的互动花钱模拟器，站方自述 "the game
+    # lets you spend Warren Buffett's money"，34 件商品点一点扣余额、
+    # 导出收据 PNG；纯游戏/娱乐，没有能用来完成任务的工具功能，
+    # 按游戏口径（纯游戏一律拦）封禁；整站就是这一个游戏加配套
+    # 文章，根域与 www 一起封
+    "spendwarrenbuffettmoney.com",
+    "www.spendwarrenbuffettmoney.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -2469,6 +2478,13 @@ BLOCKED_URLS = {
     # 的工具功能；按游戏/娱乐口径一律拦；只拦这一条精确链接
     "https://tinytpa.com",
     "https://www.tinytpa.com",
+    # 2026-12-02 11:37 CST 轮自查补封（浏览器实测确认）：
+    # RankCFB（rankcfb.com/rank）是大学橄榄球 Top 25 排名互动页
+    # （拖球队排自己的 Top 25、生成季后赛对阵图、分享图片），
+    # 纯体育迷娱乐互动，没有能用来完成任务的工具功能；按游戏/
+    # 娱乐口径一律拦；只拦这一条精确链接
+    "https://rankcfb.com/rank",
+    "https://www.rankcfb.com/rank",
     # 2026-12-02 06:07 CST 轮自查补封（浏览器实测确认）：
     # Trellis（rio-jp.github.io/Trellis）是 PlantUML 桌面应用的
     # 营销+下载页（Download installer/MSI/Portable，Windows 10/11、

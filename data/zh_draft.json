@@ -647,6 +647,12 @@
     "zh_oneliner": "给亚马逊卖家用的短链工具：把商品链接变成带搜索关键词的超级链接，还能搭优惠码领取页，按国家、设备和渠道统计每一次真实点击。",
     "zh_title": "amz.do：亚马逊卖家的超级链接与优惠码分发工具"
   },
+  "https://andre.engineer": {
+    "en_oneliner": "Write a few lines of tiny code and get endless music-reactive visuals, like a visual synthesizer running in your browser.",
+    "en_title": "Infinite Music Visuals from Tiny Programs",
+    "zh_oneliner": "写几行小代码就能生成随音乐律动的无限视觉效果，像在浏览器里玩一台可视化合成器。",
+    "zh_title": "用迷你程序生成无限音乐视觉"
+  },
   "https://anglerplan.com": {
     "en_oneliner": "Free daily fishing plans with tides, weather, fish activity, spots and techniques for 175 regions.",
     "en_title": "AnglerPlan: Today's Fishing Plan",
@@ -1156,6 +1162,12 @@
     "en_title": "Bank Statement Extractor",
     "zh_oneliner": "把银行对账单 PDF 一键转成电子表格，账目整理不用再手动抄录。",
     "zh_title": "Bank Statement Extractor"
+  },
+  "https://bannedwhere.com": {
+    "en_oneliner": "Scan a US food barcode to check its ingredients against EU bans and see what Europe won't allow.",
+    "en_title": "BannedWhere: Scan a US Food Barcode, See What Europe (EU) Bans in It",
+    "zh_oneliner": "扫一下美国食品的条码，就能对照欧盟禁令，看看里面的成分在欧洲是不是被禁了。",
+    "zh_title": "BannedWhere：扫美国食品条码，看欧洲禁了什么"
   },
   "https://baron.by.dai.studio": {
     "en_oneliner": "A WebGL flight simulator with procedurally generated terrain from a seed — hop in and fly over endless landscapes in your browser.",
@@ -2014,6 +2026,12 @@
     "en_title": "Why the Wind Swirls: A Weather Simulation You Can Tilt into 3D",
     "zh_oneliner": "拖动视角，把平面天气模拟倾斜成 3D，直观看到风是怎样卷起来的。",
     "zh_title": "风为何打旋：可以倾斜成 3D 的天气模拟"
+  },
+  "https://clay.site": {
+    "en_oneliner": "Connect Clay to Claude or ChatGPT and launch a site just by describing it, with versions, forms and analytics handled for you.",
+    "en_title": "Clay.site: Website Hosting You Run from Inside Claude and ChatGPT",
+    "zh_oneliner": "把 Clay 接进 Claude 或 ChatGPT，说句话就能建站、上线、换域名，版本、表单和统计都替你管好。",
+    "zh_title": "Clay.site：在 Claude、ChatGPT 里说话就能建站上线的托管服务"
   },
   "https://cleanbleep.com": {
     "en_oneliner": "An online profanity censor for video and audio — swear words are found automatically and bleeped or muted in minutes.",
@@ -7961,6 +7979,12 @@
     "zh_oneliner": "输入每月能还多少钱，对比雪球法和雪崩法两种还债策略，逐月预测多久能还清。",
     "zh_title": "Debt Payoff Plan：免费还债计划计算器"
   },
+  "https://gethnjobs.com": {
+    "en_oneliner": "Skip the 900-comment threads and filter Hacker News hiring posts by role, stack, remote policy and salary, then save your search as a daily alert.",
+    "en_title": "Get HN Jobs",
+    "zh_oneliner": "不用翻 900 条评论，直接按岗位、技术栈、远程与薪资筛选 Hacker News 招聘帖，还能保存成每日提醒。",
+    "zh_title": "Get HN Jobs：筛出匹配你的 HN 招聘帖"
+  },
   "https://gethotellobby.com": {
     "en_oneliner": "Upload two photos and get a 15-second AI video of a hotel lobby — a quick way to preview a space before you build or book it.",
     "en_title": "Get Hotel Lobby",
@@ -10180,6 +10204,12 @@
     "en_title": "iOS 27 on the Web",
     "zh_oneliner": "用 WebGPU 在浏览器里复刻 iOS 27 的液态玻璃界面，点开就能把玩，不用装任何东西。",
     "zh_title": "iOS 27 网页版：浏览器里跑的液态玻璃演示"
+  },
+  "https://listingvirtualstaging.com": {
+    "en_oneliner": "Upload a vacant room photo and get a 4K virtually staged image in 15 seconds, with California AB 723 disclosure stamps included — try it free in your browser.",
+    "en_title": "Listing Virtual Staging",
+    "zh_oneliner": "上传空房照片，AI 按 22 种风格摆好家具，15 秒出 4K 图，还自带加州 AB 723 合规标注，浏览器里免费试玩。",
+    "zh_title": "Listing Virtual Staging：AI 房产虚拟布景，4K 出图还合规"
   },
   "https://listvane.com/?ref=makerhunt": {
     "en_oneliner": "Scans your store's public pages to spot what Google Merchant Center might flag, with a free score and issue count before your next review.",
@@ -12929,6 +12959,12 @@
     "zh_oneliner": "面试时实时帮你组织回答的 AI 助手。",
     "zh_title": "Interview Copilot 面试助手"
   },
+  "https://resumematchlab.com": {
+    "en_oneliner": "Paste your resume and a job description to get a match score, missing keywords, and ATS risks in 30 seconds — free, no signup.",
+    "en_title": "Match Your Resume to Any Job Description",
+    "zh_oneliner": "把简历和招聘启事贴进去，30 秒算出匹配分，缺哪些关键词、ATS 哪里可能卡住一目了然，免注册免费测。",
+    "zh_title": "Resume Match Lab：简历和岗位描述匹配度一测便知"
+  },
   "https://retrocomputing.stackexchange.com/questions/11765": {
     "en_oneliner": "A fun question from the retrocomputing community: what were the speakers on old dial-up modems actually for?",
     "en_title": "Why did modems have speakers?",
@@ -13522,6 +13558,12 @@
     "en_title": "Show HN: Shutters – Photos and More",
     "zh_oneliner": "作者的妈妈是摄影师兼艺术家，嫌现有工具存图、分享、整理都不顺手，作者就给她做了 Shutters，帮她打理作品。",
     "zh_title": "Shutters：照片与更多"
+  },
+  "https://sidedoorreview.com": {
+    "en_oneliner": "Turn five-star reviews and video recommendations from colleagues and clients into one shareable professional profile, so your work speaks before you do.",
+    "en_title": "Sidedoor Review",
+    "zh_oneliner": "把同事、客户的五星评价和视频推荐汇成一份可分享的职业档案，让实力在开口前就被看见。",
+    "zh_title": "Sidedoor Review"
   },
   "https://sidelong.app": {
     "en_oneliner": "Save articles, videos and podcasts to read later, highlight the key parts as you go, and keep scattered content in one place to catch up on.",
@@ -19054,35 +19096,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://sidedoorreview.com": {
-    "en_oneliner": "Turn five-star reviews and video recommendations from colleagues and clients into one shareable professional profile, so your work speaks before you do.",
-    "en_title": "Sidedoor Review",
-    "zh_oneliner": "把同事、客户的五星评价和视频推荐汇成一份可分享的职业档案，让实力在开口前就被看见。",
-    "zh_title": "Sidedoor Review"
-  },
-  "https://andre.engineer": {
-    "en_title": "Infinite Music Visuals from Tiny Programs",
-    "zh_title": "用迷你程序生成无限音乐视觉",
-    "en_oneliner": "Write a few lines of tiny code and get endless music-reactive visuals, like a visual synthesizer running in your browser.",
-    "zh_oneliner": "写几行小代码就能生成随音乐律动的无限视觉效果，像在浏览器里玩一台可视化合成器。"
-  },
-  "https://gethnjobs.com": {
-    "en_title": "Get HN Jobs",
-    "zh_title": "Get HN Jobs：筛出匹配你的 HN 招聘帖",
-    "en_oneliner": "Skip the 900-comment threads and filter Hacker News hiring posts by role, stack, remote policy and salary, then save your search as a daily alert.",
-    "zh_oneliner": "不用翻 900 条评论，直接按岗位、技术栈、远程与薪资筛选 Hacker News 招聘帖，还能保存成每日提醒。"
-  },
-  "https://listingvirtualstaging.com": {
-    "en_title": "Listing Virtual Staging",
-    "en_oneliner": "Upload a vacant room photo and get a 4K virtually staged image in 15 seconds, with California AB 723 disclosure stamps included — try it free in your browser.",
-    "zh_title": "Listing Virtual Staging：AI 房产虚拟布景，4K 出图还合规",
-    "zh_oneliner": "上传空房照片，AI 按 22 种风格摆好家具，15 秒出 4K 图，还自带加州 AB 723 合规标注，浏览器里免费试玩。"
-  },
-  "https://resumematchlab.com": {
-    "en_title": "Match Your Resume to Any Job Description",
-    "en_oneliner": "Paste your resume and a job description to get a match score, missing keywords, and ATS risks in 30 seconds — free, no signup.",
-    "zh_title": "Resume Match Lab：简历和岗位描述匹配度一测便知",
-    "zh_oneliner": "把简历和招聘启事贴进去，30 秒算出匹配分，缺哪些关键词、ATS 哪里可能卡住一目了然，免注册免费测。"
   }
 }
