@@ -19108,5 +19108,11 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://thetattoogenerator.com/ideas": {
+    "zh_title": "纹身图案生成器",
+    "zh_oneliner": "用文字描述想要的纹身，AI 在浏览器里直接生成设计参考，还能按风格浏览灵感、导出给纹身师的说明简报。",
+    "en_title": "The Tattoo Generator",
+    "en_oneliner": "Describe the tattoo you want and get an AI-generated design preview in the browser, with style browsing and a free artist brief to take to your tattooist."
   }
 }
