@@ -9605,6 +9605,12 @@
   "zh_oneliner": "免费在线 JSON 格式化、校验、压缩与 CSV 互转小工具。",
   "zh_title": "JSON Toolbox"
  },
+ "https://jtorrent.in": {
+  "en_oneliner": "A torrent client that runs entirely in your browser — download and stream torrents without installing anything.",
+  "en_title": "Show HN: JTorrent - Download and stream torrents in the browser",
+  "zh_oneliner": "一个完全跑在浏览器里的种子客户端，不用装软件就能下载种子、在线边下边播。",
+  "zh_title": "JTorrent：不用安装，在浏览器里下载、在线看种子"
+ },
  "https://jujubit.ai": {
   "en_oneliner": "Turn photos, characters, and ideas into 3D models and full-color physical figures.",
   "en_title": "JuJuBit",
@@ -12611,6 +12617,12 @@
   "zh_oneliner": "给英雄联盟、宝可梦、黎明杀机等游戏做随机抽选，选英雄选阵容全凭运气，开黑前随手一点就有结果。",
   "zh_title": "RandTools：免费游戏随机器合集"
  },
+ "https://rankcfb.com/rank": {
+  "en_oneliner": "Drag teams to build your own college football Top 25 and playoff bracket, then compare it with the AP Poll and CFP rankings.",
+  "en_title": "Show HN: Rank your own college football Top 25 and compare it to the AP Poll",
+  "zh_oneliner": "拖一拖球队就能排出自己的大学橄榄球 Top 25 和季后赛对阵，再跟 AP 榜单和 CFP 排名对照着看。",
+  "zh_title": "RankCFB：自己排一份大学橄榄球 Top 25，跟官方榜单比比"
+ },
  "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026": {
   "en_oneliner": "An old Bitly link in a Burger King tweet was hijacked to point elsewhere, and this article warns that short links from years ago can become ready-made phishing springboards once they expire and change hands.",
   "en_title": "Old Bitly Links Are Being Hijacked",
@@ -12652,6 +12664,12 @@
   "en_title": "RapTake",
   "zh_oneliner": "上传照片就能生成单人或双人说唱视频，让照片里的人开口唱起来。",
   "zh_title": "RapTake：照片变说唱视频"
+ },
+ "https://rapvideo.app": {
+  "en_oneliner": "Make an AI rap video from a topic or your own lyrics and one or two photos — an original beat and a clean rap song, right in your browser.",
+  "en_title": "RapVideo AI",
+  "zh_oneliner": "给个主题或自己写段歌词，再配一两张照片，就能生成带原创伴奏的 AI 说唱视频，直接在浏览器里玩。",
+  "zh_title": "RapVideo AI：输入主题或歌词，一键生成 AI 说唱视频"
  },
  "https://rapvideogenerator.net": {
   "en_oneliner": "Give it a topic and it writes the lyrics, makes the song and turns it into a vertical rap video starring your own photo.",
@@ -14632,6 +14650,12 @@
   "en_title": "Tiny SFO: A Tiny Live Replica of SFO",
   "zh_oneliner": "在浏览器里看旧金山机场的实时微缩复刻，航班起降动态一览无余。",
   "zh_title": "Tiny SFO：旧金山机场实时微缩复刻"
+ },
+ "https://tinytpa.com": {
+  "en_oneliner": "A tiny, live Tampa airport: real flights land, taxi to their gates and take off beside Tampa Bay.",
+  "en_title": "Show HN: TinyTPA – A living miniature of Tampa International Airport",
+  "zh_oneliner": "坦帕国际机场的迷你实时版，真航班在里面降落、滑行到登机口再起飞，旁边就是坦帕湾。",
+  "zh_title": "TinyTPA：坦帕机场的实时迷你 live 版"
  },
  "https://tinyworlds.nihey.org/tinynyc": {
   "en_oneliner": "A tiny interactive version of New York City you can explore in the browser.",
