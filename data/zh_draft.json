@@ -19642,5 +19642,41 @@
     "en_title": "Orange Code Space",
     "zh_oneliner": "在浏览器里的 VS Code 工作间里做真实项目学编程，苏格拉底式 AI 老师在旁边一步步带你做，第一节课免费。",
     "zh_title": "Orange Code Space：边做项目边学编程"
+  },
+  "https://evmole.com": {
+    "zh_title": "EVMole：不说谎的 EVM 反编译器",
+    "zh_oneliner": "把 EVM 字节码反编译成接近 Solidity 的代码，拿不准的地方会明确标出来，粘贴合约地址或字节码就能用。",
+    "en_title": "EVMole – An EVM decompiler that doesn't lie to you",
+    "en_oneliner": "Turn EVM bytecode into Solidity-like code that behaves like the original, flagging every gap where it can't be exact — paste a contract address or bytecode and go."
+  },
+  "https://statementflow.win": {
+    "zh_title": "StatementFlow：银行对账单 PDF 解析器",
+    "zh_oneliner": "把银行对账单 PDF 转成核对过的 Excel 表，全程在浏览器本地解析，金额精确到分，支持扫描件 OCR。",
+    "en_title": "StatementFlow – Browser-local bank PDF parser",
+    "en_oneliner": "Turn bank statement PDFs into verified Excel sheets, parsed entirely in your browser with checks down to the cent, including scanned pages via OCR."
+  },
+  "https://turnshift.app/tools/team-calendar": {
+    "zh_title": "TurnShift 团队日历：排班表一分钟做好",
+    "zh_oneliner": "免费的团队日历工具，在周视图上拖一拖就能排好班、标好值班人，生成链接发给团队就行，不用注册也不用装。",
+    "en_title": "TurnShift – Google Calendar for Teams",
+    "en_oneliner": "A free team calendar maker: drag on the week to add shifts, name who's on them, and share the link — no signup, nothing to install."
+  },
+  "https://sitetoolsbox.com/tool.php?slug=avatar-maker": {
+    "zh_title": "Avatar and Icon Maker：免费头像图标制作器",
+    "zh_oneliner": "在线做头像和图标，免费、无水印，不用注册账号，也没有广告弹窗。",
+    "en_title": "Avatar and Icon Maker – Free icons, no account, no ads",
+    "en_oneliner": "Make avatars and icons online for free, with no watermark, no account, and no ad popups."
+  },
+  "https://www.genioplay.com/en": {
+    "zh_title": "GenioPlay：把学习资料变成游戏",
+    "zh_oneliner": "拍下课本、笔记或习题照片，AI 就把它变成可以玩的小游戏，还能和朋友比分数、收集奖杯，复习也上瘾。",
+    "en_title": "GenioPlay – Turn photos of what you're studying into a game",
+    "en_oneliner": "Snap a photo of a textbook page, notes or worksheet and turn it into a game to play, share with friends, and compete for trophies."
+  },
+  "https://dedistock.com": {
+    "zh_title": "Dedistock：有货的便宜独服实时榜",
+    "zh_oneliner": "每 10 分钟巡查各家主机商，只列当前有货、可按月下单的便宜独享服务器，支持按价格筛选和 Telegram 到货提醒。",
+    "en_title": "Dedistock – Cheap dedicated servers you can order",
+    "en_oneliner": "A live tracker of dedicated servers actually in stock right now, checked every 10 minutes, with prices, filters, and Telegram alerts when one appears."
   }
 }

@@ -2515,6 +2515,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 23:37 CST 轮自查补封（curl 实测确认）：
+    # Bureau of Seconds（bureauofseconds.com）是摄影艺术项目（全天
+    # 86400 秒、每秒一张照片，$10/秒付费占位），访客不能拿它做事，
+    # 不是能直接用的工具；Cardgine（cardgine.com/how-it-works）是
+    # 卡牌/桌游引擎的介绍页，引擎本身是即将上 Steam 的桌面应用
+    # （Windows/macOS/Linux），不是浏览器里能直接用的工具；
+    # 各只拦这一条精确链接，不封整个域名
+    "https://bureauofseconds.com",
+    "https://www.bureauofseconds.com",
+    "https://cardgine.com/how-it-works",
+    "https://www.cardgine.com/how-it-works",
     # 2026-12-02 22:37 CST 轮自查补封（浏览器实测确认）：
     # Mastery Arcade（masteryarcade.com）是儿童数学学习游戏平台
     # （35 个游戏、乘法表 Boss 战、全球排行榜、家庭订阅 $39/年，
@@ -4742,6 +4753,12 @@ PROBE_SIGNALS = [
     ("notarized_apple", r"\bnotarized\s+by\s+apple\b"),
     ("macbook", r"\bmacbook\b[^.]{0,40}\bapp\b"),
     ("debian_iso", r"\bdebian\s+iso\b"),
+    # 2026-12-02 23:37 CST 轮补：Cardgine 介绍页明写 “Coming soon to
+    # Steam / Windows macOS Linux”，是即将上架 Steam 的桌面应用，
+    # 旧信号够不着这种“即将上 Steam”的写法；只认 coming soon to
+    # steam 这一精确表述，不认泛泛的 “on Steam”，避免误伤同时有
+    # Steam 版的真网页工具；硬信号，不可豁免；全库标题/简介 0 命中
+    ("steam_coming_soon", r"\bcoming\s+soon\s+to\s+steam\b"),
 ]
 _PROBE_RES = [(name, re.compile(pat, re.IGNORECASE))
               for name, pat in PROBE_SIGNALS]
