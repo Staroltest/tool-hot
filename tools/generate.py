@@ -2523,6 +2523,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-03 01:07 CST 轮自查补封（curl 实测确认）：
+    # Glagol（playglagol.tech）是名著改编的短篇视觉小说（“Short visual
+    # novels made from the books themselves… the first is free”），
+    # 属于游戏化阅读娱乐内容，不是能直接用的工具，按游戏口径一律拦；
+    # Ephemera（ephemera.streefland.co.uk）是每次访问都让 LLM 现场
+    # 生成一个新网页的互动演示（“Every visit asks an LLM to code an
+    # original webpage on the fly”），访客不能拿它完成任务，不是工具；
+    # 各只拦这一条精确链接，不封整个域名
+    "https://playglagol.tech",
+    "https://www.playglagol.tech",
+    "https://ephemera.streefland.co.uk",
+    "https://www.ephemera.streefland.co.uk",
     # 2026-12-02 23:37 CST 轮自查补封（curl 实测确认）：
     # Bureau of Seconds（bureauofseconds.com）是摄影艺术项目（全天
     # 86400 秒、每秒一张照片，$10/秒付费占位），访客不能拿它做事，
