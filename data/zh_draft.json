@@ -19372,5 +19372,17 @@
   "en_oneliner": "Remove image backgrounds free in the browser: one click, clean cutout.",
   "zh_title": "BestBgRemover：图片去背景",
   "zh_oneliner": "浏览器里免费去图片背景，一键抠出干净主体。"
+ },
+ "https://visualci.com": {
+  "en_title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
+  "en_oneliner": "Visual and snapshot testing for AI agents — changed snapshots don't fail the build; your agent reviews the diffs over MCP and approves them or fixes the code.",
+  "zh_title": "VisualCI：给 AI 智能体的视觉回归与快照测试",
+  "zh_oneliner": "给 AI 智能体做的视觉回归和快照测试，截图或 PDF 变了不让构建失败，智能体在网页上看差异图、批了再合并。"
+ },
+ "https://mcpstation.net": {
+  "en_title": "Show HN: MCP Station – daily checks of every remote server in the MCP Registry",
+  "en_oneliner": "A daily-checked directory of every remote server in the official MCP Registry, sortable and filterable by reachability and listed tools.",
+  "zh_title": "MCP Station：MCP 官方注册表远程服务器每日巡检",
+  "zh_oneliner": "把 MCP 官方注册表里的远程服务器每天都测一遍，能不能连上、提供哪些工具都列得清清楚楚，还能筛选排序。"
  }
 }
