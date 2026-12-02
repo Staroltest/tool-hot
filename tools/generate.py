@@ -2474,6 +2474,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-02 18:07 CST 轮热点榜自查补封（标题自述确认）：Elementile
+    # （elementile.netlify.app）是每日单词解谜游戏（用元素周期表符号拼
+    # 单词），纯游戏、不是能直接用的工具，按游戏口径一律拦；标题门
+    # “daily … puzzle”规则同步改 puzzles? 兜复数；只拦这一条精确链接，
+    # 不封整个 netlify.app 域名
+    "https://elementile.netlify.app",
+    "https://www.elementile.netlify.app",
     # 2026-12-02 17:07 CST 轮自查补封（浏览器实测确认）：
     # Warren Through the Years（warren.shiptiffin.app/play）是巴菲特
     # 生平互动影片（页标题 "The film"，1930–2026），叙事性观赏内容，
@@ -4344,13 +4351,17 @@ _TITLE_BLOCK_RES = [
         # 0 误伤；在榜条目新拦 5 条；链接门同步封
         # guess.streetchallenge.uk）
         r"\bguess\s+(a|an|the)\b",
-        # “daily … puzzle”（如“Show HN: NYT style daily word/logic
+        # “daily … puzzle(s)”（如“Show HN: NYT style daily word/logic
         # puzzle”）：每日解谜是 NYT Wordle 类纯游戏的明确说法，网页工具
         # 标题里不会出现
         # （2026-11-25 09:07 CST 轮：ClusterBust 混入热点榜；离线验过全库
         # 4831 条在库条目，命中 7 条全是每日解谜纯游戏，0 误伤；链接门同步
-        # 封 clusterbust.com）
-        r"\bdaily\b.{0,40}\bpuzzle\b",
+        # 封 clusterbust.com；2026-12-02 18:07 CST 轮：Elementile“daily
+        # word puzzles”复数漏网，规则改 puzzles? 兜复数；离线验过全库
+        # 6729 条在库条目，命中 12 条，新增命中 2 条全是每日解谜纯游戏
+        # （Elementile、Venndetta，后者链接门已封），0 误伤；链接门同步
+        # 封 elementile.netlify.app）
+        r"\bdaily\b.{0,40}\bpuzzles?\b",
         # “API key for …”（如“One OpenAI-compatible API key for many
         # LLMs”）：标题明说产品是给调用方用的 API key，不是浏览器里能直接
         # 用的工具；只拦“API key for”这一表意明确的说法，不拦“API key

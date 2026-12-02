@@ -19444,5 +19444,11 @@
   "zh_oneliner": "给 AI 人设一个任务，让它在真实浏览器里逛你的网站，几分钟后交出会话回放和按优先级排好的可用性问题。",
   "en_title": "Phanera – AI Usability Testing With Synthetic User Personas",
   "en_oneliner": "AI personas explore your website in a real browser and attempt real tasks, then hand you session replays and prioritised usability findings in minutes."
+ },
+ "https://www.daftak.com/sharing": {
+  "en_oneliner": "Share a doc and let readers follow just the parts they care about, and see exactly what changed whenever you update it.",
+  "en_title": "Show HN: Daftak – Share a doc; readers follow any part and see what changed",
+  "zh_oneliner": "把文档分享出去，读者可以只跟读自己关心的段落，文档一改就能看到哪里变了。",
+  "zh_title": "Show HN：Daftak：分享文档，读者跟读任意段落"
  }
 }
