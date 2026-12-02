@@ -19060,5 +19060,17 @@
     "en_title": "Sidedoor Review",
     "zh_oneliner": "把同事、客户的五星评价和视频推荐汇成一份可分享的职业档案，让实力在开口前就被看见。",
     "zh_title": "Sidedoor Review"
+  },
+  "https://andre.engineer": {
+    "en_title": "Infinite Music Visuals from Tiny Programs",
+    "zh_title": "用迷你程序生成无限音乐视觉",
+    "en_oneliner": "Write a few lines of tiny code and get endless music-reactive visuals, like a visual synthesizer running in your browser.",
+    "zh_oneliner": "写几行小代码就能生成随音乐律动的无限视觉效果，像在浏览器里玩一台可视化合成器。"
+  },
+  "https://gethnjobs.com": {
+    "en_title": "Get HN Jobs",
+    "zh_title": "Get HN Jobs：筛出匹配你的 HN 招聘帖",
+    "en_oneliner": "Skip the 900-comment threads and filter Hacker News hiring posts by role, stack, remote policy and salary, then save your search as a daily alert.",
+    "zh_oneliner": "不用翻 900 条评论，直接按岗位、技术栈、远程与薪资筛选 Hacker News 招聘帖，还能保存成每日提醒。"
   }
 }
