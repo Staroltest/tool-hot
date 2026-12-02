@@ -19882,5 +19882,17 @@
   "zh_title": "SKAEL：说句话就能建网站",
   "zh_oneliner": "用一句话说清想要什么样的网站，它就帮你搭好带数据库、登录和表单的成品站并直接发布上线，不用写代码、不用自己配服务器。",
   "en_oneliner": "Describe the website you want in plain words and it builds a finished site — with a database, login and forms — then publishes and hosts it, with no code or server setup."
+ },
+ "https://box2unlock.github.io/look": {
+  "en_title": "Show HN: Look – Minimalistic CSS Framework",
+  "en_oneliner": "A CSS framework so light it almost disappears — few class names, clean defaults, ready to drop into any page in the browser.",
+  "zh_title": "Look：极简 CSS 框架",
+  "zh_oneliner": "一个轻量到几乎看不见的 CSS 框架，类名少、样式干净，直接在浏览器里套用就能搭出清爽的页面。"
+ },
+ "https://www.vibefield.ai": {
+  "en_title": "Show HN: Vibefield, a zooming user interface for LLMs",
+  "en_oneliner": "Turns LLM chats into an infinitely zoomable canvas, so you can drag topics around and keep sprawling conversations organized.",
+  "zh_title": "Vibefield：可缩放的大模型对话界面",
+  "zh_oneliner": "把和大模型的对话做成可以无限缩放的画布，话题随手拖放排布，思路一多也不乱。"
  }
 }

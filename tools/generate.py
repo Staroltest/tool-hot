@@ -4121,6 +4121,13 @@ BLOCKED_URLS = {
     # 同类，按“只收工具网站”口径拦；两条都只拦精确链接，不封域名
     "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
     "https://commonwealth.ochre.works",
+    # 2026-12-03 07:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Big Brain（lets1up.com/big-brain）自述是“免费三队电视问答游戏
+    # 节目”，固定题库、计分板加终局下注，访客的角色是主持人和参赛
+    # 队员，玩的是游戏本身，不是能直接用的工具；按游戏口径（纯游戏
+    # 一律拦）拦；只拦这一条链接，不封 lets1up.com 整个域名
+    "https://lets1up.com/big-brain",
+    "https://www.lets1up.com/big-brain",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
