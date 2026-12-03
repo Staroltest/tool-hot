@@ -731,6 +731,12 @@
   "zh_oneliner": "组一支 AI 团队，每个智能体都有自己的电脑，能自己动手干活，不用你一步步盯着。",
   "zh_title": "aiteam.space：每个智能体都有一台电脑的 AI 团队"
  },
+ "https://aitexture.io": {
+  "en_oneliner": "Give your 3D models a new look: upload a model, describe the materials or add a reference image, and preview the textures before generating.",
+  "en_title": "Show HN: AI Texture – Texture existing 3D models from text or images",
+  "zh_oneliner": "上传现成的 3D 模型，用文字描述或参考图生成贴图，先在浏览器里预览效果再提交生成。",
+  "zh_title": "Show HN：AI Texture：给 3D 模型 AI 生成贴图"
+ },
  "https://aitia.causisresearch.com": {
   "en_oneliner": "A live causal engine that reads laws out of noisy data, tells cause from coincidence, and keeps learning in constant memory.",
   "en_title": "Show HN: We built a causal engine from zero that learns in constant memory",
@@ -1732,6 +1738,12 @@
   "en_title": "Blur Image",
   "zh_oneliner": "在线给照片局部打码：框选人脸、车牌或文字，模糊、马赛克或纯色遮挡都能调，处理完直接下载。",
   "zh_title": "Blur Image：在线图片打码工具"
+ },
+ "https://blurphoto.app": {
+  "en_oneliner": "Blur faces, license plates and private details right in your browser — AI finds faces automatically, or paint, draw shapes and add emoji yourself. Photos never leave your device.",
+  "en_title": "Show HN: Blur Photo Online",
+  "zh_oneliner": "上传照片，AI 自动找到人脸打码，也能自己画笔、画形状或贴表情遮住车牌和隐私细节，全程在浏览器本地处理不上传。",
+  "zh_title": "Show HN：Blur Photo：在线图片打码"
  },
  "https://board.blink.cash": {
   "en_oneliner": "Describe a trade in plain words, see its rules as blocks, and run it right in the browser.",
@@ -7078,6 +7090,12 @@
   "en_title": "DocTranslator",
   "zh_oneliner": "整篇文档拿来翻译，变的只是语言，排版和内容都原样保留。",
   "zh_title": "DocTranslator：文档翻译器"
+ },
+ "https://doesitquantum.com": {
+  "en_oneliner": "Search 458 pieces of software and services to see whether they support post-quantum key exchange — and how.",
+  "en_title": "Show HN: Post-Quantum Searchable List",
+  "zh_oneliner": "查 458 款软件和服务的后量子加密支持情况，一搜就知道它用没用上后量子密钥交换。",
+  "zh_title": "Show HN：Does It Quantum：后量子支持查询"
  },
  "https://dohodnuto.com/en": {
   "en_oneliner": "Agree the scope and pay for extra project work up front, so no additional work ends up done for free.",

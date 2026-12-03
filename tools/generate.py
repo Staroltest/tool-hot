@@ -4369,6 +4369,18 @@ BLOCKED_URLS = {
     # 用的工具，按游戏口径一律拦；只拦这一条链接，不封 pages.dev
     # 整个域名
     "https://advent-of-networks.pages.dev",
+    # 2026-12-04 01:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Die Shot（dieshot.io）是 3D 芯片知识问答游戏（“Test your nerd
+    # knowledge”、按 PTS 计分，从主板逐级放大到原子层级答题），玩
+    # 的是游戏本身，不是能直接用的工具，按游戏口径一律拦；Audio
+    # Siblings（audiosiblings.com）是按 Spotify Wrapped 找听歌品味
+    # 相同的人并聊天的配对站，与 12-03 21:37 轮已封的 Music Twin /
+    # audiotwinfinder 同类，娱乐配对、不是工具；两条都只拦精确链
+    # 接，不封域名
+    "https://dieshot.io",
+    "https://www.dieshot.io",
+    "https://audiosiblings.com",
+    "https://www.audiosiblings.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
