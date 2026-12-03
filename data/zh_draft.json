@@ -20224,5 +20224,47 @@
   "en_oneliner": "Turn your 2027 goals into a bingo card — generate it free in the browser with no sign-up, then check goals off as you hit them.",
   "zh_title": "Get Bingo Card：免注册的 2027 目标宾果卡生成器",
   "zh_oneliner": "把 2027 年的小目标填进一张宾果卡，免注册就能在线生成，边完成边打勾，玩着把一年过完。"
+ },
+ "https://clipzo.studio/?ref=producthunt": {
+  "zh_title": "CLIPZO",
+  "zh_oneliner": "一句话就能让任何东西动起来，在线生成动画短片。",
+  "en_title": "CLIPZO",
+  "en_oneliner": "Animate anything with a single sentence — turn a prompt into a moving clip, right in the browser."
+ },
+ "https://getaera.app/?ref=producthunt": {
+  "zh_title": "Aera",
+  "zh_oneliner": "为你组建一支 AI 智能体小队，在浏览器里接手真正的工作。",
+  "en_title": "Aera",
+  "en_oneliner": "A team of AI agents, built for you, that gets real work done in the browser."
+ },
+ "https://silixon.io/?ref=producthunt": {
+  "zh_title": "siliXon",
+  "zh_oneliner": "跟 ChatGPT 或 Claude 聊天就能设计电路板，还能直接下单打板。",
+  "en_title": "siliXon",
+  "en_oneliner": "Design circuit boards by chatting with ChatGPT or Claude, then order them made."
+ },
+ "https://www.fetchpins.com/pinterest-to-mp3": {
+  "zh_title": "FetchPins",
+  "zh_oneliner": "把 Pinterest 上的音频一键存成 MP3，免费、不用装应用。",
+  "en_title": "FetchPins",
+  "en_oneliner": "Save audio from Pinterest as MP3, free and with nothing to install."
+ },
+ "https://www.backdropagent.com/?ref=producthunt": {
+  "zh_title": "Backdrop",
+  "zh_oneliner": "给任何工作流配一个 AI 同事，在浏览器里搭好就能用。",
+  "en_title": "Backdrop",
+  "en_oneliner": "Create AI coworkers for any workflow, right in the browser."
+ },
+ "https://www.spherex.space/?ref=producthunt": {
+  "zh_title": "SPHEREx Space",
+  "zh_oneliner": "翻看 NASA 红外巡天图像，找出移动的天体，亲手参与寻找第九行星。",
+  "en_title": "SPHEREx Space",
+  "en_oneliner": "Flip through NASA's infrared sky images and spot what moves — help hunt for Planet Nine, right in the browser."
+ },
+ "https://screensizecomparison.org/tools/monitor-desk-layout": {
+  "zh_title": "Screen Size Comparison：两台显示器能不能放上你的桌子",
+  "zh_oneliner": "拖一拖就能算出两台显示器摆在桌上占多大地方，买之前先量好。",
+  "en_title": "Screen Size Comparison – Will two monitors fit on my desk?",
+  "en_oneliner": "See whether two monitors will fit on your desk before you buy — drag them into place and check."
  }
 }

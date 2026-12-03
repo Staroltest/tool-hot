@@ -4218,6 +4218,56 @@ BLOCKED_URLS = {
     # 是游戏本身，不是能直接用的工具；按游戏口径（纯游戏一律拦）拦；
     # 只拦这一条链接，不封域名
     "https://turtlenoir.com",
+    # 2026-12-03 16:07 CST 轮热点榜/时间线自查补封（浏览器实测确认）：
+    # Lexi's World（lexisworld.org）是儿童文字游戏（输入单词变出动物、
+    # “Kids use words as spells”），纯游戏、不是能直接用的工具，按游戏
+    # 口径一律拦；Muse Charm（meta.com/muse-charm）是 Meta $299 硬件
+    # 挂件的产品营销页（“Meet Muse Charm, the first device made for
+    # Muse”），页上没有能直接用的在线工具，按收录标准拦；SocialTap
+    # （socialtap.dev）是纯社交媒体数据 API 平台（“One API key works on
+    # every platform”、319 个接口），访客须写代码调接口才能用，不是
+    # 浏览器里能直接用的工具，按“不收纯 API 平台”口径拦；athletedata
+    # MCP（athletedata.health/mcp）是接进 Claude/ChatGPT 的 MCP 服务器
+    # 售卖页，工具本身不在该页上直接用，只拦这一条链接，域名不封；
+    # Capstacker（capstacker.io/lp/producthunt）是高级人才招聘中介
+    # 落地页（“Hire senior startup talent. Pay on results.”），站上没有
+    # 能直接用的工具，是服务不是工具；Wiro AI（wiro.ai）是纯 AI 模型
+    # API 平台（“One API. Run AI in production.”、curl 调接口），不是
+    # 浏览器里能直接用的工具，按“不收纯 API 平台”口径拦；各只拦下列
+    # 精确链接，不封整个域名
+    "https://lexisworld.org/?ref=producthunt",
+    "https://lexisworld.org",
+    "https://www.lexisworld.org/?ref=producthunt",
+    "https://www.lexisworld.org",
+    "https://www.meta.com/muse-charm/?ref=producthunt",
+    "https://www.meta.com/muse-charm",
+    "https://meta.com/muse-charm/?ref=producthunt",
+    "https://meta.com/muse-charm",
+    "https://socialtap.dev/?ref=producthunt",
+    "https://socialtap.dev",
+    "https://www.socialtap.dev/?ref=producthunt",
+    "https://www.socialtap.dev",
+    "https://www.athletedata.health/mcp?ref=producthunt",
+    "https://www.athletedata.health/mcp",
+    "https://athletedata.health/mcp?ref=producthunt",
+    "https://athletedata.health/mcp",
+    "https://capstacker.io/lp/producthunt/?ref=producthunt",
+    "https://capstacker.io/lp/producthunt",
+    "https://www.capstacker.io/lp/producthunt/?ref=producthunt",
+    "https://www.capstacker.io/lp/producthunt",
+    "https://wiro.ai/?ref=producthunt",
+    "https://wiro.ai?ref=smollaunch",
+    "https://wiro.ai",
+    "https://www.wiro.ai/?ref=producthunt",
+    "https://www.wiro.ai?ref=smollaunch",
+    "https://www.wiro.ai",
+    # 2026-12-03 16:07 CST 轮补封（浏览器实测确认）：ExtraOrbital
+    # （extraorbital.dev）是给编程智能体配云资源的 CLI/MCP 产品
+    # （“npx extraorbital provision”、接 MCP 发布应用），须在本地
+    # 跑命令、不是浏览器里能直接用的工具，按“不收需要下载安装/
+    # 自托管的工具”口径拦；只拦根地址这一条精确链接，不封整个域名
+    "https://extraorbital.dev",
+    "https://www.extraorbital.dev",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
