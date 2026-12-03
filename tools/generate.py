@@ -2168,6 +2168,11 @@ BLOCKED_DOMAINS = {
     # framework 规则（2026-12-03 07:37 CST 轮：Look 已进热点榜第 3 条，
     # 浏览器实测确认）
     "box2unlock.github.io",
+    # 2026-12-03 21:07 CST 轮实测封禁：SoftBrixAI（softbrixai.com）
+    # 是 AI 软件开发公司营销页（“Custom AI Software Development
+    # Company”、接单做企业级 AI 应用），站上没有能直接用的工具，
+    # 按收录标准封整个域名；本轮已混入热点榜与当日时间线
+    "softbrixai.com", "www.softbrixai.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -4276,6 +4281,12 @@ BLOCKED_URLS = {
     # 自托管的工具”口径拦；只拦根地址这一条精确链接，不封整个域名
     "https://extraorbital.dev",
     "https://www.extraorbital.dev",
+    # 2026-12-03 21:07 CST 轮实测封禁：SentraShield Security
+    # （alpha.webuilder.me/site/sentrashield-security）是网络安全
+    # 服务公司营销页（网络安全、加密、7×24 监控、事件响应，接单
+    # 服务），站上没有能直接用的工具；webuilder.me 是建站平台，
+    # 只拦这一条精确链接，不封整个域名；本轮已混入热点榜
+    "https://alpha.webuilder.me/site/sentrashield-security",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
