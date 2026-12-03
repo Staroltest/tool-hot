@@ -2183,6 +2183,13 @@ BLOCKED_DOMAINS = {
     # £499/年起），站上没有访客点开能直接用的工具，按纯 API/MCP
     # 平台口径封整个域名；两条本轮都已混入热点榜
     "depthfield.photo", "api.sisoco.co.uk",
+    # 2026-12-04 06:37 CST 轮：浏览器实测确认——
+    # kapoof.app 是 macOS 桌面应用 Kapoof 的官网（"Kapoof for Mac"、
+    # 须 macOS 26+、一次性买断、要 Accessibility 与 Screen Recording
+    # 权限），给 Mac 窗口加关闭动画的本地应用，须下载安装才能用，
+    # 不是浏览器里能直接用的工具；首页被 Cloudflare 挑战页挡住，
+    # 实测看不到安装信号才漏网；本轮已混入热点榜
+    "kapoof.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
