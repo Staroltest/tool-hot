@@ -20266,5 +20266,11 @@
   "zh_oneliner": "拖一拖就能算出两台显示器摆在桌上占多大地方，买之前先量好。",
   "en_title": "Screen Size Comparison – Will two monitors fit on my desk?",
   "en_oneliner": "See whether two monitors will fit on your desk before you buy — drag them into place and check."
+ },
+ "https://aggiii.com/ai-image-editor": {
+  "zh_title": "Aggiii AI 图片编辑器：用一句话改图",
+  "zh_oneliner": "上传照片，用一句话说出想改的地方，几秒内得到改好的图，换背景、去杂物、修人像都在浏览器里完成。",
+  "en_title": "Aggiii AI Image Editor",
+  "en_oneliner": "Upload a photo, describe the edit in plain words, and get the finished image in seconds — swap backgrounds, remove clutter, and retouch portraits, all in the browser."
  }
 }
