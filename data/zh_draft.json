@@ -20200,5 +20200,29 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://adventcalendars.io": {
+  "en_title": "Advent Calendar filled by your friends",
+  "en_oneliner": "Build an online advent calendar and invite friends to fill each day with a note or surprise — open one door a day as Christmas counts down.",
+  "zh_title": "Advent Calendar：朋友为你填满的倒数日历",
+  "zh_oneliner": "做一份在线倒数日历，邀请朋友们每天往里面塞一张小纸条或惊喜，圣诞倒数每天开一格。"
+ },
+ "https://adventmyfriend.org": {
+  "en_title": "A free advent calendar your friends fill with notes",
+  "en_oneliner": "Make a free advent calendar and let friends fill each day with a note — open one door at a time to reveal their surprises.",
+  "zh_title": "Advent My Friend：朋友写纸条的免费倒数日历",
+  "zh_oneliner": "免费做一份倒数日历，让朋友们往每一天里写留言，到日子逐格打开收惊喜。"
+ },
+ "https://seasonalcolorpalette.io": {
+  "en_title": "Copyable hex palettes for all 12 seasonal color types",
+  "en_oneliner": "Ready-made palettes for all 12 seasonal color types, each with copyable HEX values — click any swatch to grab its code.",
+  "zh_title": "Seasonal Color Palette：12 类季节色型的可复制色卡",
+  "zh_oneliner": "按春夏秋冬 12 种季节色型整理好的配色方案，每个颜色都给 HEX 值，点一下就能复制走。"
+ },
+ "https://getbingocard.com": {
+  "en_title": "Get Bingo Card – free 2027 goal bingo card maker, no sign-up",
+  "en_oneliner": "Turn your 2027 goals into a bingo card — generate it free in the browser with no sign-up, then check goals off as you hit them.",
+  "zh_title": "Get Bingo Card：免注册的 2027 目标宾果卡生成器",
+  "zh_oneliner": "把 2027 年的小目标填进一张宾果卡，免注册就能在线生成，边完成边打勾，玩着把一年过完。"
  }
 }
