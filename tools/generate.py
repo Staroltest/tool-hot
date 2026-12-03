@@ -4160,6 +4160,13 @@ BLOCKED_URLS = {
     # 站，按“只收工具网站”口径拦；只拦这一条链接，不封整个
     # lambda-url 域名
     "https://tn5pccgxedjlvjdjcftiahbawa0ipfpc.lambda-url.ap-southeast-2.on.aws",
+    # 2026-12-03 13:37 CST 轮热点榜自查补封（来源摘要自述确认）：
+    # Yohane Linux（yohanelinux.com）是 Libniji 项目的最小 Linux 发行版，
+    # 自述为“fully operational distribution”，用的是下载安装的操作系统，
+    # 不是点开就能在浏览器里用的工具网站，按“需要下载安装的不算”口径拦；
+    # 只拦这一条链接，不封域名
+    "http://yohanelinux.com",
+    "https://yohanelinux.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
