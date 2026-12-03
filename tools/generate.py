@@ -2544,6 +2544,51 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-03 14:37 CST 轮自查补封（续，Ignlab 批量到货抽查，curl 实测确认）：
+    # Anime Champions X Wiki（animechampionsx.app）是 Roblox 游戏的
+    # 粉丝攻略站（代码、角色掉率、梯榜、任务指南），游戏资讯页、不
+    # 是工具；distribution.tech 是帮 AI/SaaS 产品约创作者做发布
+    # 推广的中介服务（按人约稿、签计划），访客不能直接上手用工具；
+    # Grok Bot Cases（grokbotcases.com）是 Grok Bot 模板与工作流
+    # 的目录站（54 条分门别类），目录页不收；Doom Scroll Krillion
+    # 是 7 题冷门答案竞猜游戏，Merge 2048 Hex 是六边形 2048 拼图
+    # 游戏，game9.ai 是 50 款在线小游戏合集，纯游戏按游戏口径一律拦；
+    # Jungle Security（inthejungle.net）是应用安全平台但只开放
+    # 候补名单（Join the waitlist），进不去、没法直接用；RateThe.Place
+    # 是卖实体 QR/NFC 好评牌的商店页，站上没有能直接用的工具；
+    # 各只拦这一条精确链接，不封整个域名
+    "https://animechampionsx.app",
+    "https://www.animechampionsx.app",
+    "https://distribution.tech",
+    "https://www.distribution.tech",
+    "https://grokbotcases.com",
+    "https://www.grokbotcases.com",
+    "https://doomscrillionguide.com",
+    "https://www.doomscrillionguide.com",
+    "https://merge2048hex.com",
+    "https://www.merge2048hex.com",
+    "https://game9.ai",
+    "https://www.game9.ai",
+    "https://inthejungle.net",
+    "https://www.inthejungle.net",
+    "https://ratethe.place",
+    "https://www.ratethe.place",
+    "https://ratethe.place/pl",
+    # 2026-12-03 14:37 CST 轮自查补封（curl 实测确认）：
+    # Pool Club Live（wavedash.com/games/pool-club-live）是免费 3D
+    # 台球浏览器游戏（“A 3D pool game… spin, swerve, throw, cushion
+    # rebounds”），纯游戏、不是能直接用的工具，按游戏口径一律拦；
+    # Quilzo（quilzo.io）是自托管 AI 智能体平台（“self-hosted…
+    # in one Go binary”），须下载部署才能用，不是浏览器里能直接用
+    # 的工具，按收录标准一律拦；pixels.vedasdixit.com/about 是个人
+    # 作品集的 About 简介页（“About | Vedas Dixit”），不是工具；
+    # 各只拦这一条精确链接，不封整个域名
+    "https://wavedash.com/games/pool-club-live",
+    "https://www.wavedash.com/games/pool-club-live",
+    "https://quilzo.io",
+    "https://www.quilzo.io",
+    "https://pixels.vedasdixit.com/about",
+    "https://www.pixels.vedasdixit.com/about",
     # 2026-12-03 02:37 CST 轮自查补封：
     # The Royal Game of Ur（goarcade.games/ur）是 4500 年历史的乌尔王棋
     # 3D 浏览器版，纯游戏、不是能直接用的工具，按游戏口径一律拦；
