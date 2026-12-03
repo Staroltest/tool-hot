@@ -2535,6 +2535,14 @@ BLOCKED_EXACT = {
     # 标题门同步加 offline + 平台规则
     "rivetcards.com",
     "www.rivetcards.com",
+    # 2026-12-03 19:37 CST 轮自查补封（浏览器实测确认）：
+    # Linkjob AI（linkjob.ai）是“隐形 AI 面试助手”桌面应用（站方自述
+    # “Linkjob AI's desktop window”“Invisible in Dock”“Invisible in
+    # Activity Monitor”、Zoom 桌面端须另行设置），须下载安装才能用，
+    # 不是浏览器里能直接用的工具；且卖点是面试中绕过监考检测，属作弊
+    # 工具；整站就是这一个桌面应用的营销页，根域与 www 一起封
+    "linkjob.ai",
+    "www.linkjob.ai",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
