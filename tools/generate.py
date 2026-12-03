@@ -2525,6 +2525,16 @@ BLOCKED_EXACT = {
     "assettycoon.com",
     "www.assettycoon.com",
     "keytone.ravixstudio.com",
+    # 2026-12-03 10:07 CST 轮自查补封（浏览器实测确认）：
+    # RivetCards（rivetcards.com）是 iPhone/iPad 离线抽认卡应用
+    # （站方自述“Native for iPhone & iPad”“Scan … to install
+    # RivetCards from the App Store”“Free download · Pro $14.99
+    # once · iOS 17+”），须从 App Store 下载安装才能用；站上只有
+    # 一个示例牌组的浏览器演示、不是工具本身，实测豁免被这句演示
+    # 文案触发误放行；整站就是这一个应用的营销页，根域与 www 一起封；
+    # 标题门同步加 offline + 平台规则
+    "rivetcards.com",
+    "www.rivetcards.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -4329,6 +4339,15 @@ _TITLE_BLOCK_RES = [
         # 离线验过全库 6742 条，只多拦 SwiphtNum、AgentDE、Shotbox、
         # Nox、KeyTone 5 条桌面应用，0 误伤）
         r"\bnative\s+(macos|mac|windows|ios|android|linux)\b",
+        # “Offline + 平台”（如“Offline iOS/iPadOS FSRS-6 flashcards”）：
+        # “离线”后跟平台名只会指原生桌面/手机应用（离线能力是原生应用的
+        # 卖点，网页工具标题里不会这样写）；RivetCards 的“iOS/iPadOS”
+        # 后跟的是 FSRS-6、不是 app 类词，上面那条拦不住（2026-12-03
+        # 10:07 CST 轮，RivetCards 已进热点榜；离线验过全库 6827 条，
+        # 只多拦 PhotoPills 记账 iPhone 应用、zhenzhu.app 离线 macOS
+        # 词典、oozoofrog 离线 iOS/Mac 阅读器、DayWheel 离线 Mac 菜单栏
+        # 应用、RivetCards 5 条原生应用，0 误伤）
+        r"\boffline\s+(ios|ipados|iphone|ipad|android|macos|mac|windows)\b",
         r"\b(desktop|mobile)\s+(app|application|version|edition|client|software)\b",
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
