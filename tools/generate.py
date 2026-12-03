@@ -2558,6 +2558,22 @@ BLOCKED_EXACT = {
     # 工具；整站就是这一个桌面应用的营销页，根域与 www 一起封
     "linkjob.ai",
     "www.linkjob.ai",
+    # 2026-12-04 04:37 CST 轮自查补封（页面实测确认）：
+    # KestrelLock（kestrellock.com）是 Windows 桌面隐私工具套件
+    # （站方自述“100% Offline Windows Utilities”“Pay Once, Own
+    # Forever”、SoftwareApplication schema 标价 $1.99–$149），须下载
+    # 安装才能用，不是浏览器里能直接用的工具；标题“Offline,
+    # one-time-purchase Windows privacy utilities”里平台词与 utilities
+    # 中间隔了 privacy，标题门拦不住，标题门同步加“平台 + 一词 +
+    # utilities”规则；整站就是这一个桌面应用的营销页，根域与 www 一起封
+    "kestrellock.com",
+    "www.kestrellock.com",
+    # PKU Simulator（pkusimulator.com）是北大校园写实 3D 模拟漫游
+    # （“PKU Simulator 燕园情”、加载后进校园场景），是游戏/互动体验，
+    # 不是能直接用的工具；按游戏口径（纯游戏一律拦）封禁；整站就是这
+    # 一个模拟器，只拦这一 host
+    "pkusimulator.com",
+    "www.pkusimulator.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -4579,17 +4595,25 @@ _TITLE_BLOCK_RES = [
         # 网页工具标题里不会出现“on Mac”（2026-11-18 08:07 CST 轮：MacAudio；
         # 离线验过 522 条在榜条目，只拦 MacAudio 一条，0 误伤）
         r"\bon\s+mac\b",
-        # “平台 + editor”（如“Show HN: DepthField Photo – a Mac photo
+        # “平台 + editor/utilities”（如“Show HN: DepthField Photo – a Mac photo
         # editor that knows what you clicked”）：平台名后跟 editor 只会指
         # 该平台的原生桌面编辑器，网页版编辑器标题里不会这样写；“Mac photo
-        # editor”中间隔了 photo，另加一条“平台 + 一词 + editor”（2026-12-04
+        # editor”中间隔了 photo，另加一条“平台 + 一词 + editor/utilities”（2026-12-04
         # 00:07 CST 轮：DepthField Photo 已进热点榜，浏览器实测确认为 Mac
         # 桌面修图应用——"run on your Mac"、Core ML/Apple Neural Engine、
         # 14 天试用后一次性买断；域名门同步封 depthfield.photo；离线验过
         # 全库 7014 条，第二条只多拦 DepthField 这一条，0 误伤）
         r"\b(mac|macos|windows|ios|android|linux)\s+"
-        r"(app|assistant|client|software|version|edition|dictation|editor)\b",
-        r"\b(mac|macos|windows|ios|android|linux)\s+\w+\s+editor\b",
+        r"(app|assistant|client|software|version|edition|dictation|editor|utilities|utility)\b",
+        # “平台 + 一词 + editor/utilities”（如“Show HN: DepthField Photo – a
+        # Mac photo editor that knows what you clicked”、“Offline,
+        # one-time-purchase Windows privacy utilities”）：平台名后隔一词
+        # 跟 editor/utilities 只会指该平台的原生桌面编辑器/工具套件，网页版
+        # 编辑器标题里不会这样写；2026-12-04 04:37 CST 轮：KestrelLock 已进
+        # 热点榜，浏览器实测确认为 Windows 桌面隐私工具套件——“100% Offline
+        # Windows Utilities”、一次性买断 $1.99–$149；域名门同步封
+        # kestrellock.com；离线验过全库 7060 条，只多拦 KestrelLock 这一条，0 误伤
+        r"\b(mac|macos|windows|ios|android|linux)\s+\w+\s+(editor|utilities|utility)\b",
         # “Mac Mini 应用”（如“Build native Mac Mini apps”）：“Mac Mini”
         # 中间隔了 Mini，上面那条拦不住；Mac Mini 只能指苹果硬件，网页工具
         # 标题里不会出现（2026-11-17 02:40 CST 轮：View）

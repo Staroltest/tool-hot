@@ -143,6 +143,12 @@
   "zh_oneliner": "让 Linux 笔记本跑 AI 辅助开发更顺手，从系统调校到工具配置都讲到了。",
   "zh_title": "为 AI 辅助开发调校 Linux 笔记本"
  },
+ "https://a2olitedance.com": {
+  "en_oneliner": "Upload one or two photos, pick a choreography, and AI puts you into a neon-style K-pop dance video, ready to post as a vertical short.",
+  "en_title": "A2O Lite Dance",
+  "zh_oneliner": "上传一两张照片，选一段编舞，AI 把你放进霓虹风 K-pop 舞蹈视频里，竖屏成片可直接发短视频平台。",
+  "zh_title": "A2O Lite Dance：照片生成霓虹风 K-pop 舞蹈视频"
+ },
  "https://a2oliteneon.com": {
   "en_oneliner": "Turn two photos into a 15-second synchronized duo dance video in the A2O LITE NEON style, portrait or landscape, ready to download as an MP4.",
   "en_title": "A2O LITE NEON",
@@ -959,6 +965,12 @@
   "zh_oneliner": "不用填长表格，边聊边把收入、储蓄、开销和房子说清楚，它就逐年推演你的财务计划在各种市场走势下撑不撑得住。",
   "zh_title": "Goldcrest：聊着天填完的家庭财务模型"
  },
+ "https://app.getprovably.com": {
+  "en_oneliner": "Put a policy firewall on AI agent spending: payments go through proof-checked escrow and human approval, with automatic refunds on failed proof and fully auditable spend.",
+  "en_title": "Provably",
+  "zh_oneliner": "给 AI 智能体的花销设政策防火墙：付款先经托管验证、人工审批，失败自动退款，支出全程可查。",
+  "zh_title": "Provably：AI 智能体支付管控台"
+ },
  "https://app.markdownlogic.com/?ref=smollaunch": {
   "en_oneliner": "Write, organize, publish and share Markdown documents, all in the browser.",
   "en_title": "Markdown Logic: write and publish Markdown",
@@ -1498,6 +1510,12 @@
   "en_title": "Best MAGI-2: AI video generator with native sound",
   "zh_oneliner": "用文字、图片或参考图生成带对白、音效和音乐的 1080p 视频，画面声音一次成型。",
   "zh_title": "Best MAGI-2：带原生配音的 AI 视频生成器"
+ },
+ "https://bestugcvideo.com": {
+  "en_oneliner": "Paste a product link or upload photos, and AI writes the ad script, pairs it with a virtual presenter or hands-only demo, and renders a ready-to-post short video in minutes.",
+  "en_title": "BestUGC",
+  "zh_oneliner": "粘贴商品链接或上传照片，AI 写出带货脚本、配上虚拟主播或手部演示，几分钟生成可直接投放的短视频。",
+  "zh_title": "BestUGC：AI 生成电商带货短视频"
  },
  "https://bethe.one/meet-higher-self-ai": {
   "en_oneliner": "Talk with an AI version of your higher self to reflect, plan, and check in — turning coaching conversations into a daily habit.",
@@ -10967,6 +10985,12 @@
   "zh_oneliner": "把各处新出的应用收在一起，用向量检索加发现算法按你的兴趣推荐，想找值得看的新应用可以来翻翻。",
   "zh_title": "Looz：聚合各路应用的发现站"
  },
+ "https://looz.togoder.click/map.html": {
+  "en_oneliner": "An interactive, zoomable map of 17,000 Hacker News projects since 2001 — explore them visually and follow the connections.",
+  "en_title": "Show HN: A Map of 17,000 Projects on HN Since 2001",
+  "zh_oneliner": "把 2001 年以来 Hacker News 上的 1.7 万个项目画成一张可缩放、可点击的交互地图，顺着图找项目、看关联。",
+  "zh_title": "Show HN：2001 年以来 HN 上 1.7 万个项目的地图"
+ },
  "https://lorempdf.com": {
   "en_oneliner": "Generate blank-page or sample-text PDFs in one click, now with blank-page and text modes — handy for layout testing.",
   "en_title": "LoremPDF: Blank Pages and Text Mode",
@@ -15214,6 +15238,12 @@
   "en_title": "SubtitlePop",
   "zh_oneliner": "给视频生成逐词对齐的字幕，改好直接导出。",
   "zh_title": "SubtitlePop 字幕工具"
+ },
+ "https://subtitleremover.org": {
+  "en_oneliner": "Upload a video and AI erases burned-in subtitles, watermarks and on-screen text while rebuilding the background, and can swap in subtitles in another language.",
+  "en_title": "Subtitle Remover",
+  "zh_oneliner": "上传视频，AI 擦掉烧录字幕、水印和画面文字并补全背景，还能顺手换成另一种语言的字幕。",
+  "zh_title": "Subtitle Remover：AI 去除视频硬字幕"
  },
  "https://suchanek.name/texts/atheism": {
   "en_oneliner": "An online collection that lays out the atheist case systematically, arguing from philosophy and history for readers curious about the topic.",
@@ -20464,29 +20494,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://bestugcvideo.com": {
-  "en_title": "BestUGC",
-  "zh_title": "BestUGC：AI 生成电商带货短视频",
-  "zh_oneliner": "粘贴商品链接或上传照片，AI 写出带货脚本、配上虚拟主播或手部演示，几分钟生成可直接投放的短视频。",
-  "en_oneliner": "Paste a product link or upload photos, and AI writes the ad script, pairs it with a virtual presenter or hands-only demo, and renders a ready-to-post short video in minutes."
- },
- "https://a2olitedance.com": {
-  "en_title": "A2O Lite Dance",
-  "zh_title": "A2O Lite Dance：照片生成霓虹风 K-pop 舞蹈视频",
-  "zh_oneliner": "上传一两张照片，选一段编舞，AI 把你放进霓虹风 K-pop 舞蹈视频里，竖屏成片可直接发短视频平台。",
-  "en_oneliner": "Upload one or two photos, pick a choreography, and AI puts you into a neon-style K-pop dance video, ready to post as a vertical short."
- },
- "https://subtitleremover.org": {
-  "en_title": "Subtitle Remover",
-  "zh_title": "Subtitle Remover：AI 去除视频硬字幕",
-  "zh_oneliner": "上传视频，AI 擦掉烧录字幕、水印和画面文字并补全背景，还能顺手换成另一种语言的字幕。",
-  "en_oneliner": "Upload a video and AI erases burned-in subtitles, watermarks and on-screen text while rebuilding the background, and can swap in subtitles in another language."
- },
- "https://app.getprovably.com": {
-  "en_title": "Provably",
-  "zh_title": "Provably：AI 智能体支付管控台",
-  "zh_oneliner": "给 AI 智能体的花销设政策防火墙：付款先经托管验证、人工审批，失败自动退款，支出全程可查。",
-  "en_oneliner": "Put a policy firewall on AI agent spending: payments go through proof-checked escrow and human approval, with automatic refunds on failed proof and fully auditable spend."
  }
 }
