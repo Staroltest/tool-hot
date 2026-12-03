@@ -19930,5 +19930,17 @@
     "zh_oneliner": "和朋友一起做一份线上降临节日历：每人认领 24 天里的一天、写一句祝福，每天早上拆开一份惊喜，直到平安夜。",
     "en_title": "Make an Online Advent Calendar with Friends: One Day Each",
     "en_oneliner": "Make an online Advent calendar with friends: each person claims one of the 24 days and writes you a note, and you unwrap one surprise every morning until Christmas Eve."
+  },
+  "https://lobbyhotelai.com": {
+    "en_title": "Hotel Lobby AI",
+    "en_oneliner": "Turn two adult portraits into a 15-second AI rap duet in the orange Hotel Lobby studio, with original vocals or the classic remix soundtrack.",
+    "zh_title": "Hotel Lobby AI：把两张照片变成双人说唱视频",
+    "zh_oneliner": "上传两张成人肖像，AI 把你们放进橙色演播室，合唱一段 15 秒的原创说唱或经典混音视频。"
+  },
+  "https://arclab.app": {
+    "en_title": "Arclab",
+    "en_oneliner": "Practice AI-assisted coding interviews on a real codebase in the browser: fix tickets with an AI copilot, pass hidden CI tests, and get scored on how you work.",
+    "zh_title": "Arclab：在真实代码库上练 AI 辅助编程面试",
+    "zh_oneliner": "在浏览器里的真实代码库上做面试题：边用 AI 助手边修 bug、提 PR，过隐藏测试后按多项技能打分。"
   }
 }
