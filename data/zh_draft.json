@@ -19942,5 +19942,29 @@
     "en_oneliner": "Practice AI-assisted coding interviews on a real codebase in the browser: fix tickets with an AI copilot, pass hidden CI tests, and get scored on how you work.",
     "zh_title": "Arclab：在真实代码库上练 AI 辅助编程面试",
     "zh_oneliner": "在浏览器里的真实代码库上做面试题：边用 AI 助手边修 bug、提 PR，过隐藏测试后按多项技能打分。"
+  },
+  "https://aiarchgenerator.com": {
+    "zh_title": "AI 建筑设计渲染生成器",
+    "zh_oneliner": "把草图、CAD 图或照片变成逼真的建筑效果图，还能导出 3D 模型，免注册可先试一张。",
+    "en_title": "AI Architecture Design Generator",
+    "en_oneliner": "Turn sketches, CAD exports or photos into photorealistic building renders, with 3D mesh export; try one image as a guest, no sign-up needed."
+  },
+  "https://intervalplaylist.com": {
+    "zh_title": "Interval 运动音乐计时器",
+    "zh_oneliner": "按 Tabata 或 HIIT 的节奏拼一段带音乐提示的训练歌单，设定运动与休息间隔就能直接开练。",
+    "en_title": "Interval (FM) Playlist – Tabata and HIIT Playlist Creator",
+    "en_oneliner": "Build a Tabata or HIIT workout with timed music clips; set work and recovery intervals, run the timer, and share the playlist with every cue intact."
+  },
+  "https://twin.modulime.com": {
+    "zh_title": "Music Twin 音乐品味配对",
+    "zh_oneliner": "贴上你的 Spotify Wrapped 链接，就能找到和你听歌口味最像的人。",
+    "en_title": "Music Twin: Find Your Spotify Twin",
+    "en_oneliner": "Paste your Spotify Wrapped link to meet the people who listen like you."
+  },
+  "https://imgtosvg.app": {
+    "zh_title": "Imgtosvg 图片转矢量工作室",
+    "zh_oneliner": "在浏览器里把图片描摹成 SVG、PDF、DXF 或 EPS 矢量图，全程本地处理不上传，批量转换还能打包下载。",
+    "en_title": "Imgtosvg – Browser-Side Image-to-SVG Studio",
+    "en_oneliner": "Trace images into SVG, PDF, DXF or EPS vectors entirely in your browser with no uploads, plus batch conversion and palette editing."
   }
 }
