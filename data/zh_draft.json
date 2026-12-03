@@ -20314,5 +20314,11 @@
   "en_oneliner": "Detect the tempo of a full audio file right in the browser — open the page, pick a file, get the BPM, no install needed.",
   "zh_title": "BPM Finder：在线测音频节拍",
   "zh_oneliner": "直接在浏览器里测整段音频的 BPM，打开网页、选个音频文件就能出结果，不用安装。"
+ },
+ "https://www.outflo.io": {
+  "en_title": "OutFlo AI",
+  "en_oneliner": "AI-powered LinkedIn outreach for sales teams: manage multiple accounts in one place, send personalised messages, and handle all replies from a unified inbox to book more meetings.",
+  "zh_title": "OutFlo AI：AI 驱动的 LinkedIn 拓客平台",
+  "zh_oneliner": "用 AI 批量做 LinkedIn 拓客：多账号统一管理、自动写个性化私信、统一收件箱回消息，帮销售团队约到更多会议。"
  }
 }
