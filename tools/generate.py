@@ -2557,6 +2557,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-03 23:07 CST 轮自查补封（browser.open 实测确认）：
+    # AI Bubble Tracker（data.beetl.io/ai-bubble）是“AI 泡沫”数据
+    # 报道页：图表、解读与“系列文章第 2 篇”链接，本质是发表出来的
+    # 分析文章，不是访客能上手用的工具，按“不收文章、新闻”一律拦；
+    # 只拦这一条精确链接，不封 data.beetl.io 整个域名
+    "https://data.beetl.io/ai-bubble",
+    "https://www.data.beetl.io/ai-bubble",
     # 2026-12-03 14:37 CST 轮自查补封（续，Ignlab 批量到货抽查，curl 实测确认）：
     # Anime Champions X Wiki（animechampionsx.app）是 Roblox 游戏的
     # 粉丝攻略站（代码、角色掉率、梯榜、任务指南），游戏资讯页、不
