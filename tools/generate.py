@@ -2173,6 +2173,16 @@ BLOCKED_DOMAINS = {
     # Company”、接单做企业级 AI 应用），站上没有能直接用的工具，
     # 按收录标准封整个域名；本轮已混入热点榜与当日时间线
     "softbrixai.com", "www.softbrixai.com",
+    # 2026-12-04 00:07 CST 轮：浏览器实测确认——
+    # depthfield.photo 是 Mac 桌面修图应用 DepthField Photo 的官网
+    # （"run on your Mac"、Core ML/Apple Neural Engine、14 天试用后
+    # 一次性买断），须下载安装到 Mac 上才能用，不是浏览器里能直接
+    # 用的工具；标题门同步加“平台 + editor”规则
+    # api.sisoco.co.uk 是 Sisoco One 的官网：英国/欧盟公司核查的
+    # MCP 服务器与 API 平台（接 ChatGPT/Claude 或拿 API key 调接口，
+    # £499/年起），站上没有访客点开能直接用的工具，按纯 API/MCP
+    # 平台口径封整个域名；两条本轮都已混入热点榜
+    "depthfield.photo", "api.sisoco.co.uk",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2557,6 +2567,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 00:07 CST 轮自查补封（browser.open 实测确认）：
+    # PassControl 的 /hijack 页（passcontrol.vertias.eu/hijack）是
+    # “Hijack the agent” AI 智能体劫持挑战游戏（想办法让智能体花光
+    # €50 额度），纯游戏、不是能直接用的工具，按游戏口径一律拦；
+    # 只拦这一条精确链接，不封 passcontrol.vertias.eu 整个域名
+    "https://passcontrol.vertias.eu/hijack",
+    "https://www.passcontrol.vertias.eu/hijack",
     # 2026-12-03 23:07 CST 轮自查补封（browser.open 实测确认）：
     # AI Bubble Tracker（data.beetl.io/ai-bubble）是“AI 泡沫”数据
     # 报道页：图表、解读与“系列文章第 2 篇”链接，本质是发表出来的
@@ -4519,8 +4536,17 @@ _TITLE_BLOCK_RES = [
         # 网页工具标题里不会出现“on Mac”（2026-11-18 08:07 CST 轮：MacAudio；
         # 离线验过 522 条在榜条目，只拦 MacAudio 一条，0 误伤）
         r"\bon\s+mac\b",
+        # “平台 + editor”（如“Show HN: DepthField Photo – a Mac photo
+        # editor that knows what you clicked”）：平台名后跟 editor 只会指
+        # 该平台的原生桌面编辑器，网页版编辑器标题里不会这样写；“Mac photo
+        # editor”中间隔了 photo，另加一条“平台 + 一词 + editor”（2026-12-04
+        # 00:07 CST 轮：DepthField Photo 已进热点榜，浏览器实测确认为 Mac
+        # 桌面修图应用——"run on your Mac"、Core ML/Apple Neural Engine、
+        # 14 天试用后一次性买断；域名门同步封 depthfield.photo；离线验过
+        # 全库 7014 条，第二条只多拦 DepthField 这一条，0 误伤）
         r"\b(mac|macos|windows|ios|android|linux)\s+"
-        r"(app|assistant|client|software|version|edition|dictation)\b",
+        r"(app|assistant|client|software|version|edition|dictation|editor)\b",
+        r"\b(mac|macos|windows|ios|android|linux)\s+\w+\s+editor\b",
         # “Mac Mini 应用”（如“Build native Mac Mini apps”）：“Mac Mini”
         # 中间隔了 Mini，上面那条拦不住；Mac Mini 只能指苹果硬件，网页工具
         # 标题里不会出现（2026-11-17 02:40 CST 轮：View）

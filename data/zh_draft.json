@@ -1535,6 +1535,12 @@
   "zh_oneliner": "一篇讲 NvALT 复活的文章，回顾这款老牌 macOS 效率工具如何被重新带回人们视野。",
   "zh_title": "Bicycle for Your Mind：NvALT 的复兴"
  },
+ "https://bifura.ai": {
+  "en_oneliner": "Enter your URL for a free Agent Readiness score and see what AI assistants can — and can't — read on your website, starting with the most important fix.",
+  "en_title": "Bifura.ai",
+  "zh_oneliner": "输入网址就能免费测出 AI 就绪分数，看看 AI 助手能读到你网站的哪些内容、又有哪些读不到，先改最要紧的一项。",
+  "zh_title": "Bifura.ai：看看 AI 智能体眼中的你的网站"
+ },
  "https://bifura.ai/?ref=producthunt": {
   "en_oneliner": "See your website the way AI agents do.",
   "en_title": "Bifura: See Your Site as AI Agents Do",
@@ -7912,6 +7918,12 @@
   "en_title": "Fireply AI",
   "zh_oneliner": "在 X 上按你的说话风格自动写回复，刷到想回的帖子不用再绞尽脑汁想措辞。",
   "zh_title": "Fireply AI：替你回帖的 X 助手"
+ },
+ "https://firicon.vercel.app": {
+  "en_oneliner": "793 two-tone SVG icons ready to grab, plus matching SVG avatars generated from a name — icons and avatars in one place.",
+  "en_title": "Show HN: Firakit, 793 two-tone SVG icons and name-based SVG avatars",
+  "zh_oneliner": "793 个双色 SVG 图标随取随用，还能按名字生成配套的 SVG 头像，设计配图一次搞定。",
+  "zh_title": "Firakit：793 个双色 SVG 图标"
  },
  "https://firstreport.cc": {
   "en_oneliner": "Tracks breaking news across outlets, showing who published first and each outlet's bias on a publication timeline.",
@@ -14687,6 +14699,12 @@
   "zh_oneliner": "在浏览器里给坦克写行驶与开火算法，扔进大逃杀赛场和别人的坦克对战，比拼谁的代码能活到最后。",
   "zh_title": "AlgoTank：写算法指挥坦克打大逃杀"
  },
+ "https://snowglobe.ski": {
+  "en_oneliner": "Pick the best mountains and travel weeks by dates, snow conditions, budget and resort size, and see at a glance which trip gives you the most for your money.",
+  "en_title": "Show HN: Snowglobe.ski – A Ski and Snowboarding Trip Planner",
+  "zh_oneliner": "按时间、雪况、预算和滑雪场规模挑出最适合的雪山和出行周，行程怎么排最划算一目了然。",
+  "zh_title": "Snowglobe.ski：滑雪旅行规划器"
+ },
  "https://socialgtm.app": {
   "en_oneliner": "Social listening for X, Reddit, Hacker News, Bluesky, and LinkedIn: find people asking for a tool like yours, reply in your voice, and track every lead.",
   "en_title": "SocialGTM – Find your first customers in conversations on social",
@@ -14890,6 +14908,12 @@
   "en_title": "sqseo.com: Search Query SEO and GEO Research",
   "zh_oneliner": "查搜索词的 SEO 和 AI 搜索（GEO）表现，看看你的内容在搜索引擎和 AI 回答里排第几。",
   "zh_title": "sqseo.com：搜索词 SEO 与 GEO 研究工具"
+ },
+ "https://squidmaps.io": {
+  "en_oneliner": "Draw points, routes and areas on a clean basemap, give every place a story, and publish the map as a link anyone can open — no account needed to try it first.",
+  "en_title": "Show HN: Squidmaps – make web maps without code and publish them instantly",
+  "zh_oneliner": "在干净的底图上画点、连线、圈范围，给每个地点写上故事，做好一键发布成链接，不用账号也能先上手试。",
+  "zh_title": "Squidmaps：不用写代码做网页地图"
  },
  "https://squire.so/?ref=producthunt": {
   "en_oneliner": "Hire a team of AI employees that run on the Claude Code or Codex plan you already pay for — they work in the cloud on a schedule and report back.",
