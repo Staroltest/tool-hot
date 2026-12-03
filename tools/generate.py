@@ -7969,11 +7969,13 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
           f'<meta property="og:description" content="{esc(description)}">\n'
           f'<meta property="og:type" content="{og_type}">\n'
           f'<meta property="og:url" content="{esc(canon)}">\n'
-          f'<meta property="og:image" content="{site_url}/favicon.svg">\n'
-          f'<meta name="twitter:card" content="summary">\n'
+          f'<meta property="og:image" content="{site_url}/og.png">\n'
+          f'<meta property="og:image:width" content="1200">\n'
+          f'<meta property="og:image:height" content="630">\n'
+          f'<meta name="twitter:card" content="summary_large_image">\n'
           f'<meta name="twitter:title" content="{esc(title)}">\n'
           f'<meta name="twitter:description" content="{esc(description)}">\n'
-          f'<meta name="twitter:image" content="{site_url}/favicon.svg">\n')
+          f'<meta name="twitter:image" content="{site_url}/og.png">\n')
     ld = {"@context": "https://schema.org", "@type": "WebSite",
           "name": _name(site, lang),
           "url": site_url + "/en/" if lang == "en" else site_url,
