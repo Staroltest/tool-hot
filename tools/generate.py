@@ -2583,6 +2583,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 05:37 CST 轮自查补封（browser.open 实测确认）：
+    # The Promised Pawn（chess67.com/promised-pawn）是“通过冒险游戏学
+    # 国际象棋”的纯游戏：访客扮演棋子过关，本质是游戏、不是点开就能
+    # 用的工具；学棋不改变它是游戏的属性（同 Kakurenbo 学假名 Wordle
+    # 的判例），按游戏口径一律拦；只拦这一条精确链接，不封 chess67.com
+    # 整个域名
+    "https://chess67.com/promised-pawn",
+    "https://www.chess67.com/promised-pawn",
     # 2026-12-04 03:37 CST 轮自查补封（浏览器实测确认）：
     # MicroReel（microreel-beta.vercel.app）是 Chrome 扩展的落地页/
     # 宣传页：主按钮“Add to Chrome”、三步里第一步就是“Install
