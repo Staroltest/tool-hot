@@ -2567,6 +2567,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 02:37 CST 轮自查补封（browser.open 实测确认）：
+    # Eupoiia Daily 10（eupoiia.org/daily-10）是“两人中谁对公共利益
+    # 贡献更大”的每日投票游戏：左右滑动选卡、Elo 计分，本质是竞猜/
+    # 投票游戏，访客不能上手用任何工具，按游戏口径一律拦；只拦这一条
+    # 精确链接，不封 eupoiia.org 整个域名
+    "https://eupoiia.org/daily-10",
+    "https://www.eupoiia.org/daily-10",
     # 2026-12-04 01:07 CST 轮自查补封（browser.open 实测确认）：
     # Mexico Residency Guide 的 /consulates 页（mexico-residency-guide.vercel.app/consulates）
     # 是“各领事馆收入要求对照表”：一张静态数据表加解读，本质是指南/资讯页，

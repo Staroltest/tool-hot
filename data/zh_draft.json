@@ -20464,5 +20464,29 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://bestugcvideo.com": {
+  "en_title": "BestUGC",
+  "zh_title": "BestUGC：AI 生成电商带货短视频",
+  "zh_oneliner": "粘贴商品链接或上传照片，AI 写出带货脚本、配上虚拟主播或手部演示，几分钟生成可直接投放的短视频。",
+  "en_oneliner": "Paste a product link or upload photos, and AI writes the ad script, pairs it with a virtual presenter or hands-only demo, and renders a ready-to-post short video in minutes."
+ },
+ "https://a2olitedance.com": {
+  "en_title": "A2O Lite Dance",
+  "zh_title": "A2O Lite Dance：照片生成霓虹风 K-pop 舞蹈视频",
+  "zh_oneliner": "上传一两张照片，选一段编舞，AI 把你放进霓虹风 K-pop 舞蹈视频里，竖屏成片可直接发短视频平台。",
+  "en_oneliner": "Upload one or two photos, pick a choreography, and AI puts you into a neon-style K-pop dance video, ready to post as a vertical short."
+ },
+ "https://subtitleremover.org": {
+  "en_title": "Subtitle Remover",
+  "zh_title": "Subtitle Remover：AI 去除视频硬字幕",
+  "zh_oneliner": "上传视频，AI 擦掉烧录字幕、水印和画面文字并补全背景，还能顺手换成另一种语言的字幕。",
+  "en_oneliner": "Upload a video and AI erases burned-in subtitles, watermarks and on-screen text while rebuilding the background, and can swap in subtitles in another language."
+ },
+ "https://app.getprovably.com": {
+  "en_title": "Provably",
+  "zh_title": "Provably：AI 智能体支付管控台",
+  "zh_oneliner": "给 AI 智能体的花销设政策防火墙：付款先经托管验证、人工审批，失败自动退款，支出全程可查。",
+  "en_oneliner": "Put a policy firewall on AI agent spending: payments go through proof-checked escrow and human approval, with automatic refunds on failed proof and fully auditable spend."
  }
 }
