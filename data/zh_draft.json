@@ -19900,5 +19900,11 @@
     "zh_oneliner": "在本地运行 AI 智能体，每一步操作都要经过你的批准并留下签名回执，适合想把 Agent 牢牢握在自己手里的人。",
     "en_title": "Show HN: RailCall – Local-first agent runtime with approvals and signed receipts",
     "en_oneliner": "Run AI agents locally, with every action approved by you and sealed with a signed receipt — for those who want their agents firmly in their own hands."
+  },
+  "https://shadcndraw.com": {
+    "en_title": "Show HN: Shadcn Draw – Mockup web apps using Excalidraw and Shadcn/UI components",
+    "en_oneliner": "Sketch web app mockups on an Excalidraw canvas with ready-made shadcn/ui components — a quick wireframe before you start building, no Figma needed.",
+    "zh_title": "Shadcn Draw：用 Excalidraw 手绘 Shadcn 风格网页原型",
+    "zh_oneliner": "在 Excalidraw 画布上直接拖出 shadcn/ui 组件，手绘出网页线框稿，跳过 Figma 也能先把页面结构想清楚。"
   }
 }
