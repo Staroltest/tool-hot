@@ -2567,6 +2567,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 01:07 CST 轮自查补封（browser.open 实测确认）：
+    # Mexico Residency Guide 的 /consulates 页（mexico-residency-guide.vercel.app/consulates）
+    # 是“各领事馆收入要求对照表”：一张静态数据表加解读，本质是指南/资讯页，
+    # 访客不能上手用工具（页内虽链了一个计算器，但本页本身不是工具），
+    # 按“不收文章、新闻、指南页”一律拦；只拦这一条精确链接，
+    # 不封 mexico-residency-guide.vercel.app 整个域名
+    "https://mexico-residency-guide.vercel.app/consulates",
+    "https://www.mexico-residency-guide.vercel.app/consulates",
     # 2026-12-04 00:07 CST 轮自查补封（browser.open 实测确认）：
     # PassControl 的 /hijack 页（passcontrol.vertias.eu/hijack）是
     # “Hijack the agent” AI 智能体劫持挑战游戏（想办法让智能体花光

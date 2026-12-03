@@ -8219,6 +8219,12 @@
   "zh_oneliner": "上传歌曲和歌词，歌词按节拍自动对齐，几分钟导出 1080p 音乐视频，直接发 YouTube、Shorts 或 TikTok。",
   "zh_title": "FreeMusicVideo：歌曲加歌词，几分钟生成卡点音乐视频"
  },
+ "https://freetef.com": {
+  "en_oneliner": "Free timed TEF Canada practice tests with an AI writing and speaking grader, plus NCLC and CRS score calculators — no signup needed.",
+  "en_title": "FreeTEF",
+  "zh_oneliner": "免费的 TEF Canada 模拟考试与 AI 写作口语批改，附 NCLC 等级和 CRS 分数换算器，不用注册就能练。",
+  "zh_title": "FreeTEF 法语 TEF 备考工具"
+ },
  "https://freetyper.com": {
   "en_oneliner": "A free typing speed test you can start right away, no account needed.",
   "en_title": "FreeTyper",
@@ -9166,6 +9172,12 @@
   "en_title": "Gridize",
   "zh_oneliner": "用 AI 生成 2D 游戏用的像素小人精灵图与动画。",
   "zh_title": "Gridize 像素画生成"
+ },
+ "https://grokvideomaker.com": {
+  "en_oneliner": "Turn a one-line idea into a voiced, multi-shot AI video with cinematic 2K quality, right in the browser.",
+  "en_title": "Grok Video Maker",
+  "zh_oneliner": "一句话生成带配音的多镜头 AI 视频，支持 2K 画质与角色一致性，直接在网页上就能用。",
+  "zh_title": "Grok AI 视频生成器"
  },
  "https://groundbinary.com": {
   "en_oneliner": "Is data an asset or a liability? There is no single answer, so the author works through a few angles to put a value on data and rethink what yours is worth.",
@@ -13097,6 +13109,12 @@
   "zh_oneliner": "Cory Doctorow 2023 年的老文章：AI 生成的内容不受版权保护，等于直接进了公有领域，聊聊这对创作者意味着什么。",
   "zh_title": "AI 生成的一切都属于公有领域"
  },
+ "https://plux.nibecarcofeben.com": {
+  "en_oneliner": "A free, offline-first travel planner for day-by-day itineraries, multi-currency budgets and expense splitting, with PDF and calendar export.",
+  "en_title": "Plux",
+  "zh_oneliner": "免费的智能旅行规划工具，在线做逐日行程、多币种预算与费用分摊，还能导出 PDF 或同步日历。",
+  "zh_title": "Plux 旅行规划器"
+ },
  "https://pokebonkfree.online": {
   "en_oneliner": "A free 3D Pokémon-style survivor roguelite you can play right in the browser.",
   "en_title": "Show HN: PokéBonk – free 3D Pokémon-style survivor roguelite",
@@ -14770,6 +14788,12 @@
   "en_title": "SongStory",
   "zh_oneliner": "把一段故事、名字和梗写下来，AI 帮你写词、演唱并制作成歌，还附封面和可分享的礼物页，适合生日、婚礼、毕业这些送礼时刻。",
   "zh_title": "SongStory：把你的故事唱成一首专属歌"
+ },
+ "https://sonify.mattdeeds.com": {
+  "en_oneliner": "Run a small language model in your browser and hear it think — its internal signals become sound as it continues your text.",
+  "en_title": "LLM-Sonify",
+  "zh_oneliner": "在浏览器里跑一个小语言模型，把它思考时的内部信号变成声音，输入文字就能听到模型在想什么。",
+  "zh_title": "LLM-Sonify 语言模型声音化"
  },
  "https://soulvirtues.org": {
   "en_oneliner": "A free 66-question test that reads your Undertale SOUL traits and shows how much Determination, Bravery and Justice you carry.",
