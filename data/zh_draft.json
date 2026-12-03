@@ -20272,5 +20272,23 @@
   "zh_oneliner": "上传照片，用一句话说出想改的地方，几秒内得到改好的图，换背景、去杂物、修人像都在浏览器里完成。",
   "en_title": "Aggiii AI Image Editor",
   "en_oneliner": "Upload a photo, describe the edit in plain words, and get the finished image in seconds — swap backgrounds, remove clutter, and retouch portraits, all in the browser."
+ },
+ "https://mcpmails.com/physical": {
+  "en_title": "MCPMails: Send Real USPS Postcards, Certified Mail and EDDM from the Web",
+  "en_oneliner": "Design a postcard in your browser, fill in the recipient, and send real USPS postcards, Certified Mail and EDDM — then watch delivery live on the map.",
+  "zh_title": "MCPMails：在网上寄真实的 USPS 明信片和挂号信",
+  "zh_oneliner": "在浏览器里排好明信片正反面、填好收件人，就能直接寄出真实的 USPS 明信片、挂号信和 EDDM 广告邮件，还能在地图上看投递进度。"
+ },
+ "https://dominantplanet.app": {
+  "en_title": "Dominant Planet Calculator: Find Your Ruling Planet",
+  "en_oneliner": "Enter your birth date, time and place and the in-browser ephemeris works out your chart, showing which planet carries the most weight and exactly how each score was earned.",
+  "zh_title": "Dominant Planet：算算哪颗行星主宰你的星盘",
+  "zh_oneliner": "输入出生日期、时间和地点，浏览器里的星历表当场算出星盘，告诉你哪颗行星在你的命盘里分量最重，分数怎么来的都列得清清楚楚。"
+ },
+ "https://ufg.onrender.com": {
+  "en_title": "Up for Grabs: A Playground for Open Problems in Science and Math",
+  "en_oneliner": "From black-hole spin to concrete strength, over a hundred unsolved science and math problems are laid out here — open one and try your hand, then submit your result to the leaderboard.",
+  "zh_title": "Up for Grabs：科学和数学开放难题游乐场",
+  "zh_oneliner": "从黑洞自转到混凝土抗压强度，上百道没人解出来的科学和数学难题都摆在这里，点开就能试着做，还能提交结果上排行榜。"
  }
 }
