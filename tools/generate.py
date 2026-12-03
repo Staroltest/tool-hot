@@ -4287,6 +4287,50 @@ BLOCKED_URLS = {
     # 服务），站上没有能直接用的工具；webuilder.me 是建站平台，
     # 只拦这一条精确链接，不封整个域名；本轮已混入热点榜
     "https://alpha.webuilder.me/site/sentrashield-security",
+    # 2026-12-03 21:37 CST 轮热点榜自查补封（标题与站方自述确认）：
+    # Dominant Planet Calculator（dominantplanet.app）是占星主宰行星
+    # 计算器（输出生辰看哪颗行星主宰命盘），属占星/人格测试类娱乐
+    # 内容，不是能直接用的工具，按“人格测试类语义泄漏”口径拦；
+    # WordForge（word-forge.replit.app）自述是免费浏览器游戏（タイル
+    # で英単語を作って対戦する無料ブラウザゲーム），纯游戏、不是能
+    # 直接用的工具，按游戏口径一律拦；Green Wedge（greenwedge.eco）
+    # 是众筹植树造林的募资平台（按月/按年资助种树、追踪影响），是
+    # 募资服务不是工具；Hemmingway Cloud（cloud.hemmingway.io）是
+    # AI 推理 API 服务（“20x faster than OpenRouter via API or
+    # Chat”，热点标题自述 1,500 tok/s 推理），按“不收纯 API 平台”
+    # 口径拦；Up for Grabs（ufg.onrender.com）是面向智能体的开放
+    # 科学难题挑战平台（接智能体、提交解法、验证），访客没有能直
+    # 接用的工具；Spotify Audio Twin Finder（audiotwinfinder.xyz）
+    # 是找 Wrapped 听歌品味相同的人并互换联系方式的新奇配对站，
+    # 娱乐配对、不是工具；六条都只拦精确链接，不封整个域名
+    "https://dominantplanet.app",
+    "https://www.dominantplanet.app",
+    "https://word-forge.replit.app",
+    "https://greenwedge.eco/en",
+    "https://www.greenwedge.eco/en",
+    "https://cloud.hemmingway.io",
+    "https://www.cloud.hemmingway.io",
+    "https://ufg.onrender.com",
+    "https://www.ufg.onrender.com",
+    "https://audiotwinfinder.xyz",
+    "https://www.audiotwinfinder.xyz",
+    # 2026-12-03 21:37 CST 轮当日归档自查补封（标题与站方自述确认）：
+    # Music Twin（twin.modulime.com）与 audiotwinfinder 同类，是按
+    # Spotify Wrapped 找听歌品味相同的人并聊天的配对站，娱乐配对、
+    # 不是工具；WAISTest.net 是在线 IQ 测试站（40 道 WAIS 风格练
+    # 习题、给估算 IQ 分数），属测试类娱乐内容，不是能直接用的工
+    # 具；Scene（scene.p10node.org）自述是“handbook of camera
+    # angles, shots and film technique”，158 种电影技法的图文手册/
+    # 参考内容，不是能直接用的工具，按“不收文章/参考内容”口径拦；
+    # 三条都只拦精确链接，不封整个域名
+    "https://twin.modulime.com",
+    "https://www.twin.modulime.com",
+    "https://waistest.net",
+    "https://www.waistest.net",
+    "https://scene.p10node.org/en",
+    "https://scene.p10node.org",
+    "https://www.scene.p10node.org/en",
+    "https://www.scene.p10node.org",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
