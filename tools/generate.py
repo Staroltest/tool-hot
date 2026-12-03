@@ -2554,6 +2554,15 @@ BLOCKED_URLS = {
     "https://www.goarcade.games/ur",
     "https://machetetools.com",
     "https://www.machetetools.com",
+    # 2026-12-03 12:37 CST 轮自查补封：
+    # Chengdu Roam（studio.nodebudget.dev/games/chengdu-roam）是手绘
+    # 3D 开放世界成都浏览器游戏（自述 Playable 3D Open-World Browser
+    # Game、纯粹悠闲自由探索），纯游戏、不是能直接用的工具，按游戏
+    # 口径一律拦；Little Brisbane（ljowen.github.io/Little-Brisbane）
+    # 是用 OSM 数据做的“布里斯班典型一天”小模拟，娱乐模拟、无工具
+    # 功能，同样按游戏口径拦；各只拦这一条精确链接，不封整个域名
+    "https://studio.nodebudget.dev/games/chengdu-roam",
+    "https://ljowen.github.io/Little-Brisbane",
     # 2026-12-03 02:07 CST 轮自查补封：
     # Poker Practice Simulator（pokerpracticesimulator.com）是免费
     # 在线德州扑克游戏（“Play free Texas Hold'em with live odds”，
