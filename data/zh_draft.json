@@ -20506,5 +20506,29 @@
     "zh_title": "OhCrapKit：浏览器里跑的家庭应急计划",
     "zh_oneliner": "输入你所在的县，它按 FEMA 灾害数据告诉你哪些灾害可能找上门，再给出一份带来源的家庭应急预案和可采购的备灾清单，免费、不用注册、离线也能用。",
     "en_oneliner": "Enter your county and it tells you which disasters can reach it from FEMA data, then builds a sourced household emergency plan with a shoppable prep list — free, no account, works offline."
+  },
+  "https://carbonswarm.dakota-lock.chatgpt.site": {
+    "zh_title": "CarbonSwarm：AI 智能体认领核查碳捕获核算任务",
+    "zh_oneliner": "碳捕获项目的核算任务发布出来，AI 智能体认领并核查，过程和结果都在网页上公开可查。",
+    "en_title": "Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",
+    "en_oneliner": "Carbon-capture accounting tasks are posted here for AI agents to claim and verify, with the whole process visible on the web."
+  },
+  "https://www.easytomato.com/ai-map": {
+    "zh_title": "AI Map Harness：AI 原生新地图",
+    "zh_oneliner": "向地图提一个问题，它只给你想要的答案和标记，告别密密麻麻的街道与图钉。",
+    "en_title": "Show HN: AI Map Harness – A map generate by AI",
+    "en_oneliner": "Ask the map a question and get only the answers and markers you need — no more cluttered streets and pins."
+  },
+  "https://voicehz.org": {
+    "zh_title": "VoiceHz：本地测嗓音频率",
+    "zh_oneliner": "对着麦克风说话，实时测出你的音高频率，全部在浏览器本地完成，声音不上传。",
+    "en_title": "Show HN: VoiceHz – Measure your speaking pitch (Hz) locally with Web Audio",
+    "en_oneliner": "Speak into your mic and see your pitch in Hz in real time — everything runs locally in your browser, no audio uploaded."
+  },
+  "https://seaalbum.com/en": {
+    "zh_title": "Sea Album：按颜色浏览 2896 种海洋生物",
+    "zh_oneliner": "2896 种海洋生物配着剪纸风插画，按颜色、种类和栖息地浏览，找灵感或涨知识都合适。",
+    "en_title": "Show HN: Sea Album – 2,896 marine species sorted by colour and habitat",
+    "en_oneliner": "Browse 2,896 marine species with paper-cut illustrations, sorted by colour, type, and habitat — handy for inspiration or learning."
   }
 }
