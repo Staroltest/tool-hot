@@ -19781,6 +19781,12 @@
   "zh_oneliner": "用一句话说出想要什么，它就设计、检查并发布一个能直接访问的网站或应用，商店、预订系统、仪表盘都能做。",
   "zh_title": "Anvil：用聊天造网站和应用的 AI 搭建器"
  },
+ "https://www.typeui.sh/terminal-ui": {
+  "en_oneliner": "Browse terminal UI component examples and color themes online, and pick a fresh skin for your command-line tools.",
+  "en_title": "Terminal UI Examples and Themes",
+  "zh_oneliner": "在线浏览各类终端界面组件示例与配色主题，挑一款顺眼的给命令行工具换上新皮肤。",
+  "zh_title": "TypeUI 终端界面示例与主题"
+ },
  "https://www.typingcompiler.com/test?title=Rust%3A%20Custom%20Fibonacci%20Iterator": {
   "en_oneliner": "Practice typing with real code snippets instead of random words — this one is a hand-written Rust Fibonacci iterator.",
   "en_title": "Show HN: TypingCompiler – Practice typing with real code snippets",
