@@ -269,6 +269,12 @@
     "zh_oneliner": "和朋友们一起做的 24 格降临节日历，每人往格子里写小纸条，12 月每天一起开一格，免费、不用装 App。",
     "zh_title": "Advent with Friends：好友降临节日历"
   },
+  "https://adventwithfriends.social": {
+    "en_oneliner": "Make an online advent calendar with friends: everyone hides a note behind a door, then you open one together each day in December.",
+    "en_title": "Advent with Friends Calendar",
+    "zh_oneliner": "和朋友一起做一份在线降临节日历，大伙儿往格子里藏纸条，12 月每天准时一起开一格。",
+    "zh_title": "Advent with Friends：和朋友一起开的降临节日历"
+  },
   "https://adventwithfriends2026.com": {
     "en_oneliner": "Free online advent calendar maker: build a 24-door December countdown, fill it yourself or let friends hide surprises, no account needed.",
     "en_title": "Advent With Friends 2026",
@@ -12262,6 +12268,12 @@
     "en_title": "Panel Font: manga translator",
     "zh_oneliner": "在浏览器里直接翻漫画：AI 识别对话框，译文贴回原位。",
     "zh_title": "Panel Font：漫画翻译"
+  },
+  "https://papirhus.com": {
+    "en_oneliner": "An online whiteboard for teams working with AI — capture ideas on one shared canvas as you go.",
+    "en_title": "Show HN: Papirhus – A whiteboard for teams working with AI",
+    "zh_oneliner": "为和 AI 一起工作的团队准备的在线白板，边聊边把想法落到同一块画布上。",
+    "zh_title": "Papirhus：与 AI 协作的团队白板"
   },
   "https://paraphrase.bot": {
     "en_oneliner": "An AI audio and video editor that cleans up recordings by editing the transcript — cut filler words and repeats without touching the timeline.",

@@ -4134,6 +4134,13 @@ BLOCKED_URLS = {
     # 一律拦）拦；只拦这一条链接，不封 lets1up.com 整个域名
     "https://lets1up.com/big-brain",
     "https://www.lets1up.com/big-brain",
+    # 2026-12-03 09:07 CST 轮热点榜自查补封（实测确认）：
+    # InfraQuine 是自复制 AWS 基础设施的互动演示页（“QR is this
+    # page + infra”，Spawn/Peek 演示自我复制），访客只能围观演示，
+    # 没有转换、生成、编辑、计算等工具功能，不是能直接用的工具网
+    # 站，按“只收工具网站”口径拦；只拦这一条链接，不封整个
+    # lambda-url 域名
+    "https://tn5pccgxedjlvjdjcftiahbawa0ipfpc.lambda-url.ap-southeast-2.on.aws",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
