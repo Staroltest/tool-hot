@@ -19978,5 +19978,17 @@
     "en_oneliner": "A chat-based AI video generator: describe a shot or upload a photo, and its agent writes the prompt, picks the model and renders a clip with sound, ready to refine in the same conversation.",
     "zh_title": "EveryGen AI",
     "zh_oneliner": "对话式 AI 视频生成器，描述镜头或上传照片，智能体自动写提示词、选模型，渲染出带声音的短片，还能在同一对话里继续改。"
+  },
+  "https://mvmaker.io": {
+    "en_title": "MV Maker",
+    "en_oneliner": "Turn any song into a music video: AI cuts every shot on the beat and times the lyrics word by word, from your upload or a TikTok link.",
+    "zh_title": "MV Maker：把任意歌曲变成音乐视频",
+    "zh_oneliner": "上传一首歌或贴个 TikTok 链接，AI 按节拍剪画面、逐词打歌词，几分钟生成竖屏或横屏音乐视频，每天可免费导出一次。"
+  },
+  "https://loomis-drawing.com": {
+    "en_title": "Loomis Drawing",
+    "en_oneliner": "Turn a portrait photo into a nine-step Loomis-method drawing lesson, from the head's construction ball to finished shading, with a printable practice sheet.",
+    "zh_title": "Loomis Drawing：照片变九步人像素描课",
+    "zh_oneliner": "上传一张人像照片，AI 按 Loomis 画头法把它拆成九步素描教程，从头颅圆球到五官明暗一步步跟着画，还能打印练习纸。"
   }
 }

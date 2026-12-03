@@ -4167,6 +4167,12 @@ BLOCKED_URLS = {
     # 只拦这一条链接，不封域名
     "http://yohanelinux.com",
     "https://yohanelinux.com",
+    # 2026-12-03 14:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Turtle Noir（turtlenoir.com）是 AI 主持的谋杀悬疑推理游戏站
+    # （海龟汤式横向思维谜题，访客向 AI 提问 yes/no 猜答案），玩的
+    # 是游戏本身，不是能直接用的工具；按游戏口径（纯游戏一律拦）拦；
+    # 只拦这一条链接，不封域名
+    "https://turtlenoir.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
