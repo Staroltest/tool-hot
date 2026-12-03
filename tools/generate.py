@@ -2567,6 +2567,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 03:37 CST 轮自查补封（浏览器实测确认）：
+    # MicroReel（microreel-beta.vercel.app）是 Chrome 扩展的落地页/
+    # 宣传页：主按钮“Add to Chrome”、三步里第一步就是“Install
+    # MicroReel”、页脚标“1k+ installs on Chrome Web Store”，真正的
+    # 播放功能属于待安装的扩展，本页没有可直接操作的工具界面；按
+    # “不收浏览器扩展”一律拦；只拦这一条精确链接，不封整个域名
+    "https://microreel-beta.vercel.app",
+    "https://www.microreel-beta.vercel.app",
+    # 2026-12-04 03:37 CST 轮自查补封（browser.open 实测确认）：
+    # Kiersys Desafío K-Shield（kiersys.com/desafio-k-shield.html）是
+    # “试着从机密计算招聘平台里抠出一条记录”的安全挑战页：访客的任务
+    # 是攻破平台、拿到一句谁都不知道的 256 位随机短语，本质是 CTF/
+    # 挑战游戏，不是点开就能用的工具，按游戏口径一律拦；只拦这一条
+    # 精确链接，不封 kiersys.com 整个域名
+    "https://kiersys.com/desafio-k-shield.html",
+    "https://www.kiersys.com/desafio-k-shield.html",
     # 2026-12-04 02:37 CST 轮自查补封（browser.open 实测确认）：
     # Eupoiia Daily 10（eupoiia.org/daily-10）是“两人中谁对公共利益
     # 贡献更大”的每日投票游戏：左右滑动选卡、Elo 计分，本质是竞猜/
