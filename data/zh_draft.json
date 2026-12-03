@@ -20344,5 +20344,29 @@
     "zh_oneliner": "凭 2026 年度 Wrapped 卡片找到和你听歌口味最像的人，双方确认后才能交换联系方式，不用登录 Spotify。",
     "en_title": "Spotify Audio Twin Finder",
     "en_oneliner": "Find the person whose 2026 Wrapped taste matches yours, and swap contacts only when you both confirm. No Spotify login needed."
+  },
+  "https://hottakechart.com/gallery/en-indie-hackers": {
+    "en_title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
+    "zh_title": "HotTakeChart：拖拽式 2x2 象限图，浏览器里导出 MP4",
+    "zh_oneliner": "拖一拖就能做 2x2 象限图，改标题、换轴线都顺手，做好直接在浏览器里导出高清 PNG 或 MP4 动图，不用注册。",
+    "en_oneliner": "Drag items around a 2x2 quadrant chart, tweak titles and axes, then export a crisp PNG or animated MP4 right in your browser — no sign-up needed."
+  },
+  "https://novaagents.com": {
+    "en_title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
+    "zh_title": "Nova：用量一到限就自动换订阅的编程智能体",
+    "zh_oneliner": "Claude Code、ChatGPT 或 Cursor 用到限额就自动切到你选的开源模型接着干，任务不断线，手机上也能接着看进度。",
+    "en_oneliner": "When Claude Code, ChatGPT or Cursor hits a usage limit, Nova hands the session to an open-weight model you choose so the work keeps going — check progress from your phone."
+  },
+  "https://vectrari.com/oem/playground": {
+    "en_title": "Show HN: Tiny 330KB ONNX face detector (humans+pets) and zero-GPL raster-to-SVG",
+    "zh_title": "Vectrari：330KB 人脸检测与图片转 SVG 演练场",
+    "zh_oneliner": "在浏览器里试 330KB 的轻量人脸检测模型，人和宠物都能认，再把照片或 Logo 一键描成干净的 SVG，推理全在本地跑。",
+    "en_oneliner": "Try a tiny 330 KB face detection model in your browser — it spots humans and pets — then trace photos or logos into clean SVGs, all running on-device."
+  },
+  "https://ribbonwash.somestuff.app/app": {
+    "en_title": "Show HN: Ribbonwash – animated mesh gradients from Bézier curves, 19 KB runtime",
+    "zh_title": "Ribbonwash：贝塞尔曲线动态网格渐变编辑器",
+    "zh_oneliner": "在浏览器里画柔和的贝塞尔彩带渐变，每个锚点都能调颜色和粗细，循环预览顺滑无缝，图片和视频免费导出。",
+    "en_oneliner": "Draw soft Bézier ribbon gradients in your browser, tune each anchor's color and width, preview a seamless loop, and export images and video for free."
   }
 }

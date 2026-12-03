@@ -4331,6 +4331,12 @@ BLOCKED_URLS = {
     "https://scene.p10node.org",
     "https://www.scene.p10node.org/en",
     "https://www.scene.p10node.org",
+    # 2026-12-03 22:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Advent of Networks '26 是每日解谜挑战（按 GPS 记录建模预测
+    # 雪橇转向、按误差打分争星），玩的是解谜游戏本身，不是能直接
+    # 用的工具，按游戏口径一律拦；只拦这一条链接，不封 pages.dev
+    # 整个域名
+    "https://advent-of-networks.pages.dev",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
