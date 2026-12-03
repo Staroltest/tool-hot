@@ -19966,5 +19966,17 @@
     "zh_oneliner": "在浏览器里把图片描摹成 SVG、PDF、DXF 或 EPS 矢量图，全程本地处理不上传，批量转换还能打包下载。",
     "en_title": "Imgtosvg – Browser-Side Image-to-SVG Studio",
     "en_oneliner": "Trace images into SVG, PDF, DXF or EPS vectors entirely in your browser with no uploads, plus batch conversion and palette editing."
+  },
+  "https://vilk.ai/en": {
+    "en_title": "VILK",
+    "en_oneliner": "An AI workforce platform for businesses: describe a task in plain language and hire one of 35 specialist AI agents — marketing, legal, finance, sales, design and more — to deliver content, contracts, reports and customer replies in one workspace.",
+    "zh_title": "VILK",
+    "zh_oneliner": "面向企业的 AI 员工平台，用自然语言交代任务，就能雇佣营销、法务、财务、销售、设计等 35 种专业 AI 智能体完成内容、合同、报表和客户回复，在一个工作区统一管理。"
+  },
+  "https://every-genai.com": {
+    "en_title": "EveryGen AI",
+    "en_oneliner": "A chat-based AI video generator: describe a shot or upload a photo, and its agent writes the prompt, picks the model and renders a clip with sound, ready to refine in the same conversation.",
+    "zh_title": "EveryGen AI",
+    "zh_oneliner": "对话式 AI 视频生成器，描述镜头或上传照片，智能体自动写提示词、选模型，渲染出带声音的短片，还能在同一对话里继续改。"
   }
 }
