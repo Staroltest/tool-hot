@@ -1109,6 +1109,12 @@
     "zh_oneliner": "服装厂的免费计算器合集：SMV、AQL、纱支换算、面料克重都能在线算，每页都附公式和实例。",
     "zh_title": "Apparel Diary：服装厂计算器合集"
   },
+  "https://appearsin.com": {
+    "en_oneliner": "Checks whether seven AI assistants name your brand when answering buyers' questions, traces the cited Reddit threads, and drafts replies in your voice for your approval before posting.",
+    "en_title": "AppearsIn",
+    "zh_oneliner": "查七家 AI 助手在回答买家问题时有没有提到你的品牌，顺着引用找到相关的 Reddit 帖子，按你的口吻起草回复，等你点头再发出去。",
+    "zh_title": "AppearsIn：AI 回答里的品牌露出监测"
+  },
   "https://appleinsider.com/articles/26/11/15/lightweight-apple-glasses-rumored-for-wwdc-2027-reveal": {
     "en_oneliner": "A new rumor puts Apple's lightweight AR glasses at WWDC 2027 — worth bookmarking if you follow Apple's wearables roadmap.",
     "en_title": "Lightweight Apple Glasses rumored for WWDC 2027",
@@ -10841,6 +10847,12 @@
     "zh_oneliner": "把市场调研、找客户、深度研究和外联都放在一个 AI 引擎里，用统一上下文帮你跑通获客全流程。",
     "zh_title": "kōdlo：AI 获客引擎"
   },
+  "https://komu-forum.vercel.app": {
+    "en_oneliner": "Run encrypted HD video meetings right in the browser with no installs — collaborative whiteboards, silent transcripts, 48kHz music audio and OBS feeds in one room.",
+    "en_title": "Show HN: Komu Forum – WebRTC rooms with 48kHz audio, whiteboards, and OBS feeds",
+    "zh_oneliner": "不用装任何东西，在浏览器里开加密高清视频会，白板、静默转写、48kHz 音乐音质和 OBS 分流全都集成在一个房间里。",
+    "zh_title": "Komu Forum：浏览器视频会议室，带白板与转写"
+  },
   "https://kopi.video": {
     "en_oneliner": "Paste a reference video you're allowed to use, approve the plan first, and get an original 9:16 vertical product ad.",
     "en_title": "Kopi: Turn a Reference Video into an Original 9:16 Product Ad",
@@ -16955,6 +16967,12 @@
     "zh_oneliner": "用纯文本语法随手敲出数学公式，实时渲染成规整的公式排版。",
     "zh_title": "Type Formula：像打纯文本一样输入数学公式"
   },
+  "https://typepart.com": {
+    "en_oneliner": "Describe a functional part in plain words and get an exact 3D solid with every dimension checked against your request; preview free, export STL and STEP for printing.",
+    "en_title": "Show HN: TypePart – Text to CAD that measures the part it made",
+    "zh_oneliner": "用一句话描述支架、盒子这类功能零件，它就生成精确的 3D 实体并逐项核对尺寸，免费预览，导出 STL 和 STEP 拿去打印。",
+    "zh_title": "TypePart：文字生成 CAD 零件，还会自检尺寸"
+  },
   "https://typetogif.com": {
     "en_oneliner": "Type text and turn it into an animated GIF, handy for memes and presentation graphics.",
     "en_title": "Type to GIF",
@@ -17830,6 +17848,12 @@
     "en_title": "Show HN: Widefleet Cloud - Deploy agent-built internal apps with SSO and storage",
     "zh_oneliner": "为用编程智能体搭建内部应用的团队准备的部署平台，自带公司登录、分享与 IT 管控。",
     "zh_title": "Show HN：Widefleet Cloud——让 AI 智能体搭的内部应用也能上线"
+  },
+  "https://wikitown.info": {
+    "en_oneliner": "Wikipedia turned into an illustrated town you can wander — click into the market, library or botanical garden and follow the related articles from place to place.",
+    "en_title": "Show HN: WikiTown: Explore Wikipedia by wandering through an illustrated town",
+    "zh_oneliner": "把维基百科变成一座能漫步的插画小镇，点进市场、图书馆、植物园这些地点，顺着相关文章一路逛下去。",
+    "zh_title": "WikiTown：漫步插画小镇探索维基百科"
   },
   "https://willflock.com": {
     "en_oneliner": "Find a time for a group across time zones, no sign-up needed.",
