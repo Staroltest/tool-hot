@@ -2602,6 +2602,47 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 16:07 CST 轮热点榜/时间线自查补封（browser.open / browser.browse 实测确认）：
+    # Capies（getcapies.com）是 Windows 桌面小助手（“Get for Windows”、
+    # “US$4.99 · One-time purchase”、Microsoft Store 安装），需下载安装
+    # 才能用，不是浏览器里直接用的工具，本轮已混入热点榜第 20 条；
+    # Notchy（heynotchy.com）是 Windows 10/11 桌面 AI 助手（“Get it
+    # free”走 Microsoft Store 安装），需下载安装，本轮混入当日归档；
+    # Duospot（duospot.app）是仅限 iPhone 的 App Store 应用（“iPhone
+    # for now. Android is coming.”），需下载安装，本轮混入当日归档；
+    # Dots for ChatGPT Plus（chatgpt.com/dots）是 ChatGPT 付费功能的营
+    # 销页，点开不是能直接用的独立工具站、且需 Plus/Pro 订阅，本轮已
+    # 混入热点榜；
+    # Experiential Observability（experientiallabs.ai）是纯 AI 模型 API
+    # 网关（“Drop in one API key”、按 API 调用计费），工具本身不在网站
+    # 上用，按 11-18“纯 API 平台”口径拦，本轮已混入热点榜；
+    # 1send（1send.dev）是纯邮件 API 服务（浏览器里只有管理后台，发信
+    # 要靠代码调 API），按“纯 API 平台”口径拦，本轮已混入热点榜；
+    # 各只拦这一条精确链接，不封整个域名（chatgpt.com 更只拦 /dots
+    # 这一条）；Trotta Mail（trotta.email）虽也是 API，但人能在浏览器
+    # 里正常收发邮件，予以保留
+    "https://getcapies.com/?ref=producthunt",
+    "https://getcapies.com",
+    "https://www.getcapies.com/?ref=producthunt",
+    "https://www.getcapies.com",
+    "https://heynotchy.com/?ref=producthunt",
+    "https://heynotchy.com",
+    "https://www.heynotchy.com/?ref=producthunt",
+    "https://www.heynotchy.com",
+    "https://duospot.app/?ref=producthunt",
+    "https://duospot.app",
+    "https://www.duospot.app/?ref=producthunt",
+    "https://www.duospot.app",
+    "https://chatgpt.com/dots?ref=producthunt",
+    "https://chatgpt.com/dots",
+    "https://www.experientiallabs.ai/?ref=producthunt",
+    "https://www.experientiallabs.ai",
+    "https://experientiallabs.ai/?ref=producthunt",
+    "https://experientiallabs.ai",
+    "https://1send.dev/?ref=producthunt",
+    "https://1send.dev",
+    "https://www.1send.dev/?ref=producthunt",
+    "https://www.1send.dev",
     # 2026-12-04 15:37 CST 轮热点榜/时间线自查补封（browser.open 实测确认）：
     # Kings Cup Online（onlinekingscup.com）是免费在线喝酒纸牌纯游戏
     # （54 张虚拟牌、5 种模式、按牌面执行喝酒规则），纯游戏、不是能直

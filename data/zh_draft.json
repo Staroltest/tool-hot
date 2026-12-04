@@ -20824,5 +20824,11 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://trotta.email/?ref=producthunt": {
+    "zh_title": "Trotta Mail：给 AI 智能体的安全邮箱",
+    "zh_oneliner": "给 AI 智能体开一个带安检的邮箱：每封邮件先验发件人、查隐藏指令，危险的直接扣下等人来放行，人也能在浏览器里照常收发。",
+    "en_title": "Trotta Mail",
+    "en_oneliner": "A guarded inbox for AI agents: every message is screened for spoofed senders and hidden instructions, dangerous mail is held for a human to release, and people can still read and send mail in the browser."
   }
 }
