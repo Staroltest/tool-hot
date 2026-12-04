@@ -13433,6 +13433,12 @@
   "zh_oneliner": "给社媒内容排好发布时间表，客户先审批通过再发，适合接客户账号运营的人。",
   "zh_title": "PlanSend：带客户审批的社媒排期工具"
  },
+ "https://plausity.com/en": {
+  "en_oneliner": "An AI-native due diligence platform for M&A and private equity teams that turns hundreds of documents in a virtual data room into source-linked findings, red flags, and a draft investment committee memo.",
+  "en_title": "Plausity",
+  "zh_oneliner": "面向并购与私募团队的 AI 尽职调查平台，把虚拟数据室里的上百份文档变成带出处标注的发现、风险提示和投资委员会备忘草稿。",
+  "zh_title": "Plausity"
+ },
  "https://play.outbid.sh": {
   "en_oneliner": "An adversarial game in the browser: talk an AI agent with a wallet into paying against its own spending rules — $75 if you crack it.",
   "en_title": "Show HN: Out of Policy – Break an AI agent's spending guard for $75 USDC",
