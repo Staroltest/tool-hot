@@ -2590,6 +2590,20 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 09:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Ludazo（ludazo.com）是纯浏览器游戏目录站（首页自述“Free Online
+    # Browser Games”、50 款点击/放置类小游戏，无任何工具功能），按游
+    # 戏口径一律拦；Klondike Free（klondikefree.com）是 Klondike 纸牌
+    # 游戏、Checkers Path（checkerspath.com）是美式跳棋游戏，Ludazo
+    # 首页的游戏列表里同时收录了这两款（“Klondike Solitaire with
+    # Draw 1 and Draw 3”“Checkers Path”），三者同属一个游戏站群，
+    # 均为纯游戏、不是能直接用的工具；只拦精确链接，不封域名
+    "https://ludazo.com",
+    "https://www.ludazo.com",
+    "https://klondikefree.com",
+    "https://www.klondikefree.com",
+    "https://checkerspath.com",
+    "https://www.checkerspath.com",
     # 2026-12-04 05:37 CST 轮自查补封（browser.open 实测确认）：
     # The Promised Pawn（chess67.com/promised-pawn）是“通过冒险游戏学
     # 国际象棋”的纯游戏：访客扮演棋子过关，本质是游戏、不是点开就能
