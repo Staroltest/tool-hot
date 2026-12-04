@@ -296,6 +296,12 @@ BLOCKED_DOMAINS = {
     # 用的工具功能（2026-11-30 18:37 CST 轮：新到 MakerHunt 条目混入
     # 热点榜第 13 条，浏览器实测确认）
     "dynamitewebtech.com",
+    # aipro.co.th：泰国网站设计公司官网（AI-Ready Website 建站服务、
+    # SEO/AI Search 套餐，19,900 泰铢/月起），整站是卖服务不是工具，
+    # 没有访客点开能直接用的工具功能，与 dynamitewebtech.com 同类
+    # （2026-12-04 12:37 CST 轮：新到 MakerHunt 条目混入热点榜第 1 条，
+    # 浏览器实测确认）
+    "aipro.co.th",
     # invora.dev：纯开发者电子发票 REST API（XRechnung/ZATCA，需服务端
     # API key 调接口，无浏览器里能直接用的工具），按“纯 API 平台不收”
     # 口径拦（与 TokLab、modelflare.dev 同类处理；2026-11-30 18:37 CST

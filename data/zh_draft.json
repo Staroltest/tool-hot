@@ -815,6 +815,12 @@
     "zh_oneliner": "在浏览器里写 Markdown，文件格式与 GitHub 完全兼容，免费开源、不用注册，离线也能用。",
     "zh_title": "CalmMD：免费开源的 Markdown 编辑器，文件天然兼容 GitHub"
   },
+  "https://amipostquantum.com": {
+    "en_oneliner": "Open the page and instantly see whether your connection uses post-quantum key exchange.",
+    "en_title": "Show HN: Does Your Browser/SSH Client Use Post-Quantum Key Exchange?",
+    "zh_oneliner": "打开就测：当前连接用的密钥交换是不是后量子算法，一目了然。",
+    "zh_title": "Show HN：你的浏览器/SSH 客户端用上后量子密钥交换了吗？"
+  },
   "https://amni-scient.com/amni-cad": {
     "en_oneliner": "Parametric 3D modeling in the browser, with built-in stress analysis and airflow simulation — design, test, and export drawings all in one page.",
     "en_title": "Show HN: Amni-CAD – parametric CAD with stress and flow simulation in a browser",
@@ -2561,6 +2567,12 @@
     "zh_oneliner": "把你的 Claude.md 和 Agents.md 拿去跟 4 万个公开仓库对照，看看自己的 Agent 配置写得怎么样。",
     "zh_title": "Show HN：Claude.md 普查：拿你的配置跟 4 万个公开仓库比一比"
   },
+  "https://concretecalculator.fun": {
+    "en_oneliner": "Estimate concrete for slabs, columns and footings online, with practical notes on mixes and measurements.",
+    "en_title": "Concrete Calculator Fieldnotes",
+    "zh_oneliner": "在线算混凝土用量：板、柱、基脚都能算，还附带实用的配比与测量笔记。",
+    "zh_title": "混凝土计算器实地笔记"
+  },
   "https://confetti.to": {
     "en_oneliner": "Everyone sends a short clip over WhatsApp, and at the set time the clips are stitched into one greeting video.",
     "en_title": "Confetti: Group Video Greetings Made on WhatsApp",
@@ -3094,6 +3106,12 @@
     "en_title": "Destiny Matrix",
     "zh_oneliner": "免费命运矩阵图表计算器，输入出生日期就能生成个人星盘解读，还能看关系合盘，无需注册。",
     "zh_title": "Destiny Matrix：免费命运矩阵星盘计算器"
+  },
+  "https://detached.to": {
+    "en_oneliner": "Share a Git repo with a single git push — no account, no org, just a link anyone can browse and clone.",
+    "en_title": "Show HN: Detached – Share a Git Repo Without the BS",
+    "zh_oneliner": "一条 git push 就把仓库分享出去，不用账号、不用建组织，拿到链接就能浏览和克隆。",
+    "zh_title": "Show HN：Detached——不用注册，直接用链接分享 Git 仓库"
   },
   "https://dev.to/0xas1fsec404/--96p": {
     "en_oneliner": "A first-hand account of sitting Microsoft's AZ-401 beta exam for the Agentic DevOps Engineer Expert certification, including honest notes on preparation and what the exam covers.",
@@ -8015,6 +8033,12 @@
     "zh_oneliner": "给朋友写一封数字信，让一只 8 位像素信鸽替你送出去，边玩边送信。",
     "zh_title": "Flappy Mail：让 8 位像素信鸽替你送信"
   },
+  "https://flashedit.ai": {
+    "en_oneliner": "Turn prompts or images into videos, pictures, music and voiceovers in the browser, with leading models under one roof, then export straight to short-video platforms.",
+    "en_title": "FlashEdit AI",
+    "zh_oneliner": "在浏览器里把提示词或图片变成视频、配图、音乐和配音，汇聚多家主流模型，剪完直接导出发短视频平台。",
+    "zh_title": "FlashEdit AI：一站式 AI 视频创作工作室"
+  },
   "https://flashvmm.com": {
     "en_oneliner": "A tool that jails your AI agent in a MicroVM that boots in 18 ms — for developers who want agent isolation without the slowdown.",
     "en_title": "FlashVMM – jail your AI agent in a MicroVM that boots in 18 ms",
@@ -9658,6 +9682,12 @@
     "en_title": "Hope You Come",
     "zh_oneliner": "点几下就能做出漂亮的活动邀请函，也支持用 MCP 调用生成。",
     "zh_title": "Hope You Come"
+  },
+  "https://hopleads.com": {
+    "en_oneliner": "A lead finder for freelancers: it sifts public hiring posts, local businesses, newly registered companies and open tenders for leads with real contact details, charging only for leads you can actually reach.",
+    "en_title": "HopLeads: Contactable Client Leads from Public Filings and Tenders",
+    "zh_oneliner": "给自由职业者找客户的线索工具：从公开招聘帖、本地商家、新注册企业和公开招标里筛出带真实联系方式的线索，只为能联系上的线索计费。",
+    "zh_title": "HopLeads：从公开招标与招聘帖里找能联系上的客户"
   },
   "https://hottakechart.com/gallery/en-indie-hackers": {
     "en_oneliner": "Drag items around a 2x2 quadrant chart, tweak titles and axes, then export a crisp PNG or animated MP4 right in your browser — no sign-up needed.",
@@ -11771,6 +11801,12 @@
     "zh_oneliner": "把跳伞、开车、吃路边寿司这些日常选择的死亡风险换算成微死亡单位，一比就知道哪个更危险。",
     "zh_title": "Mortmeter：用微死亡单位给日常风险定价"
   },
+  "https://mostlovedproduct.com": {
+    "en_oneliner": "Collect feedback from users and AI agents in one place, dedupe and rank it, and turn it into actionable tasks.",
+    "en_title": "Show HN: Collect and Triage Feedback from Users and AI Agents",
+    "zh_oneliner": "把用户和 AI 智能体发来的反馈收进一处，自动去重、排序，顺手转成待办任务。",
+    "zh_title": "Show HN：收集并分流用户与 AI 智能体的反馈"
+  },
   "https://motionflare.ai/?ref=producthunt": {
     "en_oneliner": "Paste a product URL and AI builds a demo video or commercial from your real UI screenshots and brand colors; the free plan previews a watermarked 10-second cut in the browser.",
     "en_title": "Motionflare: Turn Any URL into a Product Video",
@@ -12772,6 +12808,12 @@
     "en_title": "Show HN: Edit PDF text in browser RAM with zero uploads (PDFTransform)",
     "zh_oneliner": "直接在浏览器内存里改 PDF 里的原文，不上传文件，改完就能下载。",
     "zh_title": "PDFTransform：浏览器本地改 PDF 文字，零上传"
+  },
+  "https://pendingdelete.net": {
+    "en_oneliner": "A daily list of domains about to drop, with drop dates, age, history and backlink data, so you can spot and grab expiring domains worth registering.",
+    "en_title": "PendingDelete.net: Pending Delete Domains and Drop Times",
+    "zh_oneliner": "每天更新的待删除域名清单，附删除日期、域名年龄、历史记录与外链数据，帮你发现值得抢注的过期域名。",
+    "zh_title": "PendingDelete.net：待删除域名与释放时间清单"
   },
   "https://pentestlynx.com": {
     "en_oneliner": "AI-powered penetration testing that attacks your web apps and APIs like a human tester, proving every finding with replayed exploits and fix guidance.",
@@ -15190,6 +15232,12 @@
     "en_title": "StoryIntoVideo",
     "zh_oneliner": "把故事丢进去，AI 直接生成短视频，写故事的人也能顺手做视频。",
     "zh_title": "StoryIntoVideo：故事一键变成短视频"
+  },
+  "https://strack.fm": {
+    "en_oneliner": "A classic tracker interface for Strudel, the in-browser live-coding music environment — compose melodies and rhythms step by step in a grid.",
+    "en_title": "Strack – Strudel in a Tracker-Like Interface",
+    "zh_oneliner": "给浏览器里的 Strudel 音乐编程环境套上经典 Tracker 界面，用格子一步步编出旋律与节奏。",
+    "zh_title": "Strack：用 Tracker 界面玩 Strudel"
   },
   "https://strategoga.me": {
     "en_oneliner": "An independent, unofficial Stratego guide with a local rank encounter lab for studying the game — not affiliated with the official Stratego Online.",
@@ -18317,6 +18365,12 @@
     "zh_oneliner": "写博客的 AI 工作台，技术 SEO、AI 搜索文件和线索收集都自动做好，5 分钟就能上线开写。",
     "zh_title": "Hyperblog：AI 博客内容系统"
   },
+  "https://www.i-grow.co/tools/exit-interview-simulator": {
+    "en_oneliner": "Rehearse an exit interview in your browser and practice answering the tricky questions — no sign-up needed.",
+    "en_title": "Show HN: An exit interview simulator you can try in the browser",
+    "zh_oneliner": "模拟一场离职面谈，练怎么回答那些棘手问题，全程在浏览器里完成，不用注册。",
+    "zh_title": "Show HN：离职面谈模拟器，在浏览器里直接练"
+  },
   "https://www.i-programmer.info/news/98-languages/19274-go-and-dart-break-into-tiobe-index.html": {
     "en_oneliner": "Go and Dart have broken into the top of the Tiobe language index — a data point for anyone tracking language popularity.",
     "en_title": "Go and Dart Break into Tiobe Index Top",
@@ -20399,6 +20453,12 @@
     "zh_oneliner": "把 2005 年至今的每一家 YC 公司都建成一栋楼，漫步在这座 3D 城市里逛创业史。",
     "zh_title": "YC City：2005 年以来所有 YC 公司组成的 3D 城市"
   },
+  "https://yellowstake.com/tools/agent-desk": {
+    "en_oneliner": "A free compliance toolkit for US insurance agents who buy leads: check whether a lead can be contacted, vet a whole lead list, and review outreach copy — no account needed.",
+    "en_title": "Agent Desk",
+    "zh_oneliner": "给买线索的美国保险代理用的免费合规工具：查能不能联系这条线索、批量验线索清单、审营销话术，打开就能用，不用注册。",
+    "zh_title": "Agent Desk：保险销售线索合规检查工具箱"
+  },
   "https://yikonglu.com/lunyu": {
     "en_oneliner": "An online edition of the Analects where every chapter links to a scan of its source page.",
     "en_title": "The Analects, every chapter linked to a scan of its source page",
@@ -20542,59 +20602,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://mostlovedproduct.com": {
-    "zh_title": "Show HN：收集并分流用户与 AI 智能体的反馈",
-    "zh_oneliner": "把用户和 AI 智能体发来的反馈收进一处，自动去重、排序，顺手转成待办任务。",
-    "en_title": "Show HN: Collect and Triage Feedback from Users and AI Agents",
-    "en_oneliner": "Collect feedback from users and AI agents in one place, dedupe and rank it, and turn it into actionable tasks."
-  },
-  "https://concretecalculator.fun": {
-    "zh_title": "混凝土计算器实地笔记",
-    "zh_oneliner": "在线算混凝土用量：板、柱、基脚都能算，还附带实用的配比与测量笔记。",
-    "en_title": "Concrete Calculator Fieldnotes",
-    "en_oneliner": "Estimate concrete for slabs, columns and footings online, with practical notes on mixes and measurements."
-  },
-  "https://amipostquantum.com": {
-    "zh_title": "Show HN：你的浏览器/SSH 客户端用上后量子密钥交换了吗？",
-    "zh_oneliner": "打开就测：当前连接用的密钥交换是不是后量子算法，一目了然。",
-    "en_title": "Show HN: Does Your Browser/SSH Client Use Post-Quantum Key Exchange?",
-    "en_oneliner": "Open the page and instantly see whether your connection uses post-quantum key exchange."
-  },
-  "https://detached.to": {
-    "zh_title": "Show HN：Detached——不用注册，直接用链接分享 Git 仓库",
-    "zh_oneliner": "一条 git push 就把仓库分享出去，不用账号、不用建组织，拿到链接就能浏览和克隆。",
-    "en_title": "Show HN: Detached – Share a Git Repo Without the BS",
-    "en_oneliner": "Share a Git repo with a single git push — no account, no org, just a link anyone can browse and clone."
-  },
-  "https://strack.fm": {
-    "en_oneliner": "A classic tracker interface for Strudel, the in-browser live-coding music environment — compose melodies and rhythms step by step in a grid.",
-    "en_title": "Strack – Strudel in a Tracker-Like Interface",
-    "zh_oneliner": "给浏览器里的 Strudel 音乐编程环境套上经典 Tracker 界面，用格子一步步编出旋律与节奏。",
-    "zh_title": "Strack：用 Tracker 界面玩 Strudel"
-  },
-  "https://flashedit.ai": {
-    "en_title": "FlashEdit AI",
-    "en_oneliner": "Turn prompts or images into videos, pictures, music and voiceovers in the browser, with leading models under one roof, then export straight to short-video platforms.",
-    "zh_title": "FlashEdit AI：一站式 AI 视频创作工作室",
-    "zh_oneliner": "在浏览器里把提示词或图片变成视频、配图、音乐和配音，汇聚多家主流模型，剪完直接导出发短视频平台。"
-  },
-  "https://yellowstake.com/tools/agent-desk": {
-    "en_title": "Agent Desk",
-    "en_oneliner": "A free compliance toolkit for US insurance agents who buy leads: check whether a lead can be contacted, vet a whole lead list, and review outreach copy — no account needed.",
-    "zh_title": "Agent Desk：保险销售线索合规检查工具箱",
-    "zh_oneliner": "给买线索的美国保险代理用的免费合规工具：查能不能联系这条线索、批量验线索清单、审营销话术，打开就能用，不用注册。"
-  },
-  "https://www.i-grow.co/tools/exit-interview-simulator": {
-    "zh_title": "Show HN：离职面谈模拟器，在浏览器里直接练",
-    "zh_oneliner": "模拟一场离职面谈，练怎么回答那些棘手问题，全程在浏览器里完成，不用注册。",
-    "en_title": "Show HN: An exit interview simulator you can try in the browser",
-    "en_oneliner": "Rehearse an exit interview in your browser and practice answering the tricky questions — no sign-up needed."
-  },
-  "https://hopleads.com": {
-    "en_oneliner": "A lead finder for freelancers: it sifts public hiring posts, local businesses, newly registered companies and open tenders for leads with real contact details, charging only for leads you can actually reach.",
-    "en_title": "HopLeads: Contactable Client Leads from Public Filings and Tenders",
-    "zh_oneliner": "给自由职业者找客户的线索工具：从公开招聘帖、本地商家、新注册企业和公开招标里筛出带真实联系方式的线索，只为能联系上的线索计费。",
-    "zh_title": "HopLeads：从公开招标与招聘帖里找能联系上的客户"
   }
 }
