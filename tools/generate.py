@@ -566,6 +566,12 @@ BLOCKED_DOMAINS = {
     # 与清单只是游戏攻略的附属内容，按标准不收
     # （2026-12-01 15:37 CST 轮：热点榜第 3 条混入，浏览器实测确认）
     "gta6wikia.app",
+    # multidrive.io：Windows 桌面磁盘工具（Drive Info 查 SMART 健康、
+    # Secure Erase/Sanitize/Format NVM 擦除、mdcli 命令行），官网自述
+    # “Free for Windows”“See the download page”，部分擦除方法还要
+    # WinPE 镜像；不是浏览器里能直接用的工具
+    # （2026-12-04 19:37 CST 轮：新到 HN 条目混入当日时间线，浏览器实测确认）
+    "multidrive.io",
     "nytimes.com", "theguardian.com", "reuters.com", "washingtonpost.com",
     "cnn.com", "bbc.com", "bbc.co.uk", "economist.com", "ft.com", "wsj.com",
     "theatlantic.com", "newyorker.com", "thehill.com", "cnbc.com",
@@ -5213,8 +5219,14 @@ def title_gate(*titles):
             # “远程桌面/桌面壁纸”是特例：remote desktop 有网页版，
             # desktop wallpaper 生成器本身就是在线工具
             continue
+        # “你……客户端”句式（如“你的浏览器/SSH 客户端用上后量子密钥交换
+        # 了吗？”）：这里的“客户端”是被检查的对象、不是要下载的软件，
+        # 不应命中“客户端”规则；先去掉再匹配（2026-12-04 19:11 晚报：
+        # Am I Post-Quantum 误拦；离线验过全库 7261 条只放行这一条，
+        # Parcel 等真桌面客户端照常拦，0 误伤）
+        tc = t.replace("客户端", "") if re.search(r"你.{0,12}客户端", t) else t
         for rx in _TITLE_BLOCK_RES:
-            if rx.search(t):
+            if rx.search(tc):
                 return False, "installable_title"
     return True, ""
 
