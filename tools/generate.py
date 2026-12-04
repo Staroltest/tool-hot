@@ -2660,6 +2660,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 03:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # EndWork.ai 的 /why 页（endwork.ai/why）是“Announcing EndWork.ai”
+    # 叙事长文页（家人群聊对话讲 AI 取代工作的故事），点开是文章、不
+    # 是能直接用的工具，按“不收文章”拦；只拦 /why 这一条精确链接，
+    # 不封 endwork.ai 整个域名
+    "https://endwork.ai/why",
+    "https://www.endwork.ai/why",
     # 2026-12-04 16:07 CST 轮热点榜/时间线自查补封（browser.open / browser.browse 实测确认）：
     # Capies（getcapies.com）是 Windows 桌面小助手（“Get for Windows”、
     # “US$4.99 · One-time purchase”、Microsoft Store 安装），需下载安装

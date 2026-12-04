@@ -2489,6 +2489,12 @@
     "zh_oneliner": "把纽约、芝加哥等 5 座美国城市每天打给 311 的投诉按街区画成地图，看看大家都在为什么事闹心。",
     "zh_title": "Show HN：CityMoods：每晚更新的城市投诉情绪地图"
   },
+  "https://civac.de": {
+    "en_oneliner": "A compliance workspace for German companies covering 77 officer roles, with website risk scans, audit readiness checks and documentation templates that turn findings into tasks.",
+    "en_title": "CIVAC",
+    "zh_oneliner": "面向德国企业的合规工作台，覆盖 77 种合规专员角色，提供网站风险扫描、审计准备与文档模板，检查结果可直接转为待办任务。",
+    "zh_title": "CIVAC：企业合规工作台"
+  },
   "https://civicjobs.eu": {
     "en_oneliner": "Browse live EU jobs, traineeships, and EPSO competitions across the European Commission, Parliament, Council, and EU agencies.",
     "en_title": "A career portal for EU agencies",
@@ -8351,6 +8357,12 @@
     "zh_oneliner": "拖球员、画跑位路线，5v5 到 11v11 的战术图几分钟画好，免费导出 PNG 或打印成 PDF，不用注册。",
     "zh_title": "Football Play Board：橄榄球战术画板"
   },
+  "https://forcechains.jkool.dev": {
+    "en_oneliner": "Drag disks and pull the side plate to watch force chains form and shift between plastic disks in this interactive physics simulator.",
+    "en_title": "Force Chains: Plastic Disk Force Chain Simulator",
+    "zh_oneliner": "拖动圆盘、拉动侧板，直观观察塑料圆盘之间力链如何形成与传递的交互式物理模拟器。",
+    "zh_title": "塑料圆盘力链模拟器"
+  },
   "https://formflux.io": {
     "en_oneliner": "Tell it what information you need to collect and it builds a ready-to-use online form — for sign-ups, feedback or surveys.",
     "en_title": "Formflux",
@@ -13726,6 +13738,12 @@
     "en_title": "PrivyFile",
     "zh_oneliner": "在浏览器里查看并清除图片、PDF 与文档里的元数据，文件不用上传。",
     "zh_title": "PrivyFile 文件元数据清理"
+  },
+  "https://product-story-testsuite.wasmer.app": {
+    "en_oneliner": "A coding agent builds an API through 18 releases of changing product requirements, graded by hidden tests, comparing languages, models and harnesses.",
+    "en_title": "Product Story Testsuite",
+    "zh_oneliner": "让编码智能体按产品负责人不断变更的需求连续交付 18 个版本，用隐藏测试逐版打分，横向比较各语言、模型与工具链的表现。",
+    "zh_title": "Product Story Testsuite：产品故事基准测试"
   },
   "https://proflirt.ru": {
     "en_oneliner": "Chat with Russian AI characters who remember you and get to know you better over time.",
