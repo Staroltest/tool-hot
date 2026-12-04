@@ -2196,6 +2196,12 @@ BLOCKED_DOMAINS = {
     # 不是浏览器里能直接用的工具；首页被 Cloudflare 挑战页挡住，
     # 实测看不到安装信号才漏网；本轮已混入热点榜
     "kapoof.app",
+    # 2026-12-04 14:37 CST 轮：实测确认——
+    # thinpack.dev 是 Thinpack.js 打包 CLI 的官网（Rust 打包器，
+    # thinpack-cli 须下载安装到本机才能用），链到的 /how-it-works
+    # 是“怎么把 tsc 打进 9 MiB”的原理解释页，不是浏览器里能直接用
+    # 的工具；标题不露安装痕迹、实测放行，本轮已混入热点榜第 2 条
+    "thinpack.dev",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -4531,6 +4537,13 @@ ARTICLE_PATH_SEGMENTS = {
     # 离线验过全库 6553 条历史条目，blog-posts 仅此 1 条，blog-post 仅
     # science.org 一篇讲 LLM 的文章，0 误伤）
     "blog-posts", "blog-post",
+    # “how-it-works”原理解释页（2026-12-04 14:37 CST 轮：
+    # thinpack.dev/how-it-works 是“怎么把 tsc 打进 9 MiB”的原理解释页，
+    # 却进了热点榜第 2 条；离线验过全库 7114 条历史条目，含 how-it-works
+    # 路径段的共 3 条——thinpack.dev、cardgine.com（桌游引擎的原理解释页，
+    # 真工具在首页）、cheyx.net（AI 互评演示的原理解释页），均为解释页
+    # 不是工具本身，0 误伤）
+    "how-it-works",
     # 共享对比结果页（2026-11-22 02:07 CST 轮：keepplain.com/b/... 是
     # “Codex 与 Claude 各建一个 Three.js 章鱼逃出玻璃罐”的四路对比展示页，
     # 点开是别人的会话结果展示，不是能直接用的工具；keepplain.com 首页

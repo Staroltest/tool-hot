@@ -11465,6 +11465,12 @@
     "zh_oneliner": "专为面对面会议做的 AI 笔记工具，会后自动整理纪要，不用再边聊边记。",
     "zh_title": "MeetFolks：线下会议 AI 记录员"
   },
+  "https://meetshiro.com": {
+    "en_oneliner": "Write a whole book in your browser: arrange chapters on cards, draft in a quiet editor, keep your world and research organized, let AI read the full manuscript and help revise, then export EPUB and print-ready PDF.",
+    "en_title": "Shiro",
+    "zh_oneliner": "在浏览器里写整本书：卡片排章节、安静编辑器写稿、世界观与资料分开管理，AI 读完全书帮你改稿，写完直接出 EPUB 和纸质 PDF。",
+    "zh_title": "Shiro：写书应用，从卡片规划到出版一站完成"
+  },
   "https://megumiplanner.com/?ref=producthunt": {
     "en_oneliner": "Grow a garden together with your neighbors, and a community grows along with it.",
     "en_title": "Megumi Planner",
@@ -13606,6 +13612,12 @@
     "en_title": "Old Bitly Links Are Being Hijacked",
     "zh_oneliner": "一条汉堡王推文里的老 Bitly 链接被人劫持后指向了别处，文章提醒多年前的短链接一旦过期易主，就会变成现成的钓鱼跳板。",
     "zh_title": "旧的 Bitly 短链接正在被劫持"
+  },
+  "https://rap-video-ai.app": {
+    "en_oneliner": "Upload two portrait photos, pick a rap performance template, and get a short video with vocals and a beat — downloadable as MP4 to share.",
+    "en_title": "RapBooth: Turn Two Photos into an AI Rap Video",
+    "zh_oneliner": "上传两张人像照片，选一个说唱表演模板，就能生成一段带人声和节拍的短视频，还能下载 MP4 分享给朋友。",
+    "zh_title": "RapBooth：两张照片生成 AI 说唱视频"
   },
   "https://rap-video-ai.net": {
     "en_oneliner": "Turn a photo and your own lyrics into a short rap video with beat, vocals and lip sync, solo or duo.",
@@ -20602,11 +20614,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://meetshiro.com": {
-    "en_title": "Shiro",
-    "en_oneliner": "Write a whole book in your browser: arrange chapters on cards, draft in a quiet editor, keep your world and research organized, let AI read the full manuscript and help revise, then export EPUB and print-ready PDF.",
-    "zh_title": "Shiro：写书应用，从卡片规划到出版一站完成",
-    "zh_oneliner": "在浏览器里写整本书：卡片排章节、安静编辑器写稿、世界观与资料分开管理，AI 读完全书帮你改稿，写完直接出 EPUB 和纸质 PDF。"
   }
 }
