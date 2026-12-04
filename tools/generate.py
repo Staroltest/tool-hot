@@ -2602,6 +2602,34 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 15:37 CST 轮热点榜/时间线自查补封（browser.open 实测确认）：
+    # Kings Cup Online（onlinekingscup.com）是免费在线喝酒纸牌纯游戏
+    # （54 张虚拟牌、5 种模式、按牌面执行喝酒规则），纯游戏、不是能直
+    # 接用的工具，按游戏口径一律拦，本轮已混入热点榜；
+    # Midway of Madness Compendium（midwaymadness.org）是 Dota 2 活动
+    # 玩法的英雄/遗物/升级攻略站（29 英雄出装与规划指南），整站是游戏
+    # 攻略内容，没有访客能直接用的工具，按“不收游戏攻略站”拦，本轮
+    # 已混入热点榜；
+    # EVENOOK Sleep（evenook.com）是“安静入睡的线上空间”（选房间入睡、
+    # 和陌生人互道晚安的社交体验），没有生成/计算/转换等工具功能，是
+    # 互动体验不是工具，本轮已混入热点榜；
+    # Harry Potter House Quiz（harrypotterhousequiz.net）是哈利·波特
+    # 学院分院人格测试（12 道情境题出学院结果），按人格测试语义泄漏口
+    # 径拦，本轮混入当日时间线；
+    # Colony Flow Level Guide（colonyflowhelper.com）是 Colony Flow 解谜
+    # 游戏的 277 关通关视频攻略站（逐关视频与过关指引），是游戏攻略内
+    # 容站、不是工具，本轮混入当日时间线；各只拦这一条精确链接，不封
+    # 整个域名
+    "https://onlinekingscup.com",
+    "https://www.onlinekingscup.com",
+    "https://midwaymadness.org",
+    "https://www.midwaymadness.org",
+    "https://evenook.com",
+    "https://www.evenook.com",
+    "https://harrypotterhousequiz.net",
+    "https://www.harrypotterhousequiz.net",
+    "https://colonyflowhelper.com",
+    "https://www.colonyflowhelper.com",
     # 2026-12-04 10:07 CST 轮热点榜自查补封：
     # Joyzup（joyzup.com）是放置点击类小游戏站（源站自述“Free idle
     # clicker games you can play in your browser”），纯游戏、不是能直
