@@ -20590,5 +20590,11 @@
     "zh_oneliner": "模拟一场离职面谈，练怎么回答那些棘手问题，全程在浏览器里完成，不用注册。",
     "en_title": "Show HN: An exit interview simulator you can try in the browser",
     "en_oneliner": "Rehearse an exit interview in your browser and practice answering the tricky questions — no sign-up needed."
+  },
+  "https://hopleads.com": {
+    "en_oneliner": "A lead finder for freelancers: it sifts public hiring posts, local businesses, newly registered companies and open tenders for leads with real contact details, charging only for leads you can actually reach.",
+    "en_title": "HopLeads: Contactable Client Leads from Public Filings and Tenders",
+    "zh_oneliner": "给自由职业者找客户的线索工具：从公开招聘帖、本地商家、新注册企业和公开招标里筛出带真实联系方式的线索，只为能联系上的线索计费。",
+    "zh_title": "HopLeads：从公开招标与招聘帖里找能联系上的客户"
   }
 }
