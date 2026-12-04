@@ -21118,5 +21118,17 @@
     "zh_oneliner": "在 Hacker News 上的回复有人跟帖时，用浏览器网页推送第一时间通知你，不用反复刷新查看。",
     "en_title": "Hacker News Replies by Web Push",
     "en_oneliner": "Get a web push notification the moment someone replies to you on Hacker News, instead of refreshing to check."
+  },
+  "https://aimangatranslator.online": {
+    "zh_title": "AI Manga Translator：漫画翻译工具",
+    "zh_oneliner": "上传漫画页或整章 ZIP，自动识别日漫、韩漫、国漫的对话气泡并翻成英文或简体中文，还能在气泡里直接改译文、导出高清 PNG。",
+    "en_title": "AI Manga Translator",
+    "en_oneliner": "Upload manga pages or a whole chapter ZIP — it detects dialogue bubbles in Japanese, Korean, and Chinese comics, translates them into English or Simplified Chinese, and lets you edit the lettering in place before exporting full-resolution PNGs."
+  },
+  "https://verifly.email": {
+    "zh_title": "Verifly：邮箱验证工具",
+    "zh_oneliner": "单个查或批量上传 CSV 验证邮箱是否真实可达，只对确定可达或不可达的结果收费，拿不准的免费，还能用 API 或 MCP 接进自己的应用。",
+    "en_title": "Verifly: Email Verification",
+    "en_oneliner": "Verify a single address or a whole CSV list to see which mailboxes are really reachable — only definitive deliverable or undeliverable results cost credits, uncertain ones are free, and a REST API and MCP server plug it into your own app."
   }
 }

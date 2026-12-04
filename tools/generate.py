@@ -4671,6 +4671,23 @@ BLOCKED_URLS = {
     "https://thren.in",
     "https://www.thren.in/?ref=producthunt",
     "https://www.thren.in",
+    # 2026-12-04 22:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Bothy（trybothy.com）是家务轮值 App 的等候名单页，自述
+    # “Coming to iPhone and Android”，产品是未上线的手机应用，
+    # 站上没有任何能直接在浏览器里用的工具，按“不收手机应用 /
+    # 不收着陆页”口径拦；只拦这一条精确链接，不封整个域名
+    "https://trybothy.com",
+    "https://www.trybothy.com",
+    # 2026-12-04 22:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # 《Quantum Computing for Software Engineers》链到的是 Leanpub
+    # 上的 19 美元电子书售卖页，书是阅读内容、不是能直接在浏览器
+    # 里用的工具，按“不收文章/书籍内容”口径拦；Patefona
+    # （patefona.com）是“书里响起的音乐”网络电台，点开只能听音
+    # 乐，没有转换、生成、编辑、计算等工具功能，与已封的民谣单曲
+    # 站同类，按“只收工具网站”口径拦；两条都只拦精确链接，不封域名
+    "https://leanpub.com/quantum-computing-for-software-engineers",
+    "https://patefona.com",
+    "https://www.patefona.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
