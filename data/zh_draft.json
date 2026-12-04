@@ -1343,6 +1343,12 @@
     "zh_oneliner": "从以物易物到纸币信用，一部按证据分级的货币简史，每个条目都附出处，还能在地图和时间轴上对照着看。",
     "zh_title": "Atlas of Money：有据可查的货币历史地图集"
   },
+  "https://attempts.ai/openai-fine-tuning-migration": {
+    "en_oneliner": "Convert your OpenAI fine-tuning JSONL in the browser before the December 15 cutoff — it adds the group key, strips weight keys, flags anything that will not carry over, and checks the result.",
+    "en_title": "Convert Your OpenAI Fine-Tuning File Before the Dec 15 Cutoff",
+    "zh_oneliner": "把 OpenAI 微调训练文件粘进来，在浏览器里本地转成新格式，补分组键、去掉不兼容字段并逐项检查，文件不上传。",
+    "zh_title": "OpenAI 微调文件转换器：赶在 12 月 15 日截止前迁移"
+  },
   "https://attest-framework.github.io": {
     "en_oneliner": "The Attest framework tests what AI agents actually do rather than what they say, making agent evaluation more trustworthy.",
     "en_title": "Show HN: Attest – Test what AI agents do, not just what they say",
