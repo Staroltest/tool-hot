@@ -4565,6 +4565,59 @@ BLOCKED_URLS = {
     "https://www.middlewordhub.com",
     "https://freeadventwithfriends.net",
     "https://www.freeadventwithfriends.net",
+    # 2026-12-04 16:37 CST 轮热点榜/当日归档自查补封（逐站实测确认）：
+    # BubbleShooter（bubbleshooter.fans）是经典消泡泡游戏（“real
+    # goals, stars and power-ups”），纯游戏、不是能直接用的工具，按游
+    # 戏口径一律拦；Tarotster（tarotster.com）是免费 AI 塔罗占卜站
+    # （提问抽牌得占卜解读），属占星/人格测试类娱乐内容，不是工具；
+    # Plush Hunt（plushhunt.com）是 6 万件毛绒玩具档案目录站（按品牌
+    # /动物/尺寸浏览），目录页、无工具功能；GoodDock（gooddock.site）
+    # 是数字下载小店（婚礼策划、应急手册等付费下载包），“Layoff
+    # Survival Binder”只是其中一件付费下载商品页，不是能直接用的工
+    # 具；Forg（forg.to）是独立黑客社交网络（发动态、交友、看项目），
+    # 社区平台、不是工具；Invenix AI（invenix.ai）是奥克兰 AI 自动化
+    # 代理服务公司官网（接单做自动化、培训团队），服务不是工具；
+    # LaunchLatam（launchlatam.pages.dev）是帮 AI 生成应用过拉美支付
+    # “海关”的审查整改服务（安全、Mercado Pago 合规），服务不是工
+    # 具；APIWren（apiwren.com）是 RapidAPI 上的纯 API 平台（亚马逊
+    # /eBay/Shopify/Yahoo Finance 数据接口），须写代码调用，不是浏览
+    # 器里能直接用的工具；Xmas with Friends（xmaswithfriends.app）
+    # 是 24 天圣诞倒数社交树（朋友挂密封纸条、每天开一封），节日社
+    # 交游戏，与上轮已封的 FreeAdventWithFriends 同类，不是工具；
+    # LumenQube（lumenQube.com）是本地 AI 工作台（自述“in real
+    # editors on your own machine”），须装在本机上用，不是浏览器里
+    # 直接用的工具；Super Agent（super-agent.team）是把任务交给“你
+    # 自己电脑上的 Claude Code/Codex”的常驻编排服务，须本地装智能
+    # 体、不是浏览器里能直接用的工具；各只拦精确链接，不封整个域名
+    "https://bubbleshooter.fans",
+    "https://www.bubbleshooter.fans",
+    "https://tarotster.com",
+    "https://www.tarotster.com",
+    "https://plushhunt.com",
+    "https://www.plushhunt.com",
+    "https://gooddock.site",
+    "https://www.gooddock.site",
+    "https://forg.to",
+    "https://www.forg.to",
+    "https://invenix.ai",
+    "https://www.invenix.ai",
+    "https://launchlatam.pages.dev",
+    "https://apiwren.com",
+    "https://www.apiwren.com",
+    "https://xmaswithfriends.app",
+    "https://www.xmaswithfriends.app",
+    "https://lumenQube.com",
+    "https://www.lumenQube.com",
+    "https://super-agent.team",
+    "https://www.super-agent.team",
+    # 2026-12-04 16:37 CST 轮时间线自查补封（实测确认）：Thren
+    # （thren.in）是“给每个 AI 用的公司共享知识库”SaaS 营销页（Book
+    # a demo、Sign in），首页没有任何能直接用的工具，按“不收售卖页/
+    # 着陆页”口径拦；只拦精确链接，不封整个域名
+    "https://thren.in/?ref=producthunt",
+    "https://thren.in",
+    "https://www.thren.in/?ref=producthunt",
+    "https://www.thren.in",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
