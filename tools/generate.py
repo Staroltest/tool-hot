@@ -2208,6 +2208,18 @@ BLOCKED_DOMAINS = {
     # 是“怎么把 tsc 打进 9 MiB”的原理解释页，不是浏览器里能直接用
     # 的工具；标题不露安装痕迹、实测放行，本轮已混入热点榜第 2 条
     "thinpack.dev",
+    # 2026-12-04 17:37 CST 轮：浏览器实测确认——
+    # propello.app 是 AI 建站/托管平台营销页（接 Claude/Codex/Cursor
+    # 后由 AI 在云端建站、$8/月起托管上线），站上没有访客点开能直接
+    # 用的工具，与 webless.ai 同类；本轮已混入热点榜第 1 条
+    # inferencejungle.com 是实体边缘 AI 硬件租赁服务页（$4.50/月会员
+    # + $0.10/小时租树莓派 5/Intel N150 板子、SSH 连上去跑模型），
+    # 租的是物理硬件不是浏览器工具，站上只有选板/付费/租赁入口；
+    # 本轮已混入热点榜第 11 条
+    # cargame.club 是浏览器在线赛车游戏大厅（输昵称点 Drive 开始、
+    # Leaderboard/车库/房间对战），纯游戏按游戏口径一律拦；
+    # 本轮已混入当日时间线
+    "propello.app", "inferencejungle.com", "cargame.club",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

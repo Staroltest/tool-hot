@@ -21058,5 +21058,17 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://cl3m.github.io/six-sides": {
+  "zh_title": "Six Sides：全球玄武岩柱世界地图",
+  "zh_oneliner": "一张可以探索的世界地图，收录 244 处玄武岩柱景观，附照片、坐标和评分，找得到就能去现场看。",
+  "en_title": "Six Sides: A World Atlas of Basalt Columns",
+  "en_oneliner": "An explorable world map of 244 basalt column sites, with photos, coordinates and scores, so you can go and stand among them."
+ },
+ "https://www.quickelfideas.com": {
+  "zh_title": "Quick Elf Ideas：今晚的精灵藏身点子",
+  "zh_oneliner": "上千个 Elf on the Shelf 摆设点子，按用品数量、房间和活动类型筛选，附带步骤说明，今晚就能照着摆。",
+  "en_title": "Quick Elf Ideas: Easy Elf Ideas for Tonight",
+  "en_oneliner": "Over 1,000 Elf on the Shelf setup ideas, filterable by supplies, room and activity type, each with step-by-step instructions you can follow tonight."
  }
 }
