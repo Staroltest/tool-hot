@@ -2274,6 +2274,22 @@ BLOCKED_DOMAINS = {
     # 不是点开能直接用的工具；按“网店/卖货站不收”口径封整个域名，
     # 与已封的售卖服务 Dotleadlist 同类；本轮已混入热点榜
     "icdepo.com",
+    # 抽查确认不是在线工具（2026-12-05 05:37 CST 轮，curl 实测）：
+    # atlaspve.com 是 Proxmox 自托管运维层（官网自述 "Installs with
+    # one command"、"Runs on the Proxmox host"、"Not SaaS"，产品装在
+    # Proxmox 主机上），须下载安装才能用，不是浏览器里能直接用的
+    # 工具，按“自托管/须下载安装不收”口径封整个域名；本轮已混入
+    # 热点榜，标题“Offline Proxmox patch topology”不露安装痕迹
+    "atlaspve.com",
+    "www.atlaspve.com",
+    # 抽查确认不是在线工具（2026-12-05 05:37 CST 轮，curl 实测）：
+    # losslesslocker.com 是个人音乐云盘/流媒体服务（"Upload the music
+    # you own. Stream it … 25 GB free, 1 TB for $4.99 a month"，另有
+    # iPhone/Apple Watch/CarPlay 应用），核心是存歌听歌的流媒体服务，
+    # 不是转换/生成/计算/编辑类工具，与已封的 Matikiri（音乐流媒体站）
+    # 同类；本轮已混入热点榜，封整个域名
+    "losslesslocker.com",
+    "www.losslesslocker.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2681,6 +2697,14 @@ BLOCKED_URLS = {
     # 且主题是纯国际象棋，按“不收互动演示 / 纯游戏一律拦”口径拦；
     # 只拦这一条精确链接，不封 infotheorylab.github.io 整个域名
     "https://infotheorylab.github.io/Covert_Chess",
+    # 2026-12-05 05:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # actgreen.org/support 是环保众筹非营利组织 ActGreen 的联系/支持页
+    # （"Crowdfunding for the Planet"、Loading contact form），点开是
+    # 联系表单不是 HN 标题说的 LLM 验证码工具，链接与标题不符、站上
+    # 没有能直接用的工具；只拦 /support 这一条精确链接，不封
+    # actgreen.org 整个域名
+    "https://actgreen.org/support",
+    "https://www.actgreen.org/support",
     # 2026-12-05 03:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # EndWork.ai 的 /why 页（endwork.ai/why）是“Announcing EndWork.ai”
     # 叙事长文页（家人群聊对话讲 AI 取代工作的故事），点开是文章、不

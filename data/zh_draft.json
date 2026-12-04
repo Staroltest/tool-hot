@@ -9947,6 +9947,12 @@
     "zh_oneliner": "给自由职业者找客户的线索工具：从公开招聘帖、本地商家、新注册企业和公开招标里筛出带真实联系方式的线索，只为能联系上的线索计费。",
     "zh_title": "HopLeads：从公开招标与招聘帖里找能联系上的客户"
   },
+  "https://hopscotchbuilt.com/scanner": {
+    "en_oneliner": "Drop in supply-house invoice PDFs or CSVs and parse them locally in your browser to work out the HVAC warranty credits you can recover.",
+    "en_title": "AP Profit Shield: Client-Side PDF/CSV Parser for HVAC Warranty Credits",
+    "zh_oneliner": "把供货商的发票 PDF 或 CSV 拖进来，在浏览器里本地解析，帮暖通承包商算出能追回的保修款。",
+    "zh_title": "AP Profit Shield：本地解析供货商发票，追回暖通保修款"
+  },
   "https://hottakechart.com/gallery/en-indie-hackers": {
     "en_oneliner": "Drag items around a 2x2 quadrant chart, tweak titles and axes, then export a crisp PNG or animated MP4 right in your browser — no sign-up needed.",
     "en_title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
@@ -12706,6 +12712,12 @@
     "en_title": "Puter Office: Free Office Suite in Your Browser",
     "zh_oneliner": "不用下载安装，打开浏览器就能写文档、做表格、编幻灯片，还能编辑 PDF、画白板、记笔记，文件存成标准 Office 格式。",
     "zh_title": "Puter Office：浏览器里的免费办公套件"
+  },
+  "https://offlaneai.com": {
+    "en_oneliner": "50 AI tools that run locally in your browser — remove backgrounds, upscale, compress and convert images without uploading anything.",
+    "en_title": "OfflaneAI: AI Tools That Run in Your Browser via WebGPU",
+    "zh_oneliner": "50 款 AI 工具全在浏览器里本地运行，抠图、放大、压缩、格式转换都不用上传文件。",
+    "zh_title": "OfflaneAI：浏览器里本地运行的 AI 工具箱"
   },
   "https://offthread.chat": {
     "en_oneliner": "An AI chat that redacts personal details in your browser before anything is sent, so private information never leaves your device.",
