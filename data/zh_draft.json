@@ -11921,6 +11921,12 @@
     "zh_oneliner": "对照目标岗位的真实招聘广告找出你缺的技能，再按周排好学习计划、作品项目和针对每份工作的简历。",
     "zh_title": "Mettlespark：按真实招聘数据规划技术职业"
   },
+  "https://mexos.app": {
+    "en_oneliner": "An interactive map of Mexico layered with official public data — click any region to explore it.",
+    "en_title": "Mexos: A Map of Mexico Built on Official Public Data",
+    "zh_oneliner": "把墨西哥官方公开数据铺在一张可交互地图上，想查哪块区域点开就能看。",
+    "zh_title": "Mexos：用官方公开数据做的墨西哥地图"
+  },
   "https://mib-viewer.com/products/mib-viewer-desktop": {
     "en_oneliner": "A Show HN desktop SNMP MIB browser shipping with 20,000 MIBs, so you can browse network-device definitions without digging through raw MIB files.",
     "en_title": "Show HN: MIB Viewer Desktop – SNMP MIB Browser with 20k MIBs",
@@ -14668,6 +14674,12 @@
     "en_title": "Santa Video Gift",
     "zh_oneliner": "生成一封圣诞老人亲口叫出孩子名字的定制视频，当圣诞礼物很有仪式感。",
     "zh_title": "Santa Video Gift：圣诞老人定制视频"
+  },
+  "https://sarhaangulati.com/squirrel": {
+    "en_oneliner": "A capture-the-flag challenge hidden inside the Qwen3-8B model — track down the squirrel with interpretability techniques and claim 32 acorns.",
+    "en_title": "Squirrel: An Interpretability CTF Hidden Inside Qwen3-8B",
+    "zh_oneliner": "一场藏在 Qwen3-8B 模型里的夺旗挑战，靠可解释性技术追踪松鼠的踪迹，32 颗橡子是赏金。",
+    "zh_title": "Squirrel：模型可解释性夺旗挑战"
   },
   "https://satoshi-interface.com": {
     "en_oneliner": "A five-act interactive archive drama: an AI tells a tangled story in your language, with the ending sealed until you ask your way in.",
