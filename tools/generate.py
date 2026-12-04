@@ -4471,6 +4471,19 @@ BLOCKED_URLS = {
     "https://www.dieshot.io",
     "https://audiosiblings.com",
     "https://www.audiosiblings.com",
+    # 2026-12-04 11:07 CST 轮热点榜自查补封：
+    # Middle Word Hub（middlewordhub.com）是每日猜词游戏（“Daily
+    # word-guessing game based on binary search”），纯游戏、不是能直
+    # 接用的工具，按游戏口径一律拦，本轮已混入热点榜第 2 条；标题门
+    # 同步加“guessing game”规则；FreeAdventWithFriends
+    # （freeadventwithfriends.net）是 24 门纯文本圣诞倒数日历（“A
+    # 24-door plain-text advent calendar, one link”），打开即看的节
+    # 日娱乐页、无制作功能，不是工具，本轮已混入热点榜第 1 条；各只
+    # 拦这一条精确链接，不封整个域名
+    "https://middlewordhub.com",
+    "https://www.middlewordhub.com",
+    "https://freeadventwithfriends.net",
+    "https://www.freeadventwithfriends.net",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -5005,6 +5018,13 @@ def title_gate(*titles):
         if not t:
             continue
         low = t.lower()
+        # “guessing game”（如“Daily word-guessing game”）：猜词/猜动物类
+        # 纯游戏，按游戏口径一律拦；“in your browser”豁免不适用——游戏
+        # 也在浏览器里跑（2026-12-04 11:07 CST 轮：Middle Word Hub 已进
+        # 热点榜；离线验过全库 7107 条，只多拦 Middle Word Hub 与
+        # Mystery Beast（Reddit 站内游戏帖）2 条，0 误伤）
+        if re.search(r"\bguessing\s+game\b", low):
+            return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；

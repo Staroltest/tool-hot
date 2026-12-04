@@ -20584,5 +20584,11 @@
     "en_oneliner": "A free compliance toolkit for US insurance agents who buy leads: check whether a lead can be contacted, vet a whole lead list, and review outreach copy — no account needed.",
     "zh_title": "Agent Desk：保险销售线索合规检查工具箱",
     "zh_oneliner": "给买线索的美国保险代理用的免费合规工具：查能不能联系这条线索、批量验线索清单、审营销话术，打开就能用，不用注册。"
+  },
+  "https://www.i-grow.co/tools/exit-interview-simulator": {
+    "zh_title": "Show HN：离职面谈模拟器，在浏览器里直接练",
+    "zh_oneliner": "模拟一场离职面谈，练怎么回答那些棘手问题，全程在浏览器里完成，不用注册。",
+    "en_title": "Show HN: An exit interview simulator you can try in the browser",
+    "en_oneliner": "Rehearse an exit interview in your browser and practice answering the tricky questions — no sign-up needed."
   }
 }
