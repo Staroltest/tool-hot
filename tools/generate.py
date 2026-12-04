@@ -2590,6 +2590,28 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-04 10:07 CST 轮热点榜自查补封：
+    # Joyzup（joyzup.com）是放置点击类小游戏站（源站自述“Free idle
+    # clicker games you can play in your browser”），纯游戏、不是能直
+    # 接用的工具，按游戏口径一律拦，本轮已混入热点榜第 2 条；
+    # ILLAA Workflow Verification（illaa.ai/workflow-verification）是
+    # 付费工程服务的售卖页（“See the paid engineering scope”），可运
+    # 行的证明是需下载解压后本地跑的 ZIP（“Extract the ZIP and run
+    # python3 verify_workflow.py”），访客在浏览器里没有能直接用的工
+    # 具，按“不收售卖页、下载页”一律拦，本轮已混入热点榜第 1 条；
+    # Mahjong Solitaire Game（mahjongsolitairegame.online）是免费在线
+    # 麻将接龙纯游戏，与 09:37 轮封掉的 Ludazo 游戏站群同批到货；
+    # Words（jspann.me/projects/words）是作者自述的“a game I made
+    # to practice the word of the day”每日单词游戏，纯游戏；各只拦这
+    # 一条精确链接，不封整个域名
+    "https://joyzup.com",
+    "https://www.joyzup.com",
+    "https://illaa.ai/workflow-verification",
+    "https://www.illaa.ai/workflow-verification",
+    "https://mahjongsolitairegame.online",
+    "https://www.mahjongsolitairegame.online",
+    "https://jspann.me/projects/words",
+    "https://www.jspann.me/projects/words",
     # 2026-12-04 09:37 CST 轮热点榜自查补封（浏览器实测确认）：
     # Ludazo（ludazo.com）是纯浏览器游戏目录站（首页自述“Free Online
     # Browser Games”、50 款点击/放置类小游戏，无任何工具功能），按游

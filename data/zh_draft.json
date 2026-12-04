@@ -20566,5 +20566,11 @@
     "zh_oneliner": "一条 git push 就把仓库分享出去，不用账号、不用建组织，拿到链接就能浏览和克隆。",
     "en_title": "Show HN: Detached – Share a Git Repo Without the BS",
     "en_oneliner": "Share a Git repo with a single git push — no account, no org, just a link anyone can browse and clone."
+  },
+  "https://strack.fm": {
+    "en_oneliner": "A classic tracker interface for Strudel, the in-browser live-coding music environment — compose melodies and rhythms step by step in a grid.",
+    "en_title": "Strack – Strudel in a Tracker-Like Interface",
+    "zh_oneliner": "给浏览器里的 Strudel 音乐编程环境套上经典 Tracker 界面，用格子一步步编出旋律与节奏。",
+    "zh_title": "Strack：用 Tracker 界面玩 Strudel"
   }
 }
