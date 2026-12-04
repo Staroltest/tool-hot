@@ -334,6 +334,12 @@ BLOCKED_DOMAINS = {
     # 按钮、无通往计算器的链接），是阅读型内容站不是工具（2026-12-01
     # 11:37 CST 轮：新到 MakerHunt 条目混入热点榜，浏览器实测确认）
     "gpacalculator.website",
+    # virtuesandsinstest.com：七美德与七宗罪人格测试站（28 道题测 14 项
+    # 特质、出雷达图与原型卡），是人格测试/娱乐问卷，没有工具产出，按
+    # 人格测试语义泄漏口径拦（2026-12-04 17:07 CST 轮：新到 Ignlab 条目
+    # 混入热点榜，curl 实测确认为测试站；整站就是这一个测试，封域名）
+    "virtuesandsinstest.com",
+    "www.virtuesandsinstest.com",
     "facebook.com", "instagram.com", "linkedin.com", "tiktok.com",
     "apps.apple.com", "play.google.com",
     # Steam 商店页：须下载安装的游戏/软件，不是浏览器里能直接用的工具
@@ -2707,6 +2713,23 @@ BLOCKED_URLS = {
     "https://www.klondikefree.com",
     "https://checkerspath.com",
     "https://www.checkerspath.com",
+    # 2026-12-04 17:07 CST 轮自查补封（curl 实测确认）：
+    # Laravel Rust（laravel.com/rust）是全栈 Rust 框架的官网营销页
+    # （“$ laravel new example-app --rust”），须下载安装框架才能用，
+    # 不是浏览器里能直接用的工具；只拦这一条精确链接，不封 laravel.com
+    # 整个域名（12-03 日报归档混入）
+    "https://laravel.com/rust?ref=producthunt",
+    "https://laravel.com/rust",
+    "https://www.laravel.com/rust?ref=producthunt",
+    "https://www.laravel.com/rust",
+    # Invio Xero MCP Connector（invio.com.au/xero-mcp）是接 Xero 的 MCP
+    # 连接器页（须在 Claude 等 MCP 客户端里配置连接），工具本身不在网
+    # 站上用，按“纯 API/MCP 平台不收”口径拦；只拦这一条精确链接，
+    # 不封 invio.com.au 整个域名（12-02 日报归档混入）
+    "https://www.invio.com.au/xero-mcp?ref=producthunt",
+    "https://www.invio.com.au/xero-mcp",
+    "https://invio.com.au/xero-mcp?ref=producthunt",
+    "https://invio.com.au/xero-mcp",
     # 2026-12-04 05:37 CST 轮自查补封（browser.open 实测确认）：
     # The Promised Pawn（chess67.com/promised-pawn）是“通过冒险游戏学
     # 国际象棋”的纯游戏：访客扮演棋子过关，本质是游戏、不是点开就能
