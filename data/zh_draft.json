@@ -2183,6 +2183,12 @@
   "zh_oneliner": "免费查车架号：召回、投诉、原厂配置单与出厂清单一次看全。",
   "zh_title": "Car Codebook 车辆档案查询"
  },
+ "https://cardmark.net": {
+  "en_oneliner": "Count how many decks of cards your phone shuffles in one second — a CPU benchmark anyone can understand, with rankings against your exact model, no app to install.",
+  "en_title": "Show HN: 1-second WASM phone benchmark (2k runs: Apple 1-core, Android multi",
+  "zh_oneliner": "1 秒数清你的手机能洗多少副牌，用人人能懂的数字测 CPU 性能，还能和同型号机型比排名，免安装、打开就能测。",
+  "zh_title": "Cardmark：1 秒测出手机性能的浏览器跑分工具"
+ },
  "https://cardsto.com": {
   "en_oneliner": "Group greeting cards on a shared canvas — everyone signs and decorates together on one card.",
   "en_title": "Show HN: Cardsto, group greeting cards on a shared canvas",
@@ -2464,6 +2470,12 @@
   "en_title": "A career portal for EU agencies",
   "zh_oneliner": "集中浏览欧盟委员会、欧洲议会、理事会及各机构的在招职位、实习和 EPSO 竞争考试，一站式搜欧盟的公职机会。",
   "zh_title": "CivicJobs：欧盟机构职位与实习汇总"
+ },
+ "https://cl3m.github.io/six-sides": {
+  "en_oneliner": "An explorable world map of 244 basalt column sites, with photos, coordinates and scores, so you can go and stand among them.",
+  "en_title": "Six Sides: A World Atlas of Basalt Columns",
+  "zh_oneliner": "一张可以探索的世界地图，收录 244 处玄武岩柱景观，附照片、坐标和评分，找得到就能去现场看。",
+  "zh_title": "Six Sides：全球玄武岩柱世界地图"
  },
  "https://claimyourlanding.com": {
   "en_oneliner": "Claim a digital plot on a public Mars map and leave your startup, community or name on it permanently.",
@@ -16979,6 +16991,12 @@
   "zh_oneliner": "UpCube 的 AI 产品家族：对话、写代码、做研究和创意工作，都在一个入口里。",
   "zh_title": "Ethen：AI 助手（对话、代码与研究）"
  },
+ "https://uplumo.com": {
+  "en_oneliner": "See whether ChatGPT, Gemini and other AI assistants mention your brand and which pages they cite, plus Google rankings and site audits — the free plan includes an audit with no sign-up.",
+  "en_title": "Show HN: Im Not the CEO of Uplumo.com",
+  "zh_oneliner": "查你的品牌有没有被 ChatGPT、Gemini 这些 AI 助手提到、引用了哪些页面，顺带看 Google 排名、做网站体检，免费版不用注册就能先做一次审计。",
+  "zh_title": "Uplumo：AI 时代的 SEO 与品牌可见度工具"
+ },
  "https://uplytics.si": {
   "en_oneliner": "Uptime monitoring, cookie-free visitor analytics, and business data like payments and signups in a single dashboard, alerting you the moment a site goes down.",
   "en_title": "Uplytics: Uptime Monitoring, Cookie-Free Analytics and Business Data in One Dashboard",
@@ -19229,6 +19247,12 @@
   "zh_oneliner": "一篇人物特写，讲一位 99 岁的奶奶如何围绕法兰绒面料，悄悄经营起属于自己的小小商业版图。",
   "zh_title": "我 99 岁的奶奶用法兰绒建起了一个隐形帝国"
  },
+ "https://www.padar.ai": {
+  "en_oneliner": "A shared workspace for coding agents where your team watches what every agent is doing, jumps in to steer it, and follows each task from ticket to pull request.",
+  "en_title": "Show HN: Padar.ai – A multiplayer workspace for agentic product development",
+  "zh_oneliner": "给编程智能体开一个多人共享工作区，团队能实时看到每个智能体在做什么、随时接手改提示词，任务从工单到 PR 全程可追踪。",
+  "zh_title": "Padar：多人协作的 AI 编程工作区"
+ },
  "https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn-agweb": {
   "en_oneliner": "One person's account of using AI to tidy up their desktop and digital life — useful if you like streamlining daily routines with AI.",
   "en_title": "AI streamlined my digital life",
@@ -19438,6 +19462,12 @@
   "en_title": "GPT Image 2.6",
   "zh_oneliner": "用 GPT Image 2.6 在 PWZ 上作图修图，产品照、海报、角色设定都能画。",
   "zh_title": "GPT Image 2.6"
+ },
+ "https://www.quickelfideas.com": {
+  "en_oneliner": "Over 1,000 Elf on the Shelf setup ideas, filterable by supplies, room and activity type, each with step-by-step instructions you can follow tonight.",
+  "en_title": "Quick Elf Ideas: Easy Elf Ideas for Tonight",
+  "zh_oneliner": "上千个 Elf on the Shelf 摆设点子，按用品数量、房间和活动类型筛选，附带步骤说明，今晚就能照着摆。",
+  "zh_title": "Quick Elf Ideas：今晚的精灵藏身点子"
  },
  "https://www.realab.blog/p/did-the-spacex-ipo-move-the-south": {
   "en_oneliner": "An analysis of whether the SpaceX IPO actually moved housing prices in the South Bay.",
@@ -21058,17 +21088,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://cl3m.github.io/six-sides": {
-  "zh_title": "Six Sides：全球玄武岩柱世界地图",
-  "zh_oneliner": "一张可以探索的世界地图，收录 244 处玄武岩柱景观，附照片、坐标和评分，找得到就能去现场看。",
-  "en_title": "Six Sides: A World Atlas of Basalt Columns",
-  "en_oneliner": "An explorable world map of 244 basalt column sites, with photos, coordinates and scores, so you can go and stand among them."
- },
- "https://www.quickelfideas.com": {
-  "zh_title": "Quick Elf Ideas：今晚的精灵藏身点子",
-  "zh_oneliner": "上千个 Elf on the Shelf 摆设点子，按用品数量、房间和活动类型筛选，附带步骤说明，今晚就能照着摆。",
-  "en_title": "Quick Elf Ideas: Easy Elf Ideas for Tonight",
-  "en_oneliner": "Over 1,000 Elf on the Shelf setup ideas, filterable by supplies, room and activity type, each with step-by-step instructions you can follow tonight."
  }
 }

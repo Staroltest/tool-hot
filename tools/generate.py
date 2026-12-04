@@ -2226,6 +2226,12 @@ BLOCKED_DOMAINS = {
     # Leaderboard/车库/房间对战），纯游戏按游戏口径一律拦；
     # 本轮已混入当日时间线
     "propello.app", "inferencejungle.com", "cargame.club",
+    # 2026-12-04 20:07 CST 轮：浏览器实测确认——
+    # hypeorslop.com 是每小时更新的 AI 新闻站（首页即 Live AI news
+    # 信息流，核心是阅读新闻内容），不是点开能直接用的工具，
+    # 按“新闻不收”口径封整个域名，与 moatdaily.com、bignews.day
+    # 同类；本轮已混入热点榜第 7 条
+    "hypeorslop.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
