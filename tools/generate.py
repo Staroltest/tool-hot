@@ -2238,6 +2238,13 @@ BLOCKED_DOMAINS = {
     # 整个域名（2026-12-04 22:07 CST 轮：新到 HN 条目混入热点榜，
     # 浏览器实测确认）
     "directory.tweet-brain.com",
+    # makeroo.app：新产品发布目录站（自述 "launch your product where
+    # people and agents find it"，首页即 Shipping now / Newest launches
+    # 产品榜单、按分类浏览产品），整站是产品目录与发布入口，没有访客
+    # 点开能直接用的工具功能，按“目录页不收”口径封整个域名，与已封的
+    # supaaah.com、aitoolfinder.org 同类（2026-12-04 23:37 CST 轮：
+    # 新到 MakerHunt 条目混入热点榜第 5 条，浏览器实测确认）
+    "makeroo.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -4688,6 +4695,29 @@ BLOCKED_URLS = {
     "https://leanpub.com/quantum-computing-for-software-engineers",
     "https://patefona.com",
     "https://www.patefona.com",
+    # 2026-12-05 00:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # SummaGraph 的 best-ai-infographic-generators 页是“8 款 AI 信息
+    # 图工具横评”文章（2027 Hands-On Benchmark，逐款对比评测），
+    # 是文章内容、不是能直接用的工具站，按“不收文章”口径拦，
+    # 只拦这一条评测文章链接，不封 summagraph.com（其本身是信息图
+    # 工具站）；Tabula Labs（tabula-labs.vercel.app）是研究实验室
+    # 的成果展示页（婴儿与老人数据、RL 环境介绍、“Partner with us”），
+    # 页上没有任何访客能直接用的工具，按“只收工具网站”口径拦；
+    # Plausity（plausity.com/en）是面向并购尽调的企业级 SaaS 营销页
+    # （全站只有 Book a demo，无免费试用、无注册入口），首页没有任
+    # 何能直接用的工具，与 12-04 封掉的 Thren 同口径，按“不收售卖
+    # 页/着陆页”拦；Padar.ai 是多人协作开发工作区，官网自述
+    # “Download it, or book a session”，本体需下载安装才能用，不
+    # 是浏览器里直接用的工具，按“不收桌面/手机应用”口径拦；四条
+    # 都只拦精确链接，不封整个域名
+    "https://www.summagraph.com/best-ai-infographic-generators",
+    "https://summagraph.com/best-ai-infographic-generators",
+    "https://tabula-labs.vercel.app",
+    "https://www.tabula-labs.vercel.app",
+    "https://plausity.com/en",
+    "https://www.plausity.com/en",
+    "https://www.padar.ai",
+    "https://padar.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

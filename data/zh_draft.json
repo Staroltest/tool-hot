@@ -21130,5 +21130,59 @@
     "zh_oneliner": "单个查或批量上传 CSV 验证邮箱是否真实可达，只对确定可达或不可达的结果收费，拿不准的免费，还能用 API 或 MCP 接进自己的应用。",
     "en_title": "Verifly: Email Verification",
     "en_oneliner": "Verify a single address or a whole CSV list to see which mailboxes are really reachable — only definitive deliverable or undeliverable results cost credits, uncertain ones are free, and a REST API and MCP server plug it into your own app."
+  },
+  "https://warsaw.hapstown.com/en/map/explore": {
+    "zh_title": "华沙 3D 城市地图",
+    "zh_oneliner": "用波兰官方免费 LoD2 建筑数据在浏览器里渲染的华沙 3D 地图，可以直接缩放漫游整座城市。",
+    "en_title": "Warsaw in 3D in the Browser",
+    "en_oneliner": "A 3D map of Warsaw rendered in the browser from Poland's free LoD2 building data — zoom and explore the whole city."
+  },
+  "https://www.invio.one": {
+    "zh_title": "Invio 发票生成器",
+    "zh_oneliner": "在浏览器本地生成发票的工具，数据不上传服务器，打开就能用。",
+    "en_title": "Invio – Browser-Local Invoice Generator",
+    "en_oneliner": "Generate invoices right in your browser — nothing is uploaded to any server."
+  },
+  "https://www.zeniscan.net/?ref=producthunt": {
+    "zh_title": "Zeniscan 无障碍扫描",
+    "zh_oneliner": "五分钟扫出网站的无障碍风险，还能顺带测它对 AI 助手是否友好。",
+    "en_title": "Zeniscan",
+    "en_oneliner": "Scan a website for accessibility risks and AI-agent readiness in five minutes."
+  },
+  "https://finerd.ai/split?ref=producthunt": {
+    "zh_title": "finerd split 群聊分账",
+    "zh_oneliner": "群聊里的 AI 分账助手，帮一群人把共同开销算得清清楚楚。",
+    "en_title": "finerd split",
+    "en_oneliner": "An AI agent that splits shared expenses right inside your group chat."
+  },
+  "https://urlshortly.com": {
+    "zh_title": "URLShortly 短链统计",
+    "zh_oneliner": "生成短链接并告诉你都有谁点了，还能顺带做二维码和链接聚合页。",
+    "en_title": "URLShortly",
+    "en_oneliner": "Short links that show who clicked, plus QR codes and link-in-bio pages."
+  },
+  "https://pictory.ai/?ref=producthunt": {
+    "zh_title": "Pictory 视频制作",
+    "zh_oneliner": "输入想法就能做出完整视频，还能在 Pictory、Claude 或 ChatGPT 里接着改。",
+    "en_title": "Pictory",
+    "en_oneliner": "Turn an idea into a complete video, and keep editing it in Pictory, Claude or ChatGPT."
+  },
+  "https://sploithound.com/?ref=producthunt": {
+    "zh_title": "sploithound 漏洞鉴别",
+    "zh_oneliner": "揪出 GitHub 仓库里伪装成漏洞利用的假 PoC 和暗藏的恶意代码。",
+    "en_title": "sploithound",
+    "en_oneliner": "Spot fake exploits and hidden malware lurking in GitHub repos."
+  },
+  "https://bellswithfriends.com": {
+    "zh_title": "Bells with Friends：手机摇一摇，和朋友合奏手铃",
+    "zh_oneliner": "电视上打开主持画面，每人手机分到一两个音符，跟着歌单摇手机就能合奏一曲，全家人都能上手的手铃玩法。",
+    "en_title": "Show HN: Bellswithfriends.com",
+    "en_oneliner": "Open the host screen on a TV or laptop, hand each player a note or two on their phone, and ring songs together by shaking — a handbell set everyone can play."
+  },
+  "https://clankergram.pixelbrite.site": {
+    "zh_title": "Clankergram：不用装 App 的极简推送通知",
+    "zh_oneliner": "不用装任何 App 的极简推送通知，直接走 Apple、Google、Mozilla 或微软的推送通道收发，想自己搭也很容易。",
+    "en_title": "Show HN: Clankergram",
+    "en_oneliner": "Push notifications with nothing to install: send and receive straight through Apple, Google, Mozilla or Microsoft, and fork it yourself if you like."
   }
 }
