@@ -2660,6 +2660,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 04:37 CST 轮热点榜自查补封（curl 实测确认）：Covert
+    # Chess（infotheorylab.github.io/Covert_Chess）是哈佛信息论实验室
+    # 的学术研究演示页——“AI 智能体能否偷偷下棋”的思想实验交互解说
+    # （Replay 只是演示隐藏对局），站上没有任何能直接用的工具功能，
+    # 且主题是纯国际象棋，按“不收互动演示 / 纯游戏一律拦”口径拦；
+    # 只拦这一条精确链接，不封 infotheorylab.github.io 整个域名
+    "https://infotheorylab.github.io/Covert_Chess",
     # 2026-12-05 03:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # EndWork.ai 的 /why 页（endwork.ai/why）是“Announcing EndWork.ai”
     # 叙事长文页（家人群聊对话讲 AI 取代工作的故事），点开是文章、不

@@ -8897,6 +8897,12 @@
     "zh_oneliner": "JSON 清理、JWT 解析、Base64 转换、哈希生成等 8 个常用开发小工具全在浏览器里跑，数据不出本地，打开就能用。",
     "zh_title": "Toolbelt：免费开发者工具箱，浏览器里直接用"
   },
+  "https://ghostnote.labwork.workers.dev": {
+    "en_oneliner": "Create a link and collect anonymous messages with no signup — a Telegram bot can spin up a new link for you.",
+    "en_title": "GhostNote Anonymous Feedback",
+    "zh_oneliner": "生成一个链接就能收集匿名留言的工具，不用注册，还能用 Telegram 机器人一键开新链接。",
+    "zh_title": "GhostNote 匿名反馈"
+  },
   "https://gifcraft.app": {
     "en_oneliner": "Online GIF tools — cut, caption and convert in your browser.",
     "en_title": "GIF CRAFT",
@@ -10096,6 +10102,12 @@
     "en_title": "Vocab Break",
     "zh_oneliner": "一篇关于词汇学习间隙的短文，讲在背单词时有意留白的用处。",
     "zh_title": "Vocab Break"
+  },
+  "https://icdepo.com": {
+    "en_oneliner": "Electronic component sourcing and BOM quotes — search thousands of chips and passive part numbers and request prices right in the browser.",
+    "en_title": "ICDepo",
+    "zh_oneliner": "电子元器件现货采购与 BOM 报价工具，覆盖上万种芯片与被动元件型号，可直接查价询价。",
+    "zh_title": "ICDepo"
   },
   "https://iconsai.com/?ref=producthunt": {
     "en_oneliner": "A marketplace where brands book creators by real audience numbers: sponsored posts or AI likeness licenses are quoted, signed, and paid in one place, with creators setting their own rates and approving every step.",
