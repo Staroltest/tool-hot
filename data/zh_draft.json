@@ -623,6 +623,12 @@
     "zh_oneliner": "免费的浏览器 GIF 制作工具，视频和图片都能转成动图。",
     "zh_title": "Aimakegif GIF 制作器"
   },
+  "https://aimangatranslator.online": {
+    "en_oneliner": "Upload manga pages or a whole chapter ZIP — it detects dialogue bubbles in Japanese, Korean, and Chinese comics, translates them into English or Simplified Chinese, and lets you edit the lettering in place before exporting full-resolution PNGs.",
+    "en_title": "AI Manga Translator",
+    "zh_oneliner": "上传漫画页或整章 ZIP，自动识别日漫、韩漫、国漫的对话气泡并翻成英文或简体中文，还能在气泡里直接改译文、导出高清 PNG。",
+    "zh_title": "AI Manga Translator：漫画翻译工具"
+  },
   "https://aimodelcalendar.com": {
     "en_oneliner": "One calendar collecting shutdown dates and replacements for AI models from five providers, with reminders before a model goes away.",
     "en_title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
@@ -1181,6 +1187,12 @@
     "zh_oneliner": "在浏览器里的真实代码库上做面试题：边用 AI 助手边修 bug、提 PR，过隐藏测试后按多项技能打分。",
     "zh_title": "Arclab：在真实代码库上练 AI 辅助编程面试"
   },
+  "https://arewepostquantum.com": {
+    "en_oneliner": "Enter a URL to see whether your site already negotiates post-quantum key exchange with browsers.",
+    "en_title": "Show HN: Are we post-quantum? Check your site's TLS",
+    "zh_oneliner": "输入网址，测一测你的网站与浏览器握手时是否已经用上抗量子密钥交换。",
+    "zh_title": "Are We Post-Quantum?：查网站是否支持后量子密钥交换"
+  },
   "https://arkanumdata.com/research/house-trades": {
     "en_oneliner": "Do U.S. House members' stock trades beat the market? A test of 8,900 trades puts the question to the data.",
     "en_title": "Do House members' stock trades beat the market? A test of 8,900 trades",
@@ -1546,6 +1558,12 @@
     "en_title": "Bellripple – a quiet Korean temple garden in the browser",
     "zh_oneliner": "在浏览器里走进一座 3D 寺庙花园：散步、打坐、行礼、敲钟，可以一个人静静待着，也可以和别人一起，免费免注册。",
     "zh_title": "Bellripple：浏览器里的安静寺庙花园"
+  },
+  "https://bellswithfriends.com": {
+    "en_oneliner": "Open the host screen on a TV or laptop, hand each player a note or two on their phone, and ring songs together by shaking — a handbell set everyone can play.",
+    "en_title": "Show HN: Bellswithfriends.com",
+    "zh_oneliner": "电视上打开主持画面，每人手机分到一两个音符，跟着歌单摇手机就能合奏一曲，全家人都能上手的手铃玩法。",
+    "zh_title": "Bells with Friends：手机摇一摇，和朋友合奏手铃"
   },
   "https://benchline.fabwaseem.com": {
     "en_oneliner": "61 free dev tools that run right in your browser — JSON, PDF, images, crypto, network debugging and more, no install or sign-up needed.",
@@ -2483,6 +2501,12 @@
     "zh_oneliner": "在公开火星地图上认领一块属于你的数字地块，把创业项目、社群或名字永久留在上面。",
     "zh_title": "Claim Your Landing：认领一块火星地块"
   },
+  "https://clankergram.pixelbrite.site": {
+    "en_oneliner": "Push notifications with nothing to install: send and receive straight through Apple, Google, Mozilla or Microsoft, and fork it yourself if you like.",
+    "en_title": "Show HN: Clankergram",
+    "zh_oneliner": "不用装任何 App 的极简推送通知，直接走 Apple、Google、Mozilla 或微软的推送通道收发，想自己搭也很容易。",
+    "zh_title": "Clankergram：不用装 App 的极简推送通知"
+  },
   "https://claramap.com/blog/what-picasso-taught-me-about-building-ai-agents": {
     "en_oneliner": "The author borrows a few lessons from Picasso's way of working and applies them to building AI agents, from making trade-offs to iterating with a consistent style.",
     "en_title": "What Picasso taught me about building AI Agents",
@@ -3118,6 +3142,12 @@
     "en_title": "Daymoon",
     "zh_oneliner": "测一测 ChatGPT 能不能读懂你的文档，并告诉你哪里要改。",
     "zh_title": "Daymoon 文档 AI 可读性检测"
+  },
+  "https://daytoolkit.com": {
+    "en_oneliner": "Count business days, unscramble words, spell out numbers, look up addresses, and convert 153 currencies — all in the browser, no signup.",
+    "en_title": "Free date, word, number, address and currency tools, no signup",
+    "zh_oneliner": "算工作日、解字谜、数字转英文、地址查坐标、153 种货币换算，全部在浏览器里完成，不用注册也不存数据。",
+    "zh_title": "免费日期、文字、数字、地址和货币工具，无需注册"
   },
   "https://dblc.fyi/blog/linting-but-this-time-it-is-personal": {
     "en_oneliner": "The author turns linting into a personal crusade, making the case for why code-checking rules are worth taking seriously.",
@@ -8135,6 +8165,12 @@
     "zh_oneliner": "输入一个行业或商家，就能找到竞争对手并放在一个工作区里比评分、定位、定价与口碑。",
     "zh_title": "FindRivals：免费竞品查找与分析工具"
   },
+  "https://finerd.ai/split?ref=producthunt": {
+    "en_oneliner": "An AI agent that splits shared expenses right inside your group chat.",
+    "en_title": "finerd split",
+    "zh_oneliner": "群聊里的 AI 分账助手，帮一群人把共同开销算得清清楚楚。",
+    "zh_title": "finerd split 群聊分账"
+  },
   "https://fireply.ai": {
     "en_oneliner": "Writes replies on X in your own voice, so you never have to agonize over wording when you want to respond.",
     "en_title": "Fireply AI",
@@ -9508,6 +9544,12 @@
     "en_title": "Reverse Engineer That USB Device in Style",
     "zh_oneliner": "Hackaday 的一篇文章，讲怎么有章法地逆向分析 USB 设备，从抓包到读懂协议，喜欢折腾硬件的人可以照着思路试试。",
     "zh_title": "优雅地逆向那个 USB 设备"
+  },
+  "https://hackandchat.com": {
+    "en_oneliner": "Get a web push notification the moment someone replies to you on Hacker News, instead of refreshing to check.",
+    "en_title": "Hacker News Replies by Web Push",
+    "zh_oneliner": "在 Hacker News 上的回复有人跟帖时，用浏览器网页推送第一时间通知你，不用反复刷新查看。",
+    "zh_title": "Hacker News 回复推送：有人回你就用网页推送通知"
   },
   "https://hackerllion.com": {
     "en_oneliner": "A daily trivia game where rarer answers score higher — nail the obscure ones and you earn root.",
@@ -11519,6 +11561,12 @@
     "zh_oneliner": "盯住一只股票的叙事变化：读 2000 多位投资人在 YouTube 与 X 上的发言，看涨看跌一变就提醒，附上原帖引用，每只股票都有多空双方的论点页。",
     "zh_title": "MarketStory：股票的叙事一变就提醒你"
   },
+  "https://martechpricing.com/tools/email-tco-calculator": {
+    "en_oneliner": "Enter list growth and send volume to see the true 12-month cost across five email platforms, including tier jumps as your list grows.",
+    "en_title": "12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
+    "zh_oneliner": "输入名单增长和发送量，算出 MailerLite、Brevo 等五家邮件平台未来 12 个月的真实总花费，跳档涨价也算进去。",
+    "zh_title": "邮件营销 12 个月总成本计算器（含名单增长与套餐跳档）"
+  },
   "https://masr.gitlab.io/blog/a2a-think-not": {
     "en_oneliner": "A critique arguing that the A2A agent-to-agent protocol is flawed at the design level.",
     "en_title": "A2A (Agent2Agent) Protocol Is Fundamentally Flawed",
@@ -13325,6 +13373,12 @@
     "zh_oneliner": "上传照片、用一句话说出想改的地方，AI 只重绘你说的那一处，人物、构图和光线都原样保留。",
     "zh_title": "PictCraft：一句话改图的 AI 图片编辑器"
   },
+  "https://pictory.ai/?ref=producthunt": {
+    "en_oneliner": "Turn an idea into a complete video, and keep editing it in Pictory, Claude or ChatGPT.",
+    "en_title": "Pictory",
+    "zh_oneliner": "输入想法就能做出完整视频，还能在 Pictory、Claude 或 ChatGPT 里接着改。",
+    "zh_title": "Pictory 视频制作"
+  },
   "https://pinangle.app": {
     "en_oneliner": "Paste a blog post or product page and it generates Pinterest-style images and copy — tweak the layout and fonts, then publish straight to your board.",
     "en_title": "Show HN: PinAngle – Page content into Pinterest-ready Pins",
@@ -13798,6 +13852,12 @@
     "en_title": "QA.tech MCP: In-IDE QA Verification",
     "zh_oneliner": "在 IDE 里用 QA 智能体验证每一次代码改动，改完就有人帮你查。",
     "zh_title": "QA.tech MCP：IDE 里的 QA 智能体验证工具"
+  },
+  "https://qedcodex.org": {
+    "en_oneliner": "Machine-written Lean proofs translated into readable mathematics, with human and AI informalizations side by side.",
+    "en_title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
+    "zh_oneliner": "把机器写的 Lean 形式化证明翻译成人类能读的数学叙述，人工与 AI 两个版本并排对照。",
+    "zh_title": "QED Codex：Lean 证明通俗化解读库"
   },
   "https://qorvo.com.br": {
     "en_oneliner": "A Brazilian AI content tool that makes videos with your face and voice, builds viral carousels in one click, and posts to Instagram.",
@@ -15371,6 +15431,12 @@
     "zh_oneliner": "一顿饭谁掏多少，输金额和人数就分清楚，聚餐 AA 不用再掰手指。",
     "zh_title": "Split Bill Calculator：AA 分账计算器"
   },
+  "https://sploithound.com/?ref=producthunt": {
+    "en_oneliner": "Spot fake exploits and hidden malware lurking in GitHub repos.",
+    "en_title": "sploithound",
+    "zh_oneliner": "揪出 GitHub 仓库里伪装成漏洞利用的假 PoC 和暗藏的恶意代码。",
+    "zh_title": "sploithound 漏洞鉴别"
+  },
   "https://spokenreviews.com/demo": {
     "en_oneliner": "Review a business by voice note to your AI assistant — answer one question by voice or typing, while businesses collect reviews with a link or QR code.",
     "en_title": "Show HN: Spoken Reviews – review businesses via voice note to your AI assistant",
@@ -15436,6 +15502,12 @@
     "en_title": "SREbox: service monitoring and status pages",
     "zh_oneliner": "网站、API、服务器的监控、指标和日志收在一个工作台：看板、降噪告警、值班和对外状态页全有。",
     "zh_title": "SREbox：服务监控与状态页"
+  },
+  "https://sslboard.com/chrome-p256-check": {
+    "en_oneliner": "Enter a domain and check at once whether any of its hosts will be blocked by Chrome's P-256 certificate change in March 2027.",
+    "en_title": "Show HN: Find every host that Chrome's P-256 CA distrust will break",
+    "zh_oneliner": "输入域名，一次查清名下所有主机是否会被 Chrome 2027 年 3 月的 P-256 证书新规拦截。",
+    "zh_title": "SSLBoard：查哪些主机将被 Chrome P-256 新规拦截"
   },
   "https://stackpulse.app/?ref=producthunt": {
     "en_oneliner": "Check the live status of GitHub, AWS, Stripe and 9,700+ more services in one place, and spot outages right away.",
@@ -17021,6 +17093,12 @@
     "zh_oneliner": "免费监测网站在线状态，还能拖出一个直观的状态页向外展示。",
     "zh_title": "Upronix：免费运行监测与可视化状态页"
   },
+  "https://urlshortly.com": {
+    "en_oneliner": "Short links that show who clicked, plus QR codes and link-in-bio pages.",
+    "en_title": "URLShortly",
+    "zh_oneliner": "生成短链接并告诉你都有谁点了，还能顺带做二维码和链接聚合页。",
+    "zh_title": "URLShortly 短链统计"
+  },
   "https://usamarketingpros.com/free-seo-tools/ai-visibility-checker": {
     "en_oneliner": "Enter a website and get a score out of 100 for AI search readiness, with fixes ranked by importance, covering robots.txt, indexability, schema, llms.txt and more.",
     "en_title": "AI Visibility Checker",
@@ -17236,6 +17314,12 @@
     "en_title": "Perplexity partners with Nvidia to launch Portable Computer",
     "zh_oneliner": "Perplexity 与 Nvidia 合作推出一台便携电脑，主打完全本地的 AI 智能体，用起来零 token 成本。",
     "zh_title": "Perplexity 联手 Nvidia 推出便携电脑"
+  },
+  "https://verifly.email": {
+    "en_oneliner": "Verify a single address or a whole CSV list to see which mailboxes are really reachable — only definitive deliverable or undeliverable results cost credits, uncertain ones are free, and a REST API and MCP server plug it into your own app.",
+    "en_title": "Verifly: Email Verification",
+    "zh_oneliner": "单个查或批量上传 CSV 验证邮箱是否真实可达，只对确定可达或不可达的结果收费，拿不准的免费，还能用 API 或 MCP 接进自己的应用。",
+    "zh_title": "Verifly：邮箱验证工具"
   },
   "https://vermaden.wordpress.com/2026/11/10/freebsd-pkgbase-update-tool": {
     "en_oneliner": "A hands-on introduction to Pkgbase, FreeBSD's new package management tool, worth a look for sysadmins.",
@@ -17584,6 +17668,12 @@
     "en_title": "Warn the Canary: Track Recent WARN Act Layoff Notices",
     "zh_oneliner": "汇总美国各州按 WARN 法案提交的裁员预警通知，看看哪些公司最近提交了大规模裁员计划。",
     "zh_title": "Warn the Canary：追踪美国各州 WARN 法案裁员预警"
+  },
+  "https://warsaw.hapstown.com/en/map/explore": {
+    "en_oneliner": "A 3D map of Warsaw rendered in the browser from Poland's free LoD2 building data — zoom and explore the whole city.",
+    "en_title": "Warsaw in 3D in the Browser",
+    "zh_oneliner": "用波兰官方免费 LoD2 建筑数据在浏览器里渲染的华沙 3D 地图，可以直接缩放漫游整座城市。",
+    "zh_title": "华沙 3D 城市地图"
   },
   "https://watari.ai/?ref=producthunt": {
     "en_oneliner": "Turn support tickets into draft PRs and customer updates automatically.",
@@ -18868,6 +18958,12 @@
     "en_title": "Show HN: U.S. Interstate Weather",
     "zh_oneliner": "查美国州际公路沿途的天气，跑长途前先看一路会不会遇到恶劣天气。",
     "zh_title": "U.S. Interstate Weather：美国州际公路沿途天气"
+  },
+  "https://www.invio.one": {
+    "en_oneliner": "Generate invoices right in your browser — nothing is uploaded to any server.",
+    "en_title": "Invio – Browser-Local Invoice Generator",
+    "zh_oneliner": "在浏览器本地生成发票的工具，数据不上传服务器，打开就能用。",
+    "zh_title": "Invio 发票生成器"
   },
   "https://www.invora.dev/tools/xrechnung-zugferd-validator": {
     "en_oneliner": "Free validator for XRechnung 3.0 and ZUGFeRD 2.2 e-invoices, right in the browser, with a REST API.",
@@ -20867,6 +20963,12 @@
     "zh_oneliner": "Yudkowsky 在 2002 年做的 AI 盒子实验，探讨被关在盒子里的人工智能能否说服看守放它出来。",
     "zh_title": "AI 盒子实验（2002）"
   },
+  "https://www.zeniscan.net/?ref=producthunt": {
+    "en_oneliner": "Scan a website for accessibility risks and AI-agent readiness in five minutes.",
+    "en_title": "Zeniscan",
+    "zh_oneliner": "五分钟扫出网站的无障碍风险，还能顺带测它对 AI 助手是否友好。",
+    "zh_title": "Zeniscan 无障碍扫描"
+  },
   "https://www.zerosofzeta.com": {
     "en_oneliner": "Explore step by step from Euler to the Riemann Hypothesis in an interactive journey that turns abstract math into something you can play with.",
     "en_title": "Zeros of Zeta: An Interactive Path from Euler to the Riemann Hypothesis",
@@ -21100,89 +21202,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://daytoolkit.com": {
-    "zh_title": "免费日期、文字、数字、地址和货币工具，无需注册",
-    "zh_oneliner": "算工作日、解字谜、数字转英文、地址查坐标、153 种货币换算，全部在浏览器里完成，不用注册也不存数据。",
-    "en_title": "Free date, word, number, address and currency tools, no signup",
-    "en_oneliner": "Count business days, unscramble words, spell out numbers, look up addresses, and convert 153 currencies — all in the browser, no signup."
-  },
-  "https://martechpricing.com/tools/email-tco-calculator": {
-    "zh_title": "邮件营销 12 个月总成本计算器（含名单增长与套餐跳档）",
-    "zh_oneliner": "输入名单增长和发送量，算出 MailerLite、Brevo 等五家邮件平台未来 12 个月的真实总花费，跳档涨价也算进去。",
-    "en_title": "12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
-    "en_oneliner": "Enter list growth and send volume to see the true 12-month cost across five email platforms, including tier jumps as your list grows."
-  },
-  "https://hackandchat.com": {
-    "zh_title": "Hacker News 回复推送：有人回你就用网页推送通知",
-    "zh_oneliner": "在 Hacker News 上的回复有人跟帖时，用浏览器网页推送第一时间通知你，不用反复刷新查看。",
-    "en_title": "Hacker News Replies by Web Push",
-    "en_oneliner": "Get a web push notification the moment someone replies to you on Hacker News, instead of refreshing to check."
-  },
-  "https://aimangatranslator.online": {
-    "zh_title": "AI Manga Translator：漫画翻译工具",
-    "zh_oneliner": "上传漫画页或整章 ZIP，自动识别日漫、韩漫、国漫的对话气泡并翻成英文或简体中文，还能在气泡里直接改译文、导出高清 PNG。",
-    "en_title": "AI Manga Translator",
-    "en_oneliner": "Upload manga pages or a whole chapter ZIP — it detects dialogue bubbles in Japanese, Korean, and Chinese comics, translates them into English or Simplified Chinese, and lets you edit the lettering in place before exporting full-resolution PNGs."
-  },
-  "https://verifly.email": {
-    "zh_title": "Verifly：邮箱验证工具",
-    "zh_oneliner": "单个查或批量上传 CSV 验证邮箱是否真实可达，只对确定可达或不可达的结果收费，拿不准的免费，还能用 API 或 MCP 接进自己的应用。",
-    "en_title": "Verifly: Email Verification",
-    "en_oneliner": "Verify a single address or a whole CSV list to see which mailboxes are really reachable — only definitive deliverable or undeliverable results cost credits, uncertain ones are free, and a REST API and MCP server plug it into your own app."
-  },
-  "https://warsaw.hapstown.com/en/map/explore": {
-    "zh_title": "华沙 3D 城市地图",
-    "zh_oneliner": "用波兰官方免费 LoD2 建筑数据在浏览器里渲染的华沙 3D 地图，可以直接缩放漫游整座城市。",
-    "en_title": "Warsaw in 3D in the Browser",
-    "en_oneliner": "A 3D map of Warsaw rendered in the browser from Poland's free LoD2 building data — zoom and explore the whole city."
-  },
-  "https://www.invio.one": {
-    "zh_title": "Invio 发票生成器",
-    "zh_oneliner": "在浏览器本地生成发票的工具，数据不上传服务器，打开就能用。",
-    "en_title": "Invio – Browser-Local Invoice Generator",
-    "en_oneliner": "Generate invoices right in your browser — nothing is uploaded to any server."
-  },
-  "https://www.zeniscan.net/?ref=producthunt": {
-    "zh_title": "Zeniscan 无障碍扫描",
-    "zh_oneliner": "五分钟扫出网站的无障碍风险，还能顺带测它对 AI 助手是否友好。",
-    "en_title": "Zeniscan",
-    "en_oneliner": "Scan a website for accessibility risks and AI-agent readiness in five minutes."
-  },
-  "https://finerd.ai/split?ref=producthunt": {
-    "zh_title": "finerd split 群聊分账",
-    "zh_oneliner": "群聊里的 AI 分账助手，帮一群人把共同开销算得清清楚楚。",
-    "en_title": "finerd split",
-    "en_oneliner": "An AI agent that splits shared expenses right inside your group chat."
-  },
-  "https://urlshortly.com": {
-    "zh_title": "URLShortly 短链统计",
-    "zh_oneliner": "生成短链接并告诉你都有谁点了，还能顺带做二维码和链接聚合页。",
-    "en_title": "URLShortly",
-    "en_oneliner": "Short links that show who clicked, plus QR codes and link-in-bio pages."
-  },
-  "https://pictory.ai/?ref=producthunt": {
-    "zh_title": "Pictory 视频制作",
-    "zh_oneliner": "输入想法就能做出完整视频，还能在 Pictory、Claude 或 ChatGPT 里接着改。",
-    "en_title": "Pictory",
-    "en_oneliner": "Turn an idea into a complete video, and keep editing it in Pictory, Claude or ChatGPT."
-  },
-  "https://sploithound.com/?ref=producthunt": {
-    "zh_title": "sploithound 漏洞鉴别",
-    "zh_oneliner": "揪出 GitHub 仓库里伪装成漏洞利用的假 PoC 和暗藏的恶意代码。",
-    "en_title": "sploithound",
-    "en_oneliner": "Spot fake exploits and hidden malware lurking in GitHub repos."
-  },
-  "https://bellswithfriends.com": {
-    "zh_title": "Bells with Friends：手机摇一摇，和朋友合奏手铃",
-    "zh_oneliner": "电视上打开主持画面，每人手机分到一两个音符，跟着歌单摇手机就能合奏一曲，全家人都能上手的手铃玩法。",
-    "en_title": "Show HN: Bellswithfriends.com",
-    "en_oneliner": "Open the host screen on a TV or laptop, hand each player a note or two on their phone, and ring songs together by shaking — a handbell set everyone can play."
-  },
-  "https://clankergram.pixelbrite.site": {
-    "zh_title": "Clankergram：不用装 App 的极简推送通知",
-    "zh_oneliner": "不用装任何 App 的极简推送通知，直接走 Apple、Google、Mozilla 或微软的推送通道收发，想自己搭也很容易。",
-    "en_title": "Show HN: Clankergram",
-    "en_oneliner": "Push notifications with nothing to install: send and receive straight through Apple, Google, Mozilla or Microsoft, and fork it yourself if you like."
   }
 }

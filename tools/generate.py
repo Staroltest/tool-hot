@@ -302,6 +302,15 @@ BLOCKED_DOMAINS = {
     # （2026-12-04 12:37 CST 轮：新到 MakerHunt 条目混入热点榜第 1 条，
     # 浏览器实测确认）
     "aipro.co.th",
+    # ai.bl0ggers.com：AI News Daily 新闻站（Blog + Newsletter，全是 AI
+    # 新闻文章列表），不是能直接用的工具（2026-12-05 02:07 CST 轮：热点
+    # 榜混入，浏览器实测确认；标题门同步加“news daily”规则）
+    "ai.bl0ggers.com",
+    # polylute.app：Android 音乐播放器 Polylute 的下载落地页（“Download
+    # APK”、Android 10+、Play Store 尚未上线），须下载安装才能用，不是
+    # 浏览器里能直接用的工具（2026-12-05 02:07 CST 轮：热点榜混入，
+    # 浏览器实测确认；标题门同步加“平台 + 一词 + player/recorder”规则）
+    "polylute.app",
     # invora.dev：纯开发者电子发票 REST API（XRechnung/ZATCA，需服务端
     # API key 调接口，无浏览器里能直接用的工具），按“纯 API 平台不收”
     # 口径拦（与 TokLab、modelflare.dev 同类处理；2026-11-30 18:37 CST
@@ -4919,6 +4928,16 @@ _TITLE_BLOCK_RES = [
         # Windows Utilities”、一次性买断 $1.99–$149；域名门同步封
         # kestrellock.com；离线验过全库 7060 条，只多拦 KestrelLock 这一条，0 误伤
         r"\b(mac|macos|windows|ios|android|linux)\s+\w+\s+(editor|utilities|utility)\b",
+        # “平台 + 一词 + player/recorder”（如“Show HN: Polylute – Open-source
+        # Android music player”、“Show HN: Wrap – Mac screen recorder”）：
+        # 平台名后隔一词跟 player/recorder 只会指该平台的原生播放器/录制
+        # 应用，网页版播放器/录制工具标题里不会这样写；2026-12-05 02:07
+        # CST 轮：Polylute 已进热点榜，浏览器实测确认为 Android 音乐播放
+        # 器下载落地页——“Download APK”、Play Store 尚未上线；同轮 Wrap
+        # 虽被实测拦住未进榜，标题同样漏网；域名门同步封 polylute.app；
+        # 离线验过全库 7329 条，只多拦 Polylute、Wrap 与 S Recorder
+        #（GitHub 仓库页、域名门已拦）3 条，0 误伤
+        r"\b(mac|macos|windows|ios|android|linux)\s+\w+\s+(player|recorder)\b",
         # “Mac Mini 应用”（如“Build native Mac Mini apps”）：“Mac Mini”
         # 中间隔了 Mini，上面那条拦不住；Mac Mini 只能指苹果硬件，网页工具
         # 标题里不会出现（2026-11-17 02:40 CST 轮：View）
@@ -4990,6 +5009,13 @@ _TITLE_BLOCK_RES = [
         # 已进热点榜；离线验过 3519 条在库条目，只拦这一条，0 误伤）
         r"\bcurrent events?\b",
         r"时事新闻",
+        # “News Daily”（如“Show HN: AI News Daily – What shipped in AI
+        # today”）：站本身是 AI 新闻日报/博客（Blog + Newsletter，全是
+        # 文章列表），不是能直接用的工具；只拦“news daily”这一表意明确
+        # 的说法，不拦单独的 news 或 daily；2026-12-05 02:07 CST 轮：
+        # AI News Daily 已进热点榜，浏览器实测确认为新闻站；域名门同步封
+        # ai.bl0ggers.com；离线验过全库 7329 条，只多拦这一条，0 误伤
+        r"\bnews\s+daily\b",
         # CLI / 命令行工具（如“a refactoring CLI for coding agents”）：
         # 要下载安装才能用，不是“在网站上就能用”的工具
         # （2026-11-16 22:00 轮：Claktor）
