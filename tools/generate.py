@@ -2232,6 +2232,12 @@ BLOCKED_DOMAINS = {
     # 按“新闻不收”口径封整个域名，与 moatdaily.com、bignews.day
     # 同类；本轮已混入热点榜第 7 条
     "hypeorslop.com",
+    # directory.tweet-brain.com：X 文章目录站（Article Directory，按
+    # 主题浏览 X 文章，Trending/Top/New 榜单），整站是文章目录与阅读
+    # 内容，没有访客输入并得到结果的工具功能，按“目录页不收”口径封
+    # 整个域名（2026-12-04 22:07 CST 轮：新到 HN 条目混入热点榜，
+    # 浏览器实测确认）
+    "directory.tweet-brain.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
