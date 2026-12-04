@@ -14021,6 +14021,12 @@
   "zh_oneliner": "免费测反应速度，红灯变绿立刻点，毫秒级出结果，测五次取平均。",
   "zh_title": "ReactionTime：反应速度测试"
  },
+ "https://readplace.com/article-to-epub": {
+  "en_oneliner": "Turn any website into an ePub e-book, or bundle multiple sites into a single book.",
+  "en_title": "Convert any website into an ePub or a book of sites",
+  "zh_oneliner": "把任意网页一键转成 ePub 电子书，还能把多个网站合订成一本随身携带。",
+  "zh_title": "ReadPlace：把任意网站转成 ePub 电子书"
+ },
  "https://realscaner.com": {
   "en_oneliner": "Photograph a page with your phone and fix perspective, crop and brightness right in the browser, then export a clean multi-page PDF or image, signature included.",
   "en_title": "RealScaner",
