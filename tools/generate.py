@@ -2382,6 +2382,14 @@ BLOCKED_DOMAINS = {
     # 页上明写 Coming soon，只有登录/等候入口，没有能直接用的工具
     # （2026-12-05 22:37 CST 轮：12-02 日报归档复查发现混入，实测确认）
     "toat.bot",
+    # playtoearn.com：区块链游戏目录站（"the best source to find
+    # Play-To-Earn Crypto & NFT Blockchain Games"，3000+ 游戏数据库、
+    # 排名与新闻），整站是游戏发现目录，不是点开就能用的工具；按
+    # “不收目录页”与游戏口径（纯游戏相关一律拦）拦（2026-12-06
+    # 04:37 CST 轮：热点榜混入，摘要自述与搜索核实确认；域名后缀
+    # 匹配，www 子域一并拦）
+    "playtoearn.com",
+    "www.playtoearn.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
