@@ -21696,9 +21696,15 @@
     "en_oneliner": "A video editor built for both people and AI agents, without the steep learning curve."
   },
   "https://openacademy.dev": {
-      "en_oneliner": "Type in any topic you want to learn, and AI builds you a step-by-step learning path, from core concepts to advanced practice.",
-      "en_title": "Show HN: Open Academy, a structured way to learn anything with AI",
-      "zh_oneliner": "输入想学的任何主题，AI 帮你生成一条循序渐进的学习路径，从基础概念到进阶练习一步步带你学完。",
-      "zh_title": "Open Academy：用 AI 结构化学习任何主题"
+    "en_oneliner": "Type in any topic you want to learn, and AI builds you a step-by-step learning path, from core concepts to advanced practice.",
+    "en_title": "Show HN: Open Academy, a structured way to learn anything with AI",
+    "zh_oneliner": "输入想学的任何主题，AI 帮你生成一条循序渐进的学习路径，从基础概念到进阶练习一步步带你学完。",
+    "zh_title": "Open Academy：用 AI 结构化学习任何主题"
+  },
+  "https://ahacut.com": {
+    "zh_title": "Ahacut：按旁白自动生成同步 B-roll",
+    "zh_oneliner": "上传旁白音频或字幕文件，它就按每句话的时间点生成一整条动态图形 B-roll，数字、图表和关键信息自动对上口播节奏，直接拖进剪辑时间线就能用。",
+    "en_title": "Ahacut: B-roll Synced to Your Narration",
+    "en_oneliner": "Upload a voiceover or subtitle file and get a full motion-graphics b-roll track timed to every line you speak, with numbers, charts and key phrases landing on cue, ready to drop onto your editing timeline."
   }
 }
