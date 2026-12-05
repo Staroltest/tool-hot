@@ -2790,6 +2790,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-06 06:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # D20 Bench（d20bench.com）是 LLM 扮演龙与地下城主持人的基准测试
+    # 成绩榜/结果展示站（各模型讲故事、战斗、施法等维度的得分表，可点开
+    # 看每条测试的运行记录），访客只能浏览评测结果，不能在站上完成任何
+    # 任务，不是能直接用的工具；本轮已混入热点榜第 5 名。漏网原因：标题
+    # 与实测信号都看不出这是结果展示页，属语义泄漏，无可通用化的门规
+    # 则，只拦这一条精确链接；整站就是这一个榜单页
+    "https://d20bench.com",
+    "https://www.d20bench.com",
     # 2026-12-06 05:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Deepak Chauhan 个人作品集（deepak-chauhan-portfolio-flax.vercel.app）
     # 是全栈开发者的个人简历站（自我介绍、经历、技能清单），点开不是能直接
