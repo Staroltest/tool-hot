@@ -7829,6 +7829,12 @@
     "zh_oneliner": "给投资人做的公司尽调工具，输入一家公司和一个问题，一小时左右拿回带来源标注的拆解报告，还能每周盯着持仓公司的变化发提醒。",
     "zh_title": "Every Signal：一小时出炉的公司尽调报告"
   },
+  "https://evilpet.app/pqc": {
+    "en_oneliner": "Free in-browser check of whether your TLS and SSH default to post-quantum key exchange — test any domain's handshake, no signup needed.",
+    "en_title": "Post-Quantum Check: See If Your Browser and Domains Support Quantum-Safe Encryption",
+    "zh_oneliner": "在浏览器里免费检测 TLS 与 SSH 是否已默认启用抗量子密钥交换，输入域名即可测握手，不用注册。",
+    "zh_title": "EvilPet 后量子检测：查浏览器和域名是否支持抗量子加密"
+  },
   "https://evmole.com": {
     "en_oneliner": "Turn EVM bytecode into Solidity-like code that behaves like the original, flagging every gap where it can't be exact — paste a contract address or bytecode and go.",
     "en_title": "EVMole – An EVM decompiler that doesn't lie to you",
@@ -13822,6 +13828,12 @@
     "en_title": "Show HN: Proofable, AI that knows you, only does what you allow, and proves it",
     "zh_oneliner": "懂你的 AI 助手，只做你明确允许的事，每一步都能拿出证据自证。",
     "zh_title": "Proofable：只做你允许的事、还能自证的 AI"
+  },
+  "https://proofexhibit.com": {
+    "en_oneliner": "Drop a WhatsApp export or SMS file into your browser and get a paginated, redacted PDF for court or USCIS filing — everything runs locally, nothing uploads.",
+    "en_title": "ProofExhibit: Turn WhatsApp Chats into Court-Ready PDFs",
+    "zh_oneliner": "把 WhatsApp 导出的聊天记录或短信文件拖进浏览器，本地转成带行号与涂黑处理的法庭或签证申请 PDF，全程不上传。",
+    "zh_title": "ProofExhibit：把 WhatsApp 聊天记录转成法庭 / 签证 PDF"
   },
   "https://propeant.com": {
     "en_oneliner": "Share one link and run drop-in office hours — guests see their place in line and get called in one at a time.",

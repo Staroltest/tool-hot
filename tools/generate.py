@@ -2690,6 +2690,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 08:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Sims Cheat Almanac（sims4cheats.site）是 Sims 4 作弊码指南文章
+    # 站（"Sims 4 Cheats: Money, Skill and Build Codes That Work"，通篇
+    # 讲控制台指令的用法与命令表格），点开是文章、不是能直接用的工具，
+    # 且主题是纯游戏，按“不收文章 / 纯游戏一律拦”口径拦；只拦这一条
+    # 精确链接，不封整个域名
+    "https://sims4cheats.site",
+    "https://www.sims4cheats.site",
+    # 2026-12-05 08:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Squirrel（sarhaangulati.com/squirrel）是“模型可解释性夺旗挑战”
+    # 的寻物游戏页（WANTED 海报：松鼠藏在 Qwen3-8B 里、赏金 32 颗橡子），
+    # 站上没有任何能直接用的工具功能，按“不收互动演示 / 纯游戏一律拦”
+    # 口径拦（与今日 04:37 轮 Covert Chess 同类）；只拦这一条精确链接，
+    # 不封 sarhaangulati.com 整个域名
+    "https://sarhaangulati.com/squirrel",
     # 2026-12-05 04:37 CST 轮热点榜自查补封（curl 实测确认）：Covert
     # Chess（infotheorylab.github.io/Covert_Chess）是哈佛信息论实验室
     # 的学术研究演示页——“AI 智能体能否偷偷下棋”的思想实验交互解说
