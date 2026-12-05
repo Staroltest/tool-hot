@@ -21316,5 +21316,17 @@
   "zh_oneliner": "打开就能看的年度回顾页，把你这一年和 Claude 的对话变成可视化的数据总结。",
   "en_title": "Claude Wrapped 2026: Your Year in Review with Claude",
   "en_oneliner": "An interactive year-in-review page that turns your year of conversations with Claude into a visual summary."
+ },
+ "https://hollrz.com": {
+  "zh_title": "Hollrz：全天候 AI 电话前台",
+  "zh_oneliner": "AI 电话前台，24 小时接电话、约时间、筛急事，错过的来电一分钟内短信回过去。",
+  "en_title": "Hollrz: The AI Front Desk That Answers Every Call",
+  "en_oneliner": "An AI front desk that answers every call around the clock, books appointments, triages urgent callers, and texts back missed callers within a minute."
+ },
+ "https://genas.io": {
+  "zh_title": "Genas：可查证的 A2A 智能体名录",
+  "zh_oneliner": "收录公开 A2A 智能体的名录，每个智能体都有带日期、可在链上核验的身份记录。",
+  "en_title": "Genas: A Verifiable Registry of Public A2A Agents",
+  "en_oneliner": "A registry of public A2A agents, each with a dated record of its agent card anchored on Base so you can verify it."
  }
 }
