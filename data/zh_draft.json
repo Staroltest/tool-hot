@@ -1931,6 +1931,12 @@
   "zh_oneliner": "帮你提前规划一周的饭菜，备餐不再靠临场发挥。",
   "zh_title": "Bocalito：备餐规划工具"
  },
+ "https://body-visualizer.net": {
+  "en_oneliner": "Enter your height, weight and measurements to preview an estimated 3D body shape in the browser, compare it with a goal scenario, and check BMI and related ratios.",
+  "en_title": "Body Visualizer",
+  "zh_oneliner": "输入身高体重等数据，在浏览器里生成可旋转的 3D 身材预览，还能对比目标身材并查看 BMI 等指标。",
+  "zh_title": "Body Visualizer"
+ },
  "https://bodyshape-visualizer.com": {
   "en_oneliner": "Enter height, weight, age and measurements to preview body proportions, key ratios and goal shifts — no photo upload.",
   "en_title": "Body Shape Visualizer",
@@ -11309,6 +11315,12 @@
   "zh_oneliner": "帮本地商家管口碑的在线工具，AI 回复谷歌评价、做社媒内容，把好评变成持续获客。",
   "zh_title": "Linclips：本地商家口碑营销"
  },
+ "https://lineage-graph.vercel.app/?ref=producthunt": {
+  "en_oneliner": "Paste an arXiv link and see the idea branches that merged into a paper, who wrote them, and how much of the paper each one owns — git log --graph, but for research.",
+  "en_title": "Lineage",
+  "zh_oneliner": "粘贴一篇 arXiv 论文链接，就能看到汇入它的灵感分支、每位作者的贡献和各分支的占比，像给论文画一张 git 提交图谱。",
+  "zh_title": "Lineage"
+ },
  "https://linear-algebra-in-a-week.vercel.app": {
   "en_oneliner": "A seven-day, eight-module interactive linear algebra course: every concept comes with a hands-on lab and auto-checked exercises, from vectors to the matrices inside a transformer.",
   "en_title": "Show HN: Linear Algebra in a Week",
@@ -12622,6 +12634,12 @@
   "en_title": "Show HN: NextPart – ordered pages for multi-part Reels, TikToks and Shorts",
   "zh_oneliner": "把分多集发的 Reels、TikTok 和 Shorts 排成一个有序合集页，观众一个链接就能按顺序看完，还能记住上次看到哪。",
   "zh_title": "NextPart：多集短视频合集页"
+ },
+ "https://nextrays.com": {
+  "en_oneliner": "319 free online tools in one place — text, image, video, PDF, calculators, and developer utilities that run right in your browser, no sign-up or download needed.",
+  "en_title": "Nextrays",
+  "zh_oneliner": "文本、图片、视频、PDF、计算器、开发工具全收在一个站里，319 个免费小工具打开就能用，不用注册也不用下载。",
+  "zh_title": "Nextrays：319 个免费在线工具合集"
  },
  "https://nexuroai.com/?ref=producthunt": {
   "en_oneliner": "Build an AI chatbot from your own content in minutes, and it answers visitors using your material.",
@@ -18335,6 +18353,12 @@
   "zh_oneliner": "SpaceXAI 位于南黑文的工厂发生化学品泄漏，流入了排水沟，当地新闻报道了这起事故。",
   "zh_title": "SpaceXAI 南黑文工厂化学品泄漏进排水沟"
  },
+ "https://writermode.io/?ref=producthunt": {
+  "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
+  "en_title": "Writer Mode",
+  "zh_oneliner": "一处安静的写作空间，内置懂上下文的 AI、研究资料库和引用工具，从最初的想法到成稿都能在这里完成。",
+  "zh_title": "Writer Mode"
+ },
  "https://writtenfor.me": {
   "en_oneliner": "Take a short quiz to find how you understand ideas best, then get a system prompt tuned to the way your mind works.",
   "en_title": "Create a system prompt tailored for how your mind works",
@@ -21568,23 +21592,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://lineage-graph.vercel.app/?ref=producthunt": {
-  "en_title": "Lineage",
-  "en_oneliner": "Paste an arXiv link and see the idea branches that merged into a paper, who wrote them, and how much of the paper each one owns — git log --graph, but for research.",
-  "zh_title": "Lineage",
-  "zh_oneliner": "粘贴一篇 arXiv 论文链接，就能看到汇入它的灵感分支、每位作者的贡献和各分支的占比，像给论文画一张 git 提交图谱。"
- },
- "https://writermode.io/?ref=producthunt": {
-  "en_title": "Writer Mode",
-  "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
-  "zh_title": "Writer Mode",
-  "zh_oneliner": "一处安静的写作空间，内置懂上下文的 AI、研究资料库和引用工具，从最初的想法到成稿都能在这里完成。"
- },
- "https://body-visualizer.net": {
-  "en_title": "Body Visualizer",
-  "en_oneliner": "Enter your height, weight and measurements to preview an estimated 3D body shape in the browser, compare it with a goal scenario, and check BMI and related ratios.",
-  "zh_title": "Body Visualizer",
-  "zh_oneliner": "输入身高体重等数据，在浏览器里生成可旋转的 3D 身材预览，还能对比目标身材并查看 BMI 等指标。"
  }
 }
