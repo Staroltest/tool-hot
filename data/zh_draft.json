@@ -845,6 +845,12 @@
   "zh_oneliner": "说清想要的结果，Aktor 的智能体团队自己分工、调用工具把活干完，全程可监控、可设限。",
   "zh_title": "Aktor：会雇下属的 AI 智能体团队"
  },
+ "https://alanvillalobos.github.io/lord-of-the-maps": {
+  "en_oneliner": "Type an address or coordinates and turn any real place into an engraved, antique-style fantasy map right in your browser, with an option to mark your home on it.",
+  "en_title": "Show HN: Lord of the Maps",
+  "zh_oneliner": "输入地址或经纬度，就能在浏览器里把真实地点画成古风雕刻风格的幻想地图，还能顺手在图上标出自己的家。",
+  "zh_title": "Lord of the Maps：把真实地点画成古风幻想地图"
+ },
  "https://algotank.awala.my.id": {
   "en_oneliner": "Write the algorithm that drives your tank in the browser, then battle other players' tanks to see whose code wins — a game that teaches programming thinking as you play.",
   "en_title": "Show HN: AlgoTank-Build the best algorithm to drive your tank and win the battle",
