@@ -7271,6 +7271,12 @@
   "zh_oneliner": "一篇讲金融提醒系统容灾的实战笔记：提醒先存进持久数据库，七天内的用延迟队列，超期的由一个小的提升器再拉回窗口里重试。",
   "zh_title": "Node.js 金融提醒：Webhook 重试撞上七天队列上限怎么办"
  },
+ "https://devani.io": {
+  "en_oneliner": "Build and host websites with a visual editor, or update them by chatting with ChatGPT and Claude.",
+  "en_title": "Devani",
+  "zh_oneliner": "可视化建站加托管平台：拖拽编辑页面，也能直接跟 ChatGPT 或 Claude 说句话改文案、加页面、发文章，免费起步不用绑卡。",
+  "zh_title": "Devani：说句话就能建站、改站的网站托管平台"
+ },
  "https://developer.puter.com/labs/wine-web": {
   "en_oneliner": "Try Windows apps right in your browser, no install needed.",
   "en_title": "Wine Web",

@@ -2781,6 +2781,15 @@ BLOCKED_EXACT = {
     # 一个模拟器，只拦这一 host
     "pkusimulator.com",
     "www.pkusimulator.com",
+    # 2026-12-06 07:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Fish Wrangler（fishwrangler.com）是免费被动钓鱼闲置社交游戏
+    # （站方自述 "a free to play, passive fishing game, idle game,
+    # social game"，全站是钓鱼、任务、鱼种图鉴），是纯游戏、不是能
+    # 直接用的工具；按游戏口径（纯游戏一律拦）封禁；本轮已混入热点榜。
+    # 漏网原因：标题 "my 2008 Facebook game" 未被标题门覆盖，属语义
+    # 泄漏；整站就是这一个游戏，根域与 www 一起封
+    "fishwrangler.com",
+    "www.fishwrangler.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
