@@ -21298,5 +21298,17 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://learn-git.jrsjackson26.workers.dev": {
+    "zh_title": "浏览器里学 Git：零基础交互教程",
+    "zh_oneliner": "专为零基础新手做的 Git 交互教程，全程在浏览器里练手，不用安装 Git，也不用担心搞坏电脑。",
+    "en_title": "Learn Git in the Browser",
+    "en_oneliner": "An interactive Git tutorial for absolute beginners that runs entirely in your browser — no install, no fear of breaking anything."
+  },
+  "https://www.pdflines.com/tool/edit": {
+    "zh_title": "PDFLines：浏览器里编辑签名 PDF，文件不上传",
+    "zh_oneliner": "在浏览器里直接编辑和签署 PDF，文件全程留在本地，不上传服务器。",
+    "en_title": "Edit and Sign PDFs in the Browser Without Uploading",
+    "en_oneliner": "Edit and sign PDFs right in your browser — files stay on your device and are never uploaded."
   }
 }

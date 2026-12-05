@@ -4800,6 +4800,30 @@ BLOCKED_URLS = {
     "https://www.plausity.com/en",
     "https://www.padar.ai",
     "https://padar.ai",
+    # 2026-12-05 09:07 CST 轮热点榜/当日归档自查补封（浏览器实测确认）：
+    # Bells with Friends（bellswithfriends.com）是多人音乐游戏（电视
+    # 开主持画面、每人手机分一两个音符、摇手机合奏手铃），玩的是游
+    # 戏本身，不是能直接用的工具，按游戏口径一律拦；WikiTown
+    # （wikitown.info）是“漫步插画小镇探索维基百科”的互动浏览体验
+    # （键盘漫步、点建筑进维基条目），核心是游戏化浏览、不是实用
+    # 工具，按游戏口径一律拦；Product Story Testsuite
+    # （product-story-testsuite.wasmer.app）是编码智能体基准测试
+    # 的结果报告页（18 个版本的成本/通过率图表与表格，只能筛选已
+    # 公布的运行结果，不能提交代码、不能跑新测试），只展示结果、
+    # 没有能动手用的工具功能，按“不收文章/报告”口径拦，本轮已混
+    # 入热点榜第 13 条；QED Codex（qedcodex.org）是 Lean 证明通
+    # 俗化解读的内容库/目录（搜索、SQL 入口只用于检索已有证明条
+    # 目，主要用途是浏览阅读），不是处理用户自带内容的工具，按
+    # “不收目录页/内容库”口径拦，本轮已混入热点榜第 15 条；四条
+    # 都只拦精确链接，不封整个域名
+    "https://bellswithfriends.com",
+    "https://www.bellswithfriends.com",
+    "https://wikitown.info",
+    "https://www.wikitown.info",
+    "https://product-story-testsuite.wasmer.app",
+    "https://www.product-story-testsuite.wasmer.app",
+    "https://qedcodex.org",
+    "https://www.qedcodex.org",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
