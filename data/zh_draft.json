@@ -21736,5 +21736,11 @@
   "zh_oneliner": "粘贴 Twitch、Kick 或 YouTube 直播链接，或上传录像，自动找出最精彩的瞬间，剪成带字幕的竖屏短片，几分钟就能发 Shorts。",
   "en_title": "Clipjack – Turn GTA VI Gameplay into Viral Clips",
   "en_oneliner": "Paste a Twitch, Kick or YouTube stream link, or drop a recording, and get vertical, captioned clips of the best moments in minutes, ready for Shorts."
+ },
+ "https://original-thinking.github.io": {
+  "en_title": "Original Thinking: Keep the AI Polish, Show Your Human Thinking",
+  "en_oneliner": "A dual-pane writing studio: publish your AI-polished post on one side and your raw drafts, messy notes, and mind maps on the other, so readers see the real thinking behind the words — drafts live in your own GitHub repos.",
+  "zh_title": "Original Thinking：留住 AI 润色，也晒出原始思考",
+  "zh_oneliner": "双栏写作工作台：左边是 AI 润色好的成品帖，右边同步展示原始草稿、随手笔记和思维导图，让读者看到文字背后的真实思考，内容存在你自己的 GitHub 仓库里。"
  }
 }
