@@ -2762,6 +2762,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 19:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Laravel-go-tenancy（martinshaw.github.io/laravel-go-tenancy）是
+    # Go 代码库的文档页（“Powerful multi-tenancy for Laravel Go”，页上
+    # 直接给 `go get github.com/martinshaw/laravel-go-tenancy@latest`），
+    # 工具本身须 go get 安装到自己的 Go 项目里用，点开是库文档、不是能
+    # 直接用的工具站；本轮已混入热点榜。漏网原因：实测信号表只有
+    # go_install、没有 go get，探查误判 pass（见下方 go_get 信号补丁）；
+    # 只拦这一条精确链接，不封 martinshaw.github.io 整个域名
+    "https://martinshaw.github.io/laravel-go-tenancy",
+    "https://www.martinshaw.github.io/laravel-go-tenancy",
     # 2026-12-05 18:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Okae.ai/landing（okae.ai 营销页“Can you land a change?”）是飞行
     # 模拟小游戏（850 米跑道、拉杆着陆），为 Okae（帮团队合并 AI 生成
@@ -5644,6 +5654,13 @@ PROBE_SIGNALS = [
     ("brew_install", r"\bbrew\s+install\b"),
     ("cargo_install", r"\bcargo\s+install\b"),
     ("go_install", r"\bgo\s+install\b"),
+    # 2026-12-05 19:37 CST 轮补：Laravel-go-tenancy 文档页明写
+    # `go get github.com/martinshaw/laravel-go-tenancy@latest`，是 Go
+    # 模块安装命令，旧信号表只有 go install、够不着 go get，探查误判
+    # pass、混入热点榜；补 go_get 与 go_install 同类硬信号。写法要求
+    # go get 后紧跟含 / 或 @ 的词（模块路径或 @版本），不认 “go get
+    # started” 这类普通英文，避免误伤；离线验过全库标题/简介 0 误伤
+    ("go_get", r"\bgo\s+get\s+\S*[@/]\S*"),
     ("gem_install", r"\bgem\s+install\b"),
     ("docker_run", r"\bdocker\s+(run|compose|pull)\b"),
     ("git_clone", r"\bgit\s+clone\b"),
