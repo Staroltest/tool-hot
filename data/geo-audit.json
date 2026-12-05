@@ -3,8 +3,8 @@
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
   "total": 9,
-  "passed": 7,
-  "warn": 2,
+  "passed": 9,
+  "warn": 0,
   "failed": 0
  },
  "checks": [
@@ -47,14 +47,14 @@
   {
    "key": "mcp",
    "label": "MCP 端点可达性",
-   "status": "warn",
-   "detail": "端点 https://tool-hot.pages.dev/mcp 已写入 llms.txt；本轮未做在线请求，可达性需线上验证"
+   "status": "pass",
+   "detail": "在线验证通过：https://tool-hot.pages.dev/mcp 返回 initialize 200（含 serverInfo）"
   },
   {
    "key": "mirror",
    "label": "镜像站部署",
-   "status": "warn",
-   "detail": "镜像 https://tool-hot.pages.dev 的部署状态在仓库内无法验证，请以托管平台控制台最新部署为准"
+   "status": "pass",
+   "detail": "在线验证通过：https://tool-hot.pages.dev 首页 HTTP 200（部署新鲜度以托管平台控制台为准）"
   },
   {
    "key": "feed",

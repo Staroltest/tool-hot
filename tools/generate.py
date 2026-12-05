@@ -9997,9 +9997,50 @@ def _read_text(path):
         return ""
 
 
+def _probe_mcp(mcp_url, timeout=8):
+    """MCP 端点在线验证：发 initialize 请求，200 且含 serverInfo 即通过。
+    任何异常都只记 warn（网络抖动不应当场判 fail），不造假。"""
+    try:
+        payload = json.dumps({
+            "jsonrpc": "2.0", "id": 1, "method": "initialize",
+            "params": {"protocolVersion": "2025-03-26", "capabilities": {},
+                       "clientInfo": {"name": "tool-hot-geo-audit", "version": "1.0"}},
+        }).encode()
+        req = urllib.request.Request(
+            mcp_url, data=payload, method="POST",
+            headers={"Content-Type": "application/json",
+                     "Accept": "application/json, text/event-stream",
+                     "User-Agent": "ToolHotBot/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            body = r.read(4096).decode("utf-8", "ignore")
+        if '"serverInfo"' in body:
+            return True, f"在线验证通过：{mcp_url} 返回 initialize 200（含 serverInfo）"
+        return False, f"端点 {mcp_url} 有响应但未返回 serverInfo，本轮记警告"
+    except Exception as e:
+        return False, (f"端点 {mcp_url} 本轮在线验证未成功"
+                       f"（{type(e).__name__}），可达性待确认")
+
+
+def _probe_mirror(mirror_url, timeout=10):
+    """镜像站在线验证：首页 GET 200 即通过（只验可达，不验部署新鲜度；
+    新鲜度以托管平台控制台为准，生成时镜像必然还是上一轮内容）。
+    任何异常都只记 warn，不造假。"""
+    try:
+        req = urllib.request.Request(mirror_url, headers={"User-Agent": "ToolHotBot/1.0"})
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            r.read(1024)
+            status = r.status
+        if status == 200:
+            return True, f"在线验证通过：{mirror_url} 首页 HTTP 200（部署新鲜度以托管平台控制台为准）"
+        return False, f"镜像 {mirror_url} 首页返回 HTTP {status}，本轮记警告"
+    except Exception as e:
+        return False, (f"镜像 {mirror_url} 本轮在线验证未成功"
+                       f"（{type(e).__name__}），部署状态待确认")
+
+
 def build_geo_audit(site, root, site_url, today_iso):
     """/geo-audit 自检：读磁盘上的生成物，逐项检查，返回 (html, data)。
-    MCP 可达性与镜像部署状态在仓库内无法验证，记为 warn，不造假；
+    MCP 端点与镜像站改为每轮在线实测（失败只记 warn，不造假）；
     mcp_url / mirror_url 未配置时对应检查记为 warn 并注明未配置。"""
     checks = []
 
@@ -10104,17 +10145,15 @@ def build_geo_audit(site, root, site_url, today_iso):
         _check("item", "详情页 Article（抽查最新 1 篇）", "warn", "未找到详情页可抽查")
 
     if mcp_url:
-        _check("mcp", "MCP 端点可达性", "warn",
-               f"端点 {mcp_url} 已写入 llms.txt；"
-               "本轮未做在线请求，可达性需线上验证")
+        _ok, _note = _probe_mcp(mcp_url)
+        _check("mcp", "MCP 端点可达性", "pass" if _ok else "warn", _note)
     else:
         _check("mcp", "MCP 端点可达性", "warn",
                "未配置 MCP 端点（site.mcp_url 为空），llms.txt 不含 MCP 段")
     mirror_url = (site.get("mirror_url") or "").rstrip("/")
     if mirror_url:
-        _check("mirror", "镜像站部署", "warn",
-               f"镜像 {mirror_url} 的部署状态在仓库内无法验证，"
-               "请以托管平台控制台最新部署为准")
+        _ok, _note = _probe_mirror(mirror_url)
+        _check("mirror", "镜像站部署", "pass" if _ok else "warn", _note)
     else:
         _check("mirror", "镜像站部署", "warn",
                "未配置镜像（site.mirror_url 为空），跳过此项")
