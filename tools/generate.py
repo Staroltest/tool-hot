@@ -964,6 +964,12 @@ BLOCKED_DOMAINS = {
     # 其实测 tabletop.google/about 是仅限邀请的候补名单落地页，访客无法
     # 直接使用工具（2026-11-16 时间线泄漏：Tabletop 链到 labs.google 根地址）
     "labs.google",
+    # 2026-12-05 23:07 CST 轮当日归档自查补封（实测确认）：
+    # Advent of AI Slop（advent-of-slop.quesma.com）是 24 门 vibe-coding
+    # 提示日历，day/5“Pelican on a bike”是让访客按提示自己去 vibe-code
+    # 一个鹈鹕骑车 demo 的提示页，页上没有任何能直接用的工具；24 扇门
+    # 同类内容，整站封域名，防止后续 day/6、day/7 再漏进来
+    "advent-of-slop.quesma.com",
     # 抽查确认不是在线工具（2026-11-16 晚间轮，浏览器实测）：CodeGraphy 是
     # 本地优先的 AST 代码图 + 11 工具 MCP 服务器，首页主推
     # `pip install codegraphy-lite`，浏览器里只有固定示例项目的界面预览，
@@ -4949,6 +4955,19 @@ BLOCKED_URLS = {
     "https://1in100b.com",
     "http://www.1in100b.com",
     "https://www.1in100b.com",
+    # 2026-12-05 23:07 CST 轮当日归档自查补封（实测确认）：
+    # Seller Profit Rescue Kit（profitrescuekit.com）是 59 美元一次
+    # 性付费的 Etsy 利润分析工具售卖页（Buy Core $59 / Full $89，
+    # 付款后邮箱收解锁码），根地址本身没有任何能直接免费用的工具，
+    # 与 12-03 已封的 LaunchSaaS 同类，按“不收售卖页”口径拦；
+    # XuanSeal（xuanseal.com）是免费八字排盘与 AI 解读站，输出命盘
+    # 与运势解读，属占星/算命类娱乐内容，与 12-03 已封的 Dominant
+    # Planet Calculator 同类，按“占星/人格测试类语义泄漏”口径拦；
+    # 各只拦精确链接，不封域名
+    "https://profitrescuekit.com",
+    "https://www.profitrescuekit.com",
+    "https://xuanseal.com",
+    "https://www.xuanseal.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
