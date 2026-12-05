@@ -2762,6 +2762,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 18:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Okae.ai/landing（okae.ai 营销页“Can you land a change?”）是飞行
+    # 模拟小游戏（850 米跑道、拉杆着陆），为 Okae（帮团队合并 AI 生成
+    # PR 的工具）做的营销噱头，页面本身没有任何能直接用的工具功能，
+    # 按“纯游戏一律拦”口径拦；只拦这一条精确链接，不封 okae.ai 整个域名
+    "https://okae.ai/landing",
     # 2026-12-05 14:07 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Claude Wrapped 2026（claude.ai artifact）是个人年度使用回顾展示页，
     # 只有标题与“Content is user-generated and unverified”，是互动展示不

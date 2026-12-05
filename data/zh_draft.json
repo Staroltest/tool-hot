@@ -21580,5 +21580,11 @@
   "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
   "zh_title": "Writer Mode",
   "zh_oneliner": "一处安静的写作空间，内置懂上下文的 AI、研究资料库和引用工具，从最初的想法到成稿都能在这里完成。"
+ },
+ "https://body-visualizer.net": {
+  "en_title": "Body Visualizer",
+  "en_oneliner": "Enter your height, weight and measurements to preview an estimated 3D body shape in the browser, compare it with a goal scenario, and check BMI and related ratios.",
+  "zh_title": "Body Visualizer",
+  "zh_oneliner": "输入身高体重等数据，在浏览器里生成可旋转的 3D 身材预览，还能对比目标身材并查看 BMI 等指标。"
  }
 }
