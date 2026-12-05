@@ -2362,6 +2362,20 @@ BLOCKED_DOMAINS = {
     # 条混入，browser.open 实测确认；域名后缀匹配，www 子域一并拦）
     "reddark.my.id",
     "www.reddark.my.id",
+    # os-nova.ai：OSNOVA 企业 AI 平台营销页（"Your company's own AI
+    # platform"，接 ERP/邮箱/共享盘），站内只有 Book a demo、定价与合作，
+    # 没有访客点开能直接用的工具，与 webless.ai、evon.tr 同类（只能预约
+    # 演示的企业服务站）（2026-12-05 22:37 CST 轮：热点榜混入，实测确认）
+    "os-nova.ai",
+    # hsj-us.com：HSJ USA 美国公司注册代办服务站（LLC/公司注册、EIN 与
+    # 后续商务服务），是售卖代办服务的服务站，不是点开能用的工具
+    # （2026-12-05 22:37 CST 轮：热点榜混入，实测确认）
+    "hsj-us.com",
+    "www.hsj-us.com",
+    # toat.bot：Toat 个人智能体等候页（"Your agent, with a smartphone"），
+    # 页上明写 Coming soon，只有登录/等候入口，没有能直接用的工具
+    # （2026-12-05 22:37 CST 轮：12-02 日报归档复查发现混入，实测确认）
+    "toat.bot",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2762,6 +2776,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 22:37 CST 轮 12-02 日报归档复查补封（实测确认）：
+    # Notion Notetaker（notion.com/product/notetaker）是 Notion 会议记录
+    # 功能的产品营销页（"The notetaker built for teams"，页上是 Try Notion
+    # / Download the Notion app），点开是功能介绍、不是能直接用的工具本
+    # 身；只拦这一条精确链接，不封 notion.com 整个域名（带 ref 参数与不
+    # 带参数两种形式都拦）
+    "https://www.notion.com/product/notetaker?ref=producthunt",
+    "https://www.notion.com/product/notetaker",
     # 2026-12-05 19:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Laravel-go-tenancy（martinshaw.github.io/laravel-go-tenancy）是
     # Go 代码库的文档页（“Powerful multi-tenancy for Laravel Go”，页上
