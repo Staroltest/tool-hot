@@ -21358,5 +21358,11 @@
   "en_title": "Wan Video",
   "zh_oneliner": "用 Wan 3.0 模型把文字、图片或参考片段变成 2 到 30 秒的原生 AI 视频，自带同步声音。",
   "zh_title": "Wan Video"
+ },
+ "https://bluepostr.com": {
+  "en_title": "BluePostr",
+  "zh_title": "BluePostr",
+  "zh_oneliner": "专为公证员做的社媒排期工具，写一次就能同步发到九个平台，还能让 AI 帮你写帖、定时发布。",
+  "en_oneliner": "A social media scheduler built for notaries: write once, publish to nine platforms, and let AI draft and schedule posts for you."
  }
 }
