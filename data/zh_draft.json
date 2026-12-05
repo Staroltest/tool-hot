@@ -21340,5 +21340,11 @@
   "zh_oneliner": "用 GPT Image 2 在浏览器里文生图、改图，文字渲染又准又清晰，最高支持 4K 输出，免注册就能免费试。",
   "en_title": "GPT Image 2 AI",
   "en_oneliner": "Generate and edit images in your browser with GPT Image 2, with sharp text rendering and up to 4K output, free to try without signing up."
+ },
+ "https://eselsolutions.com/tools/website-checkup": {
+  "en_title": "Free Website Checkup by Esel Solutions",
+  "en_oneliner": "Type in a URL and it opens your site the way a phone visitor would, measuring seven things in twenty seconds and scoring it on screen — no email needed.",
+  "zh_title": "Esel Solutions 免费网站体检",
+  "zh_oneliner": "输入网址就能像手机访客一样打开你的网站，20 秒内测出加载、适配等七项指标并当场打分，不用留邮箱。"
  }
 }
