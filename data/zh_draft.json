@@ -21694,5 +21694,11 @@
     "zh_oneliner": "一款同时面向人和 AI 智能体的视频编辑器，剪视频不用学复杂操作。",
     "en_title": "Excalideo: the video editor for humans and AI agents",
     "en_oneliner": "A video editor built for both people and AI agents, without the steep learning curve."
+  },
+  "https://openacademy.dev": {
+      "en_oneliner": "Type in any topic you want to learn, and AI builds you a step-by-step learning path, from core concepts to advanced practice.",
+      "en_title": "Show HN: Open Academy, a structured way to learn anything with AI",
+      "zh_oneliner": "输入想学的任何主题，AI 帮你生成一条循序渐进的学习路径，从基础概念到进阶练习一步步带你学完。",
+      "zh_title": "Open Academy：用 AI 结构化学习任何主题"
   }
 }
