@@ -21754,5 +21754,11 @@
     "en_oneliner": "Buy a $1 pixel on the Mona Lisa and leave your logo and link on it — a Million Dollar Homepage homage, repainted pixel by pixel.",
     "zh_title": "百万美元主页，这次画在蒙娜丽莎上",
     "zh_oneliner": "花 1 美元在蒙娜丽莎上买一个像素，贴上你的 Logo 和链接——经典百万美元主页的致敬版，全网一起重绘这幅名画。"
+  },
+  "https://publishedt.app": {
+    "en_title": "Publishedt – Open Web Syndication and Web Mentions",
+    "en_oneliner": "Post on your own site first, and it syndicates each new article to Mastodon, Bluesky, Discord and more — replies and likes come back to display on your site too.",
+    "zh_title": "Publishedt：网站内容同步与互动回收",
+    "zh_oneliner": "先在自家网站发文，它再把新文章同步到 Mastodon、Bluesky、Discord 等平台，别人留下的回复和点赞还能收回网站上展示。"
   }
 }

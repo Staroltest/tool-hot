@@ -2790,6 +2790,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-06 05:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Deepak Chauhan 个人作品集（deepak-chauhan-portfolio-flax.vercel.app）
+    # 是全栈开发者的个人简历站（自我介绍、经历、技能清单），点开不是能直接
+    # 用的工具；本轮已混入热点榜第 2 名。漏网原因：标题“3D portfolio”不在
+    # 既有作品集规则里（只拦 developer portfolio / portfolio website 等
+    # 说法），已同步在 title_gate 补 r"\b\d+d\s+portfolio\b" 规则；只拦这
+    # 一条精确链接，不封 vercel.app 整个域名
+    "https://deepak-chauhan-portfolio-flax.vercel.app",
+    "https://www.deepak-chauhan-portfolio-flax.vercel.app",
+    # 2026-12-06 05:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # The Million Dollar Mona Lisa（milliondollarmonalisa.com）是像素售卖
+    # 页（“Buy pixels on the Mona Lisa from $1”，1 美元买一个像素贴 Logo
+    # 和链接），是售卖页/营销噱头、不是能直接用的工具；此前轮次已误收并
+    # 翻译上榜，本轮复查发现。只拦这一条精确链接，不封整个域名
+    "https://www.milliondollarmonalisa.com",
+    "https://milliondollarmonalisa.com",
     # 2026-12-05 22:37 CST 轮 12-02 日报归档复查补封（实测确认）：
     # Notion Notetaker（notion.com/product/notetaker）是 Notion 会议记录
     # 功能的产品营销页（"The notetaker built for teams"，页上是 Try Notion
@@ -5322,6 +5338,14 @@ _TITLE_BLOCK_RES = [
         r"\bmy\s+developer\s+portfolio\b",
         r"\bdeveloper\s+portfolio\b",
         r"\bportfolio\s+(website|site|page)\b",
+        # “3D portfolio”（如“Show HN: Next.js 3D portfolio with idle
+        # WebGL”）：3D 作品集主页是个人展示站，不是能用的工具；“3D
+        # portfolio”这种说法在工具标题里不会出现，只拦这一明确说法，
+        # 不拦 portfolio tracker 之类的工具（2026-12-06 05:37 CST 轮：
+        # Deepak Chauhan 个人作品集混入热点榜第 2 名；离线验过全库
+        # 7534 条，只拦 Deepak 这一条与 chitown26.com 的另一条 3D 个人
+        # 作品集，0 误伤）
+        r"\b\d+d\s+portfolio\b",
         r"个人作品集",
         r"下载.{0,6}(windows|mac|ios|安卓|苹果|桌面|电脑|手机)",
         r"(windows|mac|macos|ios|安卓|苹果)版",
