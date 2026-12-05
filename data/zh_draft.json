@@ -21328,5 +21328,11 @@
   "zh_oneliner": "收录公开 A2A 智能体的名录，每个智能体都有带日期、可在链上核验的身份记录。",
   "en_title": "Genas: A Verifiable Registry of Public A2A Agents",
   "en_oneliner": "A registry of public A2A agents, each with a dated record of its agent card anchored on Base so you can verify it."
+ },
+ "https://gpt-image2.net": {
+  "zh_title": "GPT Image 2 AI 图片生成器",
+  "zh_oneliner": "用 GPT Image 2 在浏览器里文生图、改图，文字渲染又准又清晰，最高支持 4K 输出，免注册就能免费试。",
+  "en_title": "GPT Image 2 AI",
+  "en_oneliner": "Generate and edit images in your browser with GPT Image 2, with sharp text rendering and up to 4K output, free to try without signing up."
  }
 }
