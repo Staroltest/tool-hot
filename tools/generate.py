@@ -2306,6 +2306,62 @@ BLOCKED_DOMAINS = {
     # 同类；本轮已混入热点榜，封整个域名
     "losslesslocker.com",
     "www.losslesslocker.com",
+    # 2026-12-05 16:07 CST 轮自查补封（Ignlab 大批量上新，48 条新到里
+    # 实测/审描述确认 17 个泄漏，标题均不露痕迹；封整个域名）：
+    # Seven Virtues Test（sevenvirtuestest.com）与 Vicerra（vicerra.app）
+    # 都是人格/美德测试（"7 deadly sins test — 28 questions"），按人格
+    # 测试语义泄漏口径拦；Geometry Dash Spam 是纯游戏站（wave practice、
+    # CPS tests、clicking rhythm）；ROB RUN Map 是游戏 ROB RUN 的粉丝地图；
+    # Jupiter Incident（jupiterincident.app）是 TikTok 梗 lore 档案站
+    # （12 篇指南 +  transcripts + 粉丝卡片工坊），内容站不是工具；
+    # Unbound（project-freedom-beta-2026.knowinginn5.chatgpt.site）是
+    # 照片视频社交 beta 平台，不是工具；Prosperity Consultants 是信贷
+    # 教育/咨询内容站；MAPTRUST（maptrust.net）是买卖 Fortnite 地图的
+    # 市场；HealGardens 是可漫游的像素小镇游戏化学习体验，不是工具；
+    # Tack+（tackplus.app）与 Mac+（macplus.pro）与 WUMC（wumc.app）
+    # 都是 macOS 桌面应用（须下载安装）；IP-API.io 是纯 API 平台（须调
+    # API 才能用，按 11-18 与 12-04 纯 API 口径拦）；Flicknexs 是 OTT
+    # 视频平台、Wcart 是 headless 电商平台、Warmloop 是 AI SDR 外联服务、
+    # Lockie 是 14 个 Claude skills 下载包，均不是点开能用的工具
+    "sevenvirtuestest.com",
+    "www.sevenvirtuestest.com",
+    "vicerra.app",
+    "www.vicerra.app",
+    "geometrydash-spam.com",
+    "www.geometrydash-spam.com",
+    "robrunmap.com",
+    "www.robrunmap.com",
+    "project-freedom-beta-2026.knowinginn5.chatgpt.site",
+    "prosperityconsultants.net",
+    "www.prosperityconsultants.net",
+    "maptrust.net",
+    "www.maptrust.net",
+    "jupiterincident.app",
+    "www.jupiterincident.app",
+    "tackplus.app",
+    "www.tackplus.app",
+    "macplus.pro",
+    "www.macplus.pro",
+    "wumc.app",
+    "www.wumc.app",
+    "healgardens.com",
+    "www.healgardens.com",
+    "ip-api.io",
+    "www.ip-api.io",
+    "flicknexs.com",
+    "www.flicknexs.com",
+    "wcart.io",
+    "www.wcart.io",
+    "warmloop.org",
+    "www.warmloop.org",
+    "lockieapp.com",
+    "www.lockieapp.com",
+    # reddark.my.id：Blogger 博客站（印尼语跑步球衣设计指南文章站，首页
+    # 即长文 "Desain Jersey Lari: Panduan Lengkap…"），整站是阅读型文章
+    # 内容，不是点开就能用的工具（2026-12-05 17:37 CST 轮：热点榜第 12
+    # 条混入，browser.open 实测确认；域名后缀匹配，www 子域一并拦）
+    "reddark.my.id",
+    "www.reddark.my.id",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
