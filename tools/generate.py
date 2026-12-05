@@ -4917,6 +4917,16 @@ BLOCKED_URLS = {
     "https://www.product-story-testsuite.wasmer.app",
     "https://qedcodex.org",
     "https://www.qedcodex.org",
+    # 2026-12-05 20:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # SNS for the Dead（1in100b.com）是“已故之人的 SNS”，站上只
+    # 有古人日记、书信与诗句的摘录内容流，访客只能浏览阅读，没有
+    # 转换、生成、编辑、计算等工具功能，不是能直接用的工具网站，
+    # 按“不收内容站/社交站”口径拦；本轮已混入热点榜第 6 条；只拦
+    # 这一条精确链接，不封域名
+    "http://1in100b.com",
+    "https://1in100b.com",
+    "http://www.1in100b.com",
+    "https://www.1in100b.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
