@@ -21346,5 +21346,17 @@
   "en_oneliner": "Type in a URL and it opens your site the way a phone visitor would, measuring seven things in twenty seconds and scoring it on screen — no email needed.",
   "zh_title": "Esel Solutions 免费网站体检",
   "zh_oneliner": "输入网址就能像手机访客一样打开你的网站，20 秒内测出加载、适配等七项指标并当场打分，不用留邮箱。"
+ },
+ "https://flux3-ai.com": {
+  "en_oneliner": "Generate and edit images, then turn them into videos with native audio, all in one workspace powered by the Flux 3 multimodal model.",
+  "en_title": "Flux 3 Generator",
+  "zh_oneliner": "基于 Flux 3 多模态模型，在同一个页面里生图、改图，还能生成带原生配音的视频。",
+  "zh_title": "Flux 3 Generator"
+ },
+ "https://wan30.video": {
+  "en_oneliner": "Turn text, images or reference clips into native 2-30 second AI videos with synchronized sound, powered by the Wan 3.0 model.",
+  "en_title": "Wan Video",
+  "zh_oneliner": "用 Wan 3.0 模型把文字、图片或参考片段变成 2 到 30 秒的原生 AI 视频，自带同步声音。",
+  "zh_title": "Wan Video"
  }
 }

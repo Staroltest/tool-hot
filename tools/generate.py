@@ -258,6 +258,22 @@ BLOCKED_DOMAINS = {
     # 是数据集目录、按报价成交），不是点开能用的工具（2026-11-22 归档复查：
     # 11-15 日报与 W46/W47 周报、11 月月报里的 Perit Marketplace）
     "perit.ai",
+    # genas.io：公开 A2A 智能体卡片的登记目录（3,676 条智能体的 dated
+    # record 列表，可查记录、按 Base 锚定），是目录页不是能直接用的工具；
+    # 访客只能浏览登记信息，没有输入并得到结果的工具功能
+    # （2026-12-05 14:07 CST 轮：热点榜混入，实测确认）
+    "genas.io",
+    # hollrz.com：AI 电话前台 SaaS 营销页（接电话、预约、短信回访的企业
+    # 服务），站内只有“Request access”等候名单与定价，没有访客点开能
+    # 直接用的工具；服务本身走电话不在网站上用，与 webless.ai、
+    # xargaar-tools.com 同类（2026-12-05 14:07 CST 轮：热点榜混入，
+    # 实测确认）
+    "hollrz.com",
+    # chinmayfinlease.com：印度 NBFC 网络借贷公司官网（个人贷款、抵押
+    # 贷），站内只有贷款产品介绍与申请入口，真正的贷款 App 须下载安装；
+    # 是金融服务售卖页不是点开能用的工具（2026-12-05 14:07 CST 轮：
+    # 生成中途新到条目混入热点榜，实测确认）
+    "chinmayfinlease.com",
     # aeoapi.dev：纯 API 平台（AEO API），整站是 REST API 快速上手、curl、
     # TypeScript/Python SDK 与 MCP 接入说明，没有访客点开能直接用的网页
     # 工具，须拿 API key 写代码调用；按收录标准纯 API 平台一律拦
@@ -2690,6 +2706,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-05 14:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Claude Wrapped 2026（claude.ai artifact）是个人年度使用回顾展示页，
+    # 只有标题与“Content is user-generated and unverified”，是互动展示不
+    # 是能直接用的工具；只拦这一条精确链接，不封 claude.ai 整个域名
+    "https://claude.ai/artifact/HhycTJBv68VtudDyMd3acJ",
     # 2026-12-05 08:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Sims Cheat Almanac（sims4cheats.site）是 Sims 4 作弊码指南文章
     # 站（"Sims 4 Cheats: Money, Skill and Build Codes That Work"，通篇
