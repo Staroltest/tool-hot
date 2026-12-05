@@ -21706,5 +21706,17 @@
     "zh_oneliner": "上传旁白音频或字幕文件，它就按每句话的时间点生成一整条动态图形 B-roll，数字、图表和关键信息自动对上口播节奏，直接拖进剪辑时间线就能用。",
     "en_title": "Ahacut: B-roll Synced to Your Narration",
     "en_oneliner": "Upload a voiceover or subtitle file and get a full motion-graphics b-roll track timed to every line you speak, with numbers, charts and key phrases landing on cue, ready to drop onto your editing timeline."
+  },
+  "https://meetwing.app": {
+    "en_oneliner": "Your AI agent arranges real-world meetups for you — checking calendars, sending invites, handling RSVPs and waitlists — while your schedule stays local and you make the final call.",
+    "en_title": "Show HN: Meetwing – meetups your AI agent arranges for you",
+    "zh_oneliner": "你的 AI 助手帮你张罗线下聚会：查日程、发邀请、管 RSVP 和候补名单，日程内容只留在本地，你只管点头说去不去。",
+    "zh_title": "Meetwing：让 AI 助手帮你约线下聚会"
+  },
+  "https://yapped.devwithcoffee.com": {
+    "en_oneliner": "Drop in an exported WhatsApp chat and get your year in review — who talks most, who texts first, emoji of the year — all computed locally in your browser, nothing uploaded.",
+    "en_title": "Show HN: I built Yapped, a WhatsApp Wrapped that runs in the browser",
+    "zh_oneliner": "把导出的 WhatsApp 聊天记录丢进去，就能生成年度回顾：谁话最多、谁先开口、年度表情包全都算出来，文件只在本地处理，绝不上传。",
+    "zh_title": "Yapped：在浏览器里跑的 WhatsApp 年度回顾"
   }
 }
