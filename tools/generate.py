@@ -2904,6 +2904,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-06 20:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Decorate My Tree Online（decoratemytreeonline.com）是节日互动
+    # 玩具站：种一棵虚拟圣诞树、朋友挂礼物留言、12 月 25 日解锁，核心
+    # 是社交节日玩法与倒计时，不是转换/生成/计算/编辑类工具；9:16 海
+    # 报下载只是附带功能。按游戏口径（纯游戏一律拦，带工具属性的游戏
+    # 化工具可留）拦；标题与简介都不露游戏痕迹，属语义泄漏，无可通用
+    # 化的门规则，只拦这一条精确链接；整站就是这一个玩法
+    "https://decoratemytreeonline.com",
+    "https://www.decoratemytreeonline.com",
     # 2026-12-06 19:37 CST 轮新到条目抽查补封（browser.open 实测确认）：
     # Rex（superlogical.com/rex）是原生终端应用（"Native apps for Mac,
     # iPhone and iPad, and Windows"、"Download your favorite new terminal"），
