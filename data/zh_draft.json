@@ -22126,5 +22126,23 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://www.mailwebhook.com/email-to-webhook": {
+  "en_title": "MailWebhook: Turn Email into Webhooks",
+  "en_oneliner": "Test without signing up: forward an email to a temporary address, inspect the parsed JSON, and POST it to your endpoint.",
+  "zh_title": "MailWebhook：把邮件变成 Webhook",
+  "zh_oneliner": "免注册测试：把邮件发到临时地址，查看解析出的 JSON，再一键发到你的接口验证。"
+ },
+ "https://ashwinraghavendra.github.io/kritado": {
+  "en_title": "Kritado: To-Do List and Journal",
+  "en_oneliner": "A to-do list and journal in one web app — open the sample workspace and try it right in your browser.",
+  "zh_title": "Kritado：待办清单与日记",
+  "zh_oneliner": "把待办事项和日记放在同一个网页应用里，可在线打开示例工作区直接试用。"
+ },
+ "https://octetta.github.io/voder2k": {
+  "en_title": "Voder2k: Touch-Screen Voder",
+  "en_oneliner": "Play a vocal-tract synthesizer in your browser — slide your finger across the vowel space to shape speech sounds in real time.",
+  "zh_title": "Voder2k：触屏语音合成器",
+  "zh_oneliner": "在浏览器里用手指滑动声道模型，实时合成元音和语音，像弹乐器一样发声。"
  }
 }
