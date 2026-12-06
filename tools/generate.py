@@ -2912,6 +2912,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-07 06:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # German Enigma Machine Walkthrough（raemond.com/enigma）是带互动
+    # 图解的讲解文章：通篇讲 Enigma 原理（灯泡与开关、转子、反射器、
+    # 接线板等），互动元素（点按键、拖转子、滑块）只是配图演示；真正
+    # 能用的 Enigma 机器在另一个 machine 页面，本链接本身不是工具。
+    # 按“不收文章、互动演示不算工具”拦。只拦这一条精确链接，不封
+    # raemond.com 整个域名
+    "https://raemond.com/enigma",
+    "https://raemond.com/enigma/",
+    "https://www.raemond.com/enigma",
     # 2026-12-07 05:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Kisko Networks（blinkingrobotmedia.com/play/kisko-networks）是
     # Godot 引擎的浏览器游戏：开场为游戏启动画面与剧情设定（新员工固
