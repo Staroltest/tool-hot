@@ -22216,5 +22216,17 @@
   "en_title": "Show HN: OpenPeaks – hourly snow conditions for BC and Rockies ski hills",
   "zh_oneliner": "查 BC 省和落基山各大雪场的逐小时雪况：各海拔降雪、雪线、风速和实时天气，出发前先挑个雪好的山。",
   "zh_title": "OpenPeaks 滑雪雪况查询"
+ },
+ "https://xraze.ai/accelerators": {
+  "en_title": "Xraze: Verified Deal Terms and Deadlines for 120 Startup Accelerators",
+  "en_oneliner": "Look up verified deal terms and application deadlines for 120 startup accelerators, filter by terms and timing, and pick the right one before you apply.",
+  "zh_title": "Xraze：120 家创业加速器的投资条款与截止日期",
+  "zh_oneliner": "查 120 家创业加速器的真实投资条款和申请截止日期：每条都经过验证，按条款和时间筛选，帮你挑到合适的加速器再申请。"
+ },
+ "https://magsgalore.popblender.com": {
+  "en_title": "MagsGalore: Internet Archive Magazine Index",
+  "en_oneliner": "Search every magazine in the Internet Archive by title and year and read them online, with sister indexes for music, films, and software.",
+  "zh_title": "MagsGalore：互联网档案馆杂志索引",
+  "zh_oneliner": "搜遍互联网档案馆收录的全部杂志：按刊名和年份检索，直接在线翻阅，还有音乐、电影和软件三个姊妹站。"
  }
 }

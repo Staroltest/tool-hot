@@ -2912,6 +2912,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-07 05:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Kisko Networks（blinkingrobotmedia.com/play/kisko-networks）是
+    # Godot 引擎的浏览器游戏：开场为游戏启动画面与剧情设定（新员工固
+    # 件验证、按任意键继续），无工具类功能界面；HN 摘要亦称 "a new
+    # zachlike you can play in your browser"。纯游戏，按游戏口径一律拦。
+    # 标题与实测信号都不露游戏痕迹，属语义泄漏，只拦这一条精确链接，
+    # 不封 blinkingrobotmedia.com 整个域名
+    "https://blinkingrobotmedia.com/play/kisko-networks",
+    "https://blinkingrobotmedia.com/play/kisko-networks/",
     # 2026-12-06 21:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # DraftChess（draftchess.net）是在线下棋变体游戏站（My Games、创建
     # 对弈/排位对局、公开对局大厅），核心是下棋对局，不是转换/生成/
