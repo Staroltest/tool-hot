@@ -2482,6 +2482,19 @@ BLOCKED_DOMAINS = {
     # 工具介绍，点开全跳到 Apify 上的 Actor，工具不在本站运行），是目录页
     # 不是能直接用的工具本身（2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
     "datatoolsstudio.mooo.com",
+    # shortdramawords.com：短剧发现/推荐站（"Find your next short drama"，
+    # 首页是当日推荐短剧榜与标题词浏览），访客只能浏览剧目、不能在站上
+    # 完成任何工具任务，是内容发现站不是能直接用的工具
+    # （2026-12-06 20:07 CST 轮：已混入热点榜，browser.open 实测确认）
+    "shortdramawords.com",
+    "www.shortdramawords.com",
+    # monstro-x.com：武术学校管理 SaaS 营销站（/industries/martial-arts
+    # 是"Best Martial Arts School Management Software"营销页：功能介绍、
+    # 定价 $99/$299 月费、移动应用下载），点开是售卖/营销页、站上没有
+    # 能直接在浏览器里用的工具；整站都是该 SaaS 的营销页，封整个域名
+    # （2026-12-06 20:07 CST 轮：已混入热点榜，browser.open 实测确认）
+    "monstro-x.com",
+    "www.monstro-x.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -5133,6 +5146,13 @@ BLOCKED_URLS = {
     # 确链接，不封整个域名
     "https://pubper.frontpageintelligence.ai",
     "https://www.pubper.frontpageintelligence.ai",
+    # 2026-12-06 20:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # 5year.art/wall（"I have $200 of Claude API credits — here, use
+    # them"）是作者把 Claude API 额度拿来做画的赠送/实验展示墙（剩余额度
+    # 数字与一句说明），访客点开看不到任何能直接用的工具功能，不是工具
+    # 网站；只拦这一条精确链接，不封 5year.art 整个域名
+    "https://www.5year.art/wall",
+    "https://5year.art/wall",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
