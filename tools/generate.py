@@ -5017,6 +5017,16 @@ BLOCKED_URLS = {
     "https://www.profitrescuekit.com",
     "https://xuanseal.com",
     "https://www.xuanseal.com",
+    # 2026-12-06 10:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # Build a Research Empire Game（pubper.frontpageintelligence.ai，
+    # 标题即 Publish or Perish, Inc.）自述是“an incremental
+    # management sim about grants, papers, AI assistants and
+    # hallucination debt”，即以申基金、发论文为题材的放置类经营
+    # 模拟游戏，玩的是游戏本身，不是能直接用的工具；按游戏口径
+    # （纯游戏一律拦）拦；本轮已混入热点榜第 2 位；只拦这一条精
+    # 确链接，不封整个域名
+    "https://pubper.frontpageintelligence.ai",
+    "https://www.pubper.frontpageintelligence.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

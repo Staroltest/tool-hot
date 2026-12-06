@@ -10001,6 +10001,12 @@
     "zh_oneliner": "直接在代码库里和 AI 智能体、团队成员一起做设计，设计稿与代码不再脱节。",
     "zh_title": "Hexby.ai"
   },
+  "https://hexplained.dev": {
+    "en_oneliner": "Drop in a Java .class file or JAR and get every byte explained — constant pool, bytecode, manifest — entirely in your browser, nothing uploaded.",
+    "en_title": "Show HN: Hexplained.dev – What's in This File?",
+    "zh_oneliner": "把 Java class 文件或 JAR 拖进来，逐字节讲清常量池、字节码和清单内容，全程在浏览器里跑，不上传文件。",
+    "zh_title": "HexPlained：文件字节逐段解读"
+  },
   "https://heyarlo.co/?ref=producthunt": {
     "en_oneliner": "Add an AI assistant to your website that chats with visitors, demos your product and follows up on leads, with a no-sign-up demo to try first.",
     "en_title": "HeyArlo",
@@ -15838,6 +15844,12 @@
     "en_title": "SparkPix: AI Photo Editor",
     "zh_oneliner": "让 AI 生成的图片更像真照片，还能高清放大、修复手部、去模糊，一站式修图全在浏览器里完成。",
     "zh_title": "SparkPix：AI 照片编辑器"
+  },
+  "https://speaking.plus": {
+    "en_oneliner": "Turn the English you understand into English you can speak: short line-by-line lessons, scored pronunciation, and real-life roleplays.",
+    "en_title": "Speaking+",
+    "zh_oneliner": "把会读的英语变成会说的英语：短课逐句跟读、单词发音打分，还有真实场景角色扮演练口语。",
+    "zh_title": "Speaking+：英语口语短课与发音打分"
   },
   "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone": {
     "en_oneliner": "Skydio built an asymmetrical drone, and this piece explains the trade-offs behind the unconventional design — for readers following drone and robotics hardware.",
