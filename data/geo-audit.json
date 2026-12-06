@@ -3,8 +3,8 @@
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
   "total": 9,
-  "passed": 8,
-  "warn": 1,
+  "passed": 9,
+  "warn": 0,
   "failed": 0
  },
  "checks": [
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 4567 条 URL，磁盘 4563 个 HTML 页全部在列"
+   "detail": "共 4565 条 URL，磁盘 4563 个 HTML 页全部在列"
   },
   {
    "key": "llms",
@@ -47,8 +47,8 @@
   {
    "key": "mcp",
    "label": "MCP 端点可达性",
-   "status": "warn",
-   "detail": "端点 https://tool-hot.pages.dev/mcp 本轮在线验证未成功（RemoteDisconnected），可达性待确认"
+   "status": "pass",
+   "detail": "在线验证通过：https://tool-hot.pages.dev/mcp 返回 initialize 200（含 serverInfo）"
   },
   {
    "key": "mirror",
