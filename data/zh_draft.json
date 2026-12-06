@@ -22162,5 +22162,11 @@
   "en_oneliner": "Post a rough math idea, start a project or tackle an open problem together — no credentials or gatekeepers, right in the browser.",
   "zh_title": "UnboundedFigures：人人都能参与的数学协作空间",
   "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。"
+ },
+ "https://motoconfig.com": {
+  "en_title": "MotoConfig – 3D Motorcycle Configurator",
+  "en_oneliner": "A 3D motorcycle configurator in the browser: pick a bike, swap paint, wheels and exhausts, toggle lights and preview engine sounds, no sign-up needed.",
+  "zh_title": "MotoConfig：3D 摩托车改装配置器",
+  "zh_oneliner": "在浏览器里玩 3D 摩托车改装：选车型、换车漆轮毂排气，还能开关车灯、试听引擎声，不用注册。"
  }
 }
