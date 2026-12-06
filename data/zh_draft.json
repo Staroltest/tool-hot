@@ -22246,5 +22246,35 @@
     "en_title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
     "zh_oneliner": "MIT AI 实验室 1970 年代末 Lisp 机器 CADR 的模拟器，直接在浏览器里冷启动运行，还自带演示程序。",
     "zh_title": "Webcadr：在浏览器里运行的 MIT CADR Lisp 机模拟器"
+  },
+  "https://ohfax.com": {
+    "en_title": "Show HN: Oh Fax - fax up to 100 pages for $2",
+    "en_oneliner": "Send faxes straight from your browser — up to 100 pages for $2, no fax machine needed.",
+    "zh_title": "Oh Fax：2 美元发 100 页传真",
+    "zh_oneliner": "在浏览器里直接发传真，最多一次发 100 页、只要 2 美元，不用传真机也不用装软件。"
+  },
+  "https://derbaroser-eng.github.io/art50-marking": {
+    "en_title": "Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser",
+    "en_oneliner": "Check AI-generated content against the EU AI Act's Article 50(2) marking rules — everything runs locally in your browser, nothing leaves your machine.",
+    "zh_title": "EU AI Act 第 50 条标识检查工具",
+    "zh_oneliner": "对照欧盟《人工智能法案》第 50 条，检查 AI 生成内容有没有按要求打标识，全部在浏览器本地运行、数据不出本机。"
+  },
+  "https://uscondor.org": {
+    "en_title": "Show HN: Condor > an open, daily CPI-indexed US unit of account, like Chile's UF",
+    "en_oneliner": "A daily-published unit of account that tracks US CPI — write amounts in Condor into long-term contracts so rent and loans keep up with inflation, with values back to 1913.",
+    "zh_title": "Condor：跟随 CPI 的美元记账单位",
+    "zh_oneliner": "每天公布一个跟随美国 CPI 的记账单位数值，写进长期合同里，租金和贷款就能自动跟上通胀，1913 年以来的数值都能查。"
+  },
+  "https://useland.space": {
+    "en_title": "Show HN: Find ideas worth building with AI",
+    "en_oneliner": "Use AI to surface product ideas actually worth building, from a raw hunch to a workable direction.",
+    "zh_title": "UseLand：用 AI 找值得做的产品点子",
+    "zh_oneliner": "用 AI 帮你发掘值得动手做的产品点子，从模糊的念头到可落地的方向一次理清。"
+  },
+  "https://trybotzero.com/bot-bill-check": {
+    "en_title": "Show HN: Paste your access log and see what AI crawlers cost you",
+    "en_oneliner": "Paste your access log and see how much bandwidth and server cost AI crawlers are eating.",
+    "zh_title": "Bot Bill Check：算算 AI 爬虫吃了你多少流量",
+    "zh_oneliner": "把网站访问日志粘贴进去，它会算出 AI 爬虫消耗了你多少带宽和服务器成本。"
   }
 }

@@ -2503,6 +2503,12 @@ BLOCKED_DOMAINS = {
     # browser.open 实测确认）
     "quadrillioncarrots.site",
     "www.quadrillioncarrots.site",
+    # games123.net：Summit Smash 回合制炮兵游戏站（瞄准开火、买火药、
+    # 收税治国，纯游戏），按游戏口径一律拦，封整个域名
+    # （2026-12-07 07:37 CST 轮：已混入热点榜，browser.open 实测确认；
+    # 标题门同步加 artillery game）
+    "games123.net",
+    "www.games123.net",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -5214,6 +5220,14 @@ BLOCKED_URLS = {
     # wtz.nz 整个域名
     "https://obc.wtz.nz",
     "https://www.obc.wtz.nz",
+    # 2026-12-07 07:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Supersonic Rocket（henryspeiser.com/projects/custom-rocket）是
+    # 作者自制超音速火箭的项目手记（糖燃料、APCP 发动机、推力架测
+    # 试、发射经过），整页是叙事性文章，页上没有能用来完成任务的
+    # 工具功能；按“不收文章”口径拦；只拦这一条精确链接，不封
+    # henryspeiser.com 整个域名
+    "https://www.henryspeiser.com/projects/custom-rocket",
+    "https://henryspeiser.com/projects/custom-rocket",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -5598,6 +5612,14 @@ _TITLE_BLOCK_RES = [
         r"\barcade racer\b",
         r"\barcade game\b",
         r"\bracing game\b",
+        # “artillery game”（如“Show HN: Summit Smash a turn based
+        # artillery game in the browser”）：炮兵对射游戏的类型自述，网页
+        # 工具标题里不会出现
+        # （2026-12-07 07:37 CST 轮：Summit Smash 回合制炮兵游戏混入
+        # 热点榜，browser.open 实测确认是纯游戏（瞄准开火、买火药、
+        # 收税治国）；离线验过全库 7719 条，只拦这一条，0 误伤；
+        # 域名门同步封 games123.net）
+        r"\bartillery game\b",
         # “city builder game”（如“Show HN: Building an ancient city
         # builder game”）：城市建造游戏的类型自述，网页工具标题里不会出现
         # （2026-11-30 03:07 CST 轮：Tiberava 古代城市建造游戏混入热点榜；
