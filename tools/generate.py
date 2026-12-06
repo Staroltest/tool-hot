@@ -2495,6 +2495,14 @@ BLOCKED_DOMAINS = {
     # （2026-12-06 20:07 CST 轮：已混入热点榜，browser.open 实测确认）
     "monstro-x.com",
     "www.monstro-x.com",
+    # quadrillioncarrots.site：游戏《Quadrillion Carrots》（第一人称收胡
+    # 萝卜游戏）的攻略指南站（仓库保险箱密码、田地钥匙、机器人自动化等
+    # 玩法指南），整站都是游戏内容，是阅读型指南站不是点开能用的工具；
+    # 纯游戏按游戏口径一律拦，与 probablystolenguide.com 同类
+    # （2026-12-06 22:07 CST 轮：新到 MakerHunt 条目混入热点榜第 1 条，
+    # browser.open 实测确认）
+    "quadrillioncarrots.site",
+    "www.quadrillioncarrots.site",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
