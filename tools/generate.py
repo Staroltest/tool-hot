@@ -964,6 +964,13 @@ BLOCKED_DOMAINS = {
     # 其实测 tabletop.google/about 是仅限邀请的候补名单落地页，访客无法
     # 直接使用工具（2026-11-16 时间线泄漏：Tabletop 链到 labs.google 根地址）
     "labs.google",
+    # LabShelf：VS Code 扩展型研究资料库（官网标题“A research library
+    # for VS Code”、主推 Install for VS Code / Marketplace 扩展，论文与
+    # 稿件都存在本地文件夹里），须装 VS Code 扩展才能用，不是浏览器里
+    # 能直接用的工具（2026-12-06 09:37 CST 轮：已进热点榜；标题门同步
+    # 加“in VS Code”规则；离线验过全库 7547 条，只多拦本条与另一条同
+    # 类 VS Code 扩展，0 误伤）
+    "labshelf.org",
     # 2026-12-05 23:07 CST 轮当日归档自查补封（实测确认）：
     # Advent of AI Slop（advent-of-slop.quesma.com）是 24 门 vibe-coding
     # 提示日历，day/5“Pelican on a bike”是让访客按提示自己去 vibe-code
@@ -5249,6 +5256,13 @@ _TITLE_BLOCK_RES = [
         r"\bapp\s+store\b",
         r"\bgoogle\s+play\b",
         r"\b(chrome|firefox|edge|safari|browser|vscode)\s+extension\b",
+        # “in VS Code”（如“Papers, executable notes, and manuscripts in
+        # VS Code”）：标题明说产品运行在 VS Code 里，是编辑器扩展/插件，
+        # 不是浏览器里能直接用的工具；只拦“in VS Code”，不拦“for VS
+        # Code”（后者可能是面向 VS Code 用户的网页工具，如代码片段生成器）
+        # （2026-12-06 09:37 CST 轮：LabShelf 已进热点榜；离线验过全库
+        # 7547 条，只多拦本条与另一条 VS Code 扩展，0 误伤）
+        r"\bin\s+vs\s*code\b",
         # 用户脚本（如“Browser Userscript”）：须先装 Tampermonkey 等脚本
         # 管理器扩展才能用，不是浏览器里能直接用的工具，与浏览器扩展
         # 同类处理（2026-11-30 20:07 CST 轮：MS Teams 主题替换用户脚本
