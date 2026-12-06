@@ -9179,6 +9179,12 @@
   "zh_oneliner": "生成你今年的 GitHub 年度总结，像音乐年终盘点一样回顾你的代码足迹。",
   "zh_title": "GitHub Wrapped 2026：GitHub 年度总结生成器"
  },
+ "https://git-wrapped.com/?ref=producthunt": {
+  "en_oneliner": "Watch your year in code as a story, looking back at your 2026.",
+  "en_title": "GitHub Wrapped 2026",
+  "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
+  "zh_title": "GitHub Wrapped 2026"
+ },
  "https://github.com/AltharIDE/althar": {
   "en_oneliner": "An open-source IDE where AI agents review each other's work — for readers curious about multi-agent development workflows.",
   "en_title": "Show HN: Althar – an open-source IDE where agents review each other's work",
@@ -10084,6 +10090,12 @@
   "en_title": "Show HN: Mode – an open-source agent that uses your phone's apps for you",
   "zh_oneliner": "开源智能体，替你在手机上操作各种应用完成任务。",
   "zh_title": "Mode：替你操作手机应用的开源智能体"
+ },
+ "https://heyweb.ai": {
+  "en_oneliner": "Deploy a site built with Claude Code in one click, with a chat-based CMS so clients can edit the text and content themselves without any technical skills — the first site is free.",
+  "en_title": "HeyWeb: Deploy Claude Code Sites Your Clients Can Edit Themselves",
+  "zh_oneliner": "把 Claude Code 做的网站一键发布上线，还附带一个聊天式 CMS，客户不用懂技术也能自己改文字和内容，第一个网站免费。",
+  "zh_title": "HeyWeb：部署 Claude Code 网站，客户自己就能改内容"
  },
  "https://highworth.ai": {
   "en_oneliner": "Community reviews and worth-it scores for AI models — check whether a model is worth paying for before you subscribe.",
@@ -11555,6 +11567,12 @@
   "zh_oneliner": "在你自己的浏览器里跑的 AI 助手，帮新产品提交到合适的目录、起草外联邮件，让它在搜索和 AI 回答里被找到。",
   "zh_title": "Linkorva：帮新产品做白帽 SEO 起步的 AI 助手"
  },
+ "https://linktotext.co": {
+  "en_oneliner": "Paste an audio or video link, or upload a recording, and get a clean transcript you can copy or download — transcription in 50+ languages, plus translation into other languages.",
+  "en_title": "LinkToText",
+  "zh_oneliner": "粘贴音视频链接或上传录音，就能得到可复制下载的文字稿，支持 50 多种语言转写，还能顺手翻译成别的语言。",
+  "zh_title": "LinkToText：链接或录音一键转文字"
+ },
  "https://liquid.shelia.me": {
   "en_oneliner": "A WebGPU recreation of the iOS 27 liquid-glass interface that runs entirely in your browser — open it and play, nothing to install.",
   "en_title": "iOS 27 on the Web",
@@ -12389,6 +12407,12 @@
   "zh_oneliner": "一款离线会议记录工具，全程用本地大模型转写与整理，会议内容不出本机，适合在意隐私的团队。",
   "zh_title": "Minute：用本地大模型做的离线会议记录工具"
  },
+ "https://mira.pro/?ref=producthunt": {
+  "en_oneliner": "An agent workspace for builders who never stop shipping, carrying ideas all the way to launch.",
+  "en_title": "Mira",
+  "zh_oneliner": "为停不下来的建造者准备的智能体工作台，把想法一路送到上线。",
+  "zh_title": "Mira"
+ },
  "https://mirawelner.com/posts/cube.html": {
   "en_oneliner": "A short piece on finding mentorship: don't just wait for someone to guide you — ask questions, show your progress, and you'll more easily meet people willing to invest time in you.",
   "en_title": "How to Get Mentorship",
@@ -12604,6 +12628,12 @@
   "en_title": "Show HN: PaulStretch Editor",
   "zh_oneliner": "上传一段音频，用 PaulStretch 算法拉伸成空灵的氛围音景，调几个旋钮就能导出 WAV 直接用到制作里。",
   "zh_title": "PaulStretch Editor：在线拉伸音频做空灵音景"
+ },
+ "https://musicrank.org/?ref=producthunt": {
+  "en_oneliner": "Every streaming chart added up into one, so you can see the whole internet's music heat in a single ranking.",
+  "en_title": "musicrank",
+  "zh_oneliner": "把各大流媒体榜单加在一起，一张榜看遍全网音乐热度。",
+  "zh_title": "musicrank"
  },
  "https://musicsong.io": {
   "en_oneliner": "Type a description or paste lyrics and get a sung song right in your browser — pick the genre, voice and tempo, then compare two takes.",
@@ -13919,6 +13949,12 @@
   "zh_oneliner": "输入想法就能做出完整视频，还能在 Pictory、Claude 或 ChatGPT 里接着改。",
   "zh_title": "Pictory 视频制作"
  },
+ "https://pictureqrcode.com": {
+  "en_oneliner": "Turn a picture into a QR code, with the image itself filling the code.",
+  "en_title": "Picture as a QR Code",
+  "zh_oneliner": "把整张图片填进二维码里，扫码图案就是图片本身。",
+  "zh_title": "图片二维码生成器"
+ },
  "https://pinangle.app": {
   "en_oneliner": "Paste a blog post or product page and it generates Pinterest-style images and copy — tweak the layout and fonts, then publish straight to your board.",
   "en_title": "Show HN: PinAngle – Page content into Pinterest-ready Pins",
@@ -14122,6 +14158,12 @@
   "en_title": "Plux",
   "zh_oneliner": "免费的智能旅行规划工具，在线做逐日行程、多币种预算与费用分摊，还能导出 PDF 或同步日历。",
   "zh_title": "Plux 旅行规划器"
+ },
+ "https://pockettools.in/home": {
+  "en_oneliner": "63 PDF, image and dev tools in one pocket-sized site — everything runs locally in your browser, your files never leave your device.",
+  "en_title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
+  "zh_oneliner": "63 个 PDF、图片和开发小工具装进一个口袋站，全程本地处理、文件绝不上传，打开浏览器就能用。",
+  "zh_title": "Pocket Tools：63 个 PDF、图片与开发工具合集"
  },
  "https://pokebonkfree.online": {
   "en_oneliner": "A free 3D Pokémon-style survivor roguelite you can play right in the browser.",
@@ -15779,6 +15821,12 @@
   "zh_oneliner": "换上 OLED 屏的 iPad mini 不只是屏幕更好了，这篇评测认为它已经是一台够用的随身多任务设备。",
   "zh_title": "OLED 版 iPad mini 评测：小身材的现代多面手"
  },
+ "https://sixwings.ai/?ref=producthunt": {
+  "en_oneliner": "Turn GEO (generative engine optimization) into a service your agency can sell and deliver.",
+  "en_title": "SixWings",
+  "zh_oneliner": "把 GEO（生成式引擎优化）变成代理商能卖出去、能交付的服务。",
+  "zh_title": "SixWings"
+ },
  "https://sizecompare.org": {
   "en_oneliner": "Compare the sizes of two things side by side, visually.",
   "en_title": "SizeCompare",
@@ -16072,6 +16120,12 @@
   "en_title": "Spellwarden: security for agent skills",
   "zh_oneliner": "看看你的 AI 智能体都加载了什么：技能和 MCP 服务先过一遍安检。",
   "zh_title": "Spellwarden：Agent 安全检查"
+ },
+ "https://spelly.ch/?ref=producthunt": {
+  "en_oneliner": "See where your pronunciation goes wrong, and how to fix it.",
+  "en_title": "Spelly",
+  "zh_oneliner": "指出你的发音错在哪，并告诉你该怎么纠正。",
+  "zh_title": "Spelly"
  },
  "https://spendgap.ai": {
   "en_oneliner": "Collects your company's invoices, maps every subscription you're paying for, and flags price hikes and missing invoices — free.",
@@ -16378,6 +16432,12 @@
   "en_title": "Stripo Email Widgets – interactive blocks for your emails",
   "zh_oneliner": "Stripo 编辑器里的现成邮件组件库，拖进模板、口头说出要改的地方，不用写代码就能给邮件加上交互区块。",
   "zh_title": "Stripo 邮件小部件库"
+ },
+ "https://structurify.io/en/pptx-fidelity": {
+  "en_oneliner": "Open PPTX files right in the browser and export them to PDF, with layout fidelity that beats many office suites.",
+  "en_title": "View PPTX Files in the Browser and Export Them to PDF with High Fidelity",
+  "zh_oneliner": "直接在浏览器里打开 PPTX 文件查看，还能导出 PDF，排版还原度比不少办公套件还要好。",
+  "zh_title": "浏览器里高保真查看 PPTX 并导出 PDF"
  },
  "https://studio-referrals.t6y11a.workers.dev": {
   "en_oneliner": "AI-referred fitness class bookings — find real classes near you and book directly with the studio, no endless browsing.",
@@ -17086,6 +17146,12 @@
   "en_title": "TixFin",
   "zh_oneliner": "开自己的品牌票务店，收款直达，现场扫码验票。",
   "zh_title": "TixFin"
+ },
+ "https://tixsight.com/?ref=producthunt": {
+  "en_oneliner": "Know what your tickets are worth and when to sell them.",
+  "en_title": "TixSight",
+  "zh_oneliner": "告诉你手里的票值多少钱、什么时候卖最划算。",
+  "zh_title": "TixSight"
  },
  "https://toaster.locust.lol": {
   "en_oneliner": "Play a song and this site writes the beat out as live Strudel code while it plays — kick, clap, hats and bass, in real time.",
@@ -18851,6 +18917,12 @@
   "zh_oneliner": "帮网站接待访客的 AI 客服，能答疑、查订单，还能顺手收集销售线索。",
   "zh_title": "AIChatVault：AI 客服助手"
  },
+ "https://www.aichatwrapped.com": {
+  "en_oneliner": "Turn exported ChatGPT or WhatsApp chats into a Wrapped-style yearly recap, processed entirely offline in your browser so nothing is uploaded.",
+  "en_title": "Generate an Offline Wrapped-Style Summary of Your ChatGPT / WhatsApp Chats",
+  "zh_oneliner": "把导出的 ChatGPT 或 WhatsApp 聊天记录变成一份年度回顾总结，全程离线在浏览器里完成，聊天内容不会上传。",
+  "zh_title": "离线生成 ChatGPT / WhatsApp 聊天年度总结"
+ },
  "https://www.aikitchendesign.co": {
   "en_oneliner": "Upload a photo of your kitchen or describe an idea, and AI redesigns the layout and style for you.",
   "en_title": "Show HN: AI Kitchen Designer",
@@ -20153,6 +20225,12 @@
   "zh_oneliner": "给编程智能体开一个多人共享工作区，团队能实时看到每个智能体在做什么、随时接手改提示词，任务从工单到 PR 全程可追踪。",
   "zh_title": "Padar：多人协作的 AI 编程工作区"
  },
+ "https://www.pandaprobe.com/?ref=producthunt": {
+  "en_oneliner": "Help your agents make fewer mistakes, catching errors before they ship.",
+  "en_title": "PandaProbe",
+  "zh_oneliner": "帮你的智能体少犯错，把失误拦在上线之前。",
+  "zh_title": "PandaProbe"
+ },
  "https://www.pangglow.com/files/blog/run-my-desktop.html?from=hn-agweb": {
   "en_oneliner": "One person's account of using AI to tidy up their desktop and digital life — useful if you like streamlining daily routines with AI.",
   "en_title": "AI streamlined my digital life",
@@ -21407,6 +21485,12 @@
   "zh_oneliner": "用 AI 给 Roblox 做配饰和服装，不用建模基础也能给虚拟形象换上新行头。",
   "zh_title": "UGCraft：AI 做 Roblox 配饰与服装"
  },
+ "https://www.ultramock.io/?ref=producthunt": {
+  "en_oneliner": "A design tool for creating premium product visuals, handling screenshots and promo art in one place.",
+  "en_title": "Ultramock",
+  "zh_oneliner": "做高级产品视觉图的设计工具，截图和宣传图一站搞定。",
+  "zh_title": "Ultramock"
+ },
  "https://www.usecentralize.com/?ref=producthunt": {
   "en_oneliner": "A relationship workspace for enterprise deal teams: it builds org charts from your CRM, email and calls, surfaces the stakeholders you haven't met yet, and recommends your next move.",
   "en_title": "Centralize",
@@ -21905,6 +21989,12 @@
   "zh_oneliner": "Clice 1.0 正式发布，主打现代 C++ 的开发体验，值得写 C++ 的开发者看一眼。",
   "zh_title": "Clice 1.0 发布：拥抱现代 C++"
  },
+ "https://yofluent.com": {
+  "en_oneliner": "Practice speaking English by calling an AI tutor, anytime and anywhere.",
+  "en_title": "Rili - Practice Speaking English by Calling an AI Tutor",
+  "zh_oneliner": "打个电话就能跟 AI 外教练英语口语，随时随地开口说。",
+  "zh_title": "Rili 英语口语陪练"
+ },
  "https://yofont.com": {
   "en_oneliner": "Describe the style you want in one sentence and get a complete font covering 60 languages, editable glyph by glyph online and exportable as TTF or OTF.",
   "en_title": "YoFont: I Needed One Font in 12 Languages and Couldn't Find It",
@@ -22036,83 +22126,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://pockettools.in/home": {
-  "zh_title": "Pocket Tools：63 个 PDF、图片与开发工具合集",
-  "zh_oneliner": "63 个 PDF、图片和开发小工具装进一个口袋站，全程本地处理、文件绝不上传，打开浏览器就能用。",
-  "en_title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
-  "en_oneliner": "63 PDF, image and dev tools in one pocket-sized site — everything runs locally in your browser, your files never leave your device."
- },
- "https://mira.pro/?ref=producthunt": {
-  "zh_title": "Mira",
-  "zh_oneliner": "为停不下来的建造者准备的智能体工作台，把想法一路送到上线。",
-  "en_title": "Mira",
-  "en_oneliner": "An agent workspace for builders who never stop shipping, carrying ideas all the way to launch."
- },
- "https://sixwings.ai/?ref=producthunt": {
-  "zh_title": "SixWings",
-  "zh_oneliner": "把 GEO（生成式引擎优化）变成代理商能卖出去、能交付的服务。",
-  "en_title": "SixWings",
-  "en_oneliner": "Turn GEO (generative engine optimization) into a service your agency can sell and deliver."
- },
- "https://musicrank.org/?ref=producthunt": {
-  "zh_title": "musicrank",
-  "zh_oneliner": "把各大流媒体榜单加在一起，一张榜看遍全网音乐热度。",
-  "en_title": "musicrank",
-  "en_oneliner": "Every streaming chart added up into one, so you can see the whole internet's music heat in a single ranking."
- },
- "https://spelly.ch/?ref=producthunt": {
-  "zh_title": "Spelly",
-  "zh_oneliner": "指出你的发音错在哪，并告诉你该怎么纠正。",
-  "en_title": "Spelly",
-  "en_oneliner": "See where your pronunciation goes wrong, and how to fix it."
- },
- "https://tixsight.com/?ref=producthunt": {
-  "zh_title": "TixSight",
-  "zh_oneliner": "告诉你手里的票值多少钱、什么时候卖最划算。",
-  "en_title": "TixSight",
-  "en_oneliner": "Know what your tickets are worth and when to sell them."
- },
- "https://git-wrapped.com/?ref=producthunt": {
-  "zh_title": "GitHub Wrapped 2026",
-  "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
-  "en_title": "GitHub Wrapped 2026",
-  "en_oneliner": "Watch your year in code as a story, looking back at your 2026."
- },
- "https://www.pandaprobe.com/?ref=producthunt": {
-  "zh_title": "PandaProbe",
-  "zh_oneliner": "帮你的智能体少犯错，把失误拦在上线之前。",
-  "en_title": "PandaProbe",
-  "en_oneliner": "Help your agents make fewer mistakes, catching errors before they ship."
- },
- "https://www.ultramock.io/?ref=producthunt": {
-  "zh_title": "Ultramock",
-  "zh_oneliner": "做高级产品视觉图的设计工具，截图和宣传图一站搞定。",
-  "en_title": "Ultramock",
-  "en_oneliner": "A design tool for creating premium product visuals, handling screenshots and promo art in one place."
- },
- "https://yofluent.com": {
-  "zh_title": "Rili 英语口语陪练",
-  "zh_oneliner": "打个电话就能跟 AI 外教练英语口语，随时随地开口说。",
-  "en_title": "Rili - Practice Speaking English by Calling an AI Tutor",
-  "en_oneliner": "Practice speaking English by calling an AI tutor, anytime and anywhere."
- },
- "https://pictureqrcode.com": {
-  "zh_title": "图片二维码生成器",
-  "zh_oneliner": "把整张图片填进二维码里，扫码图案就是图片本身。",
-  "en_title": "Picture as a QR Code",
-  "en_oneliner": "Turn a picture into a QR code, with the image itself filling the code."
- },
- "https://heyweb.ai": {
-  "en_oneliner": "Deploy a site built with Claude Code in one click, with a chat-based CMS so clients can edit the text and content themselves without any technical skills — the first site is free.",
-  "en_title": "HeyWeb: Deploy Claude Code Sites Your Clients Can Edit Themselves",
-  "zh_oneliner": "把 Claude Code 做的网站一键发布上线，还附带一个聊天式 CMS，客户不用懂技术也能自己改文字和内容，第一个网站免费。",
-  "zh_title": "HeyWeb：部署 Claude Code 网站，客户自己就能改内容"
- },
- "https://linktotext.co": {
-  "en_oneliner": "Paste an audio or video link, or upload a recording, and get a clean transcript you can copy or download — transcription in 50+ languages, plus translation into other languages.",
-  "en_title": "LinkToText",
-  "zh_oneliner": "粘贴音视频链接或上传录音，就能得到可复制下载的文字稿，支持 50 多种语言转写，还能顺手翻译成别的语言。",
-  "zh_title": "LinkToText：链接或录音一键转文字"
  }
 }
