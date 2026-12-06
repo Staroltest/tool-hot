@@ -22240,5 +22240,11 @@
     "en_oneliner": "Tell it a mood or a book you love, and it finds reads that feel the same — 8,419 reader-made moodboards matched to 52,541 books.",
     "zh_title": "VibLib：按氛围找书，输入心情或书名找到感觉相似的书",
     "zh_oneliner": "说出一种心情或一本喜欢的书，它就从 8419 个读者氛围板里找出感觉相似的读物，还能随机开一个氛围逛逛。"
+  },
+  "https://stass.github.io/webcadr": {
+    "en_oneliner": "An emulator of the MIT AI Lab's late-1970s CADR Lisp Machine that cold-boots right in your browser, with demos included.",
+    "en_title": "Show HN: Webcadr, a MIT CADR Lisp Machine emulator, runs in browser",
+    "zh_oneliner": "MIT AI 实验室 1970 年代末 Lisp 机器 CADR 的模拟器，直接在浏览器里冷启动运行，还自带演示程序。",
+    "zh_title": "Webcadr：在浏览器里运行的 MIT CADR Lisp 机模拟器"
   }
 }
