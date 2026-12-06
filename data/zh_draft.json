@@ -191,6 +191,12 @@
   "zh_oneliner": "把 AI 的改动说明贴进来，它帮你梳理摘要、缺失信息和待核查的问题，再决定要不要合入。",
   "zh_title": "AdaptOrch：评审 AI 改动说明，帮你决定合不合"
  },
+ "https://adaysince.com": {
+  "en_oneliner": "Pick a date and it instantly counts the days since then — also shown as weeks, months, hours and seconds — with countdown and between-dates modes too.",
+  "en_title": "Show HN: Days Since Calculator",
+  "zh_oneliner": "选个日期，它立刻算出到今天过去了多少天，还能换算成周、月、小时和秒，也能算倒数日和两个日期之间隔几天。",
+  "zh_title": "Days Since：算算某个日子过去多少天"
+ },
  "https://addercad.com/tools": {
   "en_oneliner": "View and convert STEP, STL, 3MF and OBJ files for 3D printing right in your browser, plus a snap-fit joint generator and print cost calculator — your files never leave your device.",
   "en_title": "Show HN: Browser-only STEP, STL, 3MF and OBJ tools for 3D printing",
@@ -959,6 +965,12 @@
   "zh_oneliner": "匿名查看和下载公开 Ins 账号的动态、精选、帖子和短视频，不用登录。",
   "zh_title": "AnonimoStories：匿名看 Ins 动态"
  },
+ "https://anonymath.ai": {
+  "en_oneliner": "An open archive of AI-generated math papers and proofs, with anonymous submissions you can browse by field — no sign-up needed.",
+  "en_title": "Show HN: The first archive for AI-generated math with anonymous submissions",
+  "zh_oneliner": "收录 AI 生成的数学论文与证明，支持匿名投稿，按领域和分类号浏览，不用注册就能翻。",
+  "zh_title": "Anonymath：AI 生成数学的匿名投稿档案馆"
+ },
  "https://ant-lang.org": {
   "en_oneliner": "A lightweight scripting language with goroutines and static types for quick automation and concurrent tasks.",
   "en_title": "Ant – A Scripting Language with Goroutines and Static Types",
@@ -1306,6 +1318,12 @@
   "en_title": "AshuTeacher – Free AI tutor with voice blackboard and thesis studio",
   "zh_oneliner": "免费 AI 家教：语音黑板讲课、试卷拍照出分步解答，还能按考试大纲生成课程、刷题和背单词卡。",
   "zh_title": "AshuTeacher：免费 AI 家教，语音黑板加论文工作室"
+ },
+ "https://ashwinraghavendra.github.io/kritado": {
+  "en_oneliner": "A to-do list and journal in one web app — open the sample workspace and try it right in your browser.",
+  "en_title": "Kritado: To-Do List and Journal",
+  "zh_oneliner": "把待办事项和日记放在同一个网页应用里，可在线打开示例工作区直接试用。",
+  "zh_title": "Kritado：待办清单与日记"
  },
  "https://asia-tech-news.ghost.io/hyundai-elevator-testing-api-to-help-robots-use-elevators": {
   "en_oneliner": "Hyundai is testing an elevator API so robots can ride elevators on their own, solving the problem that robots can't press call buttons.",
@@ -3004,6 +3022,12 @@
   "en_title": "Show HN: CouncilTaxCost – 2026/27 UK Council Tax and 1991 HPI Band Calculator",
   "zh_oneliner": "输入房产信息就能算出 2026/27 年度英国市政税，还能按 1991 年房价指数核对税级，买房租房前先算清楚。",
   "zh_title": "CouncilTaxCost：2026/27 英国市政税与 1991 房价指数税级计算器"
+ },
+ "https://coveredyears.com": {
+  "en_oneliner": "Enter your age, take-home pay, insurance and savings to see how many years your cover would last — all calculated in your browser.",
+  "en_title": "Show HN: If your income stopped today, how many years would you be covered?",
+  "zh_oneliner": "填年龄、月收入、保险和存款四个数，算算现有保障能顶几年开销，全部计算都在浏览器本地完成。",
+  "zh_title": "CoveredYears：收入断了，你的积蓄能撑几年"
  },
  "https://cpagm.co.uk/instant-quote": {
   "en_oneliner": "Get free guide prices for garden and exterior maintenance around Chester in a few clicks in your browser, no phone call needed.",
@@ -9545,6 +9569,12 @@
   "zh_oneliner": "用航班出发牌的形式实时显示 GitHub 各项服务的运行状态，宕机时还能一键复制一条借口。",
   "zh_title": "Git Push and Pray：GitHub 实时状态看板"
  },
+ "https://gitsquashed.com": {
+  "en_oneliner": "Type a GitHub username and it turns that year's public contributions into a short story, an unofficial job title, and a shareable year card — no sign-in.",
+  "en_title": "Show HN: Gitsquashed – your GitHub year as a card (open source)",
+  "zh_oneliner": "输入 GitHub 用户名，它就把你这一年的公开贡献变成一段小故事、一个非官方职位头衔和一张能分享的年度卡片，不用登录。",
+  "zh_title": "Gitsquashed：把你的 GitHub 年度总结做成卡片"
+ },
  "https://gizmodo.com/theres-a-burgeoning-stand-with-jensen-movement-2000840178": {
   "en_oneliner": "Gizmodo reports that voices rallying behind Nvidia CEO Jensen Huang are growing into a burgeoning \"Stand with Jensen\" movement.",
   "en_title": "'Stand with Jensen' Movement Grows",
@@ -12575,6 +12605,12 @@
   "zh_oneliner": "粘贴产品网址，AI 用真实界面截图和品牌配色生成演示视频或广告片，免费版可在浏览器里预览带水印的 10 秒成片。",
   "zh_title": "Motionflare：粘贴网址就能生成产品宣传视频"
  },
+ "https://motoconfig.com": {
+  "en_oneliner": "A 3D motorcycle configurator in the browser: pick a bike, swap paint, wheels and exhausts, toggle lights and preview engine sounds, no sign-up needed.",
+  "en_title": "MotoConfig – 3D Motorcycle Configurator",
+  "zh_oneliner": "在浏览器里玩 3D 摩托车改装：选车型、换车漆轮毂排气，还能开关车灯、试听引擎声，不用注册。",
+  "zh_title": "MotoConfig：3D 摩托车改装配置器"
+ },
  "https://mousechecker.org": {
   "en_oneliner": "Test your mouse online: buttons, scroll wheel and responsiveness checked in one place.",
   "en_title": "MouseChecker",
@@ -13168,6 +13204,12 @@
   "en_title": "OCRRouter: Free Online OCR",
   "zh_oneliner": "免费把照片和扫描 PDF 转成可编辑的文字、Word、Excel 或 Markdown，手机随手拍的纸质页也能直接识别，不用再逐字重打。",
   "zh_title": "OCRRouter：免费在线 OCR 识别"
+ },
+ "https://octetta.github.io/voder2k": {
+  "en_oneliner": "Play a vocal-tract synthesizer in your browser — slide your finger across the vowel space to shape speech sounds in real time.",
+  "en_title": "Voder2k: Touch-Screen Voder",
+  "zh_oneliner": "在浏览器里用手指滑动声道模型，实时合成元音和语音，像弹乐器一样发声。",
+  "zh_title": "Voder2k：触屏语音合成器"
  },
  "https://ody.co/?ref=producthunt": {
   "en_oneliner": "An AI-native business phone that unifies calls, texts and voicemails in one inbox, with an AI receptionist answering, triaging and booking when you can't.",
@@ -17807,6 +17849,12 @@
   "zh_oneliner": "浏览器里把模糊照片变清晰，导出原尺寸 PNG。",
   "zh_title": "Unblur Image：照片去模糊变清晰"
  },
+ "https://unboundedfigures.com": {
+  "en_oneliner": "Post a rough math idea, start a project or tackle an open problem together — no credentials or gatekeepers, right in the browser.",
+  "en_title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
+  "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。",
+  "zh_title": "UnboundedFigures：人人都能参与的数学协作空间"
+ },
  "https://unicodekruti.com": {
   "en_oneliner": "Convert Hindi text between Unicode and KrutiDev font encodings online — paste and convert in one click.",
   "en_title": "UnicodeKruti",
@@ -18802,6 +18850,12 @@
   "en_title": "WORKIQ.XYZ",
   "zh_oneliner": "78 个免费小工具合集，PDF、图片、文本、计算器都有，打开就能用，不用注册。",
   "zh_title": "WorkIQ 免费在线工具箱"
+ },
+ "https://world.cyntro.at": {
+  "en_oneliner": "Every train in Austria and Switzerland drawn on a 3D map, running live on its real timetable — tap any train to ride along.",
+  "en_title": "Show HN: Every train in Austria and Switzerland in 3D, running on its timetable",
+  "zh_oneliner": "按真实时刻表，把奥地利和瑞士的每一班列车画在 3D 地图上跑给你看，还能点一班车跟着它走。",
+  "zh_title": "奥地利与瑞士列车 3D 实时运行图"
  },
  "https://worldfoundry-demo.vercel.app": {
   "en_oneliner": "Direct an AI agent through a simulated production outage and see whether it can actually fix the incident, not just claim it did.",
@@ -19954,6 +20008,12 @@
   "en_title": "Logym: Ultra-Fast Workout Tracker",
   "zh_oneliner": "一屏搞定的极速健身记录工具，没有多余功能，打开就记，练完就走。",
   "zh_title": "Logym：极简健身记录"
+ },
+ "https://www.mailwebhook.com/email-to-webhook": {
+  "en_oneliner": "Test without signing up: forward an email to a temporary address, inspect the parsed JSON, and POST it to your endpoint.",
+  "en_title": "MailWebhook: Turn Email into Webhooks",
+  "zh_oneliner": "免注册测试：把邮件发到临时地址，查看解析出的 JSON，再一键发到你的接口验证。",
+  "zh_title": "MailWebhook：把邮件变成 Webhook"
  },
  "https://www.mathbrawlz.com": {
   "en_oneliner": "Free math battles, practice and quizzes, plus printable worksheets and an interactive teaching board.",
@@ -22126,47 +22186,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://www.mailwebhook.com/email-to-webhook": {
-  "en_title": "MailWebhook: Turn Email into Webhooks",
-  "en_oneliner": "Test without signing up: forward an email to a temporary address, inspect the parsed JSON, and POST it to your endpoint.",
-  "zh_title": "MailWebhook：把邮件变成 Webhook",
-  "zh_oneliner": "免注册测试：把邮件发到临时地址，查看解析出的 JSON，再一键发到你的接口验证。"
- },
- "https://ashwinraghavendra.github.io/kritado": {
-  "en_title": "Kritado: To-Do List and Journal",
-  "en_oneliner": "A to-do list and journal in one web app — open the sample workspace and try it right in your browser.",
-  "zh_title": "Kritado：待办清单与日记",
-  "zh_oneliner": "把待办事项和日记放在同一个网页应用里，可在线打开示例工作区直接试用。"
- },
- "https://octetta.github.io/voder2k": {
-  "en_title": "Voder2k: Touch-Screen Voder",
-  "en_oneliner": "Play a vocal-tract synthesizer in your browser — slide your finger across the vowel space to shape speech sounds in real time.",
-  "zh_title": "Voder2k：触屏语音合成器",
-  "zh_oneliner": "在浏览器里用手指滑动声道模型，实时合成元音和语音，像弹乐器一样发声。"
- },
- "https://anonymath.ai": {
-  "en_title": "Show HN: The first archive for AI-generated math with anonymous submissions",
-  "en_oneliner": "An open archive of AI-generated math papers and proofs, with anonymous submissions you can browse by field — no sign-up needed.",
-  "zh_title": "Anonymath：AI 生成数学的匿名投稿档案馆",
-  "zh_oneliner": "收录 AI 生成的数学论文与证明，支持匿名投稿，按领域和分类号浏览，不用注册就能翻。"
- },
- "https://coveredyears.com": {
-  "en_title": "Show HN: If your income stopped today, how many years would you be covered?",
-  "en_oneliner": "Enter your age, take-home pay, insurance and savings to see how many years your cover would last — all calculated in your browser.",
-  "zh_title": "CoveredYears：收入断了，你的积蓄能撑几年",
-  "zh_oneliner": "填年龄、月收入、保险和存款四个数，算算现有保障能顶几年开销，全部计算都在浏览器本地完成。"
- },
- "https://unboundedfigures.com": {
-  "en_title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
-  "en_oneliner": "Post a rough math idea, start a project or tackle an open problem together — no credentials or gatekeepers, right in the browser.",
-  "zh_title": "UnboundedFigures：人人都能参与的数学协作空间",
-  "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。"
- },
- "https://motoconfig.com": {
-  "en_title": "MotoConfig – 3D Motorcycle Configurator",
-  "en_oneliner": "A 3D motorcycle configurator in the browser: pick a bike, swap paint, wheels and exhausts, toggle lights and preview engine sounds, no sign-up needed.",
-  "zh_title": "MotoConfig：3D 摩托车改装配置器",
-  "zh_oneliner": "在浏览器里玩 3D 摩托车改装：选车型、换车漆轮毂排气，还能开关车灯、试听引擎声，不用注册。"
  }
 }
