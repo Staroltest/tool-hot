@@ -707,6 +707,12 @@
     "zh_oneliner": "每天追踪买家向 AI 提的问题：打开当天的回答，看它引用了哪些页面，改站之后再对比引用变化，摸清品牌在 AI 答案里的曝光。",
     "zh_title": "AI Ranking Pro：B2B 品牌的 AI 搜索可见度追踪"
   },
+  "https://airapper.ai": {
+    "en_oneliner": "Turn any topic into an AI rap song and video — lyrics, vocals and visuals included, diss tracks too.",
+    "en_title": "AI Rapper",
+    "zh_oneliner": "输入任意主题，AI 帮你写说唱歌词并生成带画面的说唱视频，还能做 diss track。",
+    "zh_title": "AI Rapper：AI 说唱生成器"
+  },
   "https://airapvideo.design": {
     "en_oneliner": "Turn lyrics or a theme into a rap-style music video in one click.",
     "en_title": "RapAI",
@@ -1583,6 +1589,12 @@
     "zh_oneliner": "把银行对账单拖进来，一键转成干净整齐的 Excel 表格，省掉逐行复制粘贴的麻烦。",
     "zh_title": "Bayainy：最快最准的银行对账单转 Excel 工具"
   },
+  "https://bazicalculator.net": {
+    "en_oneliner": "Get a free BaZi four-pillars chart from your birth time, with forecasts and readings calculated online.",
+    "en_title": "BaziCalculator.net",
+    "zh_oneliner": "输入出生时间免费排八字、看四柱命盘，还能查 2027 年运势，在线直接算。",
+    "zh_title": "BaziCalculator：免费八字排盘"
+  },
   "https://beadles.ai": {
     "en_oneliner": "An AI tool that turns an image or a text prompt into a fuse bead pattern to follow.",
     "en_title": "Beadles AI — Fuse Bead Pattern Generator",
@@ -1768,6 +1780,12 @@
     "en_title": "Zuse: A Decision Model Built for Europe's Languages, Running in the EU",
     "zh_oneliner": "贴一段文档、定好选项，模型按概率告诉你每个答案有多可信，还能在页面上直接试玩。",
     "zh_title": "Zuse：27 种欧洲语言的决策模型"
+  },
+  "https://birthdayecardmaker.com": {
+    "en_oneliner": "Design a birthday e-card online in minutes — pick a template, write your wish and send it to a friend.",
+    "en_title": "WishMint Birthday Card Maker",
+    "zh_oneliner": "在线设计生日电子贺卡，挑模板、写祝福，几分钟就能做好发给朋友。",
+    "zh_title": "WishMint：在线做生日贺卡"
   },
   "https://biviu.com": {
     "en_oneliner": "Describe the list you need and it finds the options, checks every cell and ranks them in a sourced table — 500 free credits a month.",
@@ -2111,6 +2129,12 @@
     "zh_oneliner": "Google 安全团队的文章，讲 QUIC 协议里跨服务 UDP 循环是怎么产生的、又该怎么防住。",
     "zh_title": "Google：如何防止 QUIC 跨服务 UDP 循环"
   },
+  "https://buildfloorplan.com": {
+    "en_oneliner": "Generate 2D, 2.5D or 3D-style floor plans from text prompts, sketches or images with AI.",
+    "en_title": "BuildFloorPlan",
+    "zh_oneliner": "用文字、草图或图片让 AI 生成 2D、2.5D 或 3D 风格的房屋平面图，改方案不用重画。",
+    "zh_title": "BuildFloorPlan：AI 平面图生成器"
+  },
   "https://buildingcalc.net": {
     "en_oneliner": "Free construction calculators — concrete, beam, lumber, roofing and more.",
     "en_title": "BuildingCalc",
@@ -2345,6 +2369,12 @@
     "zh_oneliner": "直接对照发卡行自己的条款来比较信用卡，帮你找到适合自己的那张卡。",
     "zh_title": "ccdeck：直接按发卡行条款比信用卡"
   },
+  "https://cdlpassmaster.com": {
+    "en_oneliner": "Practice for the CDL commercial driving exam online with mock tests covering general knowledge, air brakes and more.",
+    "en_title": "CDL Pass Master",
+    "zh_oneliner": "在线刷 CDL 商用驾照的模拟题，覆盖常识、气刹、危化品等科目，考前练一遍心里有底。",
+    "zh_title": "CDL Pass Master：商用驾照模拟考试"
+  },
   "https://celeryman.alexmeub.com": {
     "en_oneliner": "A playful little interactive website — one of the internet's odd corners.",
     "en_title": "Celeryman",
@@ -2554,6 +2584,12 @@
     "en_title": "CircuitMill – Web-Based Tool for PCB Milling",
     "zh_oneliner": "在浏览器里直接规划电路板铣削路径，不用装 CAM 软件就能把 PCB 图转成加工指令。",
     "zh_title": "CircuitMill：浏览器里的 PCB 铣削工具"
+  },
+  "https://citationgeneratoronline.com": {
+    "en_oneliner": "Paste a title or URL and get a properly formatted APA, MLA or Chicago citation for your paper.",
+    "en_title": "Citation Generator",
+    "zh_oneliner": "输入书名、网址或文章信息，一键生成 APA、MLA 等规范的引用格式，写论文不用再手打。",
+    "zh_title": "Citation Generator：在线生成参考文献格式"
   },
   "https://citeably.app": {
     "en_oneliner": "Helps brands and agencies monitor how AI search engines mention and cite them — run prompts, inspect source links and share clear reports showing visibility over time.",
@@ -8843,6 +8879,12 @@
     "zh_oneliner": "一句话描述世界和规则，就能生成可试玩的 Roblox 游戏地图，还能导出到 Roblox Studio 里接着改。",
     "zh_title": "Game From Prompt：一句话生成 Roblox 游戏"
   },
+  "https://gamepiece.studio": {
+    "en_oneliner": "Design card and board game components in your browser, from prototype to print-ready pieces.",
+    "en_title": "Game Piece Studio",
+    "zh_oneliner": "在浏览器里设计卡牌和桌游组件，从原型到成品都能做，适合桌游设计师和爱好者。",
+    "zh_title": "Game Piece Studio：卡牌桌游设计软件"
+  },
   "https://gami.fied.cc": {
     "en_oneliner": "An open-source, self-hosted gamification engine for adding points, badges, and leaderboards to your product — for teams building user incentives.",
     "en_title": "Show HN: Gami.Fied – Open-source, self-hosted gamification engine (AGPL-3.0)",
@@ -10541,6 +10583,12 @@
     "zh_oneliner": "在浏览器里直接编译 C++ 项目，全程本地运行不走服务器，实测比 Clang 快 4 倍，还能逐个文件对照看编译结果。",
     "zh_title": "Cppgm：比 Clang 快 4 倍的浏览器内 C++ 编译器"
   },
+  "https://increase-image-size.com": {
+    "en_oneliner": "Enlarge images online without blurring them — upload, pick a size and download the bigger version.",
+    "en_title": "Increase Image Size",
+    "zh_oneliner": "在线把图片放大而不糊，上传图片选好倍数就能下载高清大图。",
+    "zh_title": "Increase Image Size：在线放大图片"
+  },
   "https://indexfast.co": {
     "en_oneliner": "Check which of your pages search engines have actually indexed, and find the gaps.",
     "en_title": "Show HN: IndexFast – see which of your pages search engines actually know about",
@@ -10991,6 +11039,12 @@
     "zh_oneliner": "在浏览器里逐行浏览 1700 万行 Lean 形式的黎曼猜想证明，可检索定义与定理、追踪证明结构。",
     "zh_title": "黎曼猜想证明探索器：浏览 1700 万行 Lean 证明"
   },
+  "https://keyboardtester.me": {
+    "en_oneliner": "Test every key on your keyboard online — press the keys and instantly see which ones don't respond.",
+    "en_title": "Keyboard Tester",
+    "zh_oneliner": "在线测试键盘每个按键是否灵敏，点开按一按就知道哪颗键失灵了。",
+    "zh_title": "Keyboard Tester：在线测键盘"
+  },
   "https://keybrum.com": {
     "en_oneliner": "Tracks new CVEs automatically and turns each into an attack case, then tests your own vibe-coded apps in a sandbox with sub-agents — including IDOR checks.",
     "en_title": "Keybrum – CVE Auto Pentest App",
@@ -11026,6 +11080,12 @@
     "en_title": "Kids Drawing to Life",
     "zh_oneliner": "把孩子的涂鸦变成 AI 图片和动画。",
     "zh_title": "儿童画作变动画"
+  },
+  "https://kidultdrop-kr-lake.vercel.app": {
+    "en_oneliner": "Compare the lowest prices for LEGO, figures and trading cards across Korean shops before you buy.",
+    "en_title": "Kidult Drop",
+    "zh_oneliner": "韩文站，汇总乐高、手办和卡牌的各家售价，帮你找到最低价再下单。",
+    "zh_title": "Kidult Drop：乐高手办卡牌比价"
   },
   "https://kikkupico.github.io/DAAG2": {
     "en_oneliner": "Interactive visual explanations of distributed algorithms, as practiced in Ancient Greece.",
@@ -11297,6 +11357,12 @@
     "zh_oneliner": "想学哪门语言、学到什么程度都由你定，Rust、Zig、Nim、Go、TypeScript 等 15 种以上语言都能按自己的路线学。",
     "zh_title": "Learnmap：按自己的路线学编程"
   },
+  "https://ledgercraft-tools.pages.dev": {
+    "en_oneliner": "A collection of free online calculators for finance, loans and everyday math, ready to use on the spot.",
+    "en_title": "LedgerCraft Tools – Free Calculators",
+    "zh_oneliner": "一站式免费计算器合集，涵盖财务、贷款等常用计算，打开就能直接算。",
+    "zh_title": "LedgerCraft Tools：免费在线计算器合集"
+  },
   "https://legalhitech.com/reader": {
     "en_oneliner": "Open a folder of 10,000 documents in under a second and browse them without waiting.",
     "en_title": "LHT Reader: Open 10k Documents in a Second",
@@ -11537,6 +11603,12 @@
     "zh_oneliner": "帮本地小店自动邀评、AI 回复各平台评价，还能盯着 Google 地图排名和口碑舆情，免注册可先点开演示版仪表盘试试。",
     "zh_title": "Localena：本地商家评价与口碑全自动管理"
   },
+  "https://localremove.com": {
+    "en_oneliner": "Remove watermarks and backgrounds entirely in your browser — nothing is uploaded, so your images stay private.",
+    "en_title": "LocalRemove",
+    "zh_oneliner": "图片处理全在本地浏览器完成，不上传服务器，去水印、去背景都行，注重隐私也能放心用。",
+    "zh_title": "LocalRemove：本地去水印去背景"
+  },
   "https://longbinlai.github.io/riemann-atlas/?lang=en&step=reflection&view=overview": {
     "en_oneliner": "An interactive star map of the Riemann Hypothesis proof — zoom through its chapters and follow how the argument fits together.",
     "en_title": "Riemann Atlas – An interactive map of the Riemann Hypothesis proof",
@@ -11596,6 +11668,12 @@
     "en_title": "Show HN: A Map of 17,000 Projects on HN Since 2001",
     "zh_oneliner": "把 2001 年以来 Hacker News 上的 1.7 万个项目画成一张可缩放、可点击的交互地图，顺着图找项目、看关联。",
     "zh_title": "Show HN：2001 年以来 HN 上 1.7 万个项目的地图"
+  },
+  "https://loraai.me": {
+    "en_oneliner": "Train your own anime-style LoRA models and generate images right in the browser, with free daily credits and no setup.",
+    "en_title": "LoraAI Anime LoRA Training",
+    "zh_oneliner": "在线训练专属动漫 LoRA 模型并直接生成图片，每天送免费额度，不用自己搭环境。",
+    "zh_title": "LoraAI：动漫风 LoRA 训练与 AI 绘图"
   },
   "https://lorempdf.com": {
     "en_oneliner": "Generate blank-page or sample-text PDFs in one click, now with blank-page and text modes — handy for layout testing.",
@@ -12185,6 +12263,12 @@
     "zh_oneliner": "加拿大 BC 的租房平台，租客和房东直接对接，租房关系全程留档，覆盖加拿大和美国。",
     "zh_title": "Mesitos：加拿大租房直连平台"
   },
+  "https://meta-data-editor.app": {
+    "en_oneliner": "View and edit file metadata in your browser — no software to install, download the updated file when done.",
+    "en_title": "Metadata Editor",
+    "zh_oneliner": "在浏览器里查看和编辑图片、文档的元数据，不用装软件，改完直接下载。",
+    "zh_title": "Metadata Editor：在线改文件元数据"
+  },
   "https://metaclean.sivepro.com": {
     "en_oneliner": "Scrub metadata and personal info from files entirely in memory — zero retention, nothing uploaded.",
     "en_title": "Show HN: MetaClean – Zero-retention in-memory metadata and PII scrubber",
@@ -12335,6 +12419,12 @@
     "zh_oneliner": "把屏幕录制装进一台 3D 手机模型里展示，免费免注册，演示效果立刻高级起来。",
     "zh_title": "Mockreel：3D 手机录屏展示"
   },
+  "https://modelfy.art": {
+    "en_oneliner": "Turn a single image into a 3D model with AI, previewing and downloading it right in your browser.",
+    "en_title": "Modelfy 3D",
+    "zh_oneliner": "上传一张图片就能用 AI 生成 3D 模型，直接在浏览器里预览和下载。",
+    "zh_title": "Modelfy 3D：图片转 3D 模型"
+  },
   "https://modeloop.app": {
     "en_oneliner": "Design discrete-time controllers and simulate them right in the browser — tweak parameters and watch the system respond instantly.",
     "en_title": "Show HN: Modeloop – Design and simulate discrete-time controllers in the browser",
@@ -12388,6 +12478,12 @@
     "en_title": "Moon Tools Hub",
     "zh_oneliner": "14 个免费浏览器工具合集，压图片、合 PDF、生成密码、测打字速度，全程本地运行不上传文件。",
     "zh_title": "Moon Tools Hub 在线工具箱"
+  },
+  "https://morphlab.site": {
+    "en_oneliner": "Turn images or ideas into AI short videos for TikTok with ready-made effects you can tweak and post.",
+    "en_title": "MorphLab",
+    "zh_oneliner": "用 AI 把图片或想法变成适合 TikTok 的短视频，特效模板现成，改改就能发。",
+    "zh_title": "MorphLab：AI 短视频生成器"
   },
   "https://morsecodetext.com": {
     "en_oneliner": "Translate between text and Morse code in either direction, with instant results — handy for learning or decoding Morse.",
@@ -12443,6 +12539,12 @@
     "zh_oneliner": "点开就测鼠标：按键、滚轮、灵敏度有没有问题，一测便知。",
     "zh_title": "MouseChecker：在线鼠标测试"
   },
+  "https://mousetester.me": {
+    "en_oneliner": "Check your mouse buttons, scroll wheel and responsiveness online to quickly spot hardware problems.",
+    "en_title": "Mouse Tester",
+    "zh_oneliner": "在线检测鼠标按键、滚轮和灵敏度，帮你快速判断鼠标是不是出问题了。",
+    "zh_title": "Mouse Tester：在线测鼠标"
+  },
   "https://movoa.ai": {
     "en_oneliner": "Unlimited AI video generation with sound — your first clip is free, and every take costs the same.",
     "en_title": "Movoa AI",
@@ -12460,6 +12562,12 @@
     "en_title": "MP4toMP3",
     "zh_oneliner": "把视频文件转成 MP3 音频，简单免费，在线就能转。",
     "zh_title": "MP4toMP3：视频转 MP3 音频"
+  },
+  "https://mtvhesaplama.org": {
+    "en_oneliner": "Calculate Turkish motor vehicle tax under the 2026 rates — enter your vehicle details and see what you owe.",
+    "en_title": "MTV Hesaplama",
+    "zh_oneliner": "土耳其语工具，按 2026 年新税率算机动车税，输车辆信息就能看到应缴金额。",
+    "zh_title": "MTV Hesaplama：土耳其机动车税计算器"
   },
   "https://muenzewerfen.online": {
     "en_oneliner": "Tap once and the coin flips in 3D right in your browser, with cryptographically secure randomness keeping heads and tails at exactly 50/50 — guess a side first, track your stats, or run multiple flips in auto mode.",
@@ -12814,6 +12922,12 @@
     "en_title": "Nightcore Tools",
     "zh_oneliner": "把歌加速升调做成 Nightcore 版，在线试听、导出 MP3 或 WAV，免注册。",
     "zh_title": "Nightcore Tools：免费 Nightcore 变速变调"
+  },
+  "https://nightcoremaker.app": {
+    "en_oneliner": "Turn your own songs into faster, higher-pitched Nightcore versions online, free to export.",
+    "en_title": "Nightcore Maker",
+    "zh_oneliner": "上传自己的歌，一键加速升调做成 Nightcore 风格，免费就能导出。",
+    "zh_title": "Nightcore Maker：在线做 Nightcore 加速版"
   },
   "https://nimbra.brainer.one": {
     "en_oneliner": "Helps small B2B sales teams turn existing prospect lists into focused shortlists — import a CSV, filter by industry, role, location and company size, then export the selected records, with the workspace currently free to use.",
@@ -13294,6 +13408,12 @@
     "en_title": "Sydney OS: Two Operating Systems in Your Browser (Windows 11 + iOS)",
     "zh_oneliner": "不用装任何东西，在浏览器里同时打开一个 Windows 11 和一个 iOS 桌面，窗口、文件管理器和终端都能点着玩。",
     "zh_title": "Sydney OS：浏览器里的双系统（Windows 11 + iOS）"
+  },
+  "https://oshareqr.com": {
+    "en_oneliner": "Generate stylish QR codes online from links or text, with designs you can customize.",
+    "en_title": "OshareQR",
+    "zh_oneliner": "在线生成带设计感的二维码，链接、文字都能转，样式可以自己调。",
+    "zh_title": "OshareQR：做漂亮的二维码"
   },
   "https://osssoftware.org": {
     "en_oneliner": "Discover open-source software and explore practical alternatives to widely used commercial apps, browsing community-driven projects by use case and comparing options before you commit.",
@@ -15311,6 +15431,18 @@
     "zh_oneliner": "从线性回归到大模型，38 个可视化指南配 154 个交互实验，拖动回归线、调超参数，亲手摸着学机器学习。",
     "zh_title": "SeeingML：38 个机器学习交互式可视化指南"
   },
+  "https://seikyusho-maker-2wk.pages.dev": {
+    "en_oneliner": "Create Japanese invoices, quotes and receipts free online, with invoice-system formatting and no sign-up.",
+    "en_title": "Invoice Maker Japan",
+    "zh_oneliner": "免费在线制作日文请求书、报价单和收据，支持发票制度格式，不用注册就能用。",
+    "zh_title": "请求书作成 Maker：免费日文发票工具"
+  },
+  "https://seikyushosakusei.com": {
+    "en_oneliner": "Create Japanese-style invoices free in your browser, no sign-up needed — fill in the details and download.",
+    "en_title": "Invoice Maker (Japan)",
+    "zh_oneliner": "在浏览器里免费制作符合日本格式的请求书，不用注册，填好就能下载打印。",
+    "zh_title": "请求书作成工具：免费在线做日文发票"
+  },
   "https://sekilliad.com.tr": {
     "en_oneliner": "Type a nickname and apply one of 198 fancy text styles in a single click — copy and paste it into games or social profiles, free.",
     "en_title": "ŞekilliAd – stylish nickname generator with 198 text styles",
@@ -15646,6 +15778,12 @@
     "en_title": "Show HN: Skyofsound – A star map of 6,291 music genres",
     "zh_oneliner": "6291 种音乐流派排成一张可以缩放探索的星图，离得越近风格越像，逛着逛着就能撞见没听过的声音。",
     "zh_title": "Skyofsound：6291 种音乐流派的星图"
+  },
+  "https://skywatched.com": {
+    "en_oneliner": "Look up every satellite that crossed the sky above any place in the last 7 days, plus tonight's space station passes.",
+    "en_title": "Sky Watched",
+    "zh_oneliner": "输入任意地点，查看过去 7 天飞过头顶的卫星和今晚的空间站过境时间，还能看轨道实拍图。",
+    "zh_title": "Sky Watched：查头顶飞过哪些卫星"
   },
   "https://slashlink.app": {
     "en_oneliner": "Create Amazon affiliate links that route shoppers by country, pay only for what you use with no monthly fee, and build your first link in seconds.",
@@ -16877,6 +17015,12 @@
     "zh_oneliner": "写一个迷你象棋或将棋引擎编译成 WebAssembly 就能报名参赛，引擎之间自动对弈打分，也能直接在浏览器里和它们下一盘。",
     "zh_title": "TinyAI：国际象棋与将棋引擎竞技场"
   },
+  "https://tinydeskai.one": {
+    "en_oneliner": "Turn your photos into a Tiny Desk-style mini concert video, solo or with the whole band.",
+    "en_title": "Tiny Desk AI One",
+    "zh_oneliner": "上传照片就能生成一段 Tiny Desk 风格的小型音乐会视频，一个人独奏或整支乐队都可以。",
+    "zh_title": "Tiny Desk AI：把照片变成迷你音乐会视频"
+  },
   "https://tinydeskaivideo.cc": {
     "en_oneliner": "An AI band video generator — pick your cast, set the stage and open your own tiny concert.",
     "en_title": "Tiny Desk AI Video",
@@ -17573,6 +17717,12 @@
     "zh_oneliner": "浏览器里把模糊照片变清晰，导出原尺寸 PNG。",
     "zh_title": "Unblur Image：照片去模糊变清晰"
   },
+  "https://unicodekruti.com": {
+    "en_oneliner": "Convert Hindi text between Unicode and KrutiDev font encodings online — paste and convert in one click.",
+    "en_title": "UnicodeKruti",
+    "zh_oneliner": "在线互转 Unicode 与 KrutiDev 印地语字体编码，粘贴文字一键转换，排版再也不乱码。",
+    "zh_title": "UnicodeKruti：Unicode 与 KrutiDev 互转"
+  },
   "https://unlab.run": {
     "en_oneliner": "Boot a whole network of Linux machines in a browser tab — Alpine or Debian VMs wired together, with files staying local.",
     "en_title": "Show HN: UnLAB.run – homelab in a tab using unkernel",
@@ -18244,6 +18394,12 @@
     "en_title": "ClearFrame",
     "zh_oneliner": "用 AI 去掉自己视频上的水印，创作者处理素材更省事。",
     "zh_title": "ClearFrame：AI 去除视频水印"
+  },
+  "https://watermarkrm.com": {
+    "en_oneliner": "Remove watermarks from images in one click, free with no sign-up — download the clean image right away.",
+    "en_title": "Watermark Remover",
+    "zh_oneliner": "上传图片一键去掉水印，免费不用注册，处理完直接下载干净的图片。",
+    "zh_title": "Watermark Remover：在线去水印"
   },
   "https://wavelengthflow.com": {
     "en_oneliner": "Talk through a process and get an editable flow diagram everyone can follow.",
@@ -19492,6 +19648,12 @@
     "en_title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
     "zh_oneliner": "HN 招聘趋势数据显示招聘帖跌到 12 年低点，而 AI 相关岗位已占到一半，聊聊这波变化意味着什么。",
     "zh_title": "「Who is Hiring？」招聘帖跌至 12 年低点，AI 已触及半数岗位"
+  },
+  "https://www.hookally.com": {
+    "en_oneliner": "Write attention-grabbing hooks for videos and posts, with templates and free tools for creators stuck on the first line.",
+    "en_title": "HookAlly",
+    "zh_oneliner": "帮内容创作者写吸引人的视频和文章开头，提供模板和免费工具，灵感卡住时来一句。",
+    "zh_title": "HookAlly：写爆款开头句"
   },
   "https://www.hourari.com/demo": {
     "en_oneliner": "A sample dashboard that prices meetings by role, so everyone can see what the meetings they attend cost without anyone's salary being exposed.",

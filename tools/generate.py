@@ -2397,6 +2397,91 @@ BLOCKED_DOMAINS = {
     # 匹配，www 子域一并拦）
     "playtoearn.com",
     "www.playtoearn.com",
+    # freetoolzones.com：免费工具目录站（"Get 500+ useful online tools"，
+    # 按分类罗列工具），是目录不是能直接用的工具本身，与 aitoolmix.com、
+    # aitoolfinder.org 同类（2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "freetoolzones.com",
+    "www.freetoolzones.com",
+    # animecrusadersx.net：Roblox 游戏 Anime Crusaders X 的攻略站（兑换码、
+    # 强度榜、队伍搭配、Wiki），纯游戏内容，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "animecrusadersx.net",
+    "www.animecrusadersx.net",
+    # petitplanetwiki.net：Petit Planet 游戏的非官方 Wiki/攻略站（指南、
+    # 数据、新闻），纯游戏内容，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "petitplanetwiki.net",
+    "www.petitplanetwiki.net",
+    # shortgamestoplay.com：纯小游戏站（LightPlay Lab：颜色拼图、迷宫等
+    # 短游戏合集），纯游戏，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "shortgamestoplay.com",
+    "www.shortgamestoplay.com",
+    # guesswhomaker.net：Guess Who 猜人物游戏的可玩页，是纯游戏不是工具，
+    # 按游戏口径一律拦（2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "guesswhomaker.net",
+    "www.guesswhomaker.net",
+    # dailyorbs.co：每日 trivia 解谜小游戏站（每天 4 道解谜题），纯游戏，
+    # 按游戏口径一律拦（2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "dailyorbs.co",
+    "www.dailyorbs.co",
+    # quizhint.com：在线解谜/问答小游戏站（单词、逻辑、数字、 trivia 游戏
+    # 合集），纯游戏，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "quizhint.com",
+    "www.quizhint.com",
+    # squillion.wiki：Squillion 游戏的 Wiki/练习场（指南、题库、策略），
+    # 纯游戏内容，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "squillion.wiki",
+    "www.squillion.wiki",
+    # trollheimgnomes.org：Trollheim Gnomes 游戏的非官方 Wiki/攻略站，
+    # 纯游戏内容，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "trollheimgnomes.org",
+    "www.trollheimgnomes.org",
+    # superins.net：Instagram 下载器浏览器扩展（"Instagram Downloader
+    # for Chrome and Edge"），须装扩展才能用，不是浏览器里能直接用的工具
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "superins.net",
+    "www.superins.net",
+    # macyun.top：云 Mac 租赁服务站（Mac mini / Mac Studio 按月出租），
+    # 是售卖租赁服务的服务站，不是点开能用的工具
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "macyun.top",
+    "www.macyun.top",
+    # fortune.power-worker.com：AI 算命/八字娱乐页（输入生辰出 2027 年
+    # 运程视频），是娱乐内容不是工具，与人格测试、AI 伴侣聊天同类语义泄漏
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "fortune.power-worker.com",
+    # pathformai.cn：研究图表模板售卖站（模板商店、定制绘图服务、定价页），
+    # 是售卖页不是点开能用的工具
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "pathformai.cn",
+    "www.pathformai.cn",
+    # shipfree.dev：免费开发者权益目录站（154 项免费额度清单、每周核验），
+    # 是目录/清单页不是能直接用的工具本身
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "shipfree.dev",
+    "www.shipfree.dev",
+    # brawlpoll.com：对战投票娱乐站（"Who Would Win in a Fight? Vote &
+    # See Who Wins"），是投票游戏不是工具，按游戏口径一律拦
+    # （2026-12-06 15:07 CST 轮：热点榜混入，实测确认）
+    "brawlpoll.com",
+    "www.brawlpoll.com",
+    # learningtail.com：儿童文化学习产品售卖站（商店、会员、课程产品），
+    # 是售卖页不是点开能用的工具
+    # （2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "learningtail.com",
+    "www.learningtail.com",
+    # headless-uvsqzlyexcs-fretbeater033-140d.wix-site-host.com：TSOS
+    # Thompson Services 企业经营系统介绍页（Wix 托管的公司故事/服务页），
+    # 不是点开能用的工具（2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "headless-uvsqzlyexcs-fretbeater033-140d.wix-site-host.com",
+    # datatoolsstudio.mooo.com：Data Tools Studio 数据工具目录页（站上只有
+    # 工具介绍，点开全跳到 Apify 上的 Actor，工具不在本站运行），是目录页
+    # 不是能直接用的工具本身（2026-12-06 15:07 CST 轮：当日时间线混入，实测确认）
+    "datatoolsstudio.mooo.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
