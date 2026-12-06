@@ -875,6 +875,12 @@
     "zh_oneliner": "覆盖 10 项运动的免费实时比分站，赛程、赛果、积分榜和射手榜全天滚动更新，免注册就能看。",
     "zh_title": "All Games Live：免费实时比分"
   },
+  "https://allutility.net/en/tools/photo-diagram": {
+    "en_oneliner": "Draw studio lighting setups in your browser: place subjects, cameras, and lights, tune angles and power, then export a crisp PNG or vector SVG — handy for planning a shoot.",
+    "en_title": "Show HN: Photo Diagram – Zero-signup browser tool for studio lighting setups",
+    "zh_oneliner": "在浏览器里画影棚布光图：摆主体、相机和各种灯具，调角度和功率，还能导出高清 PNG 或矢量 SVG，拍片前做机位图很顺手。",
+    "zh_title": "Photo Diagram：免注册的影棚布光图工具"
+  },
   "https://alsobuilt.pages.dev": {
     "en_oneliner": "Paste a one-line pitch and see which open-source projects already overlap with your idea, what they cover, and what makes yours distinct.",
     "en_title": "Show HN: AlsoBuilt – Open-source radar to see who's building your idea",
@@ -1384,6 +1390,12 @@
     "en_title": "AI Attractiveness Test: AI Face Attractiveness Score",
     "zh_oneliner": "上传照片，让 AI 从面部对称与比例等角度给颜值打分，全程本地处理，不用注册账号。",
     "zh_title": "AI Attractiveness Test：AI 颜值测评"
+  },
+  "https://audio-twin.me": {
+    "en_oneliner": "Upload your Spotify Wrapped twin card or enter a few clues to find the musical twin Spotify paired you with in another country.",
+    "en_title": "Audio Twin",
+    "zh_oneliner": "上传 Spotify Wrapped 双胞胎卡片截图或输入线索，找到和你品味相同、藏在另一个国家的音乐双胞胎。",
+    "zh_title": "Audio Twin"
   },
   "https://audiobento.com": {
     "en_oneliner": "Free online audio toolkit: trim, join, change speed, add reverb and remove noise right in the browser, no install needed.",
@@ -11867,6 +11879,12 @@
     "zh_oneliner": "盯住一只股票的叙事变化：读 2000 多位投资人在 YouTube 与 X 上的发言，看涨看跌一变就提醒，附上原帖引用，每只股票都有多空双方的论点页。",
     "zh_title": "MarketStory：股票的叙事一变就提醒你"
   },
+  "https://marktruth.com/product/remove-synthid": {
+    "en_oneliner": "Upload an image you own and clear Google's invisible SynthID watermark with a seven-stage GPU redraw that keeps the picture looking like itself — about a minute per image, with one free credit to try.",
+    "en_title": "Remove Image SynthID Online",
+    "zh_oneliner": "上传自己拥有或获得授权的图片，用七段 GPU 重绘清除谷歌 SynthID 隐形水印，画面基本保持原样，约一分钟处理一张，注册送一次免费体验。",
+    "zh_title": "在线去除图片 SynthID 水印"
+  },
   "https://martechpricing.com/tools/email-tco-calculator": {
     "en_oneliner": "Enter list growth and send volume to see the true 12-month cost across five email platforms, including tier jumps as your list grows.",
     "en_title": "12-Month Email Marketing TCO Calculator (list growth and tier jumps)",
@@ -14021,6 +14039,12 @@
     "zh_oneliner": "云端开发环境加生产托管：编辑器、数据库、AI 助手，一站配齐。",
     "zh_title": "Uppcoder：云端开发环境"
   },
+  "https://poseloop.app": {
+    "en_oneliner": "Upload a photo, pick a trending template, and get a vertical short video with sound, ready for TikTok, Reels, or Shorts.",
+    "en_title": "PoseLoop",
+    "zh_oneliner": "上传一张照片，选个热门模板，一键生成带配乐的竖版短视频，直接发 TikTok、Reels 或 Shorts。",
+    "zh_title": "PoseLoop"
+  },
   "https://postdate.io": {
     "en_oneliner": "Write a message or attach a file today and share one link — it only opens at the time you choose.",
     "en_title": "Postdate – share a link now that opens at a time you choose",
@@ -14999,6 +15023,12 @@
     "zh_oneliner": "一篇关于打造“会说不的家”的文章，聊自给自足、边界感和真正自由的生活设计。",
     "zh_title": "一个会说不的家"
   },
+  "https://salesdriver.io": {
+    "en_oneliner": "A sales intelligence platform for founders and B2B teams that finds buyers, verifies contacts and books meetings under one login, instead of stitching together a stack of separate sales tools.",
+    "en_title": "SalesDriver",
+    "zh_oneliner": "面向创始人和 B2B 团队的销售情报平台，在一个账号里找潜在买家、核验联系人并约好会议，省去拼凑一堆销售工具的麻烦。",
+    "zh_title": "SalesDriver：找买家、核验联系人、约会议一次搞定"
+  },
   "https://salus-hub.cz/cs": {
     "en_oneliner": "Find the benefits and public support you can claim in the Czech Republic, with conditions and how to apply in one place.",
     "en_title": "Salus",
@@ -15569,6 +15599,12 @@
     "zh_oneliner": "往网站上贴一棵可互动的圣诞树，访客能点灯、挂装饰，节日气氛一键拉满。",
     "zh_title": "Site Christmas Tree：给网站加一棵圣诞树"
   },
+  "https://sitedata.dev": {
+    "en_oneliner": "Enter any domain to check its traffic, search visibility, running ads, and connected sites — a handy helper for competitor research.",
+    "en_title": "SiteData",
+    "zh_oneliner": "输入任意域名，就能查它的流量、搜索排名、投放中的广告和关联站点，竞品调研的好帮手。",
+    "zh_title": "SiteData"
+  },
   "https://sitetoolsbox.com/tool.php?slug=avatar-maker": {
     "en_oneliner": "Make avatars and icons online for free, with no watermark, no account, and no ad popups.",
     "en_title": "Avatar and Icon Maker – Free icons, no account, no ads",
@@ -15760,6 +15796,12 @@
     "en_title": "So Much Tech News: The Week of 11/08/2026",
     "zh_oneliner": "一周科技新闻的快速合集，把本周值得知道的大事浓缩成一篇，适合周末一次性补课。",
     "zh_title": "本周科技新闻大杂烩：11 月 8 日那周"
+  },
+  "https://song-mashup-maker.com": {
+    "en_oneliner": "Layer two songs on top of each other right in your browser — no uploads, just pick two tracks and mix.",
+    "en_title": "Show HN: Song Mashup Maker – overlay two songs in-browser, no upload",
+    "zh_oneliner": "挑两首歌，在浏览器里直接叠加混音，不用上传文件，即选即混。",
+    "zh_title": "Song Mashup Maker：浏览器里叠加两首歌做混音"
   },
   "https://songscene.ai": {
     "en_oneliner": "Turn a song into an AI music video in one click, sound and visuals done together.",
@@ -19055,6 +19097,12 @@
     "zh_oneliner": "把客户从 Slack 或邮件里发来的需求贴进来，Daybranch 对照合同逐条判断哪些已包含、哪些要另报价、哪些得先问清楚。",
     "zh_title": "Daybranch：客户这个需求，在合同范围内吗？"
   },
+  "https://www.decard.fun": {
+    "en_oneliner": "Scan graded cards across marketplaces and chains, compare live prices by grade, and spot Pokemon and other collectible cards listed below their insured value — no sign-up needed to browse.",
+    "en_title": "Show HN: If Pokemon cards are quantum resistant, find those gems here",
+    "zh_oneliner": "跨链扫描各大市场的评级卡牌，按评级实时比价，帮你找出低于保险估值的宝可梦卡和其他收藏卡，不用注册就能浏览。",
+    "zh_title": "Show HN：宝可梦卡抗量子？来这里淘值钱的卡"
+  },
   "https://www.decodedbuyer.com": {
     "en_oneliner": "PDF and shopping utilities that run entirely in your browser — nothing is ever uploaded, so your files stay private.",
     "en_title": "Show HN: Zero-upload client-side privacy, PDF, and buyer utilities",
@@ -21790,47 +21838,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://sitedata.dev": {
-    "en_title": "SiteData",
-    "en_oneliner": "Enter any domain to check its traffic, search visibility, running ads, and connected sites — a handy helper for competitor research.",
-    "zh_title": "SiteData",
-    "zh_oneliner": "输入任意域名，就能查它的流量、搜索排名、投放中的广告和关联站点，竞品调研的好帮手。"
-  },
-  "https://allutility.net/en/tools/photo-diagram": {
-    "en_title": "Show HN: Photo Diagram – Zero-signup browser tool for studio lighting setups",
-    "en_oneliner": "Draw studio lighting setups in your browser: place subjects, cameras, and lights, tune angles and power, then export a crisp PNG or vector SVG — handy for planning a shoot.",
-    "zh_title": "Photo Diagram：免注册的影棚布光图工具",
-    "zh_oneliner": "在浏览器里画影棚布光图：摆主体、相机和各种灯具，调角度和功率，还能导出高清 PNG 或矢量 SVG，拍片前做机位图很顺手。"
-  },
-  "https://marktruth.com/product/remove-synthid": {
-    "en_title": "Remove Image SynthID Online",
-    "en_oneliner": "Upload an image you own and clear Google's invisible SynthID watermark with a seven-stage GPU redraw that keeps the picture looking like itself — about a minute per image, with one free credit to try.",
-    "zh_title": "在线去除图片 SynthID 水印",
-    "zh_oneliner": "上传自己拥有或获得授权的图片，用七段 GPU 重绘清除谷歌 SynthID 隐形水印，画面基本保持原样，约一分钟处理一张，注册送一次免费体验。"
-  },
-  "https://poseloop.app": {
-    "en_oneliner": "Upload a photo, pick a trending template, and get a vertical short video with sound, ready for TikTok, Reels, or Shorts.",
-    "en_title": "PoseLoop",
-    "zh_oneliner": "上传一张照片，选个热门模板，一键生成带配乐的竖版短视频，直接发 TikTok、Reels 或 Shorts。",
-    "zh_title": "PoseLoop"
-  },
-  "https://audio-twin.me": {
-    "en_oneliner": "Upload your Spotify Wrapped twin card or enter a few clues to find the musical twin Spotify paired you with in another country.",
-    "en_title": "Audio Twin",
-    "zh_oneliner": "上传 Spotify Wrapped 双胞胎卡片截图或输入线索，找到和你品味相同、藏在另一个国家的音乐双胞胎。",
-    "zh_title": "Audio Twin"
-  },
-  "https://song-mashup-maker.com": {
-    "en_title": "Show HN: Song Mashup Maker – overlay two songs in-browser, no upload",
-    "en_oneliner": "Layer two songs on top of each other right in your browser — no uploads, just pick two tracks and mix.",
-    "zh_title": "Song Mashup Maker：浏览器里叠加两首歌做混音",
-    "zh_oneliner": "挑两首歌，在浏览器里直接叠加混音，不用上传文件，即选即混。"
-  },
-  "https://salesdriver.io": {
-    "zh_title": "SalesDriver：找买家、核验联系人、约会议一次搞定",
-    "zh_oneliner": "面向创始人和 B2B 团队的销售情报平台，在一个账号里找潜在买家、核验联系人并约好会议，省去拼凑一堆销售工具的麻烦。",
-    "en_title": "SalesDriver",
-    "en_oneliner": "A sales intelligence platform for founders and B2B teams that finds buyers, verifies contacts and books meetings under one login, instead of stitching together a stack of separate sales tools."
   }
 }
