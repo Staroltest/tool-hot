@@ -5186,6 +5186,15 @@ BLOCKED_URLS = {
     # 网站；只拦这一条精确链接，不封 5year.art 整个域名
     "https://www.5year.art/wall",
     "https://5year.art/wall",
+    # 2026-12-07 04:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # One Billion Checkboxes（obc.wtz.nz）是 10 亿个复选框拼成的共
+    # 享大棋盘，访客只能平移、缩放、勾选方格，没有转换、生成、编
+    # 辑、计算等工具功能，玩的是勾选本身、且标题自述欢迎机器人来
+    # 勾，属纯玩玩具/互动演示，与已封的 Toggles 开关小游戏同类；
+    # 按游戏口径（纯游戏一律拦）拦；只拦这一条精确链接，不封
+    # wtz.nz 整个域名
+    "https://obc.wtz.nz",
+    "https://www.obc.wtz.nz",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

@@ -22198,5 +22198,23 @@
   "zh_oneliner": "盯着上游提交里的静默安全修复，在 CVE 公布前就给你预警，还算出整个依赖栈的威胁等级和该升到哪个版本。",
   "en_title": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
   "en_oneliner": "Watches upstream commits for silent security fixes and warns you before the CVE is published, with one threat level for your whole stack and the exact version to upgrade to."
+ },
+ "https://synup.com": {
+  "en_oneliner": "An AI agent that runs local marketing for multi-location brands and agencies: update listings, reply to reviews and check visibility in local and AI search, all from one chat message.",
+  "en_title": "Synup",
+  "zh_oneliner": "替多门店品牌和代理商打理本地营销的 AI 助手：一句话就能改门店信息、回评论、查本地搜索和 AI 搜索里的曝光。",
+  "zh_title": "Synup 本地营销 AI 助手"
+ },
+ "https://isitquantumready.com": {
+  "en_oneliner": "Enter a domain to test whether your site can withstand a future quantum computer: checks post-quantum key exchange, the certificate chain and TLS settings, scores each item and tells you how to fix it.",
+  "en_title": "Show HN: Check if your site is quantum-ready",
+  "zh_oneliner": "输个域名就测你的网站能不能扛住未来的量子计算机：查后量子密钥交换、证书链和 TLS 配置，按项打分并告诉你怎么修。",
+  "zh_title": "网站量子安全检测"
+ },
+ "https://openpeaks.ca": {
+  "en_oneliner": "Hourly snow conditions for BC and Rockies ski hills: snowfall, snow line, wind and live weather at each elevation, so you can pick the best hill before heading out.",
+  "en_title": "Show HN: OpenPeaks – hourly snow conditions for BC and Rockies ski hills",
+  "zh_oneliner": "查 BC 省和落基山各大雪场的逐小时雪况：各海拔降雪、雪线、风速和实时天气，出发前先挑个雪好的山。",
+  "zh_title": "OpenPeaks 滑雪雪况查询"
  }
 }
