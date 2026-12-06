@@ -22144,5 +22144,23 @@
   "en_oneliner": "Play a vocal-tract synthesizer in your browser — slide your finger across the vowel space to shape speech sounds in real time.",
   "zh_title": "Voder2k：触屏语音合成器",
   "zh_oneliner": "在浏览器里用手指滑动声道模型，实时合成元音和语音，像弹乐器一样发声。"
+ },
+ "https://anonymath.ai": {
+  "en_title": "Show HN: The first archive for AI-generated math with anonymous submissions",
+  "en_oneliner": "An open archive of AI-generated math papers and proofs, with anonymous submissions you can browse by field — no sign-up needed.",
+  "zh_title": "Anonymath：AI 生成数学的匿名投稿档案馆",
+  "zh_oneliner": "收录 AI 生成的数学论文与证明，支持匿名投稿，按领域和分类号浏览，不用注册就能翻。"
+ },
+ "https://coveredyears.com": {
+  "en_title": "Show HN: If your income stopped today, how many years would you be covered?",
+  "en_oneliner": "Enter your age, take-home pay, insurance and savings to see how many years your cover would last — all calculated in your browser.",
+  "zh_title": "CoveredYears：收入断了，你的积蓄能撑几年",
+  "zh_oneliner": "填年龄、月收入、保险和存款四个数，算算现有保障能顶几年开销，全部计算都在浏览器本地完成。"
+ },
+ "https://unboundedfigures.com": {
+  "en_title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
+  "en_oneliner": "Post a rough math idea, start a project or tackle an open problem together — no credentials or gatekeepers, right in the browser.",
+  "zh_title": "UnboundedFigures：人人都能参与的数学协作空间",
+  "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。"
  }
 }
