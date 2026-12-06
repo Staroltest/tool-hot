@@ -22102,5 +22102,17 @@
   "zh_oneliner": "把整张图片填进二维码里，扫码图案就是图片本身。",
   "en_title": "Picture as a QR Code",
   "en_oneliner": "Turn a picture into a QR code, with the image itself filling the code."
+ },
+ "https://heyweb.ai": {
+  "en_oneliner": "Deploy a site built with Claude Code in one click, with a chat-based CMS so clients can edit the text and content themselves without any technical skills — the first site is free.",
+  "en_title": "HeyWeb: Deploy Claude Code Sites Your Clients Can Edit Themselves",
+  "zh_oneliner": "把 Claude Code 做的网站一键发布上线，还附带一个聊天式 CMS，客户不用懂技术也能自己改文字和内容，第一个网站免费。",
+  "zh_title": "HeyWeb：部署 Claude Code 网站，客户自己就能改内容"
+ },
+ "https://linktotext.co": {
+  "en_oneliner": "Paste an audio or video link, or upload a recording, and get a clean transcript you can copy or download — transcription in 50+ languages, plus translation into other languages.",
+  "en_title": "LinkToText",
+  "zh_oneliner": "粘贴音视频链接或上传录音，就能得到可复制下载的文字稿，支持 50 多种语言转写，还能顺手翻译成别的语言。",
+  "zh_title": "LinkToText：链接或录音一键转文字"
  }
 }
