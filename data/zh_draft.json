@@ -21802,5 +21802,11 @@
     "en_oneliner": "Draw studio lighting setups in your browser: place subjects, cameras, and lights, tune angles and power, then export a crisp PNG or vector SVG — handy for planning a shoot.",
     "zh_title": "Photo Diagram：免注册的影棚布光图工具",
     "zh_oneliner": "在浏览器里画影棚布光图：摆主体、相机和各种灯具，调角度和功率，还能导出高清 PNG 或矢量 SVG，拍片前做机位图很顺手。"
+  },
+  "https://marktruth.com/product/remove-synthid": {
+    "en_title": "Remove Image SynthID Online",
+    "en_oneliner": "Upload an image you own and clear Google's invisible SynthID watermark with a seven-stage GPU redraw that keeps the picture looking like itself — about a minute per image, with one free credit to try.",
+    "zh_title": "在线去除图片 SynthID 水印",
+    "zh_oneliner": "上传自己拥有或获得授权的图片，用七段 GPU 重绘清除谷歌 SynthID 隐形水印，画面基本保持原样，约一分钟处理一张，注册送一次免费体验。"
   }
 }
