@@ -22042,5 +22042,65 @@
   "zh_oneliner": "63 个 PDF、图片和开发小工具装进一个口袋站，全程本地处理、文件绝不上传，打开浏览器就能用。",
   "en_title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
   "en_oneliner": "63 PDF, image and dev tools in one pocket-sized site — everything runs locally in your browser, your files never leave your device."
+ },
+ "https://mira.pro/?ref=producthunt": {
+  "zh_title": "Mira",
+  "zh_oneliner": "为停不下来的建造者准备的智能体工作台，把想法一路送到上线。",
+  "en_title": "Mira",
+  "en_oneliner": "An agent workspace for builders who never stop shipping, carrying ideas all the way to launch."
+ },
+ "https://sixwings.ai/?ref=producthunt": {
+  "zh_title": "SixWings",
+  "zh_oneliner": "把 GEO（生成式引擎优化）变成代理商能卖出去、能交付的服务。",
+  "en_title": "SixWings",
+  "en_oneliner": "Turn GEO (generative engine optimization) into a service your agency can sell and deliver."
+ },
+ "https://musicrank.org/?ref=producthunt": {
+  "zh_title": "musicrank",
+  "zh_oneliner": "把各大流媒体榜单加在一起，一张榜看遍全网音乐热度。",
+  "en_title": "musicrank",
+  "en_oneliner": "Every streaming chart added up into one, so you can see the whole internet's music heat in a single ranking."
+ },
+ "https://spelly.ch/?ref=producthunt": {
+  "zh_title": "Spelly",
+  "zh_oneliner": "指出你的发音错在哪，并告诉你该怎么纠正。",
+  "en_title": "Spelly",
+  "en_oneliner": "See where your pronunciation goes wrong, and how to fix it."
+ },
+ "https://tixsight.com/?ref=producthunt": {
+  "zh_title": "TixSight",
+  "zh_oneliner": "告诉你手里的票值多少钱、什么时候卖最划算。",
+  "en_title": "TixSight",
+  "en_oneliner": "Know what your tickets are worth and when to sell them."
+ },
+ "https://git-wrapped.com/?ref=producthunt": {
+  "zh_title": "GitHub Wrapped 2026",
+  "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
+  "en_title": "GitHub Wrapped 2026",
+  "en_oneliner": "Watch your year in code as a story, looking back at your 2026."
+ },
+ "https://www.pandaprobe.com/?ref=producthunt": {
+  "zh_title": "PandaProbe",
+  "zh_oneliner": "帮你的智能体少犯错，把失误拦在上线之前。",
+  "en_title": "PandaProbe",
+  "en_oneliner": "Help your agents make fewer mistakes, catching errors before they ship."
+ },
+ "https://www.ultramock.io/?ref=producthunt": {
+  "zh_title": "Ultramock",
+  "zh_oneliner": "做高级产品视觉图的设计工具，截图和宣传图一站搞定。",
+  "en_title": "Ultramock",
+  "en_oneliner": "A design tool for creating premium product visuals, handling screenshots and promo art in one place."
+ },
+ "https://yofluent.com": {
+  "zh_title": "Rili 英语口语陪练",
+  "zh_oneliner": "打个电话就能跟 AI 外教练英语口语，随时随地开口说。",
+  "en_title": "Rili - Practice Speaking English by Calling an AI Tutor",
+  "en_oneliner": "Practice speaking English by calling an AI tutor, anytime and anywhere."
+ },
+ "https://pictureqrcode.com": {
+  "zh_title": "图片二维码生成器",
+  "zh_oneliner": "把整张图片填进二维码里，扫码图案就是图片本身。",
+  "en_title": "Picture as a QR Code",
+  "en_oneliner": "Turn a picture into a QR code, with the image itself filling the code."
  }
 }

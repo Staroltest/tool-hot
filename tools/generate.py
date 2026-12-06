@@ -2891,6 +2891,27 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-06 19:37 CST 轮新到条目抽查补封（browser.open 实测确认）：
+    # Rex（superlogical.com/rex）是原生终端应用（"Native apps for Mac,
+    # iPhone and iPad, and Windows"、"Download your favorite new terminal"），
+    # 必须下载安装才能用，点开不是能在浏览器里直接用的工具；标题
+    # "The magical, modern terminal" 与简介都不露下载痕迹，实测只看页面
+    # 能打开就放行，属语义泄漏，无可通用化的门规则，只拦这一条精确链接，
+    # 不封 superlogical.com 整个域名
+    "https://www.superlogical.com/rex?ref=producthunt",
+    "https://www.superlogical.com/rex",
+    "https://superlogical.com/rex?ref=producthunt",
+    "https://superlogical.com/rex",
+    # 2026-12-06 19:37 CST 轮新到条目抽查补封（browser.open 实测确认）：
+    # Taonest（nest.taotion.com，桃昵）是内容社区（"记录想法、分享作品并
+    # 遇见同频创作者的内容社区"，首页是帖子流与活跃作者榜），访客只能浏览
+    # 帖子，不能在站上完成任何工具任务，不是能直接用的工具；标题与简介
+    # （"Share everyday moments around the interests you love"）都不露
+    # 社区痕迹，属语义泄漏，只拦这一条精确链接
+    "https://nest.taotion.com/?ref=producthunt",
+    "https://nest.taotion.com",
+    "https://www.nest.taotion.com/?ref=producthunt",
+    "https://www.nest.taotion.com",
     # 2026-12-06 06:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # D20 Bench（d20bench.com）是 LLM 扮演龙与地下城主持人的基准测试
     # 成绩榜/结果展示站（各模型讲故事、战斗、施法等维度的得分表，可点开
