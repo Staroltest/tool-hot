@@ -22186,5 +22186,17 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://badgebeacon.com": {
+  "zh_title": "BadgeBeacon：可验证的数字证书",
+  "zh_oneliner": "批量签发带密码学签名的数字证书，雇主扫码或点链接就能查到实时有效、过期或已撤销状态，验证不用注册。",
+  "en_title": "BadgeBeacon",
+  "en_oneliner": "Issue cryptographically signed digital certificates in bulk; employers scan a QR code or open a link to check live Valid, Expired, or Revoked status, no account needed to verify."
+ },
+ "https://revereintel.com": {
+  "zh_title": "Revere：npm 依赖的威胁预警",
+  "zh_oneliner": "盯着上游提交里的静默安全修复，在 CVE 公布前就给你预警，还算出整个依赖栈的威胁等级和该升到哪个版本。",
+  "en_title": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
+  "en_oneliner": "Watches upstream commits for silent security fixes and warns you before the CVE is published, with one threat level for your whole stack and the exact version to upgrade to."
  }
 }
