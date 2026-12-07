@@ -5506,6 +5506,13 @@ BLOCKED_URLS = {
     # 两条都只拦精确链接，不封域名
     "https://blinkipedia.pankajtanwar.in",
     "https://xenoncode.net",
+    # 2026-12-08 01:37 CST 轮热点榜自查补封（浏览器实测确认）：
+    # RudderWP（rudderwp.com）是 WordPress AI 助手插件：站方自述
+    # 需凭 AppSumo 码领取 rudderwp.zip 下载、装进自己的 WordPress
+    # 才能用，工具不在该页上直接用，按“需要下载安装的不算”口径
+    # 拦；只拦这一条链接，不封域名
+    "https://rudderwp.com",
+    "https://www.rudderwp.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
