@@ -22798,5 +22798,11 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://facerater.ai": {
+  "zh_title": "FaceRater",
+  "zh_oneliner": "上传一张正面照片，AI 直接在浏览器里分析面部比例，给出 10 分制的和谐度评分和五项分项得分。",
+  "en_title": "FaceRater",
+  "en_oneliner": "Upload a front-facing photo and AI analyzes your facial proportions right in the browser, giving a harmony score out of 10 plus five sub-scores."
  }
 }
