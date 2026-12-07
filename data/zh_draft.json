@@ -22282,5 +22282,17 @@
     "en_oneliner": "A cohort-based training platform that runs programmes, courses, live sessions, community, payments and certificates in one place, under your own brand.",
     "zh_title": "Kohortly：同期制培训课程管理平台",
     "zh_oneliner": "给培训机构用的同期制课程平台，招生、课程、直播、社群、收费和证书都管起来，还能挂自己的品牌和域名。"
+  },
+  "https://www.whatupsf.com": {
+    "en_oneliner": "A web radio you just open and listen to, playing only artists performing in San Francisco tonight — a quick way to find a live show.",
+    "en_title": "Show HN: WhatUpSF – A web radio app that plays artists performing in SF tonight",
+    "zh_oneliner": "打开就能听的网络电台，播的都是今晚要在旧金山登台的艺人，顺便发现今晚去哪听现场。",
+    "zh_title": "WhatUpSF：只播今晚在旧金山演出的艺人"
+  },
+  "https://photonamous.com": {
+    "en_oneliner": "Edit RAW photos right in your browser, with your photos stored in your own Google Drive and never on a third-party server.",
+    "en_title": "Show HN: Photonamous – A camera raw editor that sits on top of Google Drive",
+    "zh_oneliner": "在浏览器里直接修 RAW 照片，照片存在你自己的 Google Drive 里，不经过第三方服务器。",
+    "zh_title": "Photonamous：基于 Google Drive 的相机 RAW 编辑器"
   }
 }
