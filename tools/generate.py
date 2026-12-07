@@ -5485,6 +5485,16 @@ BLOCKED_URLS = {
     "https://www.ethics.jakub.ee",
     "https://homm3arena.com/report",
     "https://www.homm3arena.com/report",
+    # 2026-12-07 22:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # Blinkipedia（blinkipedia.pankajtanwar.in）是“眨眼换一页维基
+    # 百科”的新奇互动页，访客只能眨眼翻页、看维基内容，没有转换、
+    # 生成、编辑、计算等工具功能，不是能直接用的工具网站，按“只收
+    # 工具网站”口径拦；XenonCode（xenoncode.net）是“20D 向量测 vibe”
+    # 的趣味性格测试站（多幕问卷测 vibe，测完给结果），属人格测试
+    # 类娱乐内容，不是能直接用的工具，按“只收工具网站”口径拦；
+    # 两条都只拦精确链接，不封域名
+    "https://blinkipedia.pankajtanwar.in",
+    "https://xenoncode.net",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
