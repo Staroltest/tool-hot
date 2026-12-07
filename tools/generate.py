@@ -5453,6 +5453,19 @@ BLOCKED_URLS = {
     "https://www.helprange.com/mcp-server",
     "https://helprange.com/mcp-server?ref=producthunt",
     "https://helprange.com/mcp-server",
+    # 2026-12-07 20:07 CST 轮热点榜自查补封（源站摘要确认）：
+    # ClickerGamesHub（clickergameshub.com）是放置点击类小游戏站
+    # （源站自述“Play free clicker games in your browser: Dumpling
+    # Clicker, EON: Planet Evolution, Idle Game Dev”），纯游戏、不是能
+    # 直接用的工具，按游戏口径一律拦；与 12-04 轮封掉的 Joyzup 同类
+    # （“Free idle clicker games you can play in your browser”）；标题
+    # “ClickerGamesHub”写成一个词、标题门够不着，简介里的“in your
+    # browser”又触发简介门豁免，本轮已混入热点榜第 2 条；已同步在
+    # title_gate 与 summary_gate 补 r"\bclicker\s+games?\b" 规则（离线
+    # 验过全库 7901 条，只多拦 Joyzup 与本条 2 条，0 误伤）；只拦这
+    # 一条精确链接，不封整个域名
+    "https://clickergameshub.com",
+    "https://www.clickergameshub.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -6073,6 +6086,14 @@ def title_gate(*titles):
         # Mystery Beast（Reddit 站内游戏帖）2 条，0 误伤）
         if re.search(r"\bguessing\s+game\b", low):
             return False, "game_title"
+        # "clicker game(s)"（如"Free idle clicker games you can play in
+        # your browser"）：放置点击类纯游戏站，按游戏口径一律拦；与
+        # "guessing game"规则同理，须在豁免之前拦（2026-12-07 20:07 CST
+        # 轮：ClickerGamesHub 已进热点榜第 2 条；离线验过全库 7901 条，
+        # 标题含此写法 0 条——ClickerGamesHub 标题无空格写成一个词，
+        # 标题门够不着，靠简介门与精确链接封禁兜底）
+        if re.search(r"\bclicker\s+games?\b", low):
+            return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；
@@ -6158,6 +6179,14 @@ def summary_gate(*texts):
     if not text:
         return True, ""
     low = text.lower()
+    # "clicker game(s)"（如"Play free clicker games in your browser"）：
+    # 放置点击类纯游戏站，按游戏口径一律拦；简介门豁免"in your browser"
+    # 会先放行（游戏也在浏览器里跑），故须在豁免之前拦（2026-12-07
+    # 20:07 CST 轮：ClickerGamesHub 已进热点榜第 2 条；离线验过全库
+    # 7901 条，只多拦 Joyzup 与 ClickerGamesHub 2 条，0 误伤——
+    # Netclicker 等真工具不含"clicker game"写法）
+    if re.search(r"\bclicker\s+games?\b", low):
+        return False, "game_summary"
     if any(e in low for e in _SUMMARY_EXEMPT):
         return True, ""
     for rx in _SUMMARY_BLOCK_RES:
