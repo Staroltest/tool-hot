@@ -22336,5 +22336,23 @@
     "en_title": "Well Stockd",
     "zh_oneliner": "记下冰箱和储藏柜里的食材，工具会标出快过期的东西、告诉你按现有食材能做哪些菜，缺几样也一目了然。",
     "zh_title": "Well Stockd：按冰箱现有的食材做饭"
+  },
+  "https://openfile.to": {
+    "en_title": "Show HN: Openfile – Free file sharing up to 5 GB, no signup, links never expire",
+    "en_oneliner": "Share files up to 5 GB each without signing up, 20 files at once — and the links never expire.",
+    "zh_title": "OpenFile：免注册传 5GB 大文件，链接永不过期",
+    "zh_oneliner": "免注册传文件，单个文件最大 5GB，一次可传 20 个，生成的分享链接永不过期。"
+  },
+  "https://audiocleaner.io": {
+    "en_title": "Audio Cleaner",
+    "en_oneliner": "Remove background noise from recordings right in your browser, with before-and-after comparison at any timestamp.",
+    "zh_title": "Audio Cleaner：在线去除音频背景噪音",
+    "zh_oneliner": "在浏览器里给录音去噪，风扇声、电流声、街头嘈杂都能去掉，处理前后可逐句对照试听。"
+  },
+  "https://ayigora.com": {
+    "en_title": "Show HN: Ayigora – Socratic Questioning, on Demand",
+    "en_oneliner": "State what you believe and philosopher characters will keep asking why, sharpening your reasoning instead of handing you answers.",
+    "zh_title": "Ayigora：随时追问你的苏格拉底式思辨工具",
+    "zh_oneliner": "说出你的观点，哲学家角色会不断追问你的理由，帮你把思路理得更清楚。"
   }
 }

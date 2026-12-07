@@ -3,8 +3,8 @@
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
   "total": 9,
-  "passed": 8,
-  "warn": 1,
+  "passed": 9,
+  "warn": 0,
   "failed": 0
  },
  "checks": [
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 4599 条 URL，磁盘 4597 个 HTML 页全部在列"
+   "detail": "共 4605 条 URL，磁盘 4603 个 HTML 页全部在列"
   },
   {
    "key": "llms",
@@ -53,8 +53,8 @@
   {
    "key": "mirror",
    "label": "镜像站部署",
-   "status": "warn",
-   "detail": "镜像 https://tool-hot.pages.dev 本轮在线验证未成功（RemoteDisconnected），部署状态待确认"
+   "status": "pass",
+   "detail": "在线验证通过：https://tool-hot.pages.dev 首页 HTTP 200（部署新鲜度以托管平台控制台为准）"
   },
   {
    "key": "feed",
