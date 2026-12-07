@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # HackTheNews.app：AI 驱动的 Hacker News / Lobste.rs 新闻阅读器
+    # （站上全是新闻文章列表 + AI 摘要），内容本身就是新闻，按“不收
+    # 文章、新闻”拦，与 12-05 已封的 AI News Daily 同类；整站就是这
+    # 一个阅读器，封域名（2026-12-07 18:07 CST 轮：当日归档混入，
+    # browser.open 实测确认）
+    "hackthenews.app",
     "dev.to", "medium.com", "hackernoon.com", "smashingmagazine.com",
     "css-tricks.com", "freecodecamp.org", "stackoverflow.blog",
     "github.blog", "techcrunch.com", "theverge.com", "lobste.rs",
@@ -2996,6 +3002,48 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Touchpad Gesture（chautnus.github.io/touchpad-gesture-site）是
+    # Windows 10/11 桌面应用（"For Windows 10/11 laptops"、"Available
+    # now on Microsoft Store"、"Download Touchpad Gesture"），须下载安装
+    # 才能用；标题 "Custom Windows Touchpad Flows in Rust (<4MB RAM)"
+    # 不露下载痕迹，实测信号也够不着（"Microsoft Store"不含"app store"、
+    # "Download Touchpad Gesture on Windows" 不合 download_platform
+    # 句式），属语义泄漏。标题门同步加 "<N MB RAM" 内存占用规则。
+    # 只拦这一条精确链接，不封整个域名
+    "https://chautnus.github.io/touchpad-gesture-site",
+    "https://chautnus.github.io/touchpad-gesture-site/",
+    # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Low-Poly Version of Helsinki（helsinki.catjam.fi）是赫尔辛基
+    # 低多边形 3D 可视化演示（实时公交数据渲染的城市模型），只能看、
+    # 不能拿来做事，不是工具；实测时还返回 500 Internal Error。
+    # 标题门同步加 "low-poly version of" 规则。只拦这一条精确链接
+    "https://helsinki.catjam.fi",
+    "https://helsinki.catjam.fi/",
+    # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Opami Protect（www.opami.ai）是隐私脱敏模型 + API（"Opami Protect
+    # is our own privacy model and API"、"Can I use it without writing
+    # code? Not yet"），须写代码接入才能用，站上没有能直接用的工具；
+    # 纯 API/模型平台按 11-18 清理口径拦。标题门同步加 "a model that"
+    # 规则（"in your browser"等豁免仍优先）。只拦这一条精确链接
+    "https://www.opami.ai",
+    "https://www.opami.ai/",
+    "https://opami.ai",
+    "https://opami.ai/",
+    # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Headstart（tech-dex.github.io/headstart）是学画画的互动教程站
+    # （透视、头发、五官等分课指南，可旋转的 3D 模型只是教学配图），
+    # 本质是课程内容、不是拿来做事的工具，按“不收文章/教程”拦。
+    # 标题门同步加 "guides for learning" 规则。只拦这一条精确链接
+    "https://tech-dex.github.io/headstart",
+    "https://tech-dex.github.io/headstart/",
+    # 2026-12-07 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Stardew Valley 婚礼请柬（weddinginvite.day/templates/stardew-valley）
+    # 是单个模板的展示页（几张像素风请柬图片 + 剧情台词），链到的不是
+    # 请柬制作工具本身；路径门同步加 "templates" 段规则。只拦这一条
+    # 精确链接，不封 weddinginvite.day 整个域名
+    "https://weddinginvite.day/templates/stardew-valley",
+    "https://weddinginvite.day/templates/stardew-valley/",
     # 2026-12-07 11:07 CST 轮时间线自查补封（browser.open 实测确认）：
     # Xraze 加速器目录（xraze.ai/accelerators）标题即 "Startup Accelerator
     # Directory"，120 家加速器的投资条款与截止日期对照表，是目录页不是
@@ -5422,6 +5470,12 @@ ARTICLE_PATH_SEGMENTS = {
     # 真工具在首页）、cheyx.net（AI 互评演示的原理解释页），均为解释页
     # 不是工具本身，0 误伤）
     "how-it-works",
+    # “templates”模板展示页（2026-12-07 18:07 CST 轮：
+    # weddinginvite.day/templates/stardew-valley 是单个婚礼请柬模板的
+    # 展示页（几张像素风图片 + 剧情台词），链到的不是请柬制作工具本身；
+    # 模板详情页是模板库的陈列页，真工具在站首页/编辑器；离线验过全库
+    # 7886 条历史条目，含 templates 路径段的仅此 1 条，0 误伤）
+    "templates",
     # 共享对比结果页（2026-11-22 02:07 CST 轮：keepplain.com/b/... 是
     # “Codex 与 Claude 各建一个 Three.js 章鱼逃出玻璃罐”的四路对比展示页，
     # 点开是别人的会话结果展示，不是能直接用的工具；keepplain.com 首页
@@ -5605,6 +5659,32 @@ _TITLE_BLOCK_RES = [
         # 词典、oozoofrog 离线 iOS/Mac 阅读器、DayWheel 离线 Mac 菜单栏
         # 应用、RivetCards 5 条原生应用，0 误伤）
         r"\boffline\s+(ios|ipados|iphone|ipad|android|macos|mac|windows)\b",
+        # “(<N MB RAM)”（如“Custom Windows Touchpad Flows in Rust (<4MB
+        # RAM)”）：标题里报内存占用只会是原生桌面/手机应用的卖点，网页
+        # 工具标题里不会出现；2026-12-07 18:07 CST 轮：Touchpad Gesture
+        # 已进当日归档，浏览器实测确认为 Windows 桌面应用（Microsoft
+        # Store 下载）；离线验过全库 7886 条，只多拦这一条，0 误伤
+        r"\(\s*<\d+\s*(mb|gb)\s+ram\s*\)",
+        # “guides for learning”（如“interactive guides for learning to
+        # draw”）：标题明说是学习指南/教程，站本身是课程内容、不是拿来
+        # 做事的工具，按“不收文章/教程”拦；2026-12-07 18:07 CST 轮：
+        # Headstart 已进热点榜，浏览器实测确认为学画画互动教程站；
+        # 离线验过全库 7886 条，只多拦这一条，0 误伤
+        r"\bguides?\s+for\s+learning\b",
+        # “low-poly version of”（如“Low-Poly Version of Helsinki”）：
+        # 标题明说是某地的低多边形 3D 复刻，是只能看的可视化演示、不
+        # 是能用的工具；2026-12-07 18:07 CST 轮：该条已进热点榜第 1
+        # 位，浏览器实测时站还返回 500；离线验过全库 7886 条，只多拦
+        # 这一条，0 误伤
+        r"\blow-poly\s+version\s+of\b",
+        # “a model that”（如“a model that hides private data before an AI
+        # reads it”）：标题明说产品本身是个模型，是模型/API 落地页、站
+        # 上没有能直接用的工具；注意“in your browser”等豁免在匹配前已
+        # 优先放行，在浏览器里能直接玩的模型工具不受影响；2026-12-07
+        # 18:07 CST 轮：Opami Protect 已进热点榜，浏览器实测确认为模型
+        # + API（"Can I use it without writing code? Not yet"）；离线验过
+        # 全库 7886 条，只多拦这一条，0 误伤
+        r"\ba\s+model\s+that\b",
         r"\b(desktop|mobile)\s+(app|application|version|edition|client|software)\b",
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
