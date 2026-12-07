@@ -22294,5 +22294,47 @@
     "en_title": "Show HN: Photonamous – A camera raw editor that sits on top of Google Drive",
     "zh_oneliner": "在浏览器里直接修 RAW 照片，照片存在你自己的 Google Drive 里，不经过第三方服务器。",
     "zh_title": "Photonamous：基于 Google Drive 的相机 RAW 编辑器"
+  },
+  "https://imagetexttools.com": {
+    "en_oneliner": "Edit the text already in a photo without Photoshop — upload a picture, click the words, retype them, and the tool redraws just that spot to match the angle and lighting.",
+    "en_title": "ImageTextTools",
+    "zh_oneliner": "不用 Photoshop 也能改照片上的文字，上传图片、点中要改的词、重新输入，工具会按原图的角度和光影把文字重绘回去。",
+    "zh_title": "ImageTextTools：直接改照片里的文字"
+  },
+  "https://motorcarrierleads.xyz": {
+    "en_oneliner": "Fresh motor carrier leads every morning with contact details and DOT numbers, plus a built-in Kanban CRM to track each lead from first contact to closed deal.",
+    "en_title": "Motor Carrier Leads",
+    "zh_oneliner": "每天早上推送新鲜的货运承运商线索，附带联系方式和 DOT 编号，内置看板 CRM 帮你从首次联系跟进到成交。",
+    "zh_title": "Motor Carrier Leads：每日新鲜货运承运商线索"
+  },
+  "https://unorouter.com": {
+    "en_oneliner": "One API key brings every major AI model into your editor and coding agents, with smart routing that fails over automatically when a provider goes down.",
+    "en_title": "UnoRouter",
+    "zh_oneliner": "一个密钥就能在编辑器和编程助手里调用 OpenAI、Anthropic、Google 等多家模型，某家出问题时自动切换到另一家。",
+    "zh_title": "UnoRouter：一个密钥接通各大 AI 模型"
+  },
+  "https://upbiddr.com": {
+    "en_oneliner": "Give your project a free public profile and a shareable Ranking Card, so people can find what you're building from one page.",
+    "en_title": "Upbiddr",
+    "zh_oneliner": "免费做一个项目主页，把网站、应用和社交账号收在一页，再发一张可分享的排名卡片，让别人一眼看到你在做什么。",
+    "zh_title": "Upbiddr：给你的项目一个被发现的地方"
+  },
+  "https://pluckett.com": {
+    "en_oneliner": "A one-minute check shows what your child can already handle, then one real-life challenge a week helps them take on a little more responsibility.",
+    "en_title": "Pluckett",
+    "zh_oneliner": "一分钟小测看看孩子已经能自己做哪些事，再每周给一个生活小挑战，附带现成的话术和可打印的任务卡。",
+    "zh_title": "Pluckett：帮孩子一步步学会承担"
+  },
+  "https://shadowly.app": {
+    "en_oneliner": "View public Instagram and TikTok profiles, posts and stories anonymously in your browser — no login, no app — with free engagement-rate tools for creators.",
+    "en_title": "Shadowly",
+    "zh_oneliner": "不用登录、不用装应用，就能在浏览器里匿名查看公开的 Instagram 和 TikTok 主页、帖子和快拍，还能算账号的互动率。",
+    "zh_title": "Shadowly：匿名看公开的社媒主页"
+  },
+  "https://wellstockd.com": {
+    "en_oneliner": "Track what's in your fridge, freezer and pantry, see what to use up first, and find recipes you can make right now — or exactly how many items you're short.",
+    "en_title": "Well Stockd",
+    "zh_oneliner": "记下冰箱和储藏柜里的食材，工具会标出快过期的东西、告诉你按现有食材能做哪些菜，缺几样也一目了然。",
+    "zh_title": "Well Stockd：按冰箱现有的食材做饭"
   }
 }

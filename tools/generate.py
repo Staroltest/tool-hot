@@ -2509,6 +2509,24 @@ BLOCKED_DOMAINS = {
     # 标题门同步加 artillery game）
     "games123.net",
     "www.games123.net",
+    # launchzone.co：LaunchZone Submissions 是人工代提交服务站（"we submit
+    # your product to directories by hand"、"A real person submits"），
+    # 访客在站上用不了任何工具、买的是人工代办服务；submit.launchzone.co
+    # 跳转到 launchzone.co/done-for-you；LaunchZone 本身也是目录站。
+    # （2026-12-07 09:07 CST 轮：ListBulb 批量新到条目混入热点榜，简介实测确认）
+    "launchzone.co",
+    "www.launchzone.co",
+    # glasslineapp.com：Glassline 是 Windows 11 桌面应用（Mac 风格菜单栏
+    # 与 Dock），"Free for 7 days, then $9.99 once on the Microsoft Store"，
+    # 须下载安装、走应用商店购买，不是浏览器里能直接用的工具。
+    # （2026-12-07 09:07 CST 轮：ListBulb 批量新到条目混入热点榜，简介实测确认）
+    "glasslineapp.com",
+    "www.glasslineapp.com",
+    # tripcircle.us：TripCircle 是组团旅行手机应用（"the group travel app"），
+    # 本轮只有等候名单（"Join the waitlist"），点开用不了工具本身。
+    # （2026-12-07 09:07 CST 轮：ListBulb 批量新到条目混入热点榜，简介实测确认）
+    "tripcircle.us",
+    "www.tripcircle.us",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2928,6 +2946,18 @@ BLOCKED_URLS = {
     "https://raemond.com/enigma",
     "https://raemond.com/enigma/",
     "https://www.raemond.com/enigma",
+    # 2026-12-07 09:07 CST 轮热点榜自查补封（简介实测确认）：
+    # FocusReps（agilelabs.pl/focusreps）是 iPhone 应用（番茄钟 + 休息时
+    # "your iPhone camera counts your push-ups"），须在手机上用、不是浏览器
+    # 里能直接用的工具。只拦这一条精确链接，不封 agilelabs.pl 整个域名
+    "https://agilelabs.pl/focusreps",
+    "https://agilelabs.pl/focusreps/",
+    # 2026-12-07 09:07 CST 轮热点榜自查补封（简介实测确认）：
+    # Ladder（108psy.com/chatgpt）是 ChatGPT 里的应用（"a free ChatGPT app"、
+    # "Open it in ChatGPT"），须在 ChatGPT 平台内打开，不是独立的工具网站。
+    # 只拦这一条精确链接，不封 108psy.com 整个域名
+    "https://108psy.com/chatgpt",
+    "https://108psy.com/chatgpt/",
     # 2026-12-07 05:07 CST 轮热点榜自查补封（浏览器实测确认）：
     # Kisko Networks（blinkingrobotmedia.com/play/kisko-networks）是
     # Godot 引擎的浏览器游戏：开场为游戏启动画面与剧情设定（新员工固
