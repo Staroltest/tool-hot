@@ -293,6 +293,12 @@
   "zh_oneliner": "免费做一份倒数日历，让朋友们往每一天里写留言，到日子逐格打开收惊喜。",
   "zh_title": "Advent My Friend：朋友写纸条的免费倒数日历"
  },
+ "https://adventwithbestfriends.com": {
+  "en_oneliner": "Make a free online Advent calendar for friends with 24 illustrated drawers, each hiding a letter.",
+  "en_title": "Advent With Best Friends",
+  "zh_oneliner": "给好友做一份在线降临节日历，24 个带插画的小抽屉里各藏一封信，经典信封和圣诞弹窗两种样式。",
+  "zh_title": "Advent With Best Friends"
+ },
  "https://adventwithfriends.app": {
   "en_oneliner": "A 24-door advent calendar you build with friends: everyone writes a note into a door, then you open one together each day in December — free, no app needed.",
   "en_title": "Friends Advent Calendar",
@@ -310,6 +316,12 @@
   "en_title": "Advent With Friends 2026",
   "zh_oneliner": "免费做 24 格圣诞倒数日历，自己填或请朋友藏惊喜，每天解锁一格，不用下载也不用注册。",
   "zh_title": "Advent With Friends 2026：好友降临节日历制作器"
+ },
+ "https://adventwithfriendsnotes.com": {
+  "en_oneliner": "Make a shared Advent calendar with friends: one link, 24 days of hidden letters, one to open each morning.",
+  "en_title": "Advent With Friends Notes",
+  "zh_oneliner": "和朋友一起做一份降临节日历：发一个链接，大家把小纸条藏进 24 天里，每天早上拆一封。",
+  "zh_title": "Advent With Friends Notes"
  },
  "https://adversarialfeed.com": {
   "en_oneliner": "A fresh pack of 100 adversarial tests for AI agents every month, probing prompt injection, jailbreaks and tool misuse — with free sample tests you can read right on the site.",
@@ -731,6 +743,12 @@
   "zh_oneliner": "输入歌词或主题，一键生成说唱风格的音乐视频。",
   "zh_title": "RapAI 说唱视频生成器"
  },
+ "https://airapvideocreator.com/christmas-rap-video-generator": {
+  "en_oneliner": "Turn one portrait into a Christmas rap video: write your own lyrics or let AI write them, pick a holiday scene, and render the clip.",
+  "en_title": "AI Rap Video Creator",
+  "zh_oneliner": "上传一张肖像照，生成圣诞说唱视频：自己写词或让 AI 写词，再选个节日场景，一键成片。",
+  "zh_title": "圣诞说唱视频生成器"
+ },
  "https://airoommakeover.com": {
   "en_oneliner": "Upload a photo of your room and let AI preview new furniture, colors, and layouts before you spend a cent on the makeover.",
   "en_title": "AI Room Makeover",
@@ -754,6 +772,12 @@
   "en_title": "Show HN: Daily-checked prices of 105 AI agent sandboxes",
   "zh_oneliner": "每天核查 105 个 AI 智能体沙箱的价格变动，挑沙箱、比价格之前先来这里看一眼。",
   "zh_title": "AI Sandbox Hunt：105 个 AI 智能体沙箱每日价格"
+ },
+ "https://aisantaphotos.com": {
+  "en_oneliner": "Put Santa in your photos: upload a shot of your living room, kids, or pets and get a Santa photo in about a minute.",
+  "en_title": "AI Santa Photos",
+  "zh_oneliner": "把圣诞老人 P 进你的照片里：上传客厅、孩子或宠物的照片，一分钟就能生成带圣诞老人的合影。",
+  "zh_title": "AI Santa Photos"
  },
  "https://aiscientificfigure.com/?ref=smollaunch": {
   "en_oneliner": "A free AI scientific figure generator — describe it in words and get a figure ready for your paper.",
@@ -1048,6 +1072,12 @@
   "en_title": "Show HN: Hydrology and Biome Simulator",
   "zh_oneliner": "在浏览器里调地形大小和降雨强度，实时模拟水流冲刷出的河流、湖泊与生物群系，像上帝视角一样摆弄一片大陆。",
   "zh_title": "HydroSim：水文与生物群系模拟器"
+ },
+ "https://apexfitness.io": {
+  "en_oneliner": "Camera rep counting, voice coaching, and guided rehab in one app, with one full session free to try.",
+  "en_title": "Apex One",
+  "zh_oneliner": "摄像头数动作次数、语音教练带练、康复和拉伸指导都在一个应用里，首次完整训练免费体验。",
+  "zh_title": "Apex One"
  },
  "https://api-real-test.lovable.app": {
   "en_oneliner": "Test your APIs the way real users hit them — interactive chat, images and scenarios — with instant analytics on what breaks.",
@@ -1439,6 +1469,12 @@
   "zh_oneliner": "在浏览器里给录音去噪，风扇声、电流声、街头嘈杂都能去掉，处理前后可逐句对照试听。",
   "zh_title": "Audio Cleaner：在线去除音频背景噪音"
  },
+ "https://audioclear.app": {
+  "en_oneliner": "Upload a recording or a video link and let AI remove noise, enhance vocals, or split a song into separate stems — listen to the result right in your browser.",
+  "en_title": "AudioClear",
+  "zh_oneliner": "上传录音或视频链接，AI 帮你降噪、增强人声，还能把歌曲拆成独立音轨，直接在浏览器里试听结果。",
+  "zh_title": "AudioClear：AI 音频清理、降噪与分轨"
+ },
  "https://audiotwin.info": {
   "en_oneliner": "Turn your music taste into a poster and discover similar songs, all with your consent.",
   "en_title": "Audio Twin",
@@ -1583,6 +1619,18 @@
   "zh_oneliner": "在线生成 4K 高清 AI 图片，文字渲染精准不乱码，打开浏览器就能画。",
   "zh_title": "Banana Pro AI：4K AI 绘图，文字渲染精准"
  },
+ "https://bankfiletool.com": {
+  "en_oneliner": "Convert PDF or image bank statements into Excel or CSV in seconds, no signup needed.",
+  "en_title": "Bank File Tool",
+  "zh_oneliner": "把 PDF、图片格式的银行对账单几秒钟转成 Excel 或 CSV，免注册直接用。",
+  "zh_title": "银行对账单转换器"
+ },
+ "https://bankstatementconverter.me": {
+  "en_oneliner": "Convert bank statement PDFs to CSV or Excel for free, with no sign-up, and merge a year of statements into one sheet.",
+  "en_title": "Bank Statement Converter",
+  "zh_oneliner": "把银行对账单 PDF 转成 CSV 或 Excel，免费不限量不用注册，一年的账单能并进一张表。",
+  "zh_title": "银行对账单转换"
+ },
  "https://bankstatementextractor.com": {
   "en_oneliner": "Turn a bank statement PDF into a spreadsheet in one click — no more copying transactions by hand.",
   "en_title": "Bank Statement Extractor",
@@ -1642,6 +1690,12 @@
   "en_title": "BaziCalculator.net",
   "zh_oneliner": "输入出生时间免费排八字、看四柱命盘，还能查 2027 年运势，在线直接算。",
   "zh_title": "BaziCalculator：免费八字排盘"
+ },
+ "https://bazilight.com": {
+  "en_oneliner": "A free Bazi calculator that builds your Four Pillars chart from your birth date with a plain-English reading.",
+  "en_title": "BaziLight",
+  "zh_oneliner": "免费八字排盘工具，输入出生日期就能看到四柱、日主和五行，用大白话解读。",
+  "zh_title": "BaziLight"
  },
  "https://beadles.ai": {
   "en_oneliner": "An AI tool that turns an image or a text prompt into a fuse bead pattern to follow.",
@@ -2284,6 +2338,12 @@
   "en_title": "CalcQuarry",
   "zh_oneliner": "112 个免费施工计算器一站齐全，混凝土、砂石、楼梯、屋顶用量随算随得，每个结果都附公式和算例。",
   "zh_title": "CalcQuarry：免费建筑施工计算器合集"
+ },
+ "https://calcsolved.com": {
+  "en_oneliner": "A free online scientific calculator that solves arithmetic, trig, logs, and powers from typed expressions, no sign-up.",
+  "en_title": "CalcSolved",
+  "zh_oneliner": "免费在线科学计算器，支持直接输入表达式解算术、三角函数、对数和乘方开方，不用注册。",
+  "zh_title": "CalcSolved"
  },
  "https://calculatorpensie.com": {
   "en_oneliner": "Free Romanian pension calculators for retirement age, expected pension, points and pillars 2 and 3.",
@@ -3203,6 +3263,12 @@
   "zh_oneliner": "把相识的夜晚、只有你们懂的笑话写下来，AI 做成一首专属歌曲当礼物，送给恋人、家人或过生日的朋友。",
   "zh_title": "CustomSong：把你的故事唱成一首歌"
  },
+ "https://cut-change-editing.ripekey8.chatgpt.site": {
+  "en_oneliner": "Estimate the cost of a late music change for video edits: set your time and rate, and copy a client-ready reply.",
+  "en_title": "Cut Change",
+  "zh_oneliner": "给剪辑师用的换音乐改动估算器：填上工时和费率，算清后期换歌要多花多少，还能一键复制给客户的回复。",
+  "zh_title": "Cut Change"
+ },
  "https://cuteoutfitsai.com": {
   "en_oneliner": "Upload your own photo and try on clothes and outfits right in the browser — preview the look before you get dressed or buy something new.",
   "en_title": "Cute Outfits AI",
@@ -3299,6 +3365,12 @@
   "zh_oneliner": "用一句话描述想要的仪表盘，它直接生成能打开的 Power BI 文件，省去从零搭建的功夫。",
   "zh_title": "DashPrompts：描述一下仪表盘，拿到可直接用的 Power BI 文件"
  },
+ "https://dashscore-purple.creteknight.chatgpt.site": {
+  "en_oneliner": "Show delivery drivers what each offer is really worth: dollars per mile, net earnings, and hourly pay after costs.",
+  "en_title": "DashScore",
+  "zh_oneliner": "帮外卖骑手算清每一单的真实收入：每英里多少钱、扣掉油费剩多少、时薪是多少。",
+  "zh_title": "DashScore"
+ },
  "https://data.beetl.io/flights": {
   "en_oneliner": "Tracks US airport ground stops in real time, showing how long flights take to recover — check before you head to the airport.",
   "en_title": "Show HN: US Ground Stop Tracker – how long flights take to recover",
@@ -3358,6 +3430,12 @@
   "en_title": "Daymoon",
   "zh_oneliner": "测一测 ChatGPT 能不能读懂你的文档，并告诉你哪里要改。",
   "zh_title": "Daymoon 文档 AI 可读性检测"
+ },
+ "https://dayssincecalculator.online": {
+  "en_oneliner": "Count how many days have passed since any date, broken down into years, months, weeks, hours, and seconds.",
+  "en_title": "Days Since Calculator",
+  "zh_oneliner": "算任意日期到今天隔了多少天，年、月、周、小时和秒都列得清清楚楚。",
+  "zh_title": "距今多少天计算器"
  },
  "https://daytoolkit.com": {
   "en_oneliner": "Count business days, unscramble words, spell out numbers, look up addresses, and convert 153 currencies — all in the browser, no signup.",
@@ -7667,6 +7745,12 @@
   "zh_oneliner": "在浏览器里搭建自己的 3D 世界，还能走进去逛逛别人的作品，像个轻量版世界编辑器。",
   "zh_title": "Dreamfield：创建并探索 3D 世界"
  },
+ "https://dreamlux.ai": {
+  "en_oneliner": "Turn text, images, or templates into polished short videos right in your browser — no camera, no editor, no install, and no watermark on the result.",
+  "en_title": "Dreamlux",
+  "zh_oneliner": "在浏览器里把文字、图片或模板变成精致短视频，不用相机、不用剪辑软件，也不用装任何东西，生成结果没有水印。",
+  "zh_title": "Dreamlux：在线 AI 视频生成，无水印"
+ },
  "https://dripraven.com/?ref=producthunt": {
   "en_oneliner": "Run WhatsApp and SMS drip campaigns from Claude or ChatGPT — schedule messages around your launch and bring registrants back.",
   "en_title": "DripRaven",
@@ -7972,6 +8056,18 @@
   "en_title": "Free Website Checkup by Esel Solutions",
   "zh_oneliner": "输入网址就能像手机访客一样打开你的网站，20 秒内测出加载、适配等七项指标并当场打分，不用留邮箱。",
   "zh_title": "Esel Solutions 免费网站体检"
+ },
+ "https://esimninja.com": {
+  "en_oneliner": "Instantly compare 46,000+ travel eSIM plans by country, provider, and network to save on roaming.",
+  "en_title": "eSimNinja",
+  "zh_oneliner": "按国家、运营商和网络即时对比四万多个旅行 eSIM 套餐，帮你省下漫游费。",
+  "zh_title": "eSimNinja"
+ },
+ "https://esimtweaks.com": {
+  "en_oneliner": "Compare travel eSIM plans from 110+ providers to find the cheapest option for your trip, plus verified coupon codes.",
+  "en_title": "eSIMTweaks",
+  "zh_oneliner": "对比 110 多家供应商的旅行 eSIM 套餐，找出最便宜的一款，出行前还能领一张实测优惠码。",
+  "zh_title": "eSIMTweaks"
  },
  "https://espaciosblanco.com": {
   "en_oneliner": "A free invisible text and blank space generator — copy and use anywhere.",
@@ -8477,6 +8573,12 @@
   "zh_oneliner": "追踪突发新闻在各家媒体的发布时间线，并标注每家媒体的立场倾向，帮你一眼看清消息源头。",
   "zh_title": "First Report"
  },
+ "https://firstrun.milaad.net/?ref=producthunt": {
+  "en_oneliner": "Upload screenshots or a recording of your onboarding flow and get an AI audit that maps friction screen by screen, with ranked experiments and a tracking plan — running on your own Claude plan.",
+  "en_title": "FirstRun",
+  "zh_oneliner": "上传新手引导的截图或录屏，AI 逐屏标出卡点并给出改进实验与埋点方案，跑在你自己的 Claude 套餐上。",
+  "zh_title": "FirstRun：AI 新手引导体验审计"
+ },
  "https://fishvoices.com": {
   "en_oneliner": "Paste your script, audition a public voice, and generate editable AI speech in the browser, with voice cloning and audio export built in.",
   "en_title": "Fish Voice: AI Voice Generator & Text to Speech",
@@ -8572,6 +8674,12 @@
   "en_title": "Flux 3 Generator",
   "zh_oneliner": "基于 Flux 3 多模态模型，在同一个页面里生图、改图，还能生成带原生配音的视频。",
   "zh_title": "Flux 3 Generator"
+ },
+ "https://flux3klein.app": {
+  "en_oneliner": "Generate and edit images with FLUX 3 Klein, using up to 10 reference images in an independent image workspace.",
+  "en_title": "FLUX 3 Klein Image Generator & Editor",
+  "zh_oneliner": "用 FLUX 3 Klein 生成和编辑图片，支持最多 10 张参考图，是独立的图像生成编辑工作台。",
+  "zh_title": "FLUX 3 Klein 图像生成与编辑"
  },
  "https://flux3maxai.com": {
   "en_oneliner": "Generate AI video from text, images, or keyframes — pick 720p or 1080p, adjust camera moves, and add audio.",
@@ -9016,6 +9124,12 @@
   "en_title": "Gedi",
   "zh_oneliner": "免费的社媒数据分析，还能把 Instagram 评论自动转成私信互动。",
   "zh_title": "Gedi：免费社媒分析与评论转私信"
+ },
+ "https://gemtranscribe.com": {
+  "en_oneliner": "Transcribe audio and video to text with Gemini 3.5 — speaker labels, timestamps, 85+ languages, and TXT, SRT and VTT export.",
+  "en_title": "Gem Transcribe",
+  "zh_oneliner": "用 Gemini 3.5 把音频和视频转成文字，支持说话人区分、时间戳和 85 种以上语言，可导出 TXT、SRT、VTT。",
+  "zh_title": "Gem Transcribe 语音转文字"
  },
  "https://genas.io": {
   "en_oneliner": "A registry of public A2A agents, each with a dated record of its agent card anchored on Base so you can verify it.",
@@ -10025,6 +10139,12 @@
   "zh_oneliner": "EC2 账单居高不下，往往是因为早期默认配置一直没人回头改，文章讲怎么从架构上把这笔钱降下来。",
   "zh_title": "你的 EC2 账单是架构问题，不是记账问题"
  },
+ "https://hackthenews.app": {
+  "en_oneliner": "An AI-powered reader for Hacker News and Lobste.rs with summaries, keyboard navigation and saved stories.",
+  "en_title": "HackTheNews.app",
+  "zh_oneliner": "用 AI 摘要重读 Hacker News 与 Lobste.rs，支持键盘浏览与收藏，刷技术新闻更快。",
+  "zh_title": "HackTheNews：AI 驱动的 Hacker News 阅读器"
+ },
  "https://hailbell.com": {
   "en_oneliner": "In-app support chat and push notifications for iOS, Android, and web.",
   "en_title": "Hailbell",
@@ -10643,6 +10763,12 @@
   "zh_oneliner": "上传一张图，加句提示词就能生成带运镜和配音的短视频，首尾帧可锁定，免费试做一条。",
   "zh_title": "Image to Video AI：图片转视频生成器"
  },
+ "https://imageunblur.ai": {
+  "en_oneliner": "Fix blurry photos online with AI in seconds, keeping faces true to life.",
+  "en_title": "Image Unblur",
+  "zh_oneliner": "用 AI 在线修复模糊照片，几秒钟让画面变清晰，还能尽量保真人脸细节。",
+  "zh_title": "图片去模糊"
+ },
  "https://imageupscale.app": {
   "en_oneliner": "AI image upscaler that enlarges photos and artwork to 4K in one click, free 10 times a day, no watermark and no sign-up",
   "en_title": "ImageUpscale",
@@ -10918,6 +11044,12 @@
   "en_title": "Izračun postotka",
   "zh_oneliner": "免费的克罗地亚语百分比和增值税（PDV）计算器，算折扣、税费和占比都一步到位。",
   "zh_title": "Izračun postotka：百分比与增值税计算器"
+ },
+ "https://jacul.github.io/ghostty-theme-finder": {
+  "en_oneliner": "Pick your favorite Ghostty color scheme through quick side-by-side comparisons, like an eye exam for themes.",
+  "en_title": "Show HN: Find the Ghostty theme you'll like the most",
+  "zh_oneliner": "像做视力检查一样一轮轮对比，帮你从一堆主题里挑出最顺眼的 Ghostty 配色。",
+  "zh_title": "Ghostty 主题查找器"
  },
  "https://jakub.jankiewicz.org/blog/ai-code-open-source": {
   "en_oneliner": "The author argues that AI-generated code should be open source, and lays out the case — for readers thinking about code ownership and open source culture in the AI era.",
@@ -11825,6 +11957,12 @@
   "zh_oneliner": "一键生成空白页或带示例文字的 PDF，新增空白页与文本模式，做排版测试很方便。",
   "zh_title": "LoremPDF 空白 PDF 生成器"
  },
+ "https://lotmargin.nskim.chatgpt.site": {
+  "en_oneliner": "A private margin calculator for independent retailers that compares supplier costs and prioritizes price changes.",
+  "en_title": "Lotmargin",
+  "zh_oneliner": "独立零售商用的利润计算器，对比供应商报价，先算清哪些价格最该调。",
+  "zh_title": "Lotmargin"
+ },
  "https://lovideo.ai": {
   "en_oneliner": "Turn an idea into a narrated explainer video — pick a style, confirm the storyboard, export an MP4 or a CapCut project.",
   "en_title": "lovideo",
@@ -12347,6 +12485,12 @@
   "zh_oneliner": "传一张照片，选个梗场景，人物或宠物就能开口对词、演起短剧，几分钟做出能发群聊的梗视频。",
   "zh_title": "Memeo：静态照片一键变成对口型梗视频"
  },
+ "https://memeparade.com": {
+  "en_oneliner": "Turn 1–2 photos into a trending TikTok or Reels meme video, with a free static meme maker right in the browser.",
+  "en_title": "Meme Parade",
+  "zh_oneliner": "上传一两张照片就能生成当周流行的短视频梗，还附免费的静态梗图制作器，无水印导出成片。",
+  "zh_title": "Meme Parade：AI 梗图视频生成器"
+ },
  "https://memorablecontact.com": {
   "en_oneliner": "Log people you meet with your voice, a photo, or a sentence, then find them later by name, place, or what you talked about.",
   "en_title": "Memorable Contact",
@@ -12460,6 +12604,12 @@
   "en_title": "Three Linux VMs in One Browser Tab",
   "zh_oneliner": "一个浏览器标签页里同时启动三台 Linux 虚拟机，每台跑不同的浏览器，免安装、打开就能试。",
   "zh_title": "浏览器里并排跑三台 Linux"
+ },
+ "https://miiplanner.org": {
+  "en_oneliner": "Plan your Tomodachi Life island cast and work out exact Mii slider setups across all 16 personalities.",
+  "en_title": "Mii Planner",
+  "zh_oneliner": "为《Tomodachi Life》规划岛民阵容，对照 16 种性格算出精确的 Mii 捏脸参数。",
+  "zh_title": "Mii Planner"
  },
  "https://millionshort.com": {
   "en_oneliner": "A search engine that lets you remove a million sites for cleaner results.",
@@ -12761,6 +12911,12 @@
   "zh_oneliner": "上传一段音频，用 PaulStretch 算法拉伸成空灵的氛围音景，调几个旋钮就能导出 WAV 直接用到制作里。",
   "zh_title": "PaulStretch Editor：在线拉伸音频做空灵音景"
  },
+ "https://musicbun.com": {
+  "en_oneliner": "Make songs by chatting with AI: describe a track in plain words, tweak the lyrics and style, and get two finished songs.",
+  "en_title": "MusicBun",
+  "zh_oneliner": "跟 AI 聊天就能作歌：用大白话描述想要的歌，改改歌词和风格，一次拿到两首成品。",
+  "zh_title": "MusicBun"
+ },
  "https://musicrank.org/?ref=producthunt": {
   "en_oneliner": "Every streaming chart added up into one, so you can see the whole internet's music heat in a single ranking.",
   "en_title": "musicrank",
@@ -12838,6 +12994,12 @@
   "en_title": "My Valentine Website",
   "zh_oneliner": "填个名字就能生成带会躲的「拒绝」按钮的情人节表白页，对方点头后还能看到回复和约会计划。",
   "zh_title": "My Valentine Website：30 秒生成情人节表白链接"
+ },
+ "https://nameintune.com": {
+  "en_oneliner": "Turn a name and your memories into an original song gift, complete with MP3 and a private gift page.",
+  "en_title": "Name in Tune",
+  "zh_oneliner": "把名字和回忆写成一首专属英文歌，审阅歌词后生成完整歌曲与 MP3，适合当礼物送人。",
+  "zh_title": "Name in Tune 名字歌曲"
  },
  "https://nameok.app": {
   "en_oneliner": "Check a business name everywhere at once — domains, social profiles and app-store listings — before you commit to it.",
@@ -13349,6 +13511,12 @@
   "zh_oneliner": "用阿拉伯语或英语直接问账本问题，每个数字都标明来自哪笔分录，还能盯月结进度、出一套董事会财报包。",
   "zh_title": "OfinTech Desk：会读账本的阿拉伯语 AI 财务助手"
  },
+ "https://oginify.com": {
+  "en_oneliner": "Paste any URL and get four 1200×630 Open Graph image candidates, with free daily runs and no subscription.",
+  "en_title": "Oginify",
+  "zh_oneliner": "粘贴任意网址就能生成四张 1200×630 的 Open Graph 分享图候选，每天有免费额度，不用订阅。",
+  "zh_title": "Oginify"
+ },
  "https://ohcrapkit.com": {
   "en_oneliner": "Enter your county and it tells you which disasters can reach it from FEMA data, then builds a sourced household emergency plan with a shoppable prep list — free, no account, works offline.",
   "en_title": "Show HN:A household emergency plan that runs in the browser",
@@ -13667,6 +13835,12 @@
   "zh_oneliner": "公开的创业公司排行榜，每个名次花了多少钱、攒了多少人气都一清二楚，上榜可以付费买位，也可以靠分享链接赚积分往上爬。",
   "zh_title": "Outclimbed：名次明码标价的创业公司排行榜"
  },
+ "https://outfitcheck.pro": {
+  "en_oneliner": "Upload a full-length outfit photo for an instant AI style score out of 100, with a five-point fit and color breakdown and practical styling tips for your occasion.",
+  "en_title": "Outfit Check",
+  "zh_oneliner": "上传全身穿搭照，AI 立刻打出百分制风格评分，从合身度和配色等五个维度点评，并给出针对场合的搭配建议。",
+  "zh_title": "Outfit Check 穿搭评分"
+ },
  "https://outpostracer.com": {
   "en_oneliner": "A PS1-style arcade racer that runs right in your browser, with sprint and circuit races against computer-controlled rivals.",
   "en_title": "Show HN: I made a PS1 style racing game",
@@ -13744,6 +13918,12 @@
   "en_title": "Pages CMS 3.0: Your Repository Is a CMS",
   "zh_oneliner": "给静态网站的 GitHub 仓库配一个可视化编辑器，改内容、传图片都直接变成提交，不用数据库也不用迁移。",
   "zh_title": "Pages CMS 3.0：你的代码仓库就是内容管理系统"
+ },
+ "https://paintcolormatcher.org": {
+  "en_oneliner": "Match a photo, HEX, or RGB value to paint colors from Sherwin-Williams, Benjamin Moore, Behr, PPG, and Valspar by Delta-E, with nothing uploaded.",
+  "en_title": "Paint Color Matcher",
+  "zh_oneliner": "从照片、HEX 或 RGB 值匹配油漆颜色，覆盖宣伟、本杰明·摩尔、Behr 等主流品牌，按色差精准对照，不用上传。",
+  "zh_title": "油漆颜色匹配"
  },
  "https://paleonerdish.wordpress.com/2026/10/30/halloween-special-xiv-the-fossils-that-haunted-lovecraft": {
   "en_oneliner": "A Halloween special on the fossils that haunted H.P. Lovecraft's imagination.",
@@ -13883,11 +14063,23 @@
   "zh_oneliner": "一整套 PDF 工具全在浏览器本地跑，合并、拆分、压缩都不用上传文件。",
   "zh_title": "PDF ProMaster：浏览器里直接用的 PDF 工具箱"
  },
+ "https://pdftomarkdownonline.com": {
+  "en_oneliner": "Convert PDF to Markdown free in your browser, keeping headings, lists, and links — no upload, no sign-up.",
+  "en_title": "PDF to Markdown Online",
+  "zh_oneliner": "把 PDF 在线转成 Markdown，标题、列表和链接都保留，不用上传、不用注册，复制或下载都行。",
+  "zh_title": "PDF 转 Markdown"
+ },
  "https://pdftransform.pages.dev/edit-pdf-text": {
   "en_oneliner": "Edit the original text in a PDF directly in your browser's memory — zero uploads, download when done.",
   "en_title": "Show HN: Edit PDF text in browser RAM with zero uploads (PDFTransform)",
   "zh_oneliner": "直接在浏览器内存里改 PDF 里的原文，不上传文件，改完就能下载。",
   "zh_title": "PDFTransform：浏览器本地改 PDF 文字，零上传"
+ },
+ "https://pdftranslate.io": {
+  "en_oneliner": "Translate native or scanned PDFs online while keeping the original layout intact, with a bilingual version available — upload, pick a language, done.",
+  "en_title": "PDFTranslate",
+  "zh_oneliner": "在线翻译原生或扫描版 PDF，译完版式和原文件一样，还能出双语对照版，上传选语言就能用。",
+  "zh_title": "PDFTranslate：翻译 PDF，版式原样保留"
  },
  "https://pendingdelete.net": {
   "en_oneliner": "A daily list of domains about to drop, with drop dates, age, history and backlink data, so you can spot and grab expiring domains worth registering.",
@@ -14195,6 +14387,12 @@
   "zh_oneliner": "在浏览器里画像素画，画完直接导出 PNG，做游戏素材和小图标都顺手。",
   "zh_title": "Pixel Art Bench：在线像素画板"
  },
+ "https://pixprep.online": {
+  "en_oneliner": "Prep blog images in your browser: strip EXIF data, compress, rename, and convert, all free.",
+  "en_title": "PixPrep",
+  "zh_oneliner": "给博主用的图片预处理工具：去 EXIF、压缩、重命名、转格式，都在浏览器里完成。",
+  "zh_title": "PixPrep"
+ },
  "https://pixtext.io": {
   "en_oneliner": "Edit the text inside any image for free — the AI matches the original style.",
   "en_title": "PixText",
@@ -14344,6 +14542,12 @@
   "en_title": "Show HN: Pocket Tools – 63 PDF, image and dev tools that never upload your files",
   "zh_oneliner": "63 个 PDF、图片和开发小工具装进一个口袋站，全程本地处理、文件绝不上传，打开浏览器就能用。",
   "zh_title": "Pocket Tools：63 个 PDF、图片与开发工具合集"
+ },
+ "https://podgenerator.app": {
+  "en_oneliner": "Generate print-on-demand designs for T-shirts, totes and posters — mix art styles, create variations, remove backgrounds and export print-ready PNGs.",
+  "en_title": "POD Design Generator",
+  "zh_oneliner": "为 T 恤、帆布袋和海报生成按需打印图案，组合艺术风格、批量出变体、去背景，导出可直接上印的 PNG。",
+  "zh_title": "POD 设计生成器"
  },
  "https://pokebonkfree.online": {
   "en_oneliner": "A free 3D Pokémon-style survivor roguelite you can play right in the browser.",
@@ -14663,6 +14867,12 @@
   "zh_oneliner": "把机器写的 Lean 形式化证明翻译成人类能读的数学叙述，人工与 AI 两个版本并排对照。",
   "zh_title": "QED Codex：Lean 证明通俗化解读库"
  },
+ "https://qiyi.si": {
+  "en_oneliner": "A collection of 216 free online tools for PDF, images, audio, and video that all run locally in your browser with no uploads.",
+  "en_title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
+  "zh_oneliner": "216 个免费在线小工具合集，PDF、图片、音频视频都能处理，全程在浏览器本地运行，不上传文件。",
+  "zh_title": "Qiyi"
+ },
  "https://qorvo.com.br": {
   "en_oneliner": "A Brazilian AI content tool that makes videos with your face and voice, builds viral carousels in one click, and posts to Instagram.",
   "en_title": "Qorvo: AI Videos with Your Face and Voice",
@@ -14830,6 +15040,12 @@
   "en_title": "Raphael AI",
   "zh_oneliner": "免费的多模型 AI 图片生成器，还能对话式修图、做 AI 视频，打开就能用。",
   "zh_title": "Raphael AI：免费多模型 AI 图片生成与视频工作室"
+ },
+ "https://rapidopdf.com": {
+  "en_oneliner": "Merge PDFs and JPG or PNG photos into a single file for free, entirely in your browser with no uploads.",
+  "en_title": "RapidoPDF",
+  "zh_oneliner": "免费在线合并 PDF，还能把 JPG 或 PNG 照片一起并进同一个文件，全程本地处理不上传。",
+  "zh_title": "RapidoPDF"
  },
  "https://rapidtoolset.com": {
   "en_oneliner": "A comprehensive web application offering the essential tools in one place.",
@@ -15257,6 +15473,12 @@
   "zh_oneliner": "像玩游戏一样做音乐：演奏不同声部、解锁装备，再把灵感写成自己的曲子。",
   "zh_title": "rjam：边玩边写歌的音乐游戏"
  },
+ "https://rmbgnoise.com": {
+  "en_oneliner": "Clean noisy audio and video, separate vocals from music, or sharpen speech clarity, with real examples to help pick the right treatment for your recording.",
+  "en_title": "RMBG Noise",
+  "zh_oneliner": "给音视频去噪、人声分离、提升语音清晰度，附真实对比示例，帮你为录音挑到合适的处理方式。",
+  "zh_title": "RMBG Noise 音视频降噪"
+ },
  "https://rmbgvideo.com": {
   "en_oneliner": "Upload an MP4 or MOV and download a transparent WebM: remove video backgrounds in the browser.",
   "en_title": "RMBG Video",
@@ -15334,6 +15556,12 @@
   "en_title": "RoomDesign Genius",
   "zh_oneliner": "上传一张房间照片，AI 按你选的风格出四版 redesign 方案，还能在浏览器里免费画等比例平面图。",
   "zh_title": "RoomDesign Genius：AI 房间设计"
+ },
+ "https://roommakeover.io": {
+  "en_oneliner": "Upload a photo of your room and get a photorealistic redesign in about 30 seconds, with your furniture and layout kept in place — preview the new look before spending on paint or furniture.",
+  "en_title": "RoomMakeover",
+  "zh_oneliner": "上传一张房间照片，30 秒左右得到一张写实风格的新设计，家具和布局都留在原位，刷漆换家具之前先看效果。",
+  "zh_title": "RoomMakeover：AI 房间改造，家具原地不动"
  },
  "https://roomzine.com": {
   "en_oneliner": "Upload a photo of your room and get a magazine-style redesign mockup — a fresh way to see how your space could change.",
@@ -15802,6 +16030,12 @@
   "en_title": "How deep is the Riemann hypothesis? An interactive explainer",
   "zh_oneliner": "一层层往下钻的交互讲解：黎曼猜想到底在说什么、为什么 167 年没人证出来，以及那份号称证明的手稿规模有多大。",
   "zh_title": "黎曼猜想有多深？交互式讲解"
+ },
+ "https://sheafkit.top": {
+  "en_oneliner": "A free kit of PDF, image, and QR tools: merge PDFs, compress photos, convert WebP, or make Wi-Fi QR codes, no account.",
+  "en_title": "Sheafkit",
+  "zh_oneliner": "免费的 PDF、图片和二维码工具箱：合并 PDF、压图、转 WebP、做 Wi-Fi 二维码，不用注册。",
+  "zh_title": "Sheafkit"
  },
  "https://sherubhaiaiphoto.com": {
   "en_oneliner": "Upload one clear face photo and get an AI portrait with Sheru Bhai, the white lion, ready to download.",
@@ -16877,6 +17111,12 @@
   "zh_oneliner": "在网站上直接收集带截图的用户反馈，不用装插件也不用写代码，点开就能用。",
   "zh_title": "Tackshot：带截图的免费网站反馈工具"
  },
+ "https://tadahgift.com": {
+  "en_oneliner": "Make an interactive virtual gift — a 3D gift box, birthday cake, or love letter — and send it with a link.",
+  "en_title": "TadahGift Christmas Gift Tree",
+  "zh_oneliner": "在线做一份能互动的虚拟礼物：3D 礼盒、生日蛋糕或情书，写上祝福发个链接就能送出。",
+  "zh_title": "TadahGift"
+ },
  "https://tailcove.dev": {
   "en_oneliner": "Search logs in seconds with a field-aware query language, watch new lines stream in live, and group exceptions into issues.",
   "en_title": "Tailcove: hosted log management",
@@ -16954,6 +17194,12 @@
   "en_title": "Tattoo Lettering Generator",
   "zh_oneliner": "输入名字或短句，在 20 多种纹身字体里实时预览效果，免费复制文字或下载透明 PNG 给纹身师看。",
   "zh_title": "Tattoo Lettering Generator：纹身字体预览"
+ },
+ "https://tattoostencilmaker.art": {
+  "en_oneliner": "Turn a photo or sketch into a clean tattoo stencil in your browser, then print it at true size on A4 or Letter.",
+  "en_title": "Tattoo Stencil Maker",
+  "zh_oneliner": "把照片或草稿转成干净的纹身转印线稿，在浏览器里调线条，按 A4 或 Letter 实际尺寸打印。",
+  "zh_title": "纹身转印图案制作"
  },
  "https://tattootryon.art": {
   "en_oneliner": "See how any tattoo looks on your own body before you commit to ink.",
@@ -17231,6 +17477,12 @@
   "zh_oneliner": "把领英人脉变成可以飞进去的 3D 星系，圈子、连接一目了然。",
   "zh_title": "Coco Atlas：领英人脉 3D 星系漫游"
  },
+ "https://thoughtdump.io": {
+  "en_oneliner": "Turn voice notes into organized tasks, ideas, and events — speak your thoughts and get them sorted, free for 7 days.",
+  "en_title": "ThoughtDump",
+  "zh_oneliner": "把语音备忘录变成井井有条的任务、想法和日程，说句话就能记下来，免费试用 7 天。",
+  "zh_title": "ThoughtDump"
+ },
  "https://threadlore-122120455814.us-central1.run.app/?ref=producthunt": {
   "en_oneliner": "Upload a macro photo of a textile swatch and get back a mathematically verified 4-shaft loom draft and a standard WIF weaving file.",
   "en_title": "ThreadLore",
@@ -17278,6 +17530,12 @@
   "en_title": "TilePilot",
   "zh_oneliner": "量好房间尺寸，它就帮你算出瓷砖片数、整箱数和损耗预算，还能导出采购清单。",
   "zh_title": "TilePilot：贴砖用量计算器"
+ },
+ "https://tiledprinting.org": {
+  "en_oneliner": "Split a large image across multiple Letter or A4 pages to print as a poster, with join previews and true-size PDF output.",
+  "en_title": "Tiled Printing",
+  "zh_oneliner": "把一张大图拆成多页 A4 或 Letter 纸打印，拼起来就是海报，预览接缝、按实际尺寸出 PDF。",
+  "zh_title": "Tiled Printing"
  },
  "https://timecardpilot.com": {
   "en_oneliner": "A free online time card calculator for hourly workers, freelancers and small businesses — enter clock-in and clock-out times to get hours, overtime and estimated gross pay, with weekly and biweekly totals.",
@@ -18323,6 +18581,12 @@
   "zh_oneliner": "爱尔兰增值税加税去税几秒算清，开发票、报价时随手一算就有数。",
   "zh_title": "VAT Calculator Ireland：爱尔兰增值税计算器"
  },
+ "https://vatcalculatorx.com": {
+  "en_oneliner": "A VAT calculator that adds or removes tax, converts between net and gross prices, and compares rates by country.",
+  "en_title": "VAT Calculator X",
+  "zh_oneliner": "增值税计算器，含税价、不含税价一键互算，还能按国家对照不同税率。",
+  "zh_title": "VAT Calculator X"
+ },
  "https://vectordose.com": {
   "en_oneliner": "Search 14,800+ brand logos and download them free as SVG or transparent PNG, with official brand colors — ready to drop into designs and decks.",
   "en_title": "VectorDose",
@@ -18545,6 +18809,12 @@
   "zh_oneliner": "选一种蔬果，拖动 3D 剖面看它内部的营养分布，点开某种营养素还能看到它在体内的作用，数据来自美国农业部。",
   "zh_title": "Vizbite：蔬果营养 3D 可视化"
  },
+ "https://vocal-range-test.im": {
+  "en_oneliner": "Find your lowest and highest comfortable singing notes on a piano keyboard and export your range.",
+  "en_title": "Vocal Range Test",
+  "zh_oneliner": "测出自己唱歌的最低音和最高音，在钢琴键盘上直观看到音域，还能导出结果。",
+  "zh_title": "音域测试"
+ },
  "https://vocalremover.cc": {
   "en_oneliner": "An AI vocal splitter that separates vocals from backing tracks in your browser.",
   "en_title": "vocalremover.cc",
@@ -18707,11 +18977,23 @@
   "zh_oneliner": "下单之前先问一句：把东西、价格和理由发上去，让朋友们帮你拿主意。",
   "zh_title": "WalletWait：买前问问大家"
  },
+ "https://wan30.net": {
+  "en_oneliner": "Generate short clips with native audio from text, images, or reference video, up to 1080p and 30 seconds, free to try.",
+  "en_title": "Wan 3.0 AI",
+  "zh_oneliner": "用文字、图片或参考视频在线生成带原生音频的短片，最高 1080p、30 秒，免费试用。",
+  "zh_title": "Wan 3.0 AI"
+ },
  "https://wan30.video": {
   "en_oneliner": "Turn text, images or reference clips into native 2-30 second AI videos with synchronized sound, powered by the Wan 3.0 model.",
   "en_title": "Wan Video",
   "zh_oneliner": "用 Wan 3.0 模型把文字、图片或参考片段变成 2 到 30 秒的原生 AI 视频，自带同步声音。",
   "zh_title": "Wan Video"
+ },
+ "https://wanvideogen.com": {
+  "en_oneliner": "Generate cinematic clips with Wan 3.0 from text, images, keyframes, audio or a webpage, in 480P to 1080P and 2–30 seconds.",
+  "en_title": "WanVideoGen",
+  "zh_oneliner": "用 Wan 3.0 从文字、图片、关键帧、音频甚至网页生成电影感短片，480P 到 1080P、2 到 30 秒任选。",
+  "zh_title": "WanVideoGen 视频生成"
  },
  "https://warblize.com": {
   "en_oneliner": "Upload an EPUB or PDF manuscript, give each character a distinct AI voice, re-record line by line, and export audiobook files ready for stores.",
@@ -19330,6 +19612,12 @@
   "en_title": "Big Number Calculator",
   "zh_oneliner": "大整数和精确小数的加减乘除都能算，不用担心普通计算器溢出或丢精度。",
   "zh_title": "Big Number Calculator：大数精确计算器"
+ },
+ "https://www.blackwhitecards.top": {
+  "en_oneliner": "An interactive viewer of high-contrast black and white cards for newborns, with simple visual play ideas for 0–6 months.",
+  "en_title": "Black & White Baby Cards",
+  "zh_oneliner": "给 0 到 6 个月宝宝看的高对比黑白卡片互动查看器，附带简单的视觉追踪玩法提示。",
+  "zh_title": "新生儿黑白卡片"
  },
  "https://www.blackwhitecards.top/en": {
   "en_oneliner": "Free high-contrast black-and-white cards for supervised visual play with babies aged 0-6 months, right in your browser.",
@@ -21827,6 +22115,12 @@
   "zh_oneliner": "一个浏览器里的 AI 创意工作室，用 Nano Banana 做图、用 Seedance 和 Veo 做视频，生成前先明码标价，失败不扣费。",
   "zh_title": "Veol AI"
  },
+ "https://www.versabot.co/pitch": {
+  "en_oneliner": "Paste a business's website and it does a first round of real work — a chat assistant, leads and an ad image — ready to send.",
+  "en_title": "Versabot Pitch Pages",
+  "zh_oneliner": "粘贴目标客户的网址，它先做出聊天助手、潜在客户与广告图，再把成品页发给对方看。",
+  "zh_title": "Versabot Pitch：先把活干出来再谈客户"
+ },
  "https://www.vibefield.ai": {
   "en_oneliner": "Turns LLM chats into an infinitely zoomable canvas, so you can drag topics around and keep sprawling conversations organized.",
   "en_title": "Show HN: Vibefield, a zooming user interface for LLMs",
@@ -22438,275 +22732,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://podgenerator.app": {
-  "zh_title": "POD 设计生成器",
-  "zh_oneliner": "为 T 恤、帆布袋和海报生成按需打印图案，组合艺术风格、批量出变体、去背景，导出可直接上印的 PNG。",
-  "en_title": "POD Design Generator",
-  "en_oneliner": "Generate print-on-demand designs for T-shirts, totes and posters — mix art styles, create variations, remove backgrounds and export print-ready PNGs."
- },
- "https://outfitcheck.pro": {
-  "zh_title": "Outfit Check 穿搭评分",
-  "zh_oneliner": "上传全身穿搭照，AI 立刻打出百分制风格评分，从合身度和配色等五个维度点评，并给出针对场合的搭配建议。",
-  "en_title": "Outfit Check",
-  "en_oneliner": "Upload a full-length outfit photo for an instant AI style score out of 100, with a five-point fit and color breakdown and practical styling tips for your occasion."
- },
- "https://rmbgnoise.com": {
-  "zh_title": "RMBG Noise 音视频降噪",
-  "zh_oneliner": "给音视频去噪、人声分离、提升语音清晰度，附真实对比示例，帮你为录音挑到合适的处理方式。",
-  "en_title": "RMBG Noise",
-  "en_oneliner": "Clean noisy audio and video, separate vocals from music, or sharpen speech clarity, with real examples to help pick the right treatment for your recording."
- },
- "https://gemtranscribe.com": {
-  "zh_title": "Gem Transcribe 语音转文字",
-  "zh_oneliner": "用 Gemini 3.5 把音频和视频转成文字，支持说话人区分、时间戳和 85 种以上语言，可导出 TXT、SRT、VTT。",
-  "en_title": "Gem Transcribe",
-  "en_oneliner": "Transcribe audio and video to text with Gemini 3.5 — speaker labels, timestamps, 85+ languages, and TXT, SRT and VTT export."
- },
- "https://wanvideogen.com": {
-  "zh_title": "WanVideoGen 视频生成",
-  "zh_oneliner": "用 Wan 3.0 从文字、图片、关键帧、音频甚至网页生成电影感短片，480P 到 1080P、2 到 30 秒任选。",
-  "en_title": "WanVideoGen",
-  "en_oneliner": "Generate cinematic clips with Wan 3.0 from text, images, keyframes, audio or a webpage, in 480P to 1080P and 2–30 seconds."
- },
- "https://flux3klein.app": {
-  "zh_title": "FLUX 3 Klein 图像生成与编辑",
-  "zh_oneliner": "用 FLUX 3 Klein 生成和编辑图片，支持最多 10 张参考图，是独立的图像生成编辑工作台。",
-  "en_title": "FLUX 3 Klein Image Generator & Editor",
-  "en_oneliner": "Generate and edit images with FLUX 3 Klein, using up to 10 reference images in an independent image workspace."
- },
- "https://memeparade.com": {
-  "en_oneliner": "Turn 1–2 photos into a trending TikTok or Reels meme video, with a free static meme maker right in the browser.",
-  "en_title": "Meme Parade",
-  "zh_oneliner": "上传一两张照片就能生成当周流行的短视频梗，还附免费的静态梗图制作器，无水印导出成片。",
-  "zh_title": "Meme Parade：AI 梗图视频生成器"
- },
- "https://hackthenews.app": {
-  "en_oneliner": "An AI-powered reader for Hacker News and Lobste.rs with summaries, keyboard navigation and saved stories.",
-  "en_title": "HackTheNews.app",
-  "zh_oneliner": "用 AI 摘要重读 Hacker News 与 Lobste.rs，支持键盘浏览与收藏，刷技术新闻更快。",
-  "zh_title": "HackTheNews：AI 驱动的 Hacker News 阅读器"
- },
- "https://www.versabot.co/pitch": {
-  "en_oneliner": "Paste a business's website and it does a first round of real work — a chat assistant, leads and an ad image — ready to send.",
-  "en_title": "Versabot Pitch Pages",
-  "zh_oneliner": "粘贴目标客户的网址，它先做出聊天助手、潜在客户与广告图，再把成品页发给对方看。",
-  "zh_title": "Versabot Pitch：先把活干出来再谈客户"
- },
- "https://roommakeover.io": {
-  "en_title": "RoomMakeover",
-  "en_oneliner": "Upload a photo of your room and get a photorealistic redesign in about 30 seconds, with your furniture and layout kept in place — preview the new look before spending on paint or furniture.",
-  "zh_title": "RoomMakeover：AI 房间改造，家具原地不动",
-  "zh_oneliner": "上传一张房间照片，30 秒左右得到一张写实风格的新设计，家具和布局都留在原位，刷漆换家具之前先看效果。"
- },
- "https://dreamlux.ai": {
-  "en_title": "Dreamlux",
-  "en_oneliner": "Turn text, images, or templates into polished short videos right in your browser — no camera, no editor, no install, and no watermark on the result.",
-  "zh_title": "Dreamlux：在线 AI 视频生成，无水印",
-  "zh_oneliner": "在浏览器里把文字、图片或模板变成精致短视频，不用相机、不用剪辑软件，也不用装任何东西，生成结果没有水印。"
- },
- "https://pdftranslate.io": {
-  "en_title": "PDFTranslate",
-  "en_oneliner": "Translate native or scanned PDFs online while keeping the original layout intact, with a bilingual version available — upload, pick a language, done.",
-  "zh_title": "PDFTranslate：翻译 PDF，版式原样保留",
-  "zh_oneliner": "在线翻译原生或扫描版 PDF，译完版式和原文件一样，还能出双语对照版，上传选语言就能用。"
- },
- "https://wan30.net": {
-  "en_title": "Wan 3.0 AI",
-  "zh_title": "Wan 3.0 AI",
-  "zh_oneliner": "用文字、图片或参考视频在线生成带原生音频的短片，最高 1080p、30 秒，免费试用。",
-  "en_oneliner": "Generate short clips with native audio from text, images, or reference video, up to 1080p and 30 seconds, free to try."
- },
- "https://miiplanner.org": {
-  "en_title": "Mii Planner",
-  "zh_title": "Mii Planner",
-  "zh_oneliner": "为《Tomodachi Life》规划岛民阵容，对照 16 种性格算出精确的 Mii 捏脸参数。",
-  "en_oneliner": "Plan your Tomodachi Life island cast and work out exact Mii slider setups across all 16 personalities."
- },
- "https://vocal-range-test.im": {
-  "en_title": "Vocal Range Test",
-  "zh_title": "音域测试",
-  "zh_oneliner": "测出自己唱歌的最低音和最高音，在钢琴键盘上直观看到音域，还能导出结果。",
-  "en_oneliner": "Find your lowest and highest comfortable singing notes on a piano keyboard and export your range."
- },
- "https://dashscore-purple.creteknight.chatgpt.site": {
-  "en_title": "DashScore",
-  "zh_title": "DashScore",
-  "zh_oneliner": "帮外卖骑手算清每一单的真实收入：每英里多少钱、扣掉油费剩多少、时薪是多少。",
-  "en_oneliner": "Show delivery drivers what each offer is really worth: dollars per mile, net earnings, and hourly pay after costs."
- },
- "https://qiyi.si": {
-  "en_title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
-  "zh_title": "Qiyi",
-  "zh_oneliner": "216 个免费在线小工具合集，PDF、图片、音频视频都能处理，全程在浏览器本地运行，不上传文件。",
-  "en_oneliner": "A collection of 216 free online tools for PDF, images, audio, and video that all run locally in your browser with no uploads."
- },
- "https://vatcalculatorx.com": {
-  "en_title": "VAT Calculator X",
-  "zh_title": "VAT Calculator X",
-  "zh_oneliner": "增值税计算器，含税价、不含税价一键互算，还能按国家对照不同税率。",
-  "en_oneliner": "A VAT calculator that adds or removes tax, converts between net and gross prices, and compares rates by country."
- },
- "https://esimtweaks.com": {
-  "en_title": "eSIMTweaks",
-  "zh_title": "eSIMTweaks",
-  "zh_oneliner": "对比 110 多家供应商的旅行 eSIM 套餐，找出最便宜的一款，出行前还能领一张实测优惠码。",
-  "en_oneliner": "Compare travel eSIM plans from 110+ providers to find the cheapest option for your trip, plus verified coupon codes."
- },
- "https://esimninja.com": {
-  "en_title": "eSimNinja",
-  "zh_title": "eSimNinja",
-  "zh_oneliner": "按国家、运营商和网络即时对比四万多个旅行 eSIM 套餐，帮你省下漫游费。",
-  "en_oneliner": "Instantly compare 46,000+ travel eSIM plans by country, provider, and network to save on roaming."
- },
- "https://calcsolved.com": {
-  "en_title": "CalcSolved",
-  "zh_title": "CalcSolved",
-  "zh_oneliner": "免费在线科学计算器，支持直接输入表达式解算术、三角函数、对数和乘方开方，不用注册。",
-  "en_oneliner": "A free online scientific calculator that solves arithmetic, trig, logs, and powers from typed expressions, no sign-up."
- },
- "https://jacul.github.io/ghostty-theme-finder": {
-  "en_title": "Show HN: Find the Ghostty theme you'll like the most",
-  "zh_title": "Ghostty 主题查找器",
-  "zh_oneliner": "像做视力检查一样一轮轮对比，帮你从一堆主题里挑出最顺眼的 Ghostty 配色。",
-  "en_oneliner": "Pick your favorite Ghostty color scheme through quick side-by-side comparisons, like an eye exam for themes."
- },
- "https://dayssincecalculator.online": {
-  "en_title": "Days Since Calculator",
-  "zh_title": "距今多少天计算器",
-  "zh_oneliner": "算任意日期到今天隔了多少天，年、月、周、小时和秒都列得清清楚楚。",
-  "en_oneliner": "Count how many days have passed since any date, broken down into years, months, weeks, hours, and seconds."
- },
- "https://tiledprinting.org": {
-  "en_title": "Tiled Printing",
-  "zh_title": "Tiled Printing",
-  "zh_oneliner": "把一张大图拆成多页 A4 或 Letter 纸打印，拼起来就是海报，预览接缝、按实际尺寸出 PDF。",
-  "en_oneliner": "Split a large image across multiple Letter or A4 pages to print as a poster, with join previews and true-size PDF output."
- },
- "https://tadahgift.com": {
-  "en_title": "TadahGift Christmas Gift Tree",
-  "zh_title": "TadahGift",
-  "zh_oneliner": "在线做一份能互动的虚拟礼物：3D 礼盒、生日蛋糕或情书，写上祝福发个链接就能送出。",
-  "en_oneliner": "Make an interactive virtual gift — a 3D gift box, birthday cake, or love letter — and send it with a link."
- },
- "https://bazilight.com": {
-  "en_title": "BaziLight",
-  "zh_title": "BaziLight",
-  "zh_oneliner": "免费八字排盘工具，输入出生日期就能看到四柱、日主和五行，用大白话解读。",
-  "en_oneliner": "A free Bazi calculator that builds your Four Pillars chart from your birth date with a plain-English reading."
- },
- "https://lotmargin.nskim.chatgpt.site": {
-  "en_title": "Lotmargin",
-  "zh_title": "Lotmargin",
-  "zh_oneliner": "独立零售商用的利润计算器，对比供应商报价，先算清哪些价格最该调。",
-  "en_oneliner": "A private margin calculator for independent retailers that compares supplier costs and prioritizes price changes."
- },
- "https://adventwithfriendsnotes.com": {
-  "en_title": "Advent With Friends Notes",
-  "zh_title": "Advent With Friends Notes",
-  "zh_oneliner": "和朋友一起做一份降临节日历：发一个链接，大家把小纸条藏进 24 天里，每天早上拆一封。",
-  "en_oneliner": "Make a shared Advent calendar with friends: one link, 24 days of hidden letters, one to open each morning."
- },
- "https://aisantaphotos.com": {
-  "en_title": "AI Santa Photos",
-  "zh_title": "AI Santa Photos",
-  "zh_oneliner": "把圣诞老人 P 进你的照片里：上传客厅、孩子或宠物的照片，一分钟就能生成带圣诞老人的合影。",
-  "en_oneliner": "Put Santa in your photos: upload a shot of your living room, kids, or pets and get a Santa photo in about a minute."
- },
- "https://tattoostencilmaker.art": {
-  "en_title": "Tattoo Stencil Maker",
-  "zh_title": "纹身转印图案制作",
-  "zh_oneliner": "把照片或草稿转成干净的纹身转印线稿，在浏览器里调线条，按 A4 或 Letter 实际尺寸打印。",
-  "en_oneliner": "Turn a photo or sketch into a clean tattoo stencil in your browser, then print it at true size on A4 or Letter."
- },
- "https://sheafkit.top": {
-  "en_title": "Sheafkit",
-  "zh_title": "Sheafkit",
-  "zh_oneliner": "免费的 PDF、图片和二维码工具箱：合并 PDF、压图、转 WebP、做 Wi-Fi 二维码，不用注册。",
-  "en_oneliner": "A free kit of PDF, image, and QR tools: merge PDFs, compress photos, convert WebP, or make Wi-Fi QR codes, no account."
- },
- "https://www.blackwhitecards.top": {
-  "en_title": "Black & White Baby Cards",
-  "zh_title": "新生儿黑白卡片",
-  "zh_oneliner": "给 0 到 6 个月宝宝看的高对比黑白卡片互动查看器，附带简单的视觉追踪玩法提示。",
-  "en_oneliner": "An interactive viewer of high-contrast black and white cards for newborns, with simple visual play ideas for 0–6 months."
- },
- "https://rapidopdf.com": {
-  "en_title": "RapidoPDF",
-  "zh_title": "RapidoPDF",
-  "zh_oneliner": "免费在线合并 PDF，还能把 JPG 或 PNG 照片一起并进同一个文件，全程本地处理不上传。",
-  "en_oneliner": "Merge PDFs and JPG or PNG photos into a single file for free, entirely in your browser with no uploads."
- },
- "https://pixprep.online": {
-  "en_title": "PixPrep",
-  "zh_title": "PixPrep",
-  "zh_oneliner": "给博主用的图片预处理工具：去 EXIF、压缩、重命名、转格式，都在浏览器里完成。",
-  "en_oneliner": "Prep blog images in your browser: strip EXIF data, compress, rename, and convert, all free."
- },
- "https://musicbun.com": {
-  "en_title": "MusicBun",
-  "zh_title": "MusicBun",
-  "zh_oneliner": "跟 AI 聊天就能作歌：用大白话描述想要的歌，改改歌词和风格，一次拿到两首成品。",
-  "en_oneliner": "Make songs by chatting with AI: describe a track in plain words, tweak the lyrics and style, and get two finished songs."
- },
- "https://bankstatementconverter.me": {
-  "en_title": "Bank Statement Converter",
-  "zh_title": "银行对账单转换",
-  "zh_oneliner": "把银行对账单 PDF 转成 CSV 或 Excel，免费不限量不用注册，一年的账单能并进一张表。",
-  "en_oneliner": "Convert bank statement PDFs to CSV or Excel for free, with no sign-up, and merge a year of statements into one sheet."
- },
- "https://adventwithbestfriends.com": {
-  "en_title": "Advent With Best Friends",
-  "zh_title": "Advent With Best Friends",
-  "zh_oneliner": "给好友做一份在线降临节日历，24 个带插画的小抽屉里各藏一封信，经典信封和圣诞弹窗两种样式。",
-  "en_oneliner": "Make a free online Advent calendar for friends with 24 illustrated drawers, each hiding a letter."
- },
- "https://apexfitness.io": {
-  "en_title": "Apex One",
-  "zh_title": "Apex One",
-  "zh_oneliner": "摄像头数动作次数、语音教练带练、康复和拉伸指导都在一个应用里，首次完整训练免费体验。",
-  "en_oneliner": "Camera rep counting, voice coaching, and guided rehab in one app, with one full session free to try."
- },
- "https://thoughtdump.io": {
-  "en_title": "ThoughtDump",
-  "zh_title": "ThoughtDump",
-  "zh_oneliner": "把语音备忘录变成井井有条的任务、想法和日程，说句话就能记下来，免费试用 7 天。",
-  "en_oneliner": "Turn voice notes into organized tasks, ideas, and events — speak your thoughts and get them sorted, free for 7 days."
- },
- "https://oginify.com": {
-  "en_title": "Oginify",
-  "zh_title": "Oginify",
-  "zh_oneliner": "粘贴任意网址就能生成四张 1200×630 的 Open Graph 分享图候选，每天有免费额度，不用订阅。",
-  "en_oneliner": "Paste any URL and get four 1200×630 Open Graph image candidates, with free daily runs and no subscription."
- },
- "https://paintcolormatcher.org": {
-  "en_title": "Paint Color Matcher",
-  "zh_title": "油漆颜色匹配",
-  "zh_oneliner": "从照片、HEX 或 RGB 值匹配油漆颜色，覆盖宣伟、本杰明·摩尔、Behr 等主流品牌，按色差精准对照，不用上传。",
-  "en_oneliner": "Match a photo, HEX, or RGB value to paint colors from Sherwin-Williams, Benjamin Moore, Behr, PPG, and Valspar by Delta-E, with nothing uploaded."
- },
- "https://cut-change-editing.ripekey8.chatgpt.site": {
-  "en_title": "Cut Change",
-  "zh_title": "Cut Change",
-  "zh_oneliner": "给剪辑师用的换音乐改动估算器：填上工时和费率，算清后期换歌要多花多少，还能一键复制给客户的回复。",
-  "en_oneliner": "Estimate the cost of a late music change for video edits: set your time and rate, and copy a client-ready reply."
- },
- "https://pdftomarkdownonline.com": {
-  "en_title": "PDF to Markdown Online",
-  "zh_title": "PDF 转 Markdown",
-  "zh_oneliner": "把 PDF 在线转成 Markdown，标题、列表和链接都保留，不用上传、不用注册，复制或下载都行。",
-  "en_oneliner": "Convert PDF to Markdown free in your browser, keeping headings, lists, and links — no upload, no sign-up."
- },
- "https://audioclear.app": {
-  "en_oneliner": "Upload a recording or a video link and let AI remove noise, enhance vocals, or split a song into separate stems — listen to the result right in your browser.",
-  "en_title": "AudioClear",
-  "zh_oneliner": "上传录音或视频链接，AI 帮你降噪、增强人声，还能把歌曲拆成独立音轨，直接在浏览器里试听结果。",
-  "zh_title": "AudioClear：AI 音频清理、降噪与分轨"
- },
- "https://firstrun.milaad.net/?ref=producthunt": {
-  "en_oneliner": "Upload screenshots or a recording of your onboarding flow and get an AI audit that maps friction screen by screen, with ranked experiments and a tracking plan — running on your own Claude plan.",
-  "en_title": "FirstRun",
-  "zh_oneliner": "上传新手引导的截图或录屏，AI 逐屏标出卡点并给出改进实验与埋点方案，跑在你自己的 Claude 套餐上。",
-  "zh_title": "FirstRun：AI 新手引导体验审计"
  }
 }

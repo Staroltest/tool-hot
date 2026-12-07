@@ -2568,6 +2568,16 @@ BLOCKED_DOMAINS = {
     # 浏览器里能直接用的工具（2026-12-07 16:07 CST 轮：已混入当日归档，
     # browser.open 实测确认）
     "muzychenko.net",
+    # contextwaise.com：生产 AI 上下文优化 API 平台（"Add it with one
+    # API call"，按 token 计费的开发者 API 服务），站内没有访客点开能
+    # 直接用的工具，是纯 API 平台不是工具网站，与 webless.ai 同类
+    # （2026-12-07 17:07 CST 轮：已混入热点榜，实测确认）
+    "contextwaise.com",
+    # neurips-town.vercel.app：NeurIPS 2026 虚拟小镇（"walk the poster
+    # halls"），访客只能在虚拟会场里逛海报展厅，是可观看/漫游的互动
+    # 体验不是工具，没有输入并得到结果的工具功能，与 agentlayover.io
+    # 同类（2026-12-07 17:07 CST 轮：已混入当日时间线，实测确认）
+    "neurips-town.vercel.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
