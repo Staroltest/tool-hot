@@ -2527,6 +2527,33 @@ BLOCKED_DOMAINS = {
     # （2026-12-07 09:07 CST 轮：ListBulb 批量新到条目混入热点榜，简介实测确认）
     "tripcircle.us",
     "www.tripcircle.us",
+    # upbiddr.com：项目/创作者/品牌发现与排名平台（"Discover Projects,
+    # Creators & Brands"、Ranking Cards 排行榜），访客只能浏览别人的
+    # 项目卡片，是目录站不是能直接用的工具本身
+    # （2026-12-07 11:07 CST 轮：已混入热点榜第 8 位，browser.open 实测确认）
+    "upbiddr.com",
+    "www.upbiddr.com",
+    # uscondor.org：Condor 记账单位参考发布站（每日数值表、历史数据表、
+    # FAQ 与说明文章），HN 摘要亦称 Article URL；站上没有可交互的换算/
+    # 计算工具，是阅读型参考页不是能直接用的工具
+    # （2026-12-07 11:07 CST 轮：已混入热点榜，browser.open 实测确认）
+    "uscondor.org",
+    "www.uscondor.org",
+    # whatupsf.com：旧金山演出艺人网络电台（首页只有 "Tuning in…"），
+    # 访客只能收听音乐流，是娱乐内容站不是能直接用的工具
+    # （2026-12-07 11:07 CST 轮：已混入当日时间线，browser.open 实测确认）
+    "whatupsf.com",
+    "www.whatupsf.com",
+    # magsgalore.popblender.com：互联网档案馆杂志阅览室/索引（"a reading
+    # room of magazines from the Internet Archive"），是杂志目录站不是
+    # 能直接用的工具本身（2026-12-07 11:07 CST 轮：已混入当日时间线，
+    # browser.open 实测确认）
+    "magsgalore.popblender.com",
+    # anonymath.ai：AI 生成数学论文的公开档案馆（"An open archive for
+    # AI-generated math"），访客只能浏览投稿，是内容档案站不是能直接
+    # 用的工具（2026-12-07 11:07 CST 轮：已混入当日时间线，browser.open 实测确认）
+    "anonymath.ai",
+    "www.anonymath.ai",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -2936,6 +2963,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-07 11:07 CST 轮时间线自查补封（browser.open 实测确认）：
+    # Xraze 加速器目录（xraze.ai/accelerators）标题即 "Startup Accelerator
+    # Directory"，120 家加速器的投资条款与截止日期对照表，是目录页不是
+    # 能直接用的工具。只拦这一条精确链接，不封 xraze.ai 整个域名
+    "https://xraze.ai/accelerators",
+    "https://xraze.ai/accelerators/",
+    "https://www.xraze.ai/accelerators",
     # 2026-12-07 06:07 CST 轮热点榜自查补封（browser.open 实测确认）：
     # German Enigma Machine Walkthrough（raemond.com/enigma）是带互动
     # 图解的讲解文章：通篇讲 Enigma 原理（灯泡与开关、转子、反射器、

@@ -22378,5 +22378,17 @@
   "en_oneliner": "Say what you need help with in plain words, and it finds the right person and sets up a chat, taking personality fit into account.",
   "zh_title": "MatchClick：说出需求，AI 帮你找到能帮忙的人",
   "zh_oneliner": "用一句话说出你需要什么帮助，它会找到合适的人并帮你们搭上话，还会考虑性格合不合得来。"
+ },
+ "https://scifig.ai": {
+  "en_oneliner": "Turn experiment ideas and measurement data into scientific illustrations, charts, and flowcharts ready for papers, posters, and talks.",
+  "en_title": "SciFig",
+  "zh_oneliner": "把实验思路和测量数据变成能直接放进论文、海报和演讲里的科学插图、图表和流程图。",
+  "zh_title": "SciFig：科研插图、图表与流程图生成工具"
+ },
+ "https://openmaic.chat": {
+  "en_oneliner": "Turn a topic or PDF into an interactive multi-agent classroom, with AI teachers, teaching assistants, and classmates, plus slides, quizzes, and simulations.",
+  "en_title": "OpenMAIC",
+  "zh_oneliner": "输入一个主题或上传 PDF，就能开一间多智能体互动课堂：AI 老师讲课、助教答疑、同学参与讨论，还配幻灯片、测验和模拟。",
+  "zh_title": "OpenMAIC：把主题或 PDF 变成多智能体互动课堂"
  }
 }
