@@ -185,6 +185,11 @@ BLOCKED_DOMAINS = {
     # 工具功能；按“不收目录页”封域名（2026-12-07 19:07 CST 轮：11-17
     # 日归档复查，browser.open 实测确认）
     "llmmodels.org",
+    # Revey（revey.app）：任务型闹钟手机应用，网站本身只是营销页，
+    # 挂“Get it on Google Play”徽章，闹钟与历史“stay on your phone”，
+    # 须下载安装才能用；按“不收桌面/手机应用”封域名（2026-12-08
+    # 00:07 CST 轮：热点榜混入，browser.open 实测确认）
+    "revey.app",
     "dev.to", "medium.com", "hackernoon.com", "smashingmagazine.com",
     "css-tricks.com", "freecodecamp.org", "stackoverflow.blog",
     "github.blog", "techcrunch.com", "theverge.com", "lobste.rs",
