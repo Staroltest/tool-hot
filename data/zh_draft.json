@@ -2657,6 +2657,12 @@
   "zh_oneliner": "用 Stockfish 复盘你最近 100 盘棋，找出最亏分的三个习惯，再把你的失误变成每日练习题。",
   "zh_title": "ChessRx：个人国际象棋教练"
  },
+ "https://cheyx.net/?from=fable": {
+  "en_oneliner": "Ask one question and six top AIs answer it, then grade each other blind — while it works out what each one would really cost for the way you use it.",
+  "en_title": "Show HN: CheyX – six AI models answer the same question and grade each other",
+  "zh_oneliner": "提一个问题，六个顶尖 AI 各自作答再互相盲评，还按你的实际用法算出各自的真实花费，帮你挑到最划算的模型。",
+  "zh_title": "CheyX：六个 AI 模型同题作答、互相盲评打分"
+ },
  "https://chimpseo.com": {
   "en_oneliner": "An AI SEO writer that plugs into Search Console, mines keyword gaps, drafts long-form articles and publishes them to WordPress on schedule.",
   "en_title": "ChimpSEO",

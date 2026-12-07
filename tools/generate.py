@@ -5466,6 +5466,19 @@ BLOCKED_URLS = {
     # 一条精确链接，不封整个域名
     "https://clickergameshub.com",
     "https://www.clickergameshub.com",
+    # 2026-12-07 20:37 CST 轮当日归档自查补封（浏览器实测确认）：
+    # An Enquiry Concerning the Reader's Morals（ethics.jakub.ee）是
+    # 八个场景的互动问答，测你最像十位哲学家中的哪一位，属于趣味
+    # 性格测试，与 12-02 轮封掉的 QuizVeya 同类，娱乐内容、不是能
+    # 直接用的工具，按“只收工具网站”口径拦；HoMM3 Arena 的 /report
+    # 页是“一万场英雄无敌 III 机器人对局复盘”的长篇分析文章（模型
+    # 评测结论、方差分析、复盘回放），链接本身指向的是文章页而不
+    # 是能直接用的工具，按“不收文章”口径拦；两条都只拦精确链接，
+    # 不封整个域名（homm3arena.com 的实时排行榜本身不在此列）
+    "https://ethics.jakub.ee",
+    "https://www.ethics.jakub.ee",
+    "https://homm3arena.com/report",
+    "https://www.homm3arena.com/report",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
