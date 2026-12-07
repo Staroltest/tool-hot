@@ -180,6 +180,11 @@ BLOCKED_DOMAINS = {
     # 一个阅读器，封域名（2026-12-07 18:07 CST 轮：当日归档混入，
     # browser.open 实测确认）
     "hackthenews.app",
+    # LLM Models（llmmodels.org）：3000+ 大模型的目录站（排行榜、参数、
+    # 定价、评测对照表），本身只是可浏览的模型数据库，没有能直接用的
+    # 工具功能；按“不收目录页”封域名（2026-12-07 19:07 CST 轮：11-17
+    # 日归档复查，browser.open 实测确认）
+    "llmmodels.org",
     "dev.to", "medium.com", "hackernoon.com", "smashingmagazine.com",
     "css-tricks.com", "freecodecamp.org", "stackoverflow.blog",
     "github.blog", "techcrunch.com", "theverge.com", "lobste.rs",
@@ -3048,6 +3053,14 @@ BLOCKED_URLS = {
     # 不是浏览器里能直接用的工具。只拦这一条精确链接
     "https://getalesia.com/en?ref=producthunt",
     "https://getalesia.com/en",
+    # 2026-12-07 19:07 CST 轮日归档自查补封（browser.open 实测确认）：
+    # JetBrains Air in IDEs（jetbrains.com/air/ides）是桌面 IDE 内 AI
+    # 编程助手功能的营销页：开篇即 "Download an IDE"，须下载安装 JetBrains
+    # IDE（或插件）才能用，浏览器里点开用不了工具本身；按“需要下载安装
+    # 的不算、下载页不收”拦。只拦这一条精确链接，不封 jetbrains.com 整个域名
+    "https://www.jetbrains.com/air/ides/?ref=producthunt",
+    "https://www.jetbrains.com/air/ides?ref=producthunt",
+    "https://www.jetbrains.com/air/ides",
     # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Headstart（tech-dex.github.io/headstart）是学画画的互动教程站
     # （透视、头发、五官等分课指南，可旋转的 3D 模型只是教学配图），

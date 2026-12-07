@@ -1007,6 +1007,12 @@
   "zh_oneliner": "一门支持协程和静态类型的脚本语言，写起来轻量，跑起来有并发，适合随手写点自动化脚本。",
   "zh_title": "Ant：带协程与静态类型的脚本语言"
  },
+ "https://ante.io/?ref=producthunt": {
+  "en_oneliner": "A team knowledge base where docs, whiteboards and databases plug into AI assistants, with every answer traceable to its source.",
+  "en_title": "Ante",
+  "zh_oneliner": "团队知识库，文档、白板和数据库都能接进 AI 助手，问到的每个答案都附来源、可核查。",
+  "zh_title": "Ante"
+ },
  "https://antelog.dev/?ref=producthunt": {
   "en_oneliner": "Stops AI coding agents from leaking or destroying your data — guardrails for agentic coding.",
   "en_title": "Antelog",
@@ -2507,6 +2513,12 @@
   "zh_oneliner": "不用训练、直接由 Claude 写下 115 个非零权重的神经元胞自动机，在浏览器里画墙、挪终点，它能找出每条最短路径。",
   "zh_title": "115 个权重解迷宫：Claude 手写神经元网络，零训练"
  },
+ "https://centaur.video/?ref=producthunt": {
+  "en_oneliner": "A short-video workbench where you appear on camera and AI handles the rest, from script and teleprompter to edited video in ten minutes.",
+  "en_title": "Centaur Video",
+  "zh_oneliner": "真人出镜、AI 包办其余环节的短视频工作台，从写稿、提词到剪辑成片十分钟搞定。",
+  "zh_title": "Centaur Video"
+ },
  "https://certnudge.dev": {
   "en_oneliner": "Checks the SSL certificate each host actually serves and the domain registration expiry, then alerts you by email or chat before either lapses.",
   "en_title": "Show HN: CertNudge – Cert and domain expiry alerts",
@@ -2644,6 +2656,12 @@
   "en_title": "Show HN: Built a Chess Coach",
   "zh_oneliner": "用 Stockfish 复盘你最近 100 盘棋，找出最亏分的三个习惯，再把你的失误变成每日练习题。",
   "zh_title": "ChessRx：个人国际象棋教练"
+ },
+ "https://chimpseo.com": {
+  "en_oneliner": "An AI SEO writer that plugs into Search Console, mines keyword gaps, drafts long-form articles and publishes them to WordPress on schedule.",
+  "en_title": "ChimpSEO",
+  "zh_oneliner": "接上 Search Console 就能自动挖词、写长文并定时发布到 WordPress 的 AI SEO 写手。",
+  "zh_title": "ChimpSEO"
  },
  "https://chinamaxxing.site": {
   "en_oneliner": "A free browser gacha game for drawing and collecting Simplified Chinese characters.",
@@ -13702,6 +13720,12 @@
   "en_title": "Show HN: OpenPeaks – hourly snow conditions for BC and Rockies ski hills",
   "zh_oneliner": "查 BC 省和落基山各大雪场的逐小时雪况：各海拔降雪、雪线、风速和实时天气，出发前先挑个雪好的山。",
   "zh_title": "OpenPeaks 滑雪雪况查询"
+ },
+ "https://openpencil.dev/?ref=producthunt": {
+  "en_oneliner": "An open-source design editor that opens Figma files natively, with a cloud version that needs no install and supports live collaboration via shared links.",
+  "en_title": "OpenPencil",
+  "zh_oneliner": "开源设计编辑器，能直接打开 Figma 文件编辑，云端版不用安装、分享链接就能多人协作。",
+  "zh_title": "OpenPencil"
  },
  "https://openprofit.dev": {
   "en_oneliner": "Read revenue and costs from provider APIs and see profit by product.",
