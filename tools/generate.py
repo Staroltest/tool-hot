@@ -3030,6 +3030,24 @@ BLOCKED_URLS = {
     "https://www.opami.ai/",
     "https://opami.ai",
     "https://opami.ai/",
+    # 2026-12-07 18:37 CST 轮日归档自查补封（browser.open 实测确认）：
+    # SubQ Savant（subq.ai/introducing-subq-savant）是推理模型的发布
+    # 博文：通篇介绍 4M 上下文、评测分数与定价，没有能直接用的工具；
+    # 文章页按“不收文章”拦。只拦这一条精确链接，不封 subq.ai 整个域名
+    "https://subq.ai/introducing-subq-savant?ref=producthunt",
+    "https://subq.ai/introducing-subq-savant",
+    # 2026-12-07 18:37 CST 轮日归档自查补封（browser.open 实测确认）：
+    # Postproxy Ads（postproxy.dev/product/ads）是跨六家广告平台的
+    # REST API + MCP：须写代码接入才能用，站上没有能直接用的工具；
+    # 纯 API 平台按 11-18 清理口径拦。只拦这一条精确链接
+    "https://postproxy.dev/product/ads/?ref=producthunt",
+    "https://postproxy.dev/product/ads",
+    # 2026-12-07 18:37 CST 轮日归档自查补封（browser.open 实测确认）：
+    # Alesia（getalesia.com）是设备端 AI 防火墙代理（"runs on your
+    # device"、"One agent on every device"），须下载安装到设备上才能用，
+    # 不是浏览器里能直接用的工具。只拦这一条精确链接
+    "https://getalesia.com/en?ref=producthunt",
+    "https://getalesia.com/en",
     # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Headstart（tech-dex.github.io/headstart）是学画画的互动教程站
     # （透视、头发、五官等分课指南，可旋转的 3D 模型只是教学配图），
