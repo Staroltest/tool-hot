@@ -23038,5 +23038,11 @@
   "en_title": "PickFathom – Spec-first monitor finder with explicit unknowns",
   "zh_oneliner": "按你的规格要求找显示器，拿不准的地方直接标出来，不瞎猜。",
   "zh_title": "PickFathom：按规格找显示器"
+ },
+ "https://shmulc8.github.io/hacker-blink": {
+  "en_title": "Show HN: Hacker Blink – Browse Hacker News by Blinking",
+  "en_oneliner": "A Hacker News reader you steer by blinking: your webcam catches each blink to flip stories, the video never leaves your browser, and the spacebar works as a stand-in blink.",
+  "zh_title": "Show HN：Hacker Blink，眨眼浏览 Hacker News",
+  "zh_oneliner": "靠眨眼翻页的 Hacker News 阅读器，摄像头捕捉眨眼切换帖子，视频不出浏览器，空格键也能模拟眨眼。"
  }
 }
