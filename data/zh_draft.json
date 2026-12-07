@@ -22816,5 +22816,11 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://adviora.ai": {
+  "zh_title": "Adviora",
+  "zh_oneliner": "查 Google AI 概览、ChatGPT 等 AI 引擎如何评价你的产品，按优先级列出修复清单的 AI 搜索可见度工具。",
+  "en_title": "Adviora",
+  "en_oneliner": "An AI search visibility tool that checks how Google AI Overviews, ChatGPT and other AI engines describe your products, then ranks the fixes by priority."
  }
 }

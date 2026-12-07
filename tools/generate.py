@@ -3007,6 +3007,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-07 21:37 CST 轮热点榜自查补封：Foobar vs. the DEA
+    # （restless-forge.dev/games/foobar-vs-the-dea）是 1996 年 Mac 射击
+    # 游戏的浏览器重制版，纯游戏，按游戏口径一律拦；标题门同步加
+    # "shooter" 规则（离线验过全库 7915 条，0 误伤）。只拦这一条精确
+    # 链接，不封整个域名
+    "https://restless-forge.dev/games/foobar-vs-the-dea",
     # 2026-12-07 18:07 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Touchpad Gesture（chautnus.github.io/touchpad-gesture-site）是
     # Windows 10/11 桌面应用（"For Windows 10/11 laptops"、"Available
@@ -6106,6 +6112,14 @@ def title_gate(*titles):
         # 标题含此写法 0 条——ClickerGamesHub 标题无空格写成一个词，
         # 标题门够不着，靠简介门与精确链接封禁兜底）
         if re.search(r"\bclicker\s+games?\b", low):
+            return False, "game_title"
+        # “shooter”（如“a 1996 Mac shooter rebuilt from its 68k code”、
+        # “a browser maze shooter”、“a tank shooter”）：射击类纯游戏，
+        # 按游戏口径一律拦；须在豁免之前拦（2026-12-07 21:37 CST 轮：
+        # Foobar vs. the DEA 已进热点榜；离线验过全库 7915 条，标题含
+        # shooter 共 5 条，全是纯游戏——AGI: Robots Awake、 BongBong、
+        # Bubble Shooter、Qake、Foobar，0 误伤）
+        if re.search(r"\bshooter\b", low):
             return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
