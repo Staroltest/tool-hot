@@ -5614,6 +5614,14 @@ BLOCKED_URLS = {
     # 拦；只拦这一条链接，不封域名
     "https://rudderwp.com",
     "https://www.rudderwp.com",
+    # 2026-12-08 06:07 CST 轮热点榜自查补封（浏览器实测确认）：
+    # Pelican on a bike（pelican-graph.pelican-graph-pages.workers.dev）
+    # 是把鹈鹕骑车梗图用图可视化库渲染成的互动演示页，站方自述
+    # every point is a node，访客只能拖拽旋转、点鹈鹕/铃铛/天空，
+    # 没有转换、生成、编辑、计算等工具功能，不是能直接用的工具网
+    # 站，按“只收工具网站”口径拦；只拦这一条精确链接，不封整个
+    # workers.dev 域名
+    "https://pelican-graph.pelican-graph-pages.workers.dev",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
