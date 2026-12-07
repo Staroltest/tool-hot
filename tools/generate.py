@@ -568,6 +568,11 @@ BLOCKED_DOMAINS = {
     # 浏览器扩展按标准一律不收
     # （2026-11-25 15:07 CST 轮：热点榜第 19 条混入，实测确认）
     "soniccaption.com",
+    # flowersml.com：Flowers Labs GPU 算力租赁售卖页（首页 "Supercomputers
+    # for your research"、按 $/gpu/hr 计价的 H100/B300 容量表），是卖算力
+    # 的服务售卖页，站上没有点开能用的浏览器工具，按“售卖页不收”拦
+    # （2026-12-08 05:07 CST 轮：热点榜第 19 条混入，浏览器实测确认）
+    "flowersml.com",
     # devglobaljobs.com：全球招聘平台（按国家城市找工作、远程与签证岗、
     # 可免费发帖），是招聘职位目录不是能直接用的工具
     # （2026-11-25 15:07 CST 轮：当日时间线混入，实测确认）
@@ -5752,6 +5757,13 @@ def tool_gate(url):
             return False, "blocked_domain"
     segs = [s.lower() for s in u.path.split("/") if s]
     if any(s in ARTICLE_PATH_SEGMENTS for s in segs):
+        return False, "article_path"
+    # "how-to-xxx" 形 slug：路径段以 how-to- 开头的几乎全是教程/指南类
+    # 文章（2026-12-08 05:07 CST 轮：therawlogs.com/how-to-master-sales-
+    # in-the-shortest-time 是销售长文却进了热点榜第 14 条；离线验过全库
+    # 8027 条历史条目，含 how-to- 前缀段的共 56 条，只多拦这一条，其余
+    # 55 条早已被其他规则拦下，0 误伤）
+    if any(s.startswith("how-to-") for s in segs):
         return False, "article_path"
     # 文档/API 参考页：API 文档、开发者文档不是能直接用的工具站
     if any(s in DOC_PATH_SEGMENTS for s in segs):
