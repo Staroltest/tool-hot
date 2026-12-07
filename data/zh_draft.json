@@ -22696,5 +22696,17 @@
   "zh_title": "PDF 转 Markdown",
   "zh_oneliner": "把 PDF 在线转成 Markdown，标题、列表和链接都保留，不用上传、不用注册，复制或下载都行。",
   "en_oneliner": "Convert PDF to Markdown free in your browser, keeping headings, lists, and links — no upload, no sign-up."
+ },
+ "https://audioclear.app": {
+  "en_oneliner": "Upload a recording or a video link and let AI remove noise, enhance vocals, or split a song into separate stems — listen to the result right in your browser.",
+  "en_title": "AudioClear",
+  "zh_oneliner": "上传录音或视频链接，AI 帮你降噪、增强人声，还能把歌曲拆成独立音轨，直接在浏览器里试听结果。",
+  "zh_title": "AudioClear：AI 音频清理、降噪与分轨"
+ },
+ "https://firstrun.milaad.net/?ref=producthunt": {
+  "en_oneliner": "Upload screenshots or a recording of your onboarding flow and get an AI audit that maps friction screen by screen, with ranked experiments and a tracking plan — running on your own Claude plan.",
+  "en_title": "FirstRun",
+  "zh_oneliner": "上传新手引导的截图或录屏，AI 逐屏标出卡点并给出改进实验与埋点方案，跑在你自己的 Claude 套餐上。",
+  "zh_title": "FirstRun：AI 新手引导体验审计"
  }
 }

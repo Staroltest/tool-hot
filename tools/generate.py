@@ -2554,6 +2554,20 @@ BLOCKED_DOMAINS = {
     # 用的工具（2026-12-07 11:07 CST 轮：已混入当日时间线，browser.open 实测确认）
     "anonymath.ai",
     "www.anonymath.ai",
+    # venturenews.fyi：创投融资新闻聚合站（"Hacker News for funding
+    # rounds"，首页全是融资新闻标题与投票链接），是新闻站不是能直接
+    # 用的工具（2026-12-07 16:07 CST 轮：已混入当日时间线，browser.open 实测确认）
+    "venturenews.fyi",
+    # morrowos.com：AI 智能体平台营销页（须预约 15 分钟演示接入，站内
+    # 只有演示申请与产品介绍，没有访客点开能直接用的工具；另提供本地
+    # 与自托管部署），与 webless.ai、evon.tr 同类（2026-12-07 16:07 CST 轮：
+    # 已混入精选，browser.open 实测确认）
+    "morrowos.com",
+    # muzychenko.net：Virtual Audio Cable（Windows 音频驱动）的官网，
+    # 整站围绕须下载安装的 Windows 驱动产品（支持 Win XP–11），不是
+    # 浏览器里能直接用的工具（2026-12-07 16:07 CST 轮：已混入当日归档，
+    # browser.open 实测确认）
+    "muzychenko.net",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -5339,6 +5353,17 @@ BLOCKED_URLS = {
     "https://www.rankkiwi.com",
     "https://frangi.ai",
     "https://www.frangi.ai",
+    # 2026-12-07 16:07 CST 轮精选自查补封（browser.open 实测确认）：
+    # HelpRange MCP Server（helprange.com/mcp-server）只是 MCP 接入
+    # 说明页（把 URL 粘贴进 Claude/ChatGPT/Cursor，再登录授权），页上
+    # 没有访客点开能直接用的工具功能；与 voicehook.ai、Ladder 同类
+    # （须在别的平台内打开，不是独立的工具网站）；只拦 /mcp-server
+    # 这一条精确链接，不封 helprange.com 整个域名（HelpRange 数据室
+    # 本身是浏览器里能用的工具站，带 ref 参数与不带参数两种形式都拦）
+    "https://www.helprange.com/mcp-server?ref=producthunt",
+    "https://www.helprange.com/mcp-server",
+    "https://helprange.com/mcp-server?ref=producthunt",
+    "https://helprange.com/mcp-server",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
