@@ -22930,5 +22930,11 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://laskins.fi": {
+  "en_title": "Laskins",
+  "en_oneliner": "A free Finnish online calculator that runs in the browser: standard mode for everyday math, scientific mode with trig, logarithms and powers, plus around 140 themed mini-calculators.",
+  "zh_title": "Laskins：免费在线科学计算器",
+  "zh_oneliner": "免安装的芬兰语在线计算器，标准模式算日常账目，科学模式支持三角函数、对数与幂运算，站内还有约 140 个专题小计算器。"
  }
 }
