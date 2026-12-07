@@ -22276,5 +22276,11 @@
     "en_oneliner": "Paste your access log and see how much bandwidth and server cost AI crawlers are eating.",
     "zh_title": "Bot Bill Check：算算 AI 爬虫吃了你多少流量",
     "zh_oneliner": "把网站访问日志粘贴进去，它会算出 AI 爬虫消耗了你多少带宽和服务器成本。"
+  },
+  "https://kohortly.com": {
+    "en_title": "Kohortly",
+    "en_oneliner": "A cohort-based training platform that runs programmes, courses, live sessions, community, payments and certificates in one place, under your own brand.",
+    "zh_title": "Kohortly：同期制培训课程管理平台",
+    "zh_oneliner": "给培训机构用的同期制课程平台，招生、课程、直播、社群、收费和证书都管起来，还能挂自己的品牌和域名。"
   }
 }
