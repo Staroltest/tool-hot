@@ -22492,5 +22492,23 @@
   "en_title": "Versabot Pitch Pages",
   "zh_oneliner": "粘贴目标客户的网址，它先做出聊天助手、潜在客户与广告图，再把成品页发给对方看。",
   "zh_title": "Versabot Pitch：先把活干出来再谈客户"
+ },
+ "https://roommakeover.io": {
+  "en_title": "RoomMakeover",
+  "en_oneliner": "Upload a photo of your room and get a photorealistic redesign in about 30 seconds, with your furniture and layout kept in place — preview the new look before spending on paint or furniture.",
+  "zh_title": "RoomMakeover：AI 房间改造，家具原地不动",
+  "zh_oneliner": "上传一张房间照片，30 秒左右得到一张写实风格的新设计，家具和布局都留在原位，刷漆换家具之前先看效果。"
+ },
+ "https://dreamlux.ai": {
+  "en_title": "Dreamlux",
+  "en_oneliner": "Turn text, images, or templates into polished short videos right in your browser — no camera, no editor, no install, and no watermark on the result.",
+  "zh_title": "Dreamlux：在线 AI 视频生成，无水印",
+  "zh_oneliner": "在浏览器里把文字、图片或模板变成精致短视频，不用相机、不用剪辑软件，也不用装任何东西，生成结果没有水印。"
+ },
+ "https://pdftranslate.io": {
+  "en_title": "PDFTranslate",
+  "en_oneliner": "Translate native or scanned PDFs online while keeping the original layout intact, with a bilingual version available — upload, pick a language, done.",
+  "zh_title": "PDFTranslate：翻译 PDF，版式原样保留",
+  "zh_oneliner": "在线翻译原生或扫描版 PDF，译完版式和原文件一样，还能出双语对照版，上传选语言就能用。"
  }
 }
