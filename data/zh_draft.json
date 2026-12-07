@@ -22474,5 +22474,23 @@
   "zh_oneliner": "用 FLUX 3 Klein 生成和编辑图片，支持最多 10 张参考图，是独立的图像生成编辑工作台。",
   "en_title": "FLUX 3 Klein Image Generator & Editor",
   "en_oneliner": "Generate and edit images with FLUX 3 Klein, using up to 10 reference images in an independent image workspace."
+ },
+ "https://memeparade.com": {
+  "en_oneliner": "Turn 1–2 photos into a trending TikTok or Reels meme video, with a free static meme maker right in the browser.",
+  "en_title": "Meme Parade",
+  "zh_oneliner": "上传一两张照片就能生成当周流行的短视频梗，还附免费的静态梗图制作器，无水印导出成片。",
+  "zh_title": "Meme Parade：AI 梗图视频生成器"
+ },
+ "https://hackthenews.app": {
+  "en_oneliner": "An AI-powered reader for Hacker News and Lobste.rs with summaries, keyboard navigation and saved stories.",
+  "en_title": "HackTheNews.app",
+  "zh_oneliner": "用 AI 摘要重读 Hacker News 与 Lobste.rs，支持键盘浏览与收藏，刷技术新闻更快。",
+  "zh_title": "HackTheNews：AI 驱动的 Hacker News 阅读器"
+ },
+ "https://www.versabot.co/pitch": {
+  "en_oneliner": "Paste a business's website and it does a first round of real work — a chat assistant, leads and an ad image — ready to send.",
+  "en_title": "Versabot Pitch Pages",
+  "zh_oneliner": "粘贴目标客户的网址，它先做出聊天助手、潜在客户与广告图，再把成品页发给对方看。",
+  "zh_title": "Versabot Pitch：先把活干出来再谈客户"
  }
 }

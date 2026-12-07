@@ -2954,6 +2954,15 @@ BLOCKED_EXACT = {
     # 泄漏；整站就是这一个游戏，根域与 www 一起封
     "fishwrangler.com",
     "www.fishwrangler.com",
+    # 2026-12-07 12:37 CST 轮时间线自查补封（browser.open 实测确认）：
+    # Beeswax（beeswax.getflourish.org）是 Android 应用（把手机变成功能机
+    # 的应用锁），须经 ADB 安装并设为设备所有者才能用，站上有 Download
+    # 区块与应用包签名校验，不是浏览器里能直接用的工具；按“桌面/手机
+    # 应用、须下载安装的不收”封禁。漏网原因：标题 "Show HN: Effective
+    # Android Dumbphone" 不露安装痕迹，实测信号也拦不住，属语义泄漏；
+    # 整站就是这一个应用的落地页，封该 host
+    "beeswax.getflourish.org",
+    "www.beeswax.getflourish.org",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
