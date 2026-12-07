@@ -5301,6 +5301,44 @@ BLOCKED_URLS = {
     # henryspeiser.com 整个域名
     "https://www.henryspeiser.com/projects/custom-rocket",
     "https://henryspeiser.com/projects/custom-rocket",
+    # 2026-12-07 15:07 CST 轮当日归档自查补封（首页标题/描述自述确认）：
+    # ReactionTime（29 个反应力小游戏）、I Know Your Age Game（猜年龄
+    # 游戏）、Daily Game Online（每日游戏站）、Games Like Krillion
+    # （找同类游戏的游戏站）、GameNightWords（游戏夜文字游戏）、
+    # Daily Quiz Hub（每日问答游戏站）、Poople（每日单词阶梯游戏）
+    # 七条全是纯游戏，按游戏口径一律拦；Strands Today 是 NYT 文字游
+    # 戏 Strands 的每日提示/答案站，内容全系游戏本身，按游戏口径拦；
+    # GENRYU Fortune Shrine（幻龍）是星座运势＋御神签占卜娱乐站，
+    # 不是能直接用的工具，按“只收工具网站”口径拦；PXRES 是像素图
+    # 素材下载站（浏览＋下载 PNG 素材包，无交互工具功能），与三视库
+    # 同类，按“只收工具网站”口径拦；RankKiwi 自述是 Chrome 扩展
+    # （Free Chrome extension），按“浏览器扩展一律拦”口径拦；
+    # Frangi AI 是面向酒店的 AI 客服代理 B2B 售卖页，访客在站上用不
+    # 了任何工具，按“不收售卖页”口径拦；各条只拦精确链接，不封域名
+    "https://reactiontime.io",
+    "https://www.reactiontime.io",
+    "https://iknowyouragegame.com",
+    "https://www.iknowyouragegame.com",
+    "https://dailygameonline.com",
+    "https://www.dailygameonline.com",
+    "https://gameslikekrillion.me",
+    "https://www.gameslikekrillion.me",
+    "https://gamenightwords.com",
+    "https://www.gamenightwords.com",
+    "https://dailyquizhub.com",
+    "https://www.dailyquizhub.com",
+    "https://poople.run",
+    "https://www.poople.run",
+    "https://www.strands.today",
+    "https://strands.today",
+    "https://genryuikemoto.com",
+    "https://www.genryuikemoto.com",
+    "https://www.pxres.com",
+    "https://pxres.com",
+    "https://rankkiwi.com",
+    "https://www.rankkiwi.com",
+    "https://frangi.ai",
+    "https://www.frangi.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
