@@ -22870,5 +22870,47 @@
     "zh_oneliner": "回答几个关于肤色、发色的问题，就能测出属于你的四季色彩，挑衣服、化彩妆时照着配色方案来就行。",
     "en_title": "Color Analysis",
     "en_oneliner": "Answer a few questions about your skin tone and hair color to find your seasonal color palette — a handy reference for choosing clothes and makeup shades."
+  },
+  "https://truvisits.app": {
+    "zh_title": "TruVisits：只统计真人访问的隐私优先网站分析",
+    "zh_oneliner": "不追踪个人身份，只数真人访问，轻量又注重隐私的网站流量分析工具。",
+    "en_title": "TruVisits: Privacy-First Web Analytics That Only Counts Human Visits",
+    "en_oneliner": "A lightweight, privacy-focused web analytics tool that counts real human visits without tracking personal identities."
+  },
+  "https://logo.im": {
+    "zh_title": "Logo.im：边打字边生成 Logo 设计",
+    "zh_oneliner": "输入文字即刻生成 Logo 方案，打字过程就是设计过程，灵感来得很快。",
+    "en_title": "Logo.im: Create Logo Designs as You Type",
+    "en_oneliner": "Type text and instantly get logo designs — the typing itself becomes the design process, so ideas come fast."
+  },
+  "https://revey.app/en": {
+    "zh_title": "Revey：靠做任务才能关掉的赖床闹钟",
+    "zh_oneliner": "专治赖床的任务型闹钟，起床后必须完成小任务才能停下，想赖也赖不成。",
+    "en_title": "Revey: A Mission-Based Alarm Clock for Heavy Sleepers",
+    "en_oneliner": "An alarm clock built for heavy sleepers — you must complete small missions after waking up before it lets you turn it off."
+  },
+  "https://tokentinder.com": {
+    "zh_title": "TokenTinder：像刷 Tinder 一样刷 Meme 币",
+    "zh_oneliner": "左右滑动浏览 Robinhood 链上的 Meme 币，找币也能像刷交友软件一样上瘾。",
+    "en_title": "TokenTinder: Tinder for Meme Coins on the Robinhood Chain",
+    "en_oneliner": "Swipe left or right through meme coins on the Robinhood chain — discovering tokens feels just like a dating app."
+  },
+  "https://www.goccio.co.uk": {
+    "zh_title": "Goccio：每款精品咖啡都配专属冲泡配方",
+    "zh_oneliner": "精选的精品咖啡，每一款都附上专属冲泡配方，按方子冲就能喝到店里那杯的味道。",
+    "en_title": "Goccio: Specialty Coffee, Each with Its Own Brew Recipe",
+    "en_oneliner": "A curated specialty coffee shop where every bean comes with its own brew recipe, so you can recreate the café cup at home."
+  },
+  "https://affinix.bio": {
+    "zh_title": "Affinix：在浏览器里实时跑药理学微分方程引擎",
+    "zh_oneliner": "不用装任何软件，打开浏览器就能实时模拟药理学微分方程，科研和教学都方便。",
+    "en_title": "Affinix: A Real-Time Pharmacology ODE Engine in the Browser",
+    "en_oneliner": "A real-time pharmacology ODE engine that runs entirely in your browser — no installation needed for research or teaching."
+  },
+  "https://indexerpro.net": {
+    "zh_title": "IndexerPro：让反向链接尽快被搜索引擎抓取",
+    "zh_oneliner": "专治外链迟迟不被收录，帮你把反向链接尽快推给搜索引擎爬取。",
+    "en_title": "IndexerPro: Get Your Backlinks Crawled Faster",
+    "en_oneliner": "Built for backlinks that never get crawled — it pushes your links to search engines so they get indexed sooner."
   }
 }
