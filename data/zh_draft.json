@@ -11477,6 +11477,12 @@
   "zh_oneliner": "不用 Cookie 也能看清网站流量与来源，数据只存欧盟、不用征得访客同意，轻量好装的隐私友好统计工具。",
   "zh_title": "Kindstats：无 Cookie 的隐私友好网站分析，数据全在欧盟"
  },
+ "https://kineviz.com/investigations": {
+  "en_oneliner": "Pin a name, email or phone number to the canvas and follow the links to the whole case, with a timeline, map and checkable case graph in one place.",
+  "en_title": "Show HN: Kineviz, AI powered link analysis for investigations",
+  "zh_oneliner": "把人名、邮箱或电话钉在画布上，顺着关联一路追到整起案件，时间线、地图与可核查的结案图一次成型。",
+  "zh_title": "Show HN：Kineviz，AI 驱动的调查线索关联分析"
+ },
  "https://kinlorai.com": {
   "en_oneliner": "Make AI images and videos in your browser with templates and free media tools, no app-switching needed.",
   "en_title": "KinlorAI",
@@ -19366,6 +19372,12 @@
   "en_title": "When Is School Out – school calendars for 223 U.S. districts",
   "zh_oneliner": "查美国 223 个学区的开学日、结课日与假期安排，家长排假一眼就能对上。",
   "zh_title": "When Is School Out：美国学区放假日历查询"
+ },
+ "https://wheretoretire.app": {
+  "en_oneliner": "Enter your savings, age and country and a map shows where your money could last a lifetime, with lifestyle and pension assumptions you can tune.",
+  "en_title": "Show HN: A map of where your savings would last a lifetime",
+  "zh_oneliner": "输入存款、年龄和居住国，地图立刻告诉你这笔钱够在哪些地方安度一生，还能按生活方式和养老金细调假设。",
+  "zh_title": "Show HN：Where to Retire，存款够在哪些地方过一辈子"
  },
  "https://whiboard.com": {
   "en_oneliner": "Describe an idea in plain words and let AI draw the flowchart, mind map, or system diagram, then keep editing it live with your team on the same board.",

@@ -3009,6 +3009,41 @@ BLOCKED_EXACT = {
     # 整站就是这一个应用的落地页，封该 host
     "beeswax.getflourish.org",
     "www.beeswax.getflourish.org",
+    # 2026-12-08 03:37 CST 轮热点榜/时间线自查补封（browser.open 实测确认）：
+    # Rice Purity Test（puritytestlab.com）是 100 题纯洁度测试问卷
+    # （校园 checklist + 五维雷达评分），属问卷/人格测试类语义泄漏，
+    # 不是拿来做事的工具；整站就是各版本纯洁度测试，根域与 www 一起封；
+    # 标题门同步加 "purity test" 规则（离线验过全库 8012 条，只多拦
+    # 这一条，0 误伤）
+    "puritytestlab.com",
+    "www.puritytestlab.com",
+    # 2026-12-08 03:37 CST 轮时间线自查补封（browser.open 实测确认）：
+    # defyallchallenges.com 是一篇个人故事散文页（2007 年微软 T 恤上的
+    # 失效 campaign 链接被作者注册），整页是叙事文章、没有能直接用的
+    # 工具；按“不收文章”封禁；整站就是这一篇文章，根域与 www 一起封
+    "defyallchallenges.com",
+    "www.defyallchallenges.com",
+    # 2026-12-08 03:37 CST 轮时间线自查补封（browser.open 实测确认）：
+    # BLACKMETAL（blackmetal.tech）是“AI 工程游戏工厂”：Gigawatt、
+    # Spike、Grid 等全是学工程的模拟游戏，整站是游戏目录页，没有工具
+    # 属性；按游戏口径（纯游戏一律拦）封禁；标题门同步加 "sim games"
+    # 规则（离线验过全库 8012 条，只多拦这一条，0 误伤）
+    "blackmetal.tech",
+    "www.blackmetal.tech",
+    # 2026-12-08 03:37 CST 轮时间线自查补封（browser.open 实测确认）：
+    # TopX.deals（topx.deals）是 X 上折扣帖的聚合前页（"a Techmeme-style
+    # front page for deals trending on X"），访客只能浏览折扣资讯、点
+    # 出站外购买，站上没有能直接用的工具；按“不收新闻/资讯聚合”封禁；
+    # 整站就是这一个折扣前页，根域与 www 一起封；标题门同步加
+    # "front page for" 规则（离线验过全库 8012 条，只多拦这一条，0 误伤）
+    "topx.deals",
+    "www.topx.deals",
+    # 2026-12-08 03:37 CST 轮时间线自查补封（browser.open 实测确认）：
+    # Goodgroup（goodgroup.team）是基于人格科学的团队角色测评产品
+    # （12 分钟人格问卷 + 团队报告），属人格测试类语义泄漏，不是拿来
+    # 做事的工具；整站就是这一个测评产品，根域与 www 一起封
+    "goodgroup.team",
+    "www.goodgroup.team",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -3018,6 +3053,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-08 03:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Language T（generalinformationtheory.com/lt/language-t.html）是
+    # 一篇介绍人工语言 T 的理论文章页（通篇讲理论框架与发表受阻经历），
+    # 页上没有能直接用的工具，真正能用的解析器在 GitHub 上（须下载），
+    # 按“不收文章”拦。只拦这一条精确链接，不封整个域名
+    "https://generalinformationtheory.com/lt/language-t.html",
+    "https://generalinformationtheory.com/lt/language-t.html/",
+    "https://www.generalinformationtheory.com/lt/language-t.html",
     # 2026-12-08 02:37 CST 轮热点榜自查补封（curl 实测确认）：
     # GameMog（gamemog.com/create）是“描述一个地方、生成一个开放世界
     # 赛车游戏”的纯游戏站（赛道、对手、障碍、排行榜、街机世界），没有
@@ -6123,6 +6166,26 @@ _TITLE_BLOCK_RES = [
         # 浏览器实测确认是学习平台；离线验过全库 5612 条在库条目，只拦
         # 这一条，0 误伤；域名门同步封 damn.academy）
         r"\bopen source course\b",
+        # “purity test”（如“Rice Purity Test Average Score”）：纯洁度测试
+        # 是问卷/人格测试，答题得一个分数，不是拿来做事的工具，网页工具
+        # 标题里不会出现
+        # （2026-12-08 03:37 CST 轮：Rice Purity Test 已进热点榜，
+        # browser.open 实测确认是 100 题问卷测试站；离线验过全库 8012 条，
+        # 只多拦这一条，0 误伤；域名门同步封 puritytestlab.com）
+        r"\bpurity\s+test\b",
+        # “sim games”（如“Show HN: Slop sim games for learning stuff”）：
+        # 模拟游戏是游戏类型自述，网页工具标题里不会出现
+        # （2026-12-08 03:37 CST 轮：BLACKMETAL 工程模拟游戏目录已进
+        # 时间线，browser.open 实测确认全站是游戏；离线验过全库 8012 条，
+        # 只多拦这一条，0 误伤；域名门同步封 blackmetal.tech）
+        r"\bsim\s+games?\b",
+        # “front page for”（如“a Techmeme-style front page for deals
+        # trending on X”）：标题自认是某类内容的前页/聚合页，是资讯聚合
+        # 不是能直接用的工具，网页工具标题里不会这样写
+        # （2026-12-08 03:37 CST 轮：TopX.deals 折扣聚合前页已进时间线，
+        # browser.open 实测确认是 X 折扣帖聚合；离线验过全库 8012 条，
+        # 只多拦这一条，0 误伤；域名门同步封 topx.deals）
+        r"\bfront\s+page\s+for\b",
     )
 ]
 
