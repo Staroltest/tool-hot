@@ -22438,5 +22438,41 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+ },
+ "https://podgenerator.app": {
+  "zh_title": "POD 设计生成器",
+  "zh_oneliner": "为 T 恤、帆布袋和海报生成按需打印图案，组合艺术风格、批量出变体、去背景，导出可直接上印的 PNG。",
+  "en_title": "POD Design Generator",
+  "en_oneliner": "Generate print-on-demand designs for T-shirts, totes and posters — mix art styles, create variations, remove backgrounds and export print-ready PNGs."
+ },
+ "https://outfitcheck.pro": {
+  "zh_title": "Outfit Check 穿搭评分",
+  "zh_oneliner": "上传全身穿搭照，AI 立刻打出百分制风格评分，从合身度和配色等五个维度点评，并给出针对场合的搭配建议。",
+  "en_title": "Outfit Check",
+  "en_oneliner": "Upload a full-length outfit photo for an instant AI style score out of 100, with a five-point fit and color breakdown and practical styling tips for your occasion."
+ },
+ "https://rmbgnoise.com": {
+  "zh_title": "RMBG Noise 音视频降噪",
+  "zh_oneliner": "给音视频去噪、人声分离、提升语音清晰度，附真实对比示例，帮你为录音挑到合适的处理方式。",
+  "en_title": "RMBG Noise",
+  "en_oneliner": "Clean noisy audio and video, separate vocals from music, or sharpen speech clarity, with real examples to help pick the right treatment for your recording."
+ },
+ "https://gemtranscribe.com": {
+  "zh_title": "Gem Transcribe 语音转文字",
+  "zh_oneliner": "用 Gemini 3.5 把音频和视频转成文字，支持说话人区分、时间戳和 85 种以上语言，可导出 TXT、SRT、VTT。",
+  "en_title": "Gem Transcribe",
+  "en_oneliner": "Transcribe audio and video to text with Gemini 3.5 — speaker labels, timestamps, 85+ languages, and TXT, SRT and VTT export."
+ },
+ "https://wanvideogen.com": {
+  "zh_title": "WanVideoGen 视频生成",
+  "zh_oneliner": "用 Wan 3.0 从文字、图片、关键帧、音频甚至网页生成电影感短片，480P 到 1080P、2 到 30 秒任选。",
+  "en_title": "WanVideoGen",
+  "en_oneliner": "Generate cinematic clips with Wan 3.0 from text, images, keyframes, audio or a webpage, in 480P to 1080P and 2–30 seconds."
+ },
+ "https://flux3klein.app": {
+  "zh_title": "FLUX 3 Klein 图像生成与编辑",
+  "zh_oneliner": "用 FLUX 3 Klein 生成和编辑图片，支持最多 10 张参考图，是独立的图像生成编辑工作台。",
+  "en_title": "FLUX 3 Klein Image Generator & Editor",
+  "en_oneliner": "Generate and edit images with FLUX 3 Klein, using up to 10 reference images in an independent image workspace."
  }
 }
