@@ -1763,6 +1763,12 @@
   "zh_oneliner": "智能路由 LLM 评测任务，用十分之一的成本跑完同样的基准测试。",
   "zh_title": "BenchmarkRouter：十分之一成本跑 LLM 评测"
  },
+ "https://benchmarksocials.com?ref=smollaunch": {
+  "en_oneliner": "Track competitors' social media and learn why their posts worked, plus what people say about your brand on Reddit and Quora.",
+  "en_title": "Benchmark Socials",
+  "zh_oneliner": "盯着竞品的社媒表现，讲清楚哪条内容为什么火，自家品牌在 Reddit 和 Quora 上被怎么议论也一并看到。",
+  "zh_title": "Benchmark Socials：看懂竞品社媒爆款背后的原因"
+ },
  "https://benchpdf.com": {
   "en_oneliner": "Convert and redact PDFs in your browser — nothing gets uploaded.",
   "en_title": "BenchPDF",
@@ -10289,6 +10295,12 @@
   "zh_oneliner": "把网页里的加载动画、过渡效果逐帧截下来比对，动效坏了在合并代码前就能发现。",
   "zh_title": "Happo 动画测试"
  },
+ "https://happy-wan.tv/?ref=smollaunch": {
+  "en_oneliner": "Turn text or photos into up to 45-second 1080p HD videos with native audio, free to try with starter credits.",
+  "en_title": "HappyWan",
+  "zh_oneliner": "输入文字或上传照片就能生成最长 45 秒的 1080p 高清视频，还自带原生音频，免费额度就能先试一把。",
+  "zh_title": "HappyWan：AI 视频生成，最长 45 秒带原声"
+ },
  "https://happywan.co?ref=smollaunch": {
   "en_oneliner": "An AI video generation platform — feed it text or images and watch them move.",
   "en_title": "Happy Wan: AI video generation",
@@ -11356,6 +11368,12 @@
   "en_title": "Kahrbon",
   "zh_oneliner": "访客管理与会议智能平台：大堂签到、到访提醒、会议室看板和 Teams 会议记录集成在一个平台里。",
   "zh_title": "Kahrbon"
+ },
+ "https://kallo.me?ref=smollaunch": {
+  "en_oneliner": "Share a link people can call you on — your phone number stays private, and you can switch the link off anytime.",
+  "en_title": "kallo.me",
+  "zh_oneliner": "生成一个专属通话链接发给别人，对方点开就能打给你，全程不用暴露手机号，还能随时关掉。",
+  "zh_title": "kallo.me：给别人一个能打通你的链接，不用给手机号"
  },
  "https://kamero.ai": {
   "en_oneliner": "Event guests take a selfie and instantly find their own photos, instead of scrolling through hundreds of group shots.",
@@ -16054,6 +16072,12 @@
   "en_title": "Show HN: SecURL, see where a link goes before you open it",
   "zh_oneliner": "粘贴一条可疑链接，先看清它最终跳转到哪里再决定点不点，防钓鱼的小帮手。",
   "zh_title": "SecURL：点开链接前，先看它通向哪里"
+ },
+ "https://seedance-3.com/?ref=smollaunch": {
+  "en_oneliner": "Generate videos from text or images with native 4K, multi-shot storytelling, and native audio — sign up free and start creating.",
+  "en_title": "Seedance 3.0",
+  "zh_oneliner": "用文字或图片生成视频，支持原生 4K、多镜头叙事和原生音频，免费注册就能开始创作。",
+  "zh_title": "Seedance 3.0：AI 视频生成，支持 4K 与多镜头"
  },
  "https://seedance25.tv?ref=smollaunch": {
   "en_oneliner": "Seedance 2.5 video generation online — images, video, audio and text combined into cinematic clips.",
@@ -22066,6 +22090,12 @@
   "en_title": "Talyn",
   "zh_oneliner": "在并行的云端沙箱里同时跑 Claude Code 和 Codex，多个 AI 编程助手一起干活。",
   "zh_title": "Talyn：并行跑多个 AI 编程智能体"
+ },
+ "https://www.teadifyz.ai/?ref=smollaunch": {
+  "en_oneliner": "Automate Google Ads and Meta Ads with AI — from campaign creation and targeting to optimization, analytics, and lead management in one dashboard.",
+  "en_title": "TEadifyz.ai",
+  "zh_oneliner": "用 AI 自动创建、定向和优化 Google 与 Meta 广告，投放效果和线索都能在同一个看板里管起来。",
+  "zh_title": "TEadifyz.ai：AI 自动跑 Google 与 Meta 广告"
  },
  "https://www.techpowerup.com/354863/samsung-sk-hynix-and-micron-fail-to-get-dram-antitrust-suit-dismissed": {
   "en_oneliner": "Samsung, SK Hynix, and Micron failed to get the DRAM antitrust lawsuit dismissed, so the case moves forward.",

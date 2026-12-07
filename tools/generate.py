@@ -174,6 +174,52 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # Goccio（goccio.co.uk）：精品咖啡售卖站（31975 款咖啡、按价格筛选、
+    # “before you buy”、My bags），核心是卖咖啡豆的商品目录，冲泡配方
+    # 只是商品附属信息；按“不收目录页、售卖页”拦（2026-12-08 04:37
+    # CST 轮：热点榜第 18 位混入，curl 实测确认）
+    "goccio.co.uk",
+    # TickerLayer（tickerlayer.com）：面向开发者的实时行情数据 API
+    # 平台（REST + WebSocket），站上没有能直接用的浏览器工具；按“不收
+    # 纯 API 平台”拦（2026-12-08 04:37 CST 轮：12-02 日归档复查，
+    # curl 实测确认）
+    "tickerlayer.com",
+    # Am I Posted（amiposted.me）：人工代查服务站（查 Tea 应用与
+    # AWDTSG 群组是否有人发帖，当天出书面报告、按次收费），是花钱请人
+    # 查的服务，不是点开能用的工具；与 getcruvo.com 同类（2026-12-08
+    # 04:37 CST 轮：12-02 日归档复查，curl 实测确认）
+    "amiposted.me",
+    # StartupMap.in：印度创业公司目录站（3232 家创业公司的可交互地图，
+    # 按城市、赛道、融资轮次筛选），本身只是可浏览的创业公司数据库，
+    # 没有能直接用的工具功能；按“不收目录页”拦，与 llmmodels.org
+    # 同类（2026-12-08 04:37 CST 轮：12-01 日归档复查，curl 实测确认）
+    "startupmap.in",
+    # VibLib（viblib.johnnys.page）：按情绪找书的图书数据库（来自
+    # r/BooksThatFeelLikeThis 的心情板与书单），本身只是可浏览的图书
+    # 数据库，没有能直接用的工具功能；按“不收目录页”拦，与
+    # llmmodels.org 同类（2026-12-08 04:37 CST 轮：当日时间线混入，
+    # curl 实测确认）
+    "viblib.johnnys.page",
+    # Motor Carrier Leads（motorcarrierleads.xyz）：货运承运商线索订阅
+    # 服务（每天早上邮件推送线索，299 美元/年，配看板 CRM），卖的是线
+    # 索数据订阅，不是点开能用的工具；按“不收售卖页”拦（2026-12-08
+    # 04:37 CST 轮：当日时间线混入，curl 实测确认）
+    "motorcarrierleads.xyz",
+    # Pluckett（pluckett.com）：1 分钟儿童独立性测评问卷（6–12 岁孩子
+    # 家长答题得出结论），属测评问卷类语义泄漏，不是拿来做事的工具；
+    # 与 goodgroup.team 人格测试同类（2026-12-08 04:37 CST 轮：当日
+    # 时间线混入，curl 实测确认）
+    "pluckett.com",
+    # UnoRouter（unorouter.com）：多模型 API 代理与 Key 分发服务（一个
+    # OpenAI 兼容 Key 接 GPT/Claude/Gemini 等，供 Janitor AI 等外部应用
+    # 调用），站上没有能直接用的浏览器工具；按“不收纯 API 平台”拦
+    # （2026-12-08 04:37 CST 轮：当日时间线混入，curl 实测确认）
+    "unorouter.com",
+    # SocialToAI（socialtoai.com）：面向 AI 智能体的社媒数据 API 与 MCP
+    # 服务器（18 个平台、按调用付费），纯 API 平台，站上没有能直接用的
+    # 浏览器工具；按“不收纯 API 平台”拦（2026-12-08 04:37 CST 轮：
+    # 当日时间线混入，curl 实测确认）
+    "socialtoai.com",
     # Cruvo（getcruvo.com）：人才招聘代办服务站（“Send us the brief.
     # Get a ranked long-list back in days”），访客只能发需求等对方回
     # 候选人名单，没有点开能直接用的工具；与 webless.ai、evon.tr 同类
