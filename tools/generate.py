@@ -3018,6 +3018,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-08 02:37 CST 轮热点榜自查补封（curl 实测确认）：
+    # GameMog（gamemog.com/create）是“描述一个地方、生成一个开放世界
+    # 赛车游戏”的纯游戏站（赛道、对手、障碍、排行榜、街机世界），没有
+    # 工具属性，按游戏口径一律拦；标题门同步加 "open-world game"
+    # 规则（离线验过全库 7998 条，只多拦这一条，0 误伤）。只拦这一条
+    # 精确链接，不封整个域名
+    "https://gamemog.com/create",
     # 2026-12-07 21:37 CST 轮热点榜自查补封：Foobar vs. the DEA
     # （restless-forge.dev/games/foobar-vs-the-dea）是 1996 年 Mac 射击
     # 游戏的浏览器重制版，纯游戏，按游戏口径一律拦；标题门同步加
@@ -6148,6 +6155,12 @@ def title_gate(*titles):
         # shooter 共 5 条，全是纯游戏——AGI: Robots Awake、 BongBong、
         # Bubble Shooter、Qake、Foobar，0 误伤）
         if re.search(r"\bshooter\b", low):
+            return False, "game_title"
+        # “open-world game”（如“Any US town as a story-driven open-world
+        # game”）：开放世界类纯游戏，按游戏口径一律拦；须在豁免之前拦
+        # （2026-12-08 02:37 CST 轮：GameMog 已进热点榜；离线验过全库
+        # 7998 条，只多拦 GameMog 这一条，0 误伤）
+        if re.search(r"\bopen-world\s+game\b", low):
             return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue

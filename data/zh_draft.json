@@ -3011,6 +3011,12 @@
   "zh_oneliner": "在线给图片换颜色，点一点就换，不用装修图软件。",
   "zh_title": "Color Changer：图片换色工具"
  },
+ "https://colorit.website?ref=smollaunch": {
+  "en_oneliner": "Paste your own website URL and preview 48 color palettes and 19 font pairings on your real page, then hand the finished theme to your coding tool.",
+  "en_title": "Colorit: Preview 48 Color Palettes on Your Real Website",
+  "zh_oneliner": "粘贴自己的网址，在真实页面上预览 48 套配色与 19 组字体搭配，挑中了直接交给编程工具落地。",
+  "zh_title": "Colorit：给你的网站换 48 套配色实时预览"
+ },
  "https://compress100.com": {
   "en_oneliner": "Compress JPG, PNG, WebP or GIF to 100KB or another size right in the browser — processing stays on your device, no account needed.",
   "en_title": "Compress100 – compress images to 100KB in the browser",
@@ -8501,6 +8507,12 @@
   "zh_oneliner": "输入自家店铺或竞品的广告，AI 帮你改写成能在 Meta 投放的图片和轮播广告，省下做图的时间。",
   "zh_title": "Figcel：把店铺和竞品广告变成 Meta 轮播广告"
  },
+ "https://fikata.com": {
+  "en_oneliner": "Plan your finances and retirement yourself without paying an advisor, mapping out saving, investing and your retirement timeline.",
+  "en_title": "Fikata: DIY Financial and Retirement Planner",
+  "zh_oneliner": "不用请理财顾问，自己动手规划财务和退休，算清攒钱、投资与退休时间表。",
+  "zh_title": "Fikata：自己动手做的财务与退休规划"
+ },
  "https://filemate.tools": {
   "en_oneliner": "32 free tools for PDF, images, text and developers that run entirely in your browser — no uploads, no sign-up.",
   "en_title": "Filemate Tools – 32 free online tools that run 100% in your browser",
@@ -8638,6 +8650,12 @@
   "en_title": "FirstRun",
   "zh_oneliner": "上传新手引导的截图或录屏，AI 逐屏标出卡点并给出改进实验与埋点方案，跑在你自己的 Claude 套餐上。",
   "zh_title": "FirstRun：AI 新手引导体验审计"
+ },
+ "https://firstthree.app": {
+  "en_oneliner": "Describe your app idea and get the first three prompts to hand to an AI builder, so you can ship a first version fast.",
+  "en_title": "FirstThree: Turn an App Idea into the First 3 Prompts for AI Builders",
+  "zh_oneliner": "说清你的应用想法，生成可直接交给 AI 搭建工具的前三条提示词，快速做出第一个版本。",
+  "zh_title": "FirstThree：把应用想法变成给 AI 搭建工具的前 3 条提示词"
  },
  "https://fishvoices.com": {
   "en_oneliner": "Paste your script, audition a public voice, and generate editable AI speech in the browser, with voice cloning and audio export built in.",
@@ -11633,6 +11651,12 @@
   "zh_oneliner": "Google Labs 出品，用 AI 打造互动团体体验，一张桌子，大家一起玩。",
   "zh_title": "Tabletop：Google Labs 的 AI 互动桌游"
  },
+ "https://laskins.fi": {
+  "en_oneliner": "A free Finnish online calculator that runs in the browser: standard mode for everyday math, scientific mode with trig, logarithms and powers, plus around 140 themed mini-calculators.",
+  "en_title": "Laskins",
+  "zh_oneliner": "免安装的芬兰语在线计算器，标准模式算日常账目，科学模式支持三角函数、对数与幂运算，站内还有约 140 个专题小计算器。",
+  "zh_title": "Laskins：免费在线科学计算器"
+ },
  "https://lastcomplication.com": {
   "en_oneliner": "A Zachtronics-style puzzle game about watchmaking, for players who enjoy fiddling with gears and precise mechanisms.",
   "en_title": "Show HN: The Last Complication, a Zachtronics-style watchmaking puzzle game",
@@ -12809,6 +12833,12 @@
   "zh_oneliner": "在浏览器里直接跑一个带 AI 助手的 Linux 虚拟机，能传文件、联网、保存进度，不用装任何东西。",
   "zh_title": "Vibe Linux：浏览器里跑的 Linux 虚拟机，带 AI 助手"
  },
+ "https://ml.murfalo.com": {
+  "en_oneliner": "Skip algorithmic recommendations and ads by building your own custom feed on GitHub Pages, showing only the content you care about.",
+  "en_title": "Murfalo: Build Your Custom Feed on GitHub Pages",
+  "zh_oneliner": "不用忍受算法推荐和广告，自己在 GitHub Pages 上搭一个只推你关心内容的定制信息流。",
+  "zh_title": "Murfalo：用 GitHub Pages 搭建自己的定制信息流"
+ },
  "https://mochicheeks.com": {
   "en_oneliner": "Add a playful blush effect to your photos — a quick, fun touch for editing and sharing.",
   "en_title": "Mochi Cheeks Maker – add a playful blush effect to photos",
@@ -13516,6 +13546,12 @@
   "en_title": "Npx.tools, a keyboard-friendly index of developer tools",
   "zh_oneliner": "收录常用开发者工具的索引站，全程键盘操作就能快速定位想要的工具。",
   "zh_title": "Npx.tools：键盘友好的开发者工具索引"
+ },
+ "https://nstrideapp.com": {
+  "en_oneliner": "Paste a route or upload a GPX file to break down every climb and descent by elevation, pace, sunlight and weather, and preview how long it will take before you run it.",
+  "en_title": "Nstride: Hyper-Realistic Running Route Planner",
+  "zh_oneliner": "输入路线或上传 GPX 文件，按海拔、配速、日照和天气拆解每一段路，提前算出跑完要花多长时间。",
+  "zh_title": "Nstride：超写实跑步路线模拟分析"
  },
  "https://nuclearsimulator.com": {
   "en_oneliner": "Pick any spot on the map and a warhead yield, and instantly see the fireball, blast and thermal rings and the downwind fallout plume on a 3D map, with casualty estimates included.",
@@ -22930,11 +22966,5 @@
   "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
   "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
   "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
- },
- "https://laskins.fi": {
-  "en_title": "Laskins",
-  "en_oneliner": "A free Finnish online calculator that runs in the browser: standard mode for everyday math, scientific mode with trig, logarithms and powers, plus around 140 themed mini-calculators.",
-  "zh_title": "Laskins：免费在线科学计算器",
-  "zh_oneliner": "免安装的芬兰语在线计算器，标准模式算日常账目，科学模式支持三角函数、对数与幂运算，站内还有约 140 个专题小计算器。"
  }
 }
