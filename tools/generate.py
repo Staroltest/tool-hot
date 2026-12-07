@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # Cruvo（getcruvo.com）：人才招聘代办服务站（“Send us the brief.
+    # Get a ranked long-list back in days”），访客只能发需求等对方回
+    # 候选人名单，没有点开能直接用的工具；与 webless.ai、evon.tr 同类
+    # 只能预约/发需求的企业服务站（2026-12-08 01:07 CST 轮：热点榜
+    # 混入，browser.open 实测确认）
+    "getcruvo.com",
     # HackTheNews.app：AI 驱动的 Hacker News / Lobste.rs 新闻阅读器
     # （站上全是新闻文章列表 + AI 摘要），内容本身就是新闻，按“不收
     # 文章、新闻”拦，与 12-05 已封的 AI News Daily 同类；整站就是这
