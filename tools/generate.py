@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-08 16:07 CST 轮复核：热点榜混入，curl 实测确认——
+    # RAADS-R Test（raadsr.org）：成人自闭症筛查问卷站，只有 42 题
+    # 快测与 80 题深测两条问卷路径，做完出预览分数与最强维度，完整
+    # 报告须一次性付费解锁；站上无计算器/追踪/资源库等别的工具功能，
+    # 按问卷/测评类一律拦的先例（Rice Purity Test、Goodgroup、
+    # Pluckett、XenonCode、ethics.jakub.ee）封；离线验过全库 8277 条，
+    # 仅命中本条，0 误伤
+    "raadsr.org",
     # 2026-12-08 11:07 CST 轮：热点榜混入，browser.open 实测确认——
     # NBT CarPlay（nbtcarplay.com）：给 2013–2016 年宝马 NBT 车机加装
     # 无线 CarPlay 的付费改装软件（€49 买断），须下载 Windows/Mac 安
