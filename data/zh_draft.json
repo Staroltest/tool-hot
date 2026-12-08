@@ -1961,6 +1961,12 @@
     "zh_oneliner": "贴一段文档、定好选项，模型按概率告诉你每个答案有多可信，还能在页面上直接试玩。",
     "zh_title": "Zuse：27 种欧洲语言的决策模型"
   },
+  "https://birthdaycountdown.me": {
+    "en_oneliner": "Create a birthday countdown and share one link — friends each wrap a short note behind a day, and you unwrap one every morning until your birthday.",
+    "en_title": "Birthday Countdown Your Friends Fill With Notes",
+    "zh_oneliner": "做一个生日倒计时分享给朋友，每人认领一天写下祝福，每天早上拆开一条，生日当天还能吹灭写满愿望的蛋糕蜡烛。",
+    "zh_title": "生日倒计时：朋友们为你填满祝福"
+  },
   "https://birthdayecardmaker.com": {
     "en_oneliner": "Design a birthday e-card online in minutes — pick a template, write your wish and send it to a friend.",
     "en_title": "WishMint Birthday Card Maker",
@@ -2158,6 +2164,12 @@
     "en_title": "Board Feet Calculator Pro",
     "zh_oneliner": "按木料尺寸算板英尺，做木工、买木材时用量和价格都心里有数。",
     "zh_title": "Board Feet Calculator Pro：板英尺木材计算器"
+  },
+  "https://boardingsimulator.com": {
+    "en_oneliner": "Write a boarding algorithm in JavaScript, run it in a 737 simulator and benchmark it against 1,000 scenarios to find the fastest way to seat every passenger.",
+    "en_title": "737 Boarding Simulator – Design the Perfect Boarding Algorithm",
+    "zh_oneliner": "在 737 登机模拟器里用 JavaScript 写登机算法，跑 1000 个场景做基准测试，找出让所有乘客最快入座的方案。",
+    "zh_title": "737 登机模拟器：设计最优登机算法"
   },
   "https://bocalito.com": {
     "en_oneliner": "Plans your meals for the week ahead, so meal prep stops being improvised.",
@@ -11975,6 +11987,12 @@
     "zh_oneliner": "按科威特劳动法第 51–53 条算离职补偿金，输入工龄和薪资就能得出结果。",
     "zh_title": "科威特离职补偿计算器"
   },
+  "https://kypaku.github.io/pages/ca2026": {
+    "en_oneliner": "Define a rule, run a one-dimensional cellular automaton and study its space-time diagram — or let it scan thousands of rules and tag the interesting ones.",
+    "en_title": "CA2026 – 1D Cellular Automaton Simulator and Rule Search",
+    "zh_oneliner": "自定义规则、运行一维元胞自动机并研究时空图，也可以让它自动扫描成千上万条规则、标出有意思的那些。",
+    "zh_title": "CA2026：一维元胞自动机模拟与规则搜索器"
+  },
   "https://la-speed-cameras-nine.vercel.app": {
     "en_oneliner": "Draw your route on the map and it counts how many new speed cameras sit along it — check before you drive.",
     "en_title": "Show HN: I mapped LA's new speed cameras so you can count them on your route",
@@ -12256,6 +12274,12 @@
     "en_title": "LingoAudit",
     "zh_oneliner": "审查界面文案和翻译：生硬的表达、文化冲突、会撑爆界面的长字符串，一次全标出来。",
     "zh_title": "LingoAudit：语言与文案审查"
+  },
+  "https://lingonibble.com": {
+    "en_oneliner": "Practice speaking a new language with AI characters in real-life situations — hotel check-ins, job interviews, cafés — with grammar notes in your own language.",
+    "en_title": "LingoNibble – Conversational Language Trainer",
+    "zh_oneliner": "用 AI 角色扮演练口语：在酒店入住、面试、咖啡馆等真实情景里开口说外语，还能收到母语讲解的语法纠错。",
+    "zh_title": "LingoNibble：开口说外语的情景口语教练"
   },
   "https://link.bio/?ref=producthunt": {
     "en_oneliner": "One page for your videos, shop, bookings, music and socials — build it in seconds or let AI build it for you, free to start.",
@@ -19390,6 +19414,12 @@
     "en_title": "Everything is part of your interface, mkdir edition",
     "zh_oneliner": "连 mkdir 这样的老命令也有接口设计的学问，这篇从 POSIX 的角度聊了它的竞态问题。",
     "zh_title": "一切都是你的接口：mkdir 篇"
+  },
+  "https://utilgears.com": {
+    "en_oneliner": "Over 100 free calculators, converters and text tools in your browser — each one draws the result and shows the worked steps.",
+    "en_title": "UtilGears – Calculators That Show Their Work",
+    "zh_oneliner": "100 多个免费计算器、换算器和文本工具都在浏览器里用，每个结果都配图示和完整计算步骤。",
+    "zh_title": "UtilGears：会画图、会列步骤的计算器合集"
   },
   "https://uyo.io": {
     "en_oneliner": "Type a prompt or upload a photo to generate an image, then turn it into a short video — creators and small brands can do it all in the browser.",
