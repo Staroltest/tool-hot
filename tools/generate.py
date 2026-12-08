@@ -5764,6 +5764,26 @@ BLOCKED_URLS = {
     # 按“不收目录页”口径拦。只拦这一条精确链接，不封域名
     "https://www.peopleatlas.org",
     "https://peopleatlas.org",
+    # 2026-12-08 16:07 CST 轮当日归档自查补封（browser.open 实测确认）：
+    # Krillion auf Deutsch（krillion.de）是德语每日常识问答游戏站：
+    # 每天 7 道题、25 秒限时、按答案稀有度计分，访客玩的是问答游戏
+    # 本身，不是能直接用的工具；按游戏口径（纯游戏一律拦）拦。只拦
+    # 这一条精确链接，不封域名
+    "https://krillion.de",
+    # 2026-12-08 16:07 CST 轮当日归档自查补封（browser.open 实测确认）：
+    # Zo Cloud（zo.computer）是 API-first 的智能体云基础设施平台：
+    # 自述“shared, API-first cloud”，卖的是算力、状态、编排与策略层，
+    # 须经 API/MCP/CLI 接入使用，站上没有点开就能直接用的工具；与
+    # 12-02 轮封掉的 DataXAPI（纯 API 平台）同类，按“不收纯 API 平台”
+    # 口径拦。只拦这一条精确链接，不封域名
+    "https://www.zo.computer/?ref=producthunt",
+    # 2026-12-08 16:07 CST 轮当日归档自查补封（browser.open 实测确认）：
+    # Mito Health（mitohealth.com）是体检化验的预约购买服务：核心是
+    # 在线下单、到 Quest 等实验室抽血，附带问卷推荐、趋势追踪与 AI 健
+    # 康聊天，站上没有转换、生成、编辑、计算类的工具功能；按“只收点
+    # 开就能用的工具网站，不收服务/售卖页”口径拦。只拦这一条精确链接，
+    # 不封域名
+    "https://mitohealth.com/?ref=producthunt",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
