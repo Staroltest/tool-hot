@@ -174,6 +174,43 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-08 08:37 CST 轮：12-01 日归档复查（DevHunt 周一批量上新漏网）
+    # 补封 17 个域名，离线验过全库：每域只影响 1 条 store 记录，0 误伤——
+    # DBeard（dbeard.app）：原生桌面数据库 GUI（macOS/Linux），按“不收
+    # 桌面应用”拦；FROM WITHIN：变异测试工具，跑在用户自己的 Linux 机
+    # 器上，72 小时试用版下载，按“需要下载安装的不算”拦；SurfTap Core
+    # （surftap.watch）：开源 Swift 包，不是网站工具；Universal Paper
+    # （universalpaper.org）：GPO 协议/语言规范页，不是能用的工具；
+    # Age Challenge Arena（agechallenge.app）：“AI 年龄”聚会娱乐，纯
+    # 游戏化娱乐无工具属性，按游戏口径拦；Vidai Control Room
+    # （vidaicontrol.com）：自托管 AI 网关，跑在用户自己的网络内，按
+    # “不收自托管工具”拦；Var80（var80.com）：AI 产品公司/增长服务
+    # 官网，不是工具；Coldi AI（coldi.ai）：电话语音智能体代运营服务
+    # （人工实施），不是点开能用的工具；JuicyAgents：AI 智能体模板与
+    # 指南目录站，按“不收目录页”拦；AI Cost Query、Morse API、KovAPI、
+    # AIMaker Cloud、UnblockingAPI：纯 JSON/API 网关，站上没有能直接
+    # 用的浏览器工具，按“不收纯 API 平台”拦（与 tickerlayer.com 同类）；
+    # MCP Ads（mcp-ads.com）：MCP 服务器，供 AI 智能体接广告账户；
+    # mailforagents.io：给 AI 智能体的邮箱服务，经 MCP 客户端配置使用，
+    # 不是浏览器里给人用的工具；WholeClear（wholeclear.com）：桌面版
+    # PST 转 PDF 转换软件厂商，按“不收桌面应用/下载页”拦
+    "dbeard.app",
+    "fromwithin.lightinthedarksolutions.com",
+    "surftap.watch",
+    "universalpaper.org",
+    "agechallenge.app",
+    "vidaicontrol.com",
+    "var80.com",
+    "coldi.ai",
+    "juicyagents.com",
+    "aicostquery.com",
+    "trymorse.ai",
+    "kovapi.com",
+    "aimaker.cloud",
+    "unblockingapi.com",
+    "mcp-ads.com",
+    "mailforagents.io",
+    "wholeclear.com",
     # Goccio（goccio.co.uk）：精品咖啡售卖站（31975 款咖啡、按价格筛选、
     # “before you buy”、My bags），核心是卖咖啡豆的商品目录，冲泡配方
     # 只是商品附属信息；按“不收目录页、售卖页”拦（2026-12-08 04:37
@@ -3104,6 +3141,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-08 08:37 CST 轮：12-01 日归档复查补封（精确链接，不封域名）——
+    # Atlara（atlara.ai/local-ai-app）：本地 AI 助手，跑在用户自己的电脑
+    # 上、须安装，atlara.ai 其他页面未见，先只拦这一条；Readycode.AI
+    # （readycode.ai/reader）：须下载 Companion 应用 + Chrome 扩展才能用；
+    # ZeroBounce MCP（www.zerobounce.net/mcp）：MCP 服务器，供 AI 助手验
+    # 证邮箱，zerobounce.net 主站是网页版邮箱验证工具，仍可收；qURL
+    # （layerv.ai/qurl）：分享本地运行的应用，分享端须在本地运行
+    "https://atlara.ai/local-ai-app",
+    "https://readycode.ai/reader",
+    "https://www.zerobounce.net/mcp",
+    "https://layerv.ai/qurl",
     # 2026-12-08 03:37 CST 轮热点榜自查补封（browser.open 实测确认）：
     # Language T（generalinformationtheory.com/lt/language-t.html）是
     # 一篇介绍人工语言 T 的理论文章页（通篇讲理论框架与发表受阻经历），
