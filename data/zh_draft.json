@@ -15575,6 +15575,12 @@
     "zh_oneliner": "发一个链接就能开线上答疑室，来访者排队等候、轮到再进视频通话，适合家教和咨询。",
     "zh_title": "Propeant：视频答疑时间的轻量等候室"
   },
+  "https://protocolis.co": {
+    "en_oneliner": "A browser engine for AI agents that reads the page back after every action and reports what actually changed, including when a click did nothing, so it never falsely claims a task is done.",
+    "en_title": "Show HN: A browser engine that tells the agent when its click did nothing",
+    "zh_oneliner": "给 AI 智能体用的浏览器引擎，每次操作后都会回读页面、如实汇报到底变了什么，点空了也会明确说没点上，不再谎报完成。",
+    "zh_title": "Protocolis：告诉 AI 智能体点击是否生效的浏览器引擎"
+  },
   "https://psychevus.com/tools/supabase-rls": {
     "en_oneliner": "Paste your schema and simulate attacks right in your browser to see exactly who gets into each table, catching overly permissive RLS policies.",
     "en_title": "Supabase RLS Simulator: Who Can Read, Insert, Update or Delete Each Table",
