@@ -8741,6 +8741,12 @@
     "zh_oneliner": "在网上填好自己的降临节日历：塞小纸条、歌曲链接和贴纸，发一个链接给对方，每天开一格。",
     "zh_title": "Fill The Advent：自己填的降临节日历"
   },
+  "https://fillwithfriends.com/fill-my-cookie-box": {
+    "en_oneliner": "Fill a virtual cookie tin for a friend and send it with a warm note, no signup needed.",
+    "en_title": "Fill My Cookie Box, a No-Signup Virtual Cookie Tin for Friends",
+    "zh_oneliner": "无需注册，为朋友装满一罐虚拟曲奇并送出，附上一句暖心留言。",
+    "zh_title": "Fill My Cookie Box：给朋友的虚拟曲奇罐"
+  },
   "https://filmgrail.com": {
     "en_oneliner": "A toolkit for cinemas to market films, sell tickets, and track results in real time.",
     "en_title": "Filmgrail",
@@ -10696,6 +10702,12 @@
     "en_title": "HeyWeb: Deploy Claude Code Sites Your Clients Can Edit Themselves",
     "zh_oneliner": "把 Claude Code 做的网站一键发布上线，还附带一个聊天式 CMS，客户不用懂技术也能自己改文字和内容，第一个网站免费。",
     "zh_title": "HeyWeb：部署 Claude Code 网站，客户自己就能改内容"
+  },
+  "https://hideandseek.bot": {
+    "en_oneliner": "Check how visible your brand or site is in AI answers and find out why it isn't being recommended.",
+    "en_title": "Hide and Seek – Find Out Why AI Isn't Recommending You",
+    "zh_oneliner": "检测你的品牌或网站在 AI 回答里的曝光情况，找出不被推荐的原因。",
+    "zh_title": "Hide and Seek：查查 AI 为什么不推荐你"
   },
   "https://highworth.ai": {
     "en_oneliner": "Community reviews and worth-it scores for AI models — check whether a model is worth paying for before you subscribe.",
@@ -12874,6 +12886,12 @@
     "en_title": "MatRust: A MATLAB-Compatible Engine Written Entirely in Rust",
     "zh_oneliner": "用 Rust 从零写的 MATLAB 兼容计算引擎，在浏览器里打开就能跑 MATLAB 代码试效果。",
     "zh_title": "MatRust：用 Rust 写的 MATLAB 兼容计算引擎，浏览器里直接试"
+  },
+  "https://mattduran.dev/avalanche": {
+    "en_oneliner": "Simulate how avalanches form and slide on interactive terrain to see what triggers them.",
+    "en_title": "Mt. Rainier Avalanche Simulator",
+    "zh_oneliner": "在交互式地形上模拟雪崩的形成与滑落，直观了解雪崩的触发条件。",
+    "zh_title": "雷尼尔雪山雪崩模拟器"
   },
   "https://matthorn.io/posts/2026-11-14-little-red-dog": {
     "en_oneliner": "The author shares building a pixel-art TV screensaver starring a little red dog by the sea — for readers who like pixel art and small hands-on projects.",
@@ -17039,6 +17057,12 @@
     "zh_oneliner": "输入任意域名，就能查它的流量、搜索排名、投放中的广告和关联站点，竞品调研的好帮手。",
     "zh_title": "SiteData"
   },
+  "https://siteforensic.tech/pqc-index": {
+    "en_oneliner": "Check whether sites support post-quantum TLS encryption and browse PQC support across 58 domains.",
+    "en_title": "Pure-Node Post-Quantum TLS Scanner and 58-Domain PQC Index",
+    "zh_oneliner": "扫描网站是否支持后量子 TLS 加密，并查看 58 个域名的抗量子密码支持情况。",
+    "zh_title": "纯 Node.js 后量子 TLS 扫描器与 58 域名 PQC 索引"
+  },
   "https://sitetoolsbox.com/tool.php?slug=avatar-maker": {
     "en_oneliner": "Make avatars and icons online for free, with no watermark, no account, and no ad popups.",
     "en_title": "Avatar and Icon Maker – Free icons, no account, no ads",
@@ -19552,6 +19576,12 @@
     "en_title": "Perplexity partners with Nvidia to launch Portable Computer",
     "zh_oneliner": "Perplexity 与 Nvidia 合作推出一台便携电脑，主打完全本地的 AI 智能体，用起来零 token 成本。",
     "zh_title": "Perplexity 联手 Nvidia 推出便携电脑"
+  },
+  "https://verderer.satchelhamilton.com": {
+    "en_oneliner": "Continuously archives US government environmental pages so every change leaves a verifiable record.",
+    "en_title": "Verderer – A Tamper-Evident Record of US Government Environmental Pages",
+    "zh_oneliner": "持续存档美国政府环保页面的内容变化，任何改动都有据可查。",
+    "zh_title": "Verderer：美国政府环保页面的防篡改存档"
   },
   "https://verifly.email": {
     "en_oneliner": "Verify a single address or a whole CSV list to see which mailboxes are really reachable — only definitive deliverable or undeliverable results cost credits, uncertain ones are free, and a REST API and MCP server plug it into your own app.",

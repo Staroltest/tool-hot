@@ -3318,6 +3318,14 @@ BLOCKED_URLS = {
     # 规则（"in your browser"等豁免仍优先）。只拦这一条精确链接
     "https://www.opami.ai",
     "https://www.opami.ai/",
+    # 2026-12-09 01:07 CST 轮自查补封（browser.open 实测确认）：AAR
+    # （aarecords.tech）是托管的动漫语义 API + MCP 服务器（"hosted
+    # Semantic Anime API and MCP server"），站上没有能直接用的工具，
+    # 须写代码接入；纯 API 平台按 11-18 清理口径拦。标题门同步加
+    # "recommendation API" 规则（离线验过全库，只多拦这一条，0 误伤）。
+    # 只拦这一条精确链接，不封整个域名
+    "https://aarecords.tech",
+    "https://aarecords.tech/",
     "https://opami.ai",
     "https://opami.ai/",
     # 2026-12-07 18:37 CST 轮日归档自查补封（browser.open 实测确认）：
@@ -6123,6 +6131,12 @@ _TITLE_BLOCK_RES = [
         # + API（"Can I use it without writing code? Not yet"）；离线验过
         # 全库 7886 条，只多拦这一条，0 误伤
         r"\ba\s+model\s+that\b",
+        # “recommendation API”（如“an anime semantic discovery and
+        # recommendation API”）：标题明说产品本身是个推荐 API，是 API
+        # 落地页、站上没有能直接用的工具；2026-12-09 01:07 CST 轮：
+        # AAR 已进当日归档，browser.open 实测确认为托管 API + MCP
+        # 服务器；离线验过全库 8401 条，只多拦这一条，0 误伤
+        r"\brecommendation\s+api\b",
         r"\b(desktop|mobile)\s+(app|application|version|edition|client|software)\b",
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
