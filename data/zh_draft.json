@@ -23278,5 +23278,11 @@
     "zh_oneliner": "免费在线日志分析与查看器：粘贴或上传日志，自动识别格式，解析、过滤并格式化 JSON、syslog 与访问日志，全程在浏览器本地完成。",
     "en_title": "LogFormatter",
     "en_oneliner": "A free online log analyzer and viewer — paste or upload logs to parse, filter, and format JSON, logfmt, syslog, and access logs, privately in your browser."
+  },
+  "https://voicetoinstrument.com": {
+    "zh_title": "Voice To Instrument",
+    "zh_oneliner": "哼一段旋律，它就帮你变成钢琴、吉他或弦乐的真实音色，音高节奏都保留，编曲前先听听哪个乐器最合适。",
+    "en_title": "Voice To Instrument",
+    "en_oneliner": "Hum a melody and hear it played back as piano, guitar, or strings, with pitch, timing, and dynamics preserved, so you can pick the right instrument before arranging a track."
   }
 }

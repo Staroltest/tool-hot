@@ -283,6 +283,12 @@ BLOCKED_DOMAINS = {
     "css-tricks.com", "freecodecamp.org", "stackoverflow.blog",
     "github.blog", "techcrunch.com", "theverge.com", "lobste.rs",
     "github.com", "gitlab.com", "reddit.com", "x.com", "twitter.com",
+    # hachyderm.io：Mastodon 实例，站上全是帖子（2026-12-08 09:07 CST 轮：
+    # Show HN 的 RP2350 开源吉他效果器帖子链到 hachyderm.io/@ashafq/…
+    # 混进热点榜第 6 条；链接本身是社交帖子、指向的又是硬件项目，
+    # 两头都不合“只收能直接用的工具网站”；社交平台按 x.com、
+    # twitter.com 口径封整个域名）
+    "hachyderm.io",
     "youtube.com", "youtu.be", "ycombinator.com", "substack.com",
     "wordpress.com", "cloudflare.com", "producthunt.com",
     "alternativeto.net", "toolify.ai", "betalist.com",
