@@ -12755,6 +12755,12 @@
     "zh_oneliner": "每天一道新题，6 次机会拼出等于目标数的算式，猜错有颜色提示；还有迷你数独、24 点和数学填字，打开就能玩。",
     "zh_title": "Math Puzzle：每天一道数学猜谜，像 Wordle 一样拼算式"
   },
+  "https://mathsolver.tools": {
+    "en_oneliner": "Type an equation or word problem, or snap a photo of a worksheet — it lets you check what it read first, then shows the answer with explained step-by-step working, from pre-algebra to college calculus.",
+    "en_title": "MathSolver.tools",
+    "zh_oneliner": "输入算式、应用题或拍一张习题照片，它先让你核对识别结果，再给出答案和带讲解的详细步骤，从初中代数一路覆盖到大学微积分。",
+    "zh_title": "MathSolver.tools：AI 数学解题，分步讲清思路"
+  },
   "https://matikiri.net": {
     "en_oneliner": "A music streaming platform with AI tools — discover new tracks by genre and generate your own beats and compositions in the browser.",
     "en_title": "Matikiri: discover music and generate beats with AI",
@@ -15058,6 +15064,12 @@
     "en_title": "Pluckett",
     "zh_oneliner": "一分钟小测看看孩子已经能自己做哪些事，再每周给一个生活小挑战，附带现成的话术和可打印的任务卡。",
     "zh_title": "Pluckett：帮孩子一步步学会承担"
+  },
+  "https://plugg.biz": {
+    "en_oneliner": "Help small Kenyan shops open storefronts inside WhatsApp, with catalogs and orders handled right in chat.",
+    "en_title": "Show HN: Plugg – WhatsApp storefronts for Kenyan shops",
+    "zh_oneliner": "帮肯尼亚的小店在 WhatsApp 里开店，商品目录和接单都在聊天窗口里完成。",
+    "zh_title": "Plugg：肯尼亚小店的 WhatsApp 开店工具"
   },
   "https://plugleak.com": {
     "en_oneliner": "A free, passive security check for apps built with Lovable, Bolt and friends.",
@@ -22690,6 +22702,12 @@
     "en_title": "The SaaSpocalypse was more like a RenaiSaaS",
     "zh_oneliner": "所谓 SaaS 末日并没有到来，文章认为这场震荡更像一次文艺复兴：旧模式退场，新玩法正在接管。",
     "zh_title": "SaaS 末日更像一场 SaaS 文艺复兴"
+  },
+  "https://www.suncly.com/?ref=producthunt": {
+    "en_oneliner": "Simulate real users calling your MCP servers to see how they behave in actual use.",
+    "en_title": "Suncly",
+    "zh_oneliner": "模拟真实用户去调用你的 MCP 服务器，测一测它在实际使用里的表现。",
+    "zh_title": "Suncly：MCP 服务器行为测试工具"
   },
   "https://www.supplementdex.com": {
     "en_oneliner": "Look up supplement interventions for hundreds of conditions, each backed by human-reviewed evidence, built for doctors, dietitians, and athletes.",
