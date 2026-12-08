@@ -2,8 +2,8 @@
  "generated_at": "2026-12-08",
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
-  "total": 9,
-  "passed": 8,
+  "total": 11,
+  "passed": 10,
   "warn": 1,
   "failed": 0
  },
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 4895 条 URL，磁盘 4893 个 HTML 页全部在列"
+   "detail": "共 4897 条 URL，磁盘 4895 个 HTML 页全部在列"
   },
   {
    "key": "llms",
@@ -61,6 +61,18 @@
    "label": "feed.xml 正常",
    "status": "pass",
    "detail": "RSS 2.0 正常，中英各含 20 / 20 条"
+  },
+  {
+   "key": "favicon",
+   "label": "favicon.ico 存在（浏览器默认请求）",
+   "status": "pass",
+   "detail": "favicon.ico 已生成（48/32/16 多尺寸，与站标同款）"
+  },
+  {
+   "key": "apple_touch_icon",
+   "label": "apple-touch-icon.png 存在（iOS 主屏图标）",
+   "status": "pass",
+   "detail": "apple-touch-icon.png 已生成（180×180，与站标同款）"
   }
  ]
 }

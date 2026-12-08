@@ -9506,6 +9506,7 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
             f'<link rel="alternate" type="application/rss+xml" title="{esc(_name(site, lang))}" href="{feed_href}">\n'
             f"{extra_head}"
             f'<link rel="icon" type="image/svg+xml" href="{base}favicon.svg">\n'
+            f'<link rel="apple-touch-icon" href="{base}apple-touch-icon.png">\n'
             f"{og}"
             f'{ld_html}'
             f"{boot}<link rel=\"stylesheet\" href=\"{base}assets/site.css\"></head>\n<body>"
@@ -10439,6 +10440,7 @@ def render_404(site):
             f"<title>Page not found · {site.get('name_en') or site['name']}</title>\n"
             f"<meta name=\"description\" content=\"The page you are looking for does not exist.\">\n"
             f'<link rel="icon" type="image/svg+xml" href="{site_url}/favicon.svg">\n'
+            f'<link rel="apple-touch-icon" href="{site_url}/apple-touch-icon.png">\n'
             f"{theme_boot(site)}<link rel=\"stylesheet\" href=\"{site_url}/assets/site.css\"></head>\n<body>"
             f'<div class="shell"><div class="main"><div class="page page-reading">'
             f'<div class="empty-state" style="margin-top:20vh">'
@@ -11012,6 +11014,19 @@ def build_geo_audit(site, root, site_url, today_iso):
                f"RSS 2.0 正常，中英各含 {feed.count('<item>')} / {en_feed.count('<item>')} 条")
     else:
         _check("feed", "feed.xml 正常", "fail", "feed.xml 不存在或内容异常")
+
+    if os.path.exists(os.path.join(root, "favicon.ico")):
+        _check("favicon", "favicon.ico 存在（浏览器默认请求）", "pass",
+               "favicon.ico 已生成（48/32/16 多尺寸，与站标同款）")
+    else:
+        _check("favicon", "favicon.ico 存在（浏览器默认请求）", "fail",
+               "favicon.ico 不存在，浏览器默认请求会 404")
+    if os.path.exists(os.path.join(root, "apple-touch-icon.png")):
+        _check("apple_touch_icon", "apple-touch-icon.png 存在（iOS 主屏图标）", "pass",
+               "apple-touch-icon.png 已生成（180×180，与站标同款）")
+    else:
+        _check("apple_touch_icon", "apple-touch-icon.png 存在（iOS 主屏图标）", "fail",
+               "apple-touch-icon.png 不存在，iOS 添加到主屏无图标")
 
     n_pass = sum(1 for c in checks if c["status"] == "pass")
     n_warn = sum(1 for c in checks if c["status"] == "warn")
