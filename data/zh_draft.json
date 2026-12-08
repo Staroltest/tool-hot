@@ -11399,6 +11399,12 @@
     "zh_oneliner": "把 Wordle 的猜词玩法搬到维基百科上，猜从一个词条点到另一个词条的最短路径，每天一局。",
     "zh_title": "Wikipedle：维基高尔夫版 Wordle 猜词游戏"
   },
+  "https://isitlegitreviews.com": {
+    "en_oneliner": "Spots fake reviews on Google Maps, so a wall of five stars stops fooling you.",
+    "en_title": "Is it legit? A detector for fake Google Maps reviews",
+    "zh_oneliner": "帮你识别谷歌地图上的刷单好评，专治看着五星好评去了却踩雷的店。",
+    "zh_title": "Is It Legit：谷歌地图评论真假检测器"
+  },
   "https://isitquantumready.com": {
     "en_oneliner": "Enter a domain to test whether your site can withstand a future quantum computer: checks post-quantum key exchange, the certificate chain and TLS settings, scores each item and tells you how to fix it.",
     "en_title": "Show HN: Check if your site is quantum-ready",
@@ -15293,6 +15299,12 @@
     "zh_oneliner": "挑好电器和使用时长，它就告诉你便携电站要多少瓦时、多少瓦和多大浪涌，买前先算清楚。",
     "zh_title": "Power Size Guide：便携电站容量计算器"
   },
+  "https://powerstationsizer.org/data/power-station-value-index": {
+    "en_oneliner": "Ranks portable power stations by price per usable watt-hour, so you can compare value before buying a big battery.",
+    "en_title": "Portable power stations ranked by price per usable watt-hour",
+    "zh_oneliner": "把市面上的便携式电站按每可用瓦时多少钱排个序，买大容量电源前先比比谁更划算。",
+    "zh_title": "便携式电站按每可用瓦时价格排名"
+  },
   "https://prepulsar.com": {
     "en_oneliner": "Manage social media accounts with AI help, from scheduling to publishing, all in one place.",
     "en_title": "PrePulsar",
@@ -15526,6 +15538,12 @@
     "en_title": "QRZen",
     "zh_oneliner": "免费生成二维码，不用注册，没有水印，也不会过期。",
     "zh_title": "QRZen 二维码生成器"
+  },
+  "https://qscheck.site": {
+    "en_oneliner": "Checks whether your site, API and mail server already use post-quantum TLS.",
+    "en_title": "QSCheck – does your site, API and mail server use post-quantum TLS?",
+    "zh_oneliner": "输入域名就能查网站、API 和邮件服务器是否已经用上抗量子加密的 TLS，看看你的服务跟上时代没有。",
+    "zh_title": "QSCheck：检查网站与邮件服务器是否支持后量子 TLS"
   },
   "https://queensanswertoday.org": {
     "en_oneliner": "Daily full answers and step-by-step solutions for the LinkedIn Queens puzzle, plus solving tips and an archive of past answers.",
@@ -17014,6 +17032,12 @@
     "en_title": "Sleigh Draw: Free Secret Santa Draw",
     "zh_oneliner": "免注册的圣诞老人抽签工具，输入参与者名单后由圣诞老人的雪橇动画抽签，连组织者也看不到谁抽到了谁，分享一个链接就能开抽。",
     "zh_title": "Sleigh Draw：免费秘密圣诞老人抽签工具"
+  },
+  "https://slideline.co": {
+    "en_oneliner": "Turns a pasted task list into an editable project Gantt chart and timeline.",
+    "en_title": "Slideline – Paste a task list, get an editable project Gantt/timeline",
+    "zh_oneliner": "粘贴一份任务清单就能生成可编辑的项目甘特图和时间线，排期不用再手动拖格子。",
+    "zh_title": "Slideline：粘贴任务清单生成可编辑甘特图"
   },
   "https://slides.zoom.us/?ref=producthunt": {
     "en_oneliner": "Turns meeting discussions or a short prompt into polished, editable decks, with AI rewriting, collaboration, and PowerPoint export.",
