@@ -23326,5 +23326,11 @@
     "en_oneliner": "Import bank CSVs, auto-sort them into Schedule C categories, log mileage and estimate quarterly taxes — all in your browser, with no account and no subscription.",
     "zh_title": "Ledgerdove：浏览器里的个体户记账工具",
     "zh_oneliner": "导入银行 CSV 自动按 Schedule C 分类、记里程、算季度预缴税，数据只留在浏览器里，不用注册也不用订阅。"
+  },
+  "https://dxstudio.dev/launchdesk": {
+    "en_title": "LaunchDesk by DX Studio",
+    "en_oneliner": "Submit your product once and reach 102 curated launch directories, without filling out each form by hand.",
+    "zh_title": "LaunchDesk：一键投遍 102 个发布平台",
+    "zh_oneliner": "一次提交，把产品同步投到 102 个精选发布目录，省去逐个填写的麻烦。"
   }
 }
