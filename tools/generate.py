@@ -5938,6 +5938,28 @@ BLOCKED_URLS = {
     "https://stonksfm.com",
     "https://stonksfm.com/",
     "https://www.stonksfm.com",
+    # 2026-12-09 03:37 CST 轮热点榜自查补封（curl 实测确认，精确链接，
+    # 不封域名）——
+    # Arcay（arcay.ai）：36 款 AI 做的游戏比拼站（"Insert coin"、"Free
+    # play"、按游玩时长排高分榜），玩的就是游戏本身，按游戏口径一律拦
+    # Oof（oof.brianrhea.com）：体育冷门比赛内容站（展示最令人意外的体
+    # 育赛果、OOF 评分），只能浏览体育内容，没有工具功能，按“只收工具
+    # 网站”拦
+    # Running Mac OS X on My Amazon Kindle（tabb.me/mac-on-kindle）：署
+    # 名日期的博客文章（"WRITING" 栏目、12.6.2026 刊出），讲 Kindle 跑
+    # macOS 的经过，不是能直接用的工具，按“不收文章”拦；只拦这一条链
+    # 接，不封 tabb.me 整个域名
+    # plpxsk.github.io/labs：多发性骨髓瘤死亡率预测的研究成果展示页
+    # （"Showcase"、科学问题/数据/方法/结果章节，0 个输入框/表单/按钮），
+    # 访客只能读结果、不能输入自己的数据做预测，不是能直接用的工具，
+    # 按“不收文章/研究展示页”拦；只拦这一条链接，不封整个域名
+    "https://arcay.ai",
+    "https://www.arcay.ai",
+    "https://oof.brianrhea.com",
+    "https://www.oof.brianrhea.com",
+    "https://tabb.me/mac-on-kindle",
+    "https://plpxsk.github.io/labs",
+    "https://plpxsk.github.io/labs/",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
