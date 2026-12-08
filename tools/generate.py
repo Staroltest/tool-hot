@@ -3264,6 +3264,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 05:37 CST 轮自查补封（精确链接，不封域名）——
+    # Neural Tarot（neuraltarot.com/how-to）：browser.open 实测是
+    # “How it works” 说明页，通篇讲玩法步骤，点开不是能直接用的
+    # 工具本身，真正能用的占卜恶作剧工具在首页；按“不收文章”拦，
+    # 只拦这一条，neuraltarot.com 首页仍可收
+    "https://neuraltarot.com/how-to",
     # 2026-12-09 02:07 CST 轮自查补封（精确链接，不封域名）——
     # Ukiyo（jawadamingoog.github.io/ukiyo）：钓鱼游戏，抛竿、收线、
     # 喂猫攒连击，纯游戏、没有任何工具属性，按游戏口径一律拦；

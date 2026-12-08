@@ -443,6 +443,12 @@
     "zh_oneliner": "指挥机器人 BOLT 在废品场里下指令学 Claude Code，还能免费刷 5 门 Claude 认证的 320 道带解析练习题。",
     "zh_title": "Agent Bolt：边玩边学 Claude Code 的浏览器游戏"
   },
+  "https://agentcommerceratings.com": {
+    "en_oneliner": "Scores 30,000+ online stores on how ready they are for AI agent shopping, with an open-source scanner included.",
+    "en_title": "Agent Commerce Ratings",
+    "zh_oneliner": "给全球三万多家网店打分，测它们为 AI 智能体购物做好了几分准备，还附开源扫描工具。",
+    "zh_title": "Agent Commerce Ratings：网店 AI 购物就绪度评分"
+  },
   "https://agentdebugger.sh": {
     "en_oneliner": "Review and compare your AI agents' logs, side by side.",
     "en_title": "Agent Debugger",
@@ -11747,6 +11753,12 @@
     "zh_oneliner": "纯 CSS 3D 渲染的码头场景，全程不用 JS，滚动页面就能沿着栈桥走到水面上。",
     "zh_title": "Show HN：纯 CSS 3D 码头漫步：滚动即可前行，全程零 JS"
   },
+  "https://k8s.now": {
+    "en_oneliner": "A fully functional k3s cluster running right in your browser on a WebAssembly Linux kernel — nothing to install.",
+    "en_title": "Full Kubernetes in Browser",
+    "zh_oneliner": "基于 WebAssembly 的 Linux 内核，在浏览器里直接跑起一个功能完整的 k3s 集群，不用装任何东西。",
+    "zh_title": "浏览器里跑完整 Kubernetes"
+  },
   "https://kadaleo.com": {
     "en_oneliner": "Run a local business in one AI platform: website, CRM, bookings, payments, and social media, with automated customer replies and follow-ups.",
     "en_title": "Kadaleo: All-in-One AI Business Management",
@@ -16294,6 +16306,12 @@
     "en_title": "Ripper Skipper: wakeboarding game in the browser",
     "zh_oneliner": "在浏览器里玩尾波滑水：踩板、跳跃、空翻抓板，一整套花式动作都能用键盘搓出来。",
     "zh_title": "Ripper Skipper：浏览器滑水游戏"
+  },
+  "https://ripvanwallet.darsanix.com": {
+    "en_oneliner": "Watch long-dormant Bitcoin wallets as they wake up and spot the trends behind the big moves.",
+    "en_title": "Rip Van Wallet – Tracking long slumbering btc wallets that have awaken",
+    "zh_oneliner": "盯住那些沉睡多年后突然动起来的比特币钱包，看看大额异动背后藏着什么趋势。",
+    "zh_title": "Rip Van Wallet：追踪苏醒的沉睡比特币钱包"
   },
   "https://rithub.dev/?ref=producthunt": {
     "en_oneliner": "A code hosting platform you control, with private repos, packages and CI under one account, plus one-click migration from GitHub.",
