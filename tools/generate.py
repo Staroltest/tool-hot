@@ -5842,6 +5842,17 @@ BLOCKED_URLS = {
     # 与 12-07 轮封掉的赫尔辛基低多边形 3D 演示同类，按“互动演示不是
     # 工具”拦。只拦这一条精确链接，不封 superspl.at 整个域名
     "https://superspl.at/scene/5a0f9818",
+    # 2026-12-09 00:37 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Reflex Workflows（reflex.dev/workflows）是 Reflex 框架的“持久工作
+    # 流”功能营销页：通篇介绍文案，“How can I try Reflex Workflows?”
+    # 的答案是 Book a demo，工作流是用户自己 Reflex 应用里的 Python 代
+    # 码、跑在自己的应用进程里，页上没有任何能直接在浏览器里用的工具，
+    # 与 12-08 轮封掉的 Folio 营销页同类，按“不收售卖页/着陆页、需要下载
+    # 安装（pip 装框架、写代码）的不算”拦。只拦这一条精确链接，不封
+    # reflex.dev 整个域名
+    "https://reflex.dev/workflows/?ref=producthunt",
+    "https://reflex.dev/workflows/",
+    "https://reflex.dev/workflows",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
