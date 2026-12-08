@@ -7943,6 +7943,12 @@
     "zh_oneliner": "把数学式子变成可以拖来拖去的积木，从加减项的顺序练起，用手感而不是死记规则来理解运算。",
     "zh_title": "DragDropMath：拖拽学数学，凭手感理解运算"
   },
+  "https://drawblah.com": {
+    "en_oneliner": "Sketch simple diagrams and share them, with HTML import and export, lighter than Figma.",
+    "en_title": "Draw Blah, Make and Share Simple Diagrams, HTML as I/O",
+    "zh_oneliner": "随手画简单的示意图并分享，支持用 HTML 导入导出，比 Figma 更轻量。",
+    "zh_title": "Draw Blah：随手画简单示意图"
+  },
   "https://drawdy.io": {
     "en_oneliner": "A fast, extensible whiteboard in the browser, built for people and AI to draw and collaborate on together.",
     "en_title": "Drawdy",
@@ -17428,6 +17434,12 @@
     "en_title": "Show HN: Free tool to collect invoices and spot forgotten subscriptions",
     "zh_oneliner": "自动收集公司发票，对上每一笔订阅开销，涨价和缺失发票一眼就能看到，免费就能用。",
     "zh_title": "Spendgap：免费收集发票、揪出被遗忘订阅的工具"
+  },
+  "https://spheres.konradvoelkel.com": {
+    "en_oneliner": "An interactive atlas of what is known about the homotopy groups of spheres, across eight theories with Lean formalization.",
+    "en_title": "Atlas of Spheres (Homotopy Groups, Lean)",
+    "zh_oneliner": "汇总球面同伦群研究成果的交互图谱，覆盖八种同伦理论并附 Lean 形式化证明。",
+    "zh_title": "Atlas of Spheres：球面同伦群图谱"
   },
   "https://spinbuild.ai": {
     "en_oneliner": "The AI app builder for real, full-stack products — describe it and get a working app.",

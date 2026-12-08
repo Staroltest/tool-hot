@@ -5861,6 +5861,52 @@ BLOCKED_URLS = {
     "https://reflex.dev/workflows/?ref=producthunt",
     "https://reflex.dev/workflows/",
     "https://reflex.dev/workflows",
+    # 2026-12-09 01:37 CST 轮热点榜自查补封（curl 实测确认，精确链接，
+    # 不封域名）——
+    # Power Station Value Index（powerstationsizer.org/data/power-station-
+    # value-index）：HN 摘要原文就是 "Article URL:"，实测是署名日期的
+    # 编辑文章（"By Khuram Ejaz · Updated December 2026"、"Key takeaways"、
+    # 联盟佣金声明、0 个输入/按钮），是按价格排序的榜单文章，不是能直接
+    # 用的工具；powerstationsizer.org 本身的 Calculator 仍可收，只拦这条
+    # Signal（signal.vouchfor.com）：B2B SaaS 营销页，"Create your first
+    # case study"、"14-day free trial"、Pricing/Login，须注册试用才能用，
+    # 页上没有任何能直接在浏览器里用的工具，按“不收售卖页”拦
+    # Exaflop（exaflop.luminal.cloud）：配对命令是 curl 安装脚本
+    # （"curl -fsS https://exaflop.luminal.com/install.sh | sh"），页上写
+    # 明 "Install on your own machine"，网页只是本地安装后的配对/控制台，
+    # 工具本身须下载安装，按“需要下载安装的不算”拦；三条均带 ?ref=
+    # producthunt 变体，norm_link 保留 ref 参数，需同时写
+    "https://powerstationsizer.org/data/power-station-value-index",
+    "https://signal.vouchfor.com/?ref=producthunt",
+    "https://signal.vouchfor.com/",
+    "https://signal.vouchfor.com",
+    "https://exaflop.luminal.cloud/?ref=producthunt",
+    "https://exaflop.luminal.cloud/",
+    "https://exaflop.luminal.cloud",
+    # 2026-12-09 01:37 CST 轮第二批补封（curl 实测确认，精确链接，不封域名）——
+    # Agent Empires（agentempires.org）：纯策略游戏，"Every player is an AI"，
+    # 村庄/资源/军队/锦标赛，访客只能看 AI 对战，没有工具属性，按游戏口径
+    # 一律拦
+    # Pharon（getpharon.com）：安全事件提醒 SaaS 营销页，须装 Claude Code 插件
+    # （"/plugin marketplace add getpharon/pharon"）才能用，"Start free for
+    # 7 days"，按“需要下载安装的不算 + 不收售卖页”拦
+    # Data Science Studio（datasciencestudio.run.place）：数据科学 SaaS 营销
+    # 首页，页上是写死的演示脚本（固定数字的 churn 分析 walkthrough），真正
+    # 的 studio 须注册账号才能进，/notebooks/ 也只是功能介绍页，按“访客点
+    # 开没有能免费直接用的工具，不收售卖页”拦
+    "https://agentempires.org",
+    "https://www.agentempires.org",
+    "https://getpharon.com",
+    "https://www.getpharon.com",
+    "https://www.datasciencestudio.run.place",
+    "https://datasciencestudio.run.place",
+    # Stonks FM（stonksfm.com）："hear the market"，把实时股市数据变成 AI
+    # 生成音乐的网络电台，只能听、回放、下载片段，没有完成具体任务的工具
+    # 功能，与 11-18 轮封掉的民谣单曲同类，按“音频内容/电台不是工具”拦；
+    # 只拦根地址这一条精确链接
+    "https://stonksfm.com",
+    "https://stonksfm.com/",
+    "https://www.stonksfm.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
