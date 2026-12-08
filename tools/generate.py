@@ -174,6 +174,32 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 02:07 CST 轮复核：日归档混入，browser.open 实测确认——
+    # Andromeda Surgical（andromedasurgical.com）：手术机器人公司官网，
+    # 只有技术介绍、时间线与团队页，没有点开就能用的工具，按“不是工具
+    # 网站”拦；离线验过全库 8417 条，仅命中本条，0 误伤
+    "andromedasurgical.com",
+    # Concourse（concourse.ai）：企业级财务 AI 智能体平台营销页，须部署到
+    # 企业环境、无公开即用工具，只有服务介绍与客户案例，按“不是工具
+    # 网站”拦；离线验过全库 8417 条，仅命中本条，0 误伤
+    "concourse.ai",
+    # Wakerig（wakerig.com）：面向 Claude Code/Codex 的云端虚拟机租赁
+    # 服务售卖页，产品是按月租用的机器（SSH 接入），不是能在浏览器里
+    # 直接用的工具，按“不是工具网站”拦；离线验过全库 8417 条，
+    # 仅命中本条，0 误伤
+    "wakerig.com",
+    # IndieAPIs（indieapis.com）：API 集市/目录站，96 个 API 的列表与
+    # 定价，纯 API 平台按 11-18 清理先例一律拦；离线验过全库 8417 条，
+    # 仅命中本条，0 误伤
+    "indieapis.com",
+    # AdFusion AI（adfusionai.online）：浏览器实测确认——着陆页本身没有
+    # 可用的工具，只有效果图与示例仪表盘，实际使用须注册并连接广告账户，
+    # 按“不是工具网站”拦；离线验过全库 8417 条，仅命中本条，0 误伤
+    "adfusionai.online",
+    # Tasque（tasque.club）：浏览器实测确认——面向 Mac 的任务切换工具，
+    # 页上只有演示版桌面，完整工具须下载 Mac 应用，按“需要下载安装的
+    # 工具不算”拦；离线验过全库 8417 条，仅命中本条，0 误伤
+    "tasque.club",
     # 2026-12-09 00:07 CST 轮：热点榜混入，browser.open 实测确认——
     # Tabs On（tabson.news）：AI 新闻自动头版站，/ai 页是按时间排列的
     # 新闻标题列表（链向 NYT、FT 等媒体），另有五个主题的同类新闻页，
@@ -3238,6 +3264,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 02:07 CST 轮自查补封（精确链接，不封域名）——
+    # Ukiyo（jawadamingoog.github.io/ukiyo）：钓鱼游戏，抛竿、收线、
+    # 喂猫攒连击，纯游戏、没有任何工具属性，按游戏口径一律拦；
+    # 已混入本轮热点榜；只拦这一条，jawadamingoog.github.io 其他页不受影响
+    "https://jawadamingoog.github.io/ukiyo",
     # 2026-12-08 23:07 CST 轮自查补封（精确链接，不封域名）——
     # Deduktus（deduktus.com/en）：逻辑解谜游戏，纯游戏，按游戏口径
     # 一律拦；ChalkLeague（chalkleague.com/sample-matchday）：1v1

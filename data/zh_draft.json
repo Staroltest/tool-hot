@@ -3101,6 +3101,12 @@
     "zh_oneliner": "免费的在线摩斯电码翻译工具，文字和摩斯码互转，瞬间完成。",
     "zh_title": "摩斯电码翻译器"
   },
+  "https://coemic.app/?ref=producthunt": {
+    "en_oneliner": "A voice comic player that adds voice acting to manga, with switchable audio tracks and panel-by-panel reading.",
+    "en_title": "coemic",
+    "zh_oneliner": "给漫画配上声优演绎的有声漫画播放器，可切换音轨、逐格放大阅读。",
+    "zh_title": "coemic：有声漫画播放器"
+  },
   "https://cohesive-colors.com": {
     "en_oneliner": "Generate cohesive colour palettes of 3 to 10 swatches, all blended around one shared key colour in OKLab, ready to paste into CSS or Tailwind.",
     "en_title": "Cohesive Colors",
@@ -8219,6 +8225,12 @@
     "zh_oneliner": "浏览器里免费玩的冷门答案问答游戏，每轮七道题，答案越冷门潜得越深，没有每日次数限制。",
     "zh_title": "Endlessle：冷门答案问答游戏"
   },
+  "https://enform.co/?ref=producthunt": {
+    "en_oneliner": "Say what you want to ask and it writes the survey, sends it out, then reads and counts every reply into a briefing.",
+    "en_title": "Enform",
+    "zh_oneliner": "说出想问什么，它就帮你写好问卷、发出去，再把每条回复读完数清、整理成简报。",
+    "zh_title": "Enform：会读回复的问卷工具"
+  },
   "https://eng.lyft.com/beyond-test-cards-a-fake-payment-provider-for-testing-at-scale-c69dddadb115": {
     "en_oneliner": "Test cards alone aren't enough — Lyft built a fake payment provider for testing at scale, a useful read for engineers testing payment systems.",
     "en_title": "Beyond Test Cards: A Fake Payment Provider for Testing at Scale",
@@ -12257,6 +12269,12 @@
     "zh_oneliner": "上传照片就能生成 Like Jennie 风格的舞蹈视频，跟风玩梗特别方便。",
     "zh_title": "Like Jennie AI：照片一键变 Jennie 风舞蹈视频"
   },
+  "https://lilidi.ai/?ref=producthunt": {
+    "en_oneliner": "Build an AI employee that greets visitors by video, voice or text, qualifies leads, books meetings and writes follow-ups.",
+    "en_title": "Lilidi Twin",
+    "zh_oneliner": "做一个 AI 数字员工，用视频、语音或文字接待访客、筛选线索、约会议、写跟进。",
+    "zh_title": "Lilidi Twin：AI 数字员工"
+  },
   "https://limfx.ai/?ref=producthunt": {
     "en_oneliner": "Enter a math problem and follow step-by-step reasoning beside interactive figures that move as the solution unfolds, or upload a whole paper for batch solutions.",
     "en_title": "LimFx – understand math with interactive visuals",
@@ -12310,6 +12328,12 @@
     "en_title": "LinkBit",
     "zh_oneliner": "免费短链接工具，支持自定义短链、点击统计、UTM 和二维码，AI 智能体也能通过 API 和 MCP 直接调用。",
     "zh_title": "LinkBit：免费短链接工具"
+  },
+  "https://linkedclient.com/?ref=producthunt": {
+    "en_oneliner": "AI LinkedIn outreach that finds prospects, sends messages, handles replies and books meetings into your calendar.",
+    "en_title": "LinkedClient",
+    "zh_oneliner": "用 AI 在 LinkedIn 上找客户、发消息、回私信，并把约好的会议直接写进你的日历。",
+    "zh_title": "LinkedClient：AI 领英拓客工具"
   },
   "https://linkedinlikes.com/linkedin-free-tools": {
     "en_oneliner": "24 free LinkedIn tools that run in the browser: preview posts, count characters, resize images and measure reach, no signup needed.",
@@ -13594,6 +13618,12 @@
     "en_title": "My Nutrition Label",
     "zh_oneliner": "按 FDA 格式生成食品营养标签：输入配方自动算热量和营养成分，标出过敏原，免费导出高清 PNG。",
     "zh_title": "营养标签生成器"
+  },
+  "https://myshopy.in": {
+    "en_oneliner": "An online store builder for Indian sellers: pick a template, list products, and take UPI and cash-on-delivery payments.",
+    "en_title": "MyShopy",
+    "zh_oneliner": "面向印度卖家的在线开店工具，选模板、上架商品、接 UPI 与货到付款，几分钟就能开张。",
+    "zh_title": "MyShopy：印度卖家在线开店工具"
   },
   "https://mytattoogenerator.com": {
     "en_oneliner": "Generate tattoo designs with AI — styles, stencils and lettering included — and preview them before the ink.",
@@ -17327,11 +17357,23 @@
     "zh_oneliner": "帮独立音乐人查每首歌在各个版权机构的注册缺口：版税、分成、登记状态，一张表看清楚。",
     "zh_title": "Songwarden：音乐版权管家"
   },
+  "https://sonicdrinksmenu.com/calories-calculator": {
+    "en_oneliner": "Pick Sonic menu items, serving sizes and quantities, add them to a meal and see the combined calories and nutrition totals in your browser.",
+    "en_title": "Sonic Drinks Menu",
+    "zh_oneliner": "选 Sonic 菜单、份量和数量，拼成一餐，合计热量与营养数值直接在浏览器里算出来。",
+    "zh_title": "Sonic 饮品热量计算器"
+  },
   "https://sonify.mattdeeds.com": {
     "en_oneliner": "Run a small language model in your browser and hear it think — its internal signals become sound as it continues your text.",
     "en_title": "LLM-Sonify",
     "zh_oneliner": "在浏览器里跑一个小语言模型，把它思考时的内部信号变成声音，输入文字就能听到模型在想什么。",
     "zh_title": "LLM-Sonify 语言模型声音化"
+  },
+  "https://sonurastudio.com/?ref=producthunt": {
+    "en_oneliner": "Make music in the browser with AI: describe what you want and get beats, loops, vocals and full tracks, with stem export.",
+    "en_title": "Sonura 1.0",
+    "zh_oneliner": "在浏览器里用 AI 做音乐，输入描述就生成节拍、循环、人声与完整曲目，还能导出分轨。",
+    "zh_title": "Sonura：浏览器里的 AI 音乐工作室"
   },
   "https://soulvirtues.org": {
     "en_oneliner": "A free 66-question test that reads your Undertale SOUL traits and shows how much Determination, Bravery and Justice you carry.",
