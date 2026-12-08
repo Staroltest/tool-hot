@@ -23350,5 +23350,11 @@
     "en_oneliner": "Paste a sample case and get labs, imaging, specialist routing and a drafted note — a free trial of a clinical decision support tool that reads the chart first.",
     "zh_title": "Pogosh 临床决策支持试用",
     "zh_oneliner": "粘贴一份病例，Pogosh 会先读懂病历再给出检查、转诊和处置建议，可直接在线试用。"
+  },
+  "https://ibantool.com/iban-validator": {
+    "zh_title": "IBANtool",
+    "zh_oneliner": "在线校验国际银行账号 IBAN 的格式与校验位，输进去立刻知道对不对。",
+    "en_title": "IBANtool",
+    "en_oneliner": "Check an IBAN's format and check digits online and find out instantly whether it's valid."
   }
 }

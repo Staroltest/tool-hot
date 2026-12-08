@@ -5703,6 +5703,13 @@ BLOCKED_URLS = {
     # 安装的不算”与“不收文章/帖子”拦。只拦这一条精确链接，不封
     # akinly.ai 整个域名
     "https://akinly.ai/builders",
+    # 2026-12-08 14:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # PeopleAtlas（peopleatlas.org）是名人公开访谈归档目录站：首页
+    # 是 15 位名人的档案卡片，点进去是访谈视频外链合集，访客只能
+    # 浏览人物与访谈链接，没有转换、生成、编辑、计算等工具功能；
+    # 按“不收目录页”口径拦。只拦这一条精确链接，不封域名
+    "https://www.peopleatlas.org",
+    "https://peopleatlas.org",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
