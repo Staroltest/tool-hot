@@ -11028,6 +11028,62 @@ def build_geo_audit(site, root, site_url, today_iso):
         _check("apple_touch_icon", "apple-touch-icon.png 存在（iOS 主屏图标）", "fail",
                "apple-touch-icon.png 不存在，iOS 添加到主屏无图标")
 
+    # 12）OG / Twitter 卡片：中英首页须有 og:title/description/type/url/image
+    # （og:image 须为站内 og.png，1200×630）与 twitter:card=summary_large_image，
+    # 且 og.png 文件须存在（2026-12-04 手动改写后纳入自检，防回归）。
+    _og_img = site_url.rstrip("/") + "/og.png"
+    _og_need = ('property="og:title"', 'property="og:description"',
+                'property="og:type"', 'property="og:url"',
+                f'property="og:image" content="{_og_img}"',
+                'property="og:image:width" content="1200"',
+                'property="og:image:height" content="630"',
+                'name="twitter:card" content="summary_large_image"',
+                f'name="twitter:image" content="{_og_img}"')
+    _og_ok = (index_html and en_index_html
+              and all(b in index_html for b in _og_need)
+              and all(b in en_index_html for b in _og_need)
+              and os.path.exists(os.path.join(root, "og.png")))
+    if _og_ok:
+        _check("og", "首页 Open Graph / Twitter 卡片", "pass",
+               "中英首页 og:title/description/type/url/image 齐全，"
+               "og:image 为站内 og.png（1200×630），twitter:card=summary_large_image")
+    elif index_html or en_index_html:
+        _check("og", "首页 Open Graph / Twitter 卡片", "fail",
+               "中英首页缺 og 标签或 twitter:card 不是 summary_large_image，"
+               "或 og.png 文件缺失")
+    else:
+        _check("og", "首页 Open Graph / Twitter 卡片", "warn", "未找到首页可检查")
+
+    # 13）定期页 head：日报/周报/月报最新各 1 篇（中英）须有 canonical、
+    # hreflang（zh-CN/en/x-default）、og:title/image 与 twitter 大卡片。
+    def _head_ok(_h):
+        return bool(_h) and 'rel="canonical"' in _h \
+            and 'hreflang="zh-CN"' in _h and 'hreflang="en"' in _h \
+            and 'hreflang="x-default"' in _h \
+            and 'property="og:title"' in _h \
+            and f'property="og:image" content="{_og_img}"' in _h \
+            and 'name="twitter:card" content="summary_large_image"' in _h
+
+    _periodic = []
+    for _sub in ("daily", "weekly", "monthly"):
+        for _lang in ("", "en"):
+            _p = os.path.join(root, _lang, _sub) if _lang else os.path.join(root, _sub)
+            _h = _read_text(_newest_html(_p))
+            _periodic.append((_sub, _lang or "zh", _head_ok(_h), bool(_h)))
+    _bad = [f"{s}/{l}" for s, l, ok, found in _periodic if found and not ok]
+    _missing = [f"{s}/{l}" for s, l, ok, found in _periodic if not found]
+    if not _bad and not _missing:
+        _check("periodic_head", "定期页 head（日报/周报/月报最新各 1 篇）", "pass",
+               "中英日报/周报/月报最新页 canonical、hreflang、og:image、"
+               "twitter 大卡片齐全")
+    elif _bad:
+        _check("periodic_head", "定期页 head（日报/周报/月报最新各 1 篇）", "fail",
+               "以下定期页 head 缺 canonical/hreflang/og/twitter 卡片："
+               + "、".join(_bad))
+    else:
+        _check("periodic_head", "定期页 head（日报/周报/月报最新各 1 篇）", "warn",
+               "未找到可抽查的定期页：" + "、".join(_missing))
+
     n_pass = sum(1 for c in checks if c["status"] == "pass")
     n_warn = sum(1 for c in checks if c["status"] == "warn")
     n_fail = sum(1 for c in checks if c["status"] == "fail")

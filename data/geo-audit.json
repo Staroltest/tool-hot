@@ -2,8 +2,8 @@
  "generated_at": "2026-12-08",
  "site": "https://staroltest.github.io/tool-hot",
  "summary": {
-  "total": 11,
-  "passed": 10,
+  "total": 13,
+  "passed": 12,
   "warn": 1,
   "failed": 0
  },
@@ -18,7 +18,7 @@
    "key": "sitemap",
    "label": "sitemap.xml 条数与漏页",
    "status": "pass",
-   "detail": "共 4897 条 URL，磁盘 4895 个 HTML 页全部在列"
+   "detail": "共 4901 条 URL，磁盘 4899 个 HTML 页全部在列"
   },
   {
    "key": "llms",
@@ -73,6 +73,18 @@
    "label": "apple-touch-icon.png 存在（iOS 主屏图标）",
    "status": "pass",
    "detail": "apple-touch-icon.png 已生成（180×180，与站标同款）"
+  },
+  {
+   "key": "og",
+   "label": "首页 Open Graph / Twitter 卡片",
+   "status": "pass",
+   "detail": "中英首页 og:title/description/type/url/image 齐全，og:image 为站内 og.png（1200×630），twitter:card=summary_large_image"
+  },
+  {
+   "key": "periodic_head",
+   "label": "定期页 head（日报/周报/月报最新各 1 篇）",
+   "status": "pass",
+   "detail": "中英日报/周报/月报最新页 canonical、hreflang、og:image、twitter 大卡片齐全"
   }
  ]
 }
