@@ -5804,6 +5804,18 @@ BLOCKED_URLS = {
     # 开就能用的工具网站，不收服务/售卖页”口径拦。只拦这一条精确链接，
     # 不封域名
     "https://mitohealth.com/?ref=producthunt",
+    # 2026-12-08 21:07 CST 轮热点榜自查补封（curl 实测确认）：
+    # Ladybird for Android（tenlux.tech/ladybird/en）是安卓浏览器
+    # 应用的 APK 下载页（"Download APK"、"189 MB"、"sideload it on a
+    # phone"），须下载安装到手机上才能用；按“需要下载安装的不算、
+    # 不收手机应用”拦。只拦这一条精确链接，不封 tenlux.tech 整个域名
+    "https://tenlux.tech/ladybird/en",
+    # 2026-12-08 21:07 CST 轮热点榜自查补封（curl 实测确认）：
+    # Gaussian Splat of a Blue Morpho Didius（superspl.at/scene/5a0f9818）
+    # 是单个蝴蝶 3D 场景的展示页，只能旋转缩放观看，不能拿来做事；
+    # 与 12-07 轮封掉的赫尔辛基低多边形 3D 演示同类，按“互动演示不是
+    # 工具”拦。只拦这一条精确链接，不封 superspl.at 整个域名
+    "https://superspl.at/scene/5a0f9818",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

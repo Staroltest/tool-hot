@@ -509,6 +509,12 @@
     "zh_oneliner": "上传照片，用一句话说出想改的地方，几秒内得到改好的图，换背景、去杂物、修人像都在浏览器里完成。",
     "zh_title": "Aggiii AI 图片编辑器：用一句话改图"
   },
+  "https://agnost.ai/evals/?ref=producthunt": {
+    "en_oneliner": "Continuous evals for your AI agents that keep themselves up to date as your product changes.",
+    "en_title": "Evals by Agnost AI",
+    "zh_oneliner": "给 AI 智能体做持续评测，评测用例自己跟上产品的变化，不用人工反复维护。",
+    "zh_title": "Agnost AI Evals：会自我维护的 AI 智能体评测"
+  },
   "https://ahacut.com": {
     "en_oneliner": "Upload a voiceover or subtitle file and get a full motion-graphics b-roll track timed to every line you speak, with numbers, charts and key phrases landing on cue, ready to drop onto your editing timeline.",
     "en_title": "Ahacut: B-roll Synced to Your Narration",
@@ -2099,6 +2105,12 @@
     "zh_oneliner": "帮博客和内容站在 AI 搜索里更快被看见，几步搭好 AI 时代的可见度设置。",
     "zh_title": "Bloggity：快速提升 AI 搜索可见度"
   },
+  "https://blokay.com/?ref=producthunt": {
+    "en_oneliner": "Let AI query your production database while guardrails control exactly what it can see and change.",
+    "en_title": "Blokay",
+    "zh_oneliner": "让 AI 直接查你的生产数据库，同时用护栏管住它能看什么、能改什么。",
+    "zh_title": "Blokay：给 AI 接入生产数据库的安全护栏"
+  },
   "https://bloomtutor.app": {
     "en_oneliner": "Tell it what you want to learn or upload your own materials, and it writes a study outline, teaches one lesson at a time, and shapes the next lesson around your highlights, questions and feedback — all in the browser.",
     "en_title": "Bloom (BloomTutor)",
@@ -2951,6 +2963,12 @@
     "zh_oneliner": "粘贴 Twitch、Kick 或 YouTube 直播链接，或上传录像，自动找出最精彩的瞬间，剪成带字幕的竖屏短片，几分钟就能发 Shorts。",
     "zh_title": "Clipjack：把 GTA 6 实况剪成竖屏爆款短片"
   },
+  "https://clipping-ai.com": {
+    "en_oneliner": "Turn podcasts, interviews, or livestreams into ready-to-post shorts, with cuts placed between complete sentences while your video stays on your device.",
+    "en_title": "Show HN: Clipping AI – Turn long videos into shorts without cutting mid-sentence",
+    "zh_oneliner": "把播客、访谈或直播长视频自动切成适合短视频平台的片段，剪辑点落在完整句子之间，视频本身留在本地渲染。",
+    "zh_title": "Clipping AI：长视频一键剪成不断句的短视频"
+  },
   "https://clippingai.org": {
     "en_oneliner": "Drop in a long video and AI picks the moments worth posting, cuts them on sentence boundaries, reframes to vertical and adds word-by-word captions, without your video ever leaving your device.",
     "en_title": "Clipping AI",
@@ -3514,6 +3532,12 @@
     "en_title": "DancePup: AI Dog Dance Video Generator",
     "zh_oneliner": "传一张狗狗照片，AI 就让它跳起舞来，生成一段跳舞小视频，萌宠出片利器。",
     "zh_title": "DancePup：AI 狗狗跳舞视频生成器"
+  },
+  "https://dappbuilder.org/launchpad": {
+    "en_oneliner": "One shared ecosystem for meme coin launchpads, where tokens swap freely across platforms and trades go straight to the token contract.",
+    "en_title": "Show HN: A single ecosystem for all meme coin launchpads",
+    "zh_oneliner": "把各个 Meme 币发射平台连进同一个生态，代币跨平台自由兑换，买卖直接向合约地址转账就能完成。",
+    "zh_title": "DappBuilder Launchpad：打通各 Meme 币发射平台的统一入口"
   },
   "https://daringfireball.net/linked/2026/11/15/legion-of-pcast": {
     "en_oneliner": "A Daring Fireball link on PCAST (the President's Council of Advisors on Science and Technology) and its latest personnel moves.",
@@ -7715,6 +7739,12 @@
     "zh_oneliner": "在浏览器里跑的预期寿命模型，输入你的情况，看看模型算出的人生还剩多少天。",
     "zh_title": "Dieometer：浏览器里的预期寿命模型"
   },
+  "https://diffdojo.com": {
+    "en_oneliner": "Practice code review LeetCode-style by finding planted bugs in realistic AI-written pull requests.",
+    "en_title": "DiffDojo – Code Review Practice, LeetCode-Style",
+    "zh_oneliner": "像刷 LeetCode 一样练代码审查，在带刻意埋错的 AI 生成 PR 里找 Bug。",
+    "zh_title": "DiffDojo – 代码审查练习场"
+  },
   "https://digicameffect.com": {
     "en_oneliner": "Turn any photo into a 2000s digicam shot with six CCD and Y2K looks, a date stamp and an LCD frame, processed entirely in your browser, free with no watermark.",
     "en_title": "Digicam Effect",
@@ -10499,6 +10529,12 @@
     "zh_oneliner": "在浏览器里输入一句话或传一张图，就能生成带镜头感和声音的短片，还能用参考图保持角色和场景一致。",
     "zh_title": "HappyWan：浏览器里用文字或图片生成视频"
   },
+  "https://happywangen.com": {
+    "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
+    "en_title": "HappyWanGen",
+    "zh_oneliner": "输入一段文字或几张参考图，就能用阿里通义万相模型一次生成最长 45 秒的电影感视频，对白和音效都能同步生成。",
+    "zh_title": "HappyWanGen：用阿里通义万相生成电影感 AI 视频"
+  },
   "https://happywedding.cc": {
     "en_oneliner": "Plan your wedding seating chart without signing up — just drag guests into place.",
     "en_title": "HappyWedding: A Free Wedding Seating Planner with No Signup Required",
@@ -12629,6 +12665,12 @@
     "zh_oneliner": "选一个流行梗视频模板，放进自己的照片，不用写提示词也不用剪时间线，就能生成一段能直接发的短视频。",
     "zh_title": "MakeHit AI：照片变梗视频"
   },
+  "https://makelead.io/en?ref=producthunt": {
+    "en_oneliner": "An AI sales rep that finds prospects, starts the conversation, and books meetings onto your calendar.",
+    "en_title": "Makelead",
+    "zh_oneliner": "像雇了一位 AI 销售代表，主动找客户、聊需求，最后把会议约到你的日程上。",
+    "zh_title": "Makelead：帮你约到会议的 AI 销售代表"
+  },
   "https://makepixel.ai/?ref=producthunt": {
     "en_oneliner": "Draw pixel art, animate characters and build tilesets in your browser, then export straight into Godot, Unity or Tiled — nothing to install.",
     "en_title": "MakePixel",
@@ -13084,6 +13126,12 @@
     "en_title": "Show HN: Minard's 1869 map of Napoleon's Russian campaign, animated day by day",
     "zh_oneliner": "把米纳德 1869 年那张经典的拿破仑征俄图做成了逐日推进的动画地图，配上解说与音乐，在浏览器里直接看。",
     "zh_title": "米纳德 1812：拿破仑征俄之旅逐日动画地图"
+  },
+  "https://mindforgeai.app/free-ai-video": {
+    "en_oneliner": "Generate 5-second AI videos from text or images, free with no signup.",
+    "en_title": "Mind Forge AI – Free AI Video Generator",
+    "zh_oneliner": "输入文字或图片，免注册生成 5 秒 AI 视频的免费工具。",
+    "zh_title": "Mind Forge AI – 免费 AI 视频生成器"
   },
   "https://mindmap.twing.dev/transformers/drive": {
     "en_oneliner": "Navigate a codebase like Google Maps — a zoomable mind map that walks you through an unfamiliar project step by step.",
@@ -13972,6 +14020,12 @@
     "en_title": "OCRRouter: Free Online OCR",
     "zh_oneliner": "免费把照片和扫描 PDF 转成可编辑的文字、Word、Excel 或 Markdown，手机随手拍的纸质页也能直接识别，不用再逐字重打。",
     "zh_title": "OCRRouter：免费在线 OCR 识别"
+  },
+  "https://octantes.github.io/scavenger": {
+    "en_oneliner": "A bookmarklet plus an online canvas: grab ready-made components from any web page, wire them together, and export the result as a single standalone HTML file.",
+    "en_title": "Show HN: Three Tools to Hotwire the Web",
+    "zh_oneliner": "一个书签小工具加在线画布：从任何网页上抓下现成的组件，拼一拼、连一连，最后导出成一个能独立打开的 HTML 文件。",
+    "zh_title": "Scavenger：从任意网页上抠组件拼成自己的页面"
   },
   "https://octetta.github.io/voder2k": {
     "en_oneliner": "Play a vocal-tract synthesizer in your browser — slide your finger across the vowel space to shape speech sounds in real time.",
@@ -15173,6 +15227,12 @@
     "zh_oneliner": "上传一张照片，选个热门模板，一键生成带配乐的竖版短视频，直接发 TikTok、Reels 或 Shorts。",
     "zh_title": "PoseLoop"
   },
+  "https://postatron.com/?ref=producthunt": {
+    "en_oneliner": "Hand your social accounts to an AI agent that posts and engages for you across eight platforms.",
+    "en_title": "Postatron",
+    "zh_oneliner": "把社交账号交给 AI 智能体打理，内容发布、互动回复覆盖 8 个平台。",
+    "zh_title": "Postatron：让 AI 智能体替你运营 8 个社交平台"
+  },
   "https://postdate.io": {
     "en_oneliner": "Write a message or attach a file today and share one link — it only opens at the time you choose.",
     "en_title": "Postdate – share a link now that opens at a time you choose",
@@ -15394,6 +15454,12 @@
     "en_title": "Show HN: Solve hard jigsaw puzzles scanning with phone",
     "zh_oneliner": "手机扫一下拼图碎片，它就能告诉你每一块该放到拼图里的哪个位置，专治高难度拼图。",
     "zh_title": "Puzzle Solver：手机一扫，告诉你拼图碎片该放哪"
+  },
+  "https://pwfauth.com": {
+    "en_oneliner": "Issue license keys for your software, cap devices per key, and revoke a key to shut down a running app on the spot.",
+    "en_title": "Show HN: PWF Auth – Software licensing API with live kill switch",
+    "zh_oneliner": "给自己卖的软件发授权码、设设备数量，发现滥用一键吊销，正在运行的软件会立刻停用。",
+    "zh_title": "PWF Auth：带实时吊销开关的软件授权服务"
   },
   "https://pwt-today.com": {
     "en_oneliner": "Play a daily Pokémon World Tournament run right in your browser and see how far today's team goes.",
@@ -15766,6 +15832,12 @@
     "en_title": "Show HN : Relay – Share documents with context for the recipient's AI",
     "zh_oneliner": "发给对方的不只是文件，还有这份文件为什么这样写的背景，对方的 AI 据此答疑，需要你拍板的决定再传回来。",
     "zh_title": "Relay：发文档时把背后的上下文一起发给对方的 AI"
+  },
+  "https://remix.one/?ref=producthunt": {
+    "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
+    "en_title": "Remix 2.0",
+    "zh_oneliner": "从想法出发，智能体在你的真实应用上做调研、做测试、再发布上线，全程不用你动手改代码。",
+    "zh_title": "Remix 2.0：AI 智能体在你的真实应用上完成从想法到上线"
   },
   "https://remixavatar.com": {
     "en_oneliner": "Upload your photo plus a visual reference and get a fresh profile picture, no photo editor needed.",
@@ -17800,6 +17872,12 @@
     "en_title": "Show HN: Talira – Search engine for software, built for AI agents",
     "zh_oneliner": "说出你遇到的问题，它就从 5000 多个软件里找出真正解决过这问题、还被人一直用着的工具，还能直接连上你的 AI 助手。",
     "zh_title": "Talira：按问题找软件的搜索引擎"
+  },
+  "https://talkbelow.com": {
+    "en_oneliner": "Add a free comments section to any static website with one line of code.",
+    "en_title": "TalkBelow – Free Comments Widget for Static Websites",
+    "zh_oneliner": "一行代码就能给静态网站加上免费评论区的小工具。",
+    "zh_title": "TalkBelow – 静态网站免费评论组件"
   },
   "https://talktomedoja.net": {
     "en_oneliner": "Turn one photo into a 12-second Talk to Me Doja cheek-cupping sway dance video.",
@@ -20099,6 +20177,12 @@
     "zh_oneliner": "上传最多 9 张参考图，生成 5–15 秒带音频的 720p 视频，画面质量对标 Seedance 2.0。",
     "zh_title": "Wizstar R1：参考图转视频模型"
   },
+  "https://wolfi.studio/en-us": {
+    "en_oneliner": "Upload a MIDI file of a piano piece and it builds a daily practice plan matched to your level, so you can work through the whole piece step by step.",
+    "en_title": "Show HN: Wolfi turns a MIDI file into a daily plan for learning a piano piece",
+    "zh_oneliner": "上传一首钢琴曲的 MIDI 文件，它按你的水平排出一份每天练什么的计划，跟着练就能把整首曲子啃下来。",
+    "zh_title": "Wolfi：把 MIDI 曲谱变成每日练琴计划"
+  },
   "https://wonderslide.com": {
     "en_oneliner": "Describe your task, upload your materials, and get structured slides back.",
     "en_title": "Wonderslide: AI slides",
@@ -21610,6 +21694,12 @@
     "en_title": "Israel kidnapped Iranian generals, killed one, in effort to locate Ron Arad",
     "zh_oneliner": "《纽约时报》披露，以色列为寻找失踪飞行员 Ron Arad 绑架了伊朗将军，其中一人被打死。",
     "zh_title": "以色列为寻找 Ron Arad 绑架伊朗将军并打死一人"
+  },
+  "https://www.offiz.net/?ref=producthunt": {
+    "en_oneliner": "A virtual company staffed by specialized AI departments and managers that divide up your business tasks.",
+    "en_title": "Offiz",
+    "zh_oneliner": "一个由专业 AI 部门和经理组成的虚拟公司，帮你分工处理公司里的各项事务。",
+    "zh_title": "Offiz：由各部门 AI 经理组成的 AI 公司"
   },
   "https://www.onesize.media": {
     "en_oneliner": "Crop and resize one picture for every social network at once, entirely in the browser, then download all sizes in one ZIP.",
@@ -23662,77 +23752,5 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
-  },
-  "https://happywangen.com": {
-    "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
-    "en_title": "HappyWanGen",
-    "zh_oneliner": "输入一段文字或几张参考图，就能用阿里通义万相模型一次生成最长 45 秒的电影感视频，对白和音效都能同步生成。",
-    "zh_title": "HappyWanGen：用阿里通义万相生成电影感 AI 视频"
-  },
-  "https://clipping-ai.com": {
-    "en_oneliner": "Turn podcasts, interviews, or livestreams into ready-to-post shorts, with cuts placed between complete sentences while your video stays on your device.",
-    "en_title": "Show HN: Clipping AI – Turn long videos into shorts without cutting mid-sentence",
-    "zh_oneliner": "把播客、访谈或直播长视频自动切成适合短视频平台的片段，剪辑点落在完整句子之间，视频本身留在本地渲染。",
-    "zh_title": "Clipping AI：长视频一键剪成不断句的短视频"
-  },
-  "https://dappbuilder.org/launchpad": {
-    "en_oneliner": "One shared ecosystem for meme coin launchpads, where tokens swap freely across platforms and trades go straight to the token contract.",
-    "en_title": "Show HN: A single ecosystem for all meme coin launchpads",
-    "zh_oneliner": "把各个 Meme 币发射平台连进同一个生态，代币跨平台自由兑换，买卖直接向合约地址转账就能完成。",
-    "zh_title": "DappBuilder Launchpad：打通各 Meme 币发射平台的统一入口"
-  },
-  "https://pwfauth.com": {
-    "en_oneliner": "Issue license keys for your software, cap devices per key, and revoke a key to shut down a running app on the spot.",
-    "en_title": "Show HN: PWF Auth – Software licensing API with live kill switch",
-    "zh_oneliner": "给自己卖的软件发授权码、设设备数量，发现滥用一键吊销，正在运行的软件会立刻停用。",
-    "zh_title": "PWF Auth：带实时吊销开关的软件授权服务"
-  },
-  "https://postatron.com/?ref=producthunt": {
-    "en_oneliner": "Hand your social accounts to an AI agent that posts and engages for you across eight platforms.",
-    "en_title": "Postatron",
-    "zh_oneliner": "把社交账号交给 AI 智能体打理，内容发布、互动回复覆盖 8 个平台。",
-    "zh_title": "Postatron：让 AI 智能体替你运营 8 个社交平台"
-  },
-  "https://agnost.ai/evals/?ref=producthunt": {
-    "en_oneliner": "Continuous evals for your AI agents that keep themselves up to date as your product changes.",
-    "en_title": "Evals by Agnost AI",
-    "zh_oneliner": "给 AI 智能体做持续评测，评测用例自己跟上产品的变化，不用人工反复维护。",
-    "zh_title": "Agnost AI Evals：会自我维护的 AI 智能体评测"
-  },
-  "https://remix.one/?ref=producthunt": {
-    "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
-    "en_title": "Remix 2.0",
-    "zh_oneliner": "从想法出发，智能体在你的真实应用上做调研、做测试、再发布上线，全程不用你动手改代码。",
-    "zh_title": "Remix 2.0：AI 智能体在你的真实应用上完成从想法到上线"
-  },
-  "https://www.offiz.net/?ref=producthunt": {
-    "en_oneliner": "A virtual company staffed by specialized AI departments and managers that divide up your business tasks.",
-    "en_title": "Offiz",
-    "zh_oneliner": "一个由专业 AI 部门和经理组成的虚拟公司，帮你分工处理公司里的各项事务。",
-    "zh_title": "Offiz：由各部门 AI 经理组成的 AI 公司"
-  },
-  "https://makelead.io/en?ref=producthunt": {
-    "en_oneliner": "An AI sales rep that finds prospects, starts the conversation, and books meetings onto your calendar.",
-    "en_title": "Makelead",
-    "zh_oneliner": "像雇了一位 AI 销售代表，主动找客户、聊需求，最后把会议约到你的日程上。",
-    "zh_title": "Makelead：帮你约到会议的 AI 销售代表"
-  },
-  "https://blokay.com/?ref=producthunt": {
-    "en_oneliner": "Let AI query your production database while guardrails control exactly what it can see and change.",
-    "en_title": "Blokay",
-    "zh_oneliner": "让 AI 直接查你的生产数据库，同时用护栏管住它能看什么、能改什么。",
-    "zh_title": "Blokay：给 AI 接入生产数据库的安全护栏"
-  },
-  "https://wolfi.studio/en-us": {
-    "en_oneliner": "Upload a MIDI file of a piano piece and it builds a daily practice plan matched to your level, so you can work through the whole piece step by step.",
-    "en_title": "Show HN: Wolfi turns a MIDI file into a daily plan for learning a piano piece",
-    "zh_oneliner": "上传一首钢琴曲的 MIDI 文件，它按你的水平排出一份每天练什么的计划，跟着练就能把整首曲子啃下来。",
-    "zh_title": "Wolfi：把 MIDI 曲谱变成每日练琴计划"
-  },
-  "https://octantes.github.io/scavenger": {
-    "en_oneliner": "A bookmarklet plus an online canvas: grab ready-made components from any web page, wire them together, and export the result as a single standalone HTML file.",
-    "en_title": "Show HN: Three Tools to Hotwire the Web",
-    "zh_oneliner": "一个书签小工具加在线画布：从任何网页上抓下现成的组件，拼一拼、连一连，最后导出成一个能独立打开的 HTML 文件。",
-    "zh_title": "Scavenger：从任意网页上抠组件拼成自己的页面"
   }
 }
