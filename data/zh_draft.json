@@ -17243,6 +17243,12 @@
     "zh_oneliner": "挑两首歌，在浏览器里直接叠加混音，不用上传文件，即选即混。",
     "zh_title": "Song Mashup Maker：浏览器里叠加两首歌做混音"
   },
+  "https://songcovergenerator.com": {
+    "en_oneliner": "Upload your own song and let AI re-perform it in a new style — acoustic, lo-fi, rock, jazz or custom — while keeping the original melody and lyrics.",
+    "en_title": "CoverTune",
+    "zh_oneliner": "上传一首自己的歌，AI 按原旋律和歌词把它翻唱成原声、Lo-fi、摇滚、爵士或自定义风格。",
+    "zh_title": "CoverTune"
+  },
   "https://songscene.ai": {
     "en_oneliner": "Turn a song into an AI music video in one click, sound and visuals done together.",
     "en_title": "SongScene",
