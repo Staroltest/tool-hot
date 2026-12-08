@@ -5971,6 +5971,25 @@ BLOCKED_URLS = {
     "https://encodedbrands.ai",
     "https://encodedbrands.ai/",
     "https://www.encodedbrands.ai",
+    # 2026-12-09 05:07 CST 轮自查补封（browser.open 实测确认，精确链
+    # 接，不封域名）——
+    # Encoded Brands 的 Product Hunt 变体（?ref=producthunt）：与当日
+    # 早些时候已封的根地址同一站，norm_link 只去 utm_* 参数，ref 参
+    # 数保留，故变体未被拦住；同按“不收售卖页”拦；注意 norm_link 只去
+    # 串尾斜杠，/?ref= 里的斜杠会保留，须写带斜杠的原样
+    "https://encodedbrands.ai/?ref=producthunt",
+    "https://encodedbrands.ai?ref=producthunt",
+    # Openative（antideploy.com/openative）：免费开源替代品目录站
+    # （179 个产品、按工作浏览、A to Z 列表），是目录页不是工具本身，
+    # 按“不收目录页”拦
+    "https://antideploy.com/openative?ref=producthunt",
+    "https://antideploy.com/openative",
+    # paidpost（paidpost.net）：X 赞助帖交易市场（品牌找创作者发付费
+    # 帖、抽成 7%），是双边市场服务平台不是工具，按“只收工具网站”拦；
+    # 同上，/?ref= 须写带斜杠的原样
+    "https://paidpost.net/?ref=producthunt",
+    "https://paidpost.net?ref=producthunt",
+    "https://paidpost.net",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

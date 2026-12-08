@@ -3041,6 +3041,12 @@
     "zh_oneliner": "把邮箱、日历、网盘、预约和 AI 助手装进一个工作区，按套餐不按人头收费，是 Google Workspace 的平价替代。",
     "zh_title": "Mailflare Cloud：带 AI 助手、不按人头收费的团队邮箱与办公套件"
   },
+  "https://cloudbrowser.tv": {
+    "en_oneliner": "Persistent cloud Chrome desktops for AI agents, with saved logins, pause and resume, and parallel sessions over CDP.",
+    "en_title": "Cloudbrowser",
+    "zh_oneliner": "在云端跑 Chrome 等浏览器供 AI 智能体使用，保留登录状态、可暂停续跑，还能并行开多个会话。",
+    "zh_title": "Cloudbrowser：给 AI 智能体的云端浏览器"
+  },
   "https://coavon.com": {
     "en_oneliner": "Bring your team workflow into one workspace — projects, clients, documents, files, and chat on a single account. Start free, with 14 days of Pro.",
     "en_title": "Coavon",
@@ -10378,6 +10384,12 @@
     "en_title": "How much is data worth?",
     "zh_oneliner": "数据是资产还是负债，这个问题没有标准答案，作者试着从几个角度算一算数据的价值，帮你换个思路看自己手里的数据。",
     "zh_title": "数据到底值多少钱？"
+  },
+  "https://growpython.com": {
+    "en_oneliner": "An AI agent that finds prospects, runs LinkedIn and email outreach, and follows up until the sales call is booked.",
+    "en_title": "Show HN: GrowPython, an AI agent that runs outreach up to the booked call",
+    "zh_oneliner": "AI 帮 B2B 团队找客户、发领英和邮件外联、管理回复，一直跟进到约上销售会议。",
+    "zh_title": "GrowPython：AI 外联获客助手"
   },
   "https://gstbillplus.in": {
     "en_oneliner": "Create GST-compliant bills and invoices online for Indian small businesses — no manual tax math.",
@@ -20662,6 +20674,12 @@
     "en_title": "Arcangel",
     "zh_oneliner": "拍下手绘草图，把创意变成专利并授权出去赚钱。",
     "zh_title": "Arcangel"
+  },
+  "https://www.artie.com/catalog?ref=producthunt": {
+    "en_oneliner": "A free data catalog that runs on sample data: open a table, trace a column through its lineage, and check usage and PII flags.",
+    "en_title": "Artie Catalog",
+    "zh_oneliner": "用示例数据直接体验的免费数据目录：打开一张表、追踪字段血缘，还能看使用情况和隐私字段标记。",
+    "zh_title": "Artie Catalog：免费数据目录"
   },
   "https://www.atomic14.com/2026/11/15/im-not-open-sourcing-this": {
     "en_oneliner": "The author chose not to open-source the project but explains the thinking so readers can build their own version.",
