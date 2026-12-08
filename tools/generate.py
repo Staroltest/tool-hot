@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-08 11:07 CST 轮：热点榜混入，browser.open 实测确认——
+    # NBT CarPlay（nbtcarplay.com）：给 2013–2016 年宝马 NBT 车机加装
+    # 无线 CarPlay 的付费改装软件（€49 买断），须下载 Windows/Mac 安
+    # 装器、另购 ENET 线与 USB Wi-Fi 适配器、插车上操作，按“需要下载
+    # 安装的不算”拦
+    "nbtcarplay.com",
     # 2026-12-08 08:37 CST 轮：12-01 日归档复查（DevHunt 周一批量上新漏网）
     # 补封 17 个域名，离线验过全库：每域只影响 1 条 store 记录，0 误伤——
     # DBeard（dbeard.app）：原生桌面数据库 GUI（macOS/Linux），按“不收
