@@ -2309,6 +2309,12 @@
     "zh_oneliner": "Bluesky 背后的 ATProto 协议正在接近一个拐点，作者认为去中心化社交的下一波变化已经在路上了，值得提前关注。",
     "zh_title": "ATProto 即将迎来拐点"
   },
+  "https://bubblemaker.app/?ref=producthunt": {
+    "en_oneliner": "Add speech bubbles, captions and comic SFX to your pages in the browser, then export PNG, SVG or PDF — free, no account needed.",
+    "en_title": "Bubble Maker",
+    "zh_oneliner": "在浏览器里给漫画加对话气泡、拟声词和多页排版，导出 PNG、SVG 或 PDF，不用注册。",
+    "zh_title": "Bubble Maker：免费漫画对话气泡编辑器"
+  },
   "https://budgetpixel.com": {
     "en_oneliner": "A browser-based creative studio with 100+ AI models for images and more.",
     "en_title": "BudgetPixel AI: browser creative studio",
@@ -8801,6 +8807,12 @@
     "zh_oneliner": "793 个双色 SVG 图标随取随用，还能按名字生成配套的 SVG 头像，设计配图一次搞定。",
     "zh_title": "Firakit：793 个双色 SVG 图标"
   },
+  "https://firstdeploy.ai/burn-check": {
+    "en_oneliner": "Estimate what your AI agents and routines cost each month, right in the browser.",
+    "en_title": "Show HN: Burn Check – estimate what your AI agents and routines cost, in-browser",
+    "zh_oneliner": "在浏览器里输入用量，直接估算 AI 智能体和定时任务每月要花多少钱。",
+    "zh_title": "Burn Check：算清 AI 智能体与自动化流程的开销"
+  },
   "https://firsto.co/tools/social-media-kit": {
     "en_oneliner": "Enter your brand once and generate profile banners, posts and avatars at the right size for every platform, with safe-zone guides, all client-side.",
     "en_title": "Show HN: Social Media Kit – Client-side banners and avatars with safe zones",
@@ -8842,6 +8854,12 @@
     "en_title": "FixMyEPUB",
     "zh_oneliner": "在浏览器里修复 Kindle EPUB 的封面问题。",
     "zh_title": "FixMyEPUB 电子书封面修复"
+  },
+  "https://fixpdfua.com": {
+    "en_oneliner": "Upload a PDF to check it against PDF/UA-1/2 accessibility standards and auto-fix the issues, no install needed.",
+    "en_title": "Show HN: FixPDFUA – Online PDF/UA-1/2 checker (veraPDF) and auto-remediator",
+    "zh_oneliner": "上传 PDF 就能按 PDF/UA-1/2 标准检查无障碍问题，还能自动修复，免安装。",
+    "zh_title": "FixPDFUA：在线检查并修复 PDF 无障碍合规"
   },
   "https://fizzler.ai": {
     "en_oneliner": "Plug it into your AI agent and, for open-ended questions, it first offers a few real things from other worlds so the answer escapes the obvious.",
@@ -9376,6 +9394,12 @@
     "en_title": "Show HN: Gami.Fied – Open-source, self-hosted gamification engine (AGPL-3.0)",
     "zh_oneliner": "一个开源的游戏化引擎，可以自己托管，给产品加积分、徽章、排行榜这类玩法，想做用户激励的团队可以试试。",
     "zh_title": "Show HN：Gami.Fied，开源可自托管的游戏化引擎（AGPL-3.0）"
+  },
+  "https://garo-lang.interjectedfuture.com": {
+    "en_oneliner": "An array-oriented language built from Korean Hangul syllables — write code and see results right in the browser, with 258 operators to try.",
+    "en_title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+    "zh_oneliner": "把韩语音节拼成数组操作符，在浏览器里直接写代码、看结果，258 个运算符都能现试。",
+    "zh_title": "Garo：数组语言与韩文音节拼成的编程语言"
   },
   "https://garrettstimpson.ca/posts/2026/11/14/i-had-some-time-on-my-lunch-break-so-i-killed-artex": {
     "en_oneliner": "The author used a lunch break to kill off something called ARTEX for good, and this post records the quick cleanup as a geeky little midday adventure.",
@@ -10708,6 +10732,12 @@
     "en_title": "Show HN: Scroll any page with a pinch in the air, using your webcam",
     "zh_oneliner": "用摄像头识别手势，隔空捏一下就能滚动任意网页，不用碰鼠标和键盘。",
     "zh_title": "HandCursor：隔空捏合滚动网页"
+  },
+  "https://hn.nerdjfpb.com/skill-gap": {
+    "en_oneliner": "Enter the skills you know and see which one new skill unlocks the most 2026 roles, based on 7,329 hiring posts.",
+    "en_title": "Show HN: I parsed 7,329 HN hiring posts (2025–2026) to see what to learn next",
+    "zh_oneliner": "输入你会的技能，基于 7,329 条招聘帖算出再学哪一项能解锁最多的 2026 年岗位。",
+    "zh_title": "Skill Gap：学哪门技能能多拿 Offer"
   },
   "https://hn.orbitalchicken.com": {
     "en_oneliner": "Browse Hacker News in resizable Finder-style columns — open a thread and its comments unfold in the next column, no jumping back and forth.",
@@ -13241,6 +13271,12 @@
     "zh_oneliner": "给照片加一抹俏皮的腮红效果，修图玩图随手就能用。",
     "zh_title": "Mochi Cheeks Maker：照片腮红特效"
   },
+  "https://mockboard.app": {
+    "en_oneliner": "Have your coding agent mock up a clickable prototype first, refine it with in-browser comments, and only then tell it to build the real thing.",
+    "en_title": "Show HN: Improve your Claude Code product design workflow",
+    "zh_oneliner": "让编码助手先做可点击的产品原型，在网页上逐条批注改到位，确认后再让它写正式代码。",
+    "zh_title": "Mockboard：先让 AI 出原型，满意了再开工"
+  },
   "https://mockreel-app.web.app/?ref=producthunt": {
     "en_oneliner": "Show off your screen recording inside a 3D phone — free, no signup, and instantly more polished.",
     "en_title": "Mockreel",
@@ -15341,6 +15377,12 @@
     "zh_oneliner": "让编码智能体按产品负责人不断变更的需求连续交付 18 个版本，用隐藏测试逐版打分，横向比较各语言、模型与工具链的表现。",
     "zh_title": "Product Story Testsuite：产品故事基准测试"
   },
+  "https://proficalc.com": {
+    "en_oneliner": "416 free calculators built for freelancers — taxes, quotes, billable hours and more, no sign-up required.",
+    "en_title": "Show HN: ProfiCalc – 416 free calculators for freelancers, no sign-up",
+    "zh_oneliner": "416 个免费计算器专为自由职业者准备，报税、报价、工时都能算，不用注册。",
+    "zh_title": "ProfiCalc：416 个自由职业者免费计算器"
+  },
   "https://profitrescuekit.com": {
     "en_oneliner": "Upload your Etsy or Shopify spreadsheets and get profit, loss and pricing reports in one sitting, 100% in your browser.",
     "en_title": "Seller Profit Rescue Kit",
@@ -16744,6 +16786,12 @@
     "en_title": "Sheet Music to MIDI",
     "zh_oneliner": "拍一张乐谱照片或上传扫描件/PDF，免费在浏览器里转成 MIDI 和 MusicXML，接着就能编曲。",
     "zh_title": "乐谱转 MIDI：拍照就能转"
+  },
+  "https://sheetstocalendar.com": {
+    "en_oneliner": "Turn Google Sheets rows into Google Calendar events automatically — edit the sheet and your schedule updates itself.",
+    "en_title": "Show HN: Sheets to Calendar – Sync Google Sheets Rows to Google Calendar",
+    "zh_oneliner": "把 Google 表格里的行自动同步成日历事件，改表格就更新日程，不用手动复制。",
+    "zh_title": "Sheets to Calendar：表格行自动同步到日历"
   },
   "https://sherubhaiaiphoto.com": {
     "en_oneliner": "Upload one clear face photo and get an AI portrait with Sheru Bhai, the white lion, ready to download.",

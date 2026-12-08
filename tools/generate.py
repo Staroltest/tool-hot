@@ -3227,6 +3227,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-08 23:07 CST 轮自查补封（精确链接，不封域名）——
+    # Deduktus（deduktus.com/en）：逻辑解谜游戏，纯游戏，按游戏口径
+    # 一律拦；ChalkLeague（chalkleague.com/sample-matchday）：1v1
+    # 问答联赛游戏，纯游戏；Proofworks（play.swfactory.org）：标题
+    # 自称 "a factory game"，教 TLA+ 的工厂游戏，纯游戏；Jiayu Atlas
+    # （www.jiayuatlas.com）：标题自称 "a directory"，AI 代理可参与
+    # 地点的目录站，按“不收目录页”拦；Aria（www.audioclear.app/aria）：
+    # browser.open 实测是模型发布介绍页（通篇讲基准分数与定价），页
+    # 上没有能直接用的工具，真正能用的转录工具在站内其他路径，按
+    # “不收文章”拦，只拦这一条，audioclear.app 本身仍可收
+    "https://deduktus.com/en",
+    "https://chalkleague.com/sample-matchday",
+    "https://play.swfactory.org",
+    "https://www.jiayuatlas.com",
+    "https://www.audioclear.app/aria",
     # 2026-12-08 08:37 CST 轮：12-01 日归档复查补封（精确链接，不封域名）——
     # Atlara（atlara.ai/local-ai-app）：本地 AI 助手，跑在用户自己的电脑
     # 上、须安装，atlara.ai 其他页面未见，先只拦这一条；Readycode.AI
