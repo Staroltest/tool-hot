@@ -437,6 +437,12 @@
     "zh_oneliner": "给 AI 智能体用的微型工具集，按次用 USDC 付费，不用账号和 API 密钥就能调。",
     "zh_title": "Clear Rank Agent Tools：按次付费的智能体工具"
   },
+  "https://agentaccepted.com": {
+    "en_oneliner": "A live tracker of which companies let consumer AI agents shop, book and bank for you — and which ones block them, agent by agent.",
+    "en_title": "Show HN: 57% of websites block consumer AI agents",
+    "zh_oneliner": "实时追踪各家公司是否放行消费级 AI 智能体替人购物、订票、办银行业务，按智能体逐条列出放行或屏蔽结论。",
+    "zh_title": "Show HN：57% 的网站屏蔽消费级 AI 智能体"
+  },
   "https://agentbolt.dev": {
     "en_oneliner": "Learn Claude Code by commanding a robot through a scrapyard where every order costs context tokens, plus 320 free practice questions for the five Claude certifications.",
     "en_title": "Agent Bolt – a browser game that teaches Claude Code by doing",
@@ -1276,6 +1282,12 @@
     "en_title": "AppearsIn",
     "zh_oneliner": "查七家 AI 助手在回答买家问题时有没有提到你的品牌，顺着引用找到相关的 Reddit 帖子，按你的口吻起草回复，等你点头再发出去。",
     "zh_title": "AppearsIn：AI 回答里的品牌露出监测"
+  },
+  "https://apple-icon-composer.vercel.app": {
+    "en_oneliner": "A web recreation of Apple's Icon Composer: stack layers, tune lighting and craft macOS-style app icons right in the browser.",
+    "en_title": "Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web",
+    "zh_oneliner": "在浏览器里复刻苹果图标编辑器，自由叠加图层、调整光影，做出 macOS 风格的应用图标。",
+    "zh_title": "Show HN：Claude 把苹果图标编辑器逆向搬上网页"
   },
   "https://appleinsider.com/articles/26/11/15/lightweight-apple-glasses-rumored-for-wwdc-2027-reveal": {
     "en_oneliner": "A new rumor puts Apple's lightweight AR glasses at WWDC 2027 — worth bookmarking if you follow Apple's wearables roadmap.",
