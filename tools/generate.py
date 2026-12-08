@@ -5960,6 +5960,17 @@ BLOCKED_URLS = {
     "https://tabb.me/mac-on-kindle",
     "https://plpxsk.github.io/labs",
     "https://plpxsk.github.io/labs/",
+    # 2026-12-09 04:37 CST 轮热点榜自查补封（browser.open 实测确认，精确链
+    # 接，不封域名）——
+    # Encoded Brands（encodedbrands.ai）：Brand Context Protocol 的 SaaS
+    # 营销首页，定价 $499/品牌/月、"Talk to us" 企业询价、FAQ 与基准测
+    # 试宣传，页上没有任何能直接在浏览器里用的工具；子站 encoder.
+    # encodedbrands.ai 也只是登录门户（"Log in / Get started"，编码须
+    # 走引导式访谈并注册账号），按“不收售卖页”拦；只拦根地址这一条
+    # 精确链接
+    "https://encodedbrands.ai",
+    "https://encodedbrands.ai/",
+    "https://www.encodedbrands.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
