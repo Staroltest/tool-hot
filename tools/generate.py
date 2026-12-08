@@ -2700,6 +2700,47 @@ BLOCKED_DOMAINS = {
     # 体验不是工具，没有输入并得到结果的工具功能，与 agentlayover.io
     # 同类（2026-12-07 17:07 CST 轮：已混入当日时间线，实测确认）
     "neurips-town.vercel.app",
+    # 2026-12-08 15:37 CST 轮自查补封（browser.open 实测确认，本轮 54 条
+    # 新到里抽查出 9 个泄漏，其中 2 条已进热点榜）：
+    # hungergameguide.com：HUNGER 游戏的非官方攻略站（武器/地图/补丁
+    # 说明与新手提示），整站是游戏内容页，没有访客能输入并得到结果
+    # 的工具功能，按“不收文章/游戏相关内容”拦；热点榜第 6 条混入
+    "hungergameguide.com",
+    # boxofplay.com：每日游戏答案与提示站（Krillion/Mineillion 等猜谜
+    # 答案、剧透提示）加浏览器游戏厅，核心是玩游戏/帮人过关，纯游戏
+    # 按游戏口径一律拦，与此前已封的 krillionhint.com 同类；热点榜
+    # 第 4 条混入
+    "boxofplay.com",
+    # 2027bingo.app：2027 宾果卡制作器（好友填预测、连线算 bingo），
+    # 产品本身就是一场宾果游戏，制卡只是玩法的一部分，没有完成任务
+    # 的工具功能，纯游戏按游戏口径一律拦；标题门同步加 bingo 规则
+    "2027bingo.app",
+    # bananafinger.com：RYVO 在线棋盘游戏站（多米诺、国际象棋、ludo、
+    # 桌游），站内卖钻石充值包并挂“下载应用”，纯游戏 + 须下载应用，
+    # 按游戏口径一律拦
+    "bananafinger.com",
+    # easyx.dev：EasyX 是 Chrome 扩展（为 x.com 写推/翻译的插件），
+    # 官网自述“Chrome 扩展”，核心功能须安装扩展才能用，浏览器扩展
+    # 一律拦
+    "easyx.dev",
+    # freetrial.here：FreeTrial 是 12 个工具免费试用条款的目录页（试用
+    # 天数、要不要卡、多少钱），每条只链出到厂商站，站内没有能直接
+    # 用的工具，按“不收目录页”拦；热点榜第 2 条混入
+    "freetrial.here",
+    # governance.bhanuj.ai：AIGP 是开源 AI 治理平台，官网是营销/研究
+    # 内容页（案例演示、功能介绍），没有能在浏览器里直接用的工具，
+    # 平台本身须安装集成，按“不收营销页/须安装”拦；热点榜第 10 条混入
+    "governance.bhanuj.ai",
+    # wickiqsystem.com：WickIQ 是 AI 业务增长代运营平台（LinkedIn 获客、
+    # 代发外联、包 10 个预约的托管服务），访客点开没有能免费直接用的
+    # 工具，按“售卖页/预约演示不收”口径拦，与 foldeo.cc 同类；信源
+    # 给的标题是无意义的“6”
+    "wickiqsystem.com",
+    # theartificialorganisation.com：TAO 是 200 澳元/人/月的全能业务
+    # 平台（CRM + AI 助手 Andy），免费试用须留资料等电话来开通，访客
+    # 点开没有能直接用的工具，按“售卖页/预约演示不收”口径拦，与
+    # foldeo.cc 同类
+    "theartificialorganisation.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -3151,6 +3192,12 @@ BLOCKED_EXACT = {
     # 内容站，根域与 www 一起封
     "comentr.com",
     "www.comentr.com",
+    # tessera-96w.pages.dev：Tessera 是 Windows/Mac 磁盘空间分析桌面
+    # 应用，官网只有“Download for Windows/Mac”下载入口，工具本身须
+    # 下载安装，不是能在浏览器里直接用的工具；只拦这个 pages.dev 子域
+    # 名，pages.dev 上其他工具不受影响（2026-12-08 15:37 CST 轮：
+    # 已混入当日时间线，实测确认）
+    "tessera-96w.pages.dev",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -3179,6 +3226,13 @@ BLOCKED_URLS = {
     "https://generalinformationtheory.com/lt/language-t.html",
     "https://generalinformationtheory.com/lt/language-t.html/",
     "https://www.generalinformationtheory.com/lt/language-t.html",
+    # 2026-12-08 15:37 CST 轮自查补封（精确链接，不封域名）——
+    # Board Game Finder（boardgamesintro.com 根地址）是桌游规则讲解
+    # 内容站首页（26 个桌游的玩法指南、文章与路线图），链入的根地址
+    # 本身不是工具，真正的找游戏/计分/骰子小工具在子路径上；只拦根
+    # 地址这一条精确链接，不封 boardgamesintro.com 整个域名
+    "https://boardgamesintro.com",
+    "https://boardgamesintro.com/",
     # 2026-12-08 02:37 CST 轮热点榜自查补封（curl 实测确认）：
     # GameMog（gamemog.com/create）是“描述一个地方、生成一个开放世界
     # 赛车游戏”的纯游戏站（赛道、对手、障碍、排行榜、街机世界），没有
@@ -6221,6 +6275,13 @@ _TITLE_BLOCK_RES = [
         # 离线验过全库 6031 条在库条目，只拦这一条，0 误伤；
         # 域名门同步封 euchreonlinecardgame.com）
         r"\bcard game\b",
+        # “bingo”（如“2027 Bingo”）：宾果就是宾果游戏，宾果卡制作器
+        # 做的也是游戏卡，网页工具标题里不会出现
+        # （2026-12-08 15:37 CST 轮：2027 Bingo 混入当日时间线；离线
+        # 验过全库 8219 条在库条目，命中 5 条全是宾果游戏/宾果卡制作器
+        # （BingoBloom、Fill My Bingo、Get Bingo Card、2027 Bingo with
+        # Friends、2027 Bingo），0 误伤；域名门同步封 2027bingo.app）
+        r"\bbingo\b",
         # “chess puzzle”（如“Show HN: ChessTopia – Polytopia-like
         # strategy, chess puzzles conquer the map”）：象棋解谜/棋盘策略
         # 游戏的明确说法，网页工具标题里不会出现
