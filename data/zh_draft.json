@@ -23044,5 +23044,11 @@
   "en_oneliner": "A Hacker News reader you steer by blinking: your webcam catches each blink to flip stories, the video never leaves your browser, and the spacebar works as a stand-in blink.",
   "zh_title": "Show HN：Hacker Blink，眨眼浏览 Hacker News",
   "zh_oneliner": "靠眨眼翻页的 Hacker News 阅读器，摄像头捕捉眨眼切换帖子，视频不出浏览器，空格键也能模拟眨眼。"
+ },
+ "https://tidyuse.com": {
+  "en_title": "Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs",
+  "en_oneliner": "A set of DIY and carpentry calculators that run entirely in the browser, with live SVG diagrams that update as you work — no install, your data never leaves your device.",
+  "zh_title": "TidyUse：浏览器本地的 DIY 与木工计算器",
+  "zh_oneliner": "一整套在浏览器里直接用的 DIY 与木工计算器，边输边出带实时示意图的尺寸结果，不用安装、数据不出本地。"
  }
 }
