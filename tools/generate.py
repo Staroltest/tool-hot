@@ -3144,6 +3144,13 @@ BLOCKED_EXACT = {
     # 做事的工具；整站就是这一个测评产品，根域与 www 一起封
     "goodgroup.team",
     "www.goodgroup.team",
+    # 2026-12-08 12:07 CST 轮日归档自查补封（browser.open 实测确认）：
+    # Comentr（comentr.com）自称社区论坛讨论站，实测首页是新闻资讯
+    # 流（GVX、Bob's Burgers、微软零日等头条），访客只能浏览资讯，
+    # 站上没有能直接用的工具；按“不收新闻/帖子”拦；整站就是这一个
+    # 内容站，根域与 www 一起封
+    "comentr.com",
+    "www.comentr.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -5682,6 +5689,20 @@ BLOCKED_URLS = {
     # 站，按“只收工具网站”口径拦；只拦这一条精确链接，不封整个
     # workers.dev 域名
     "https://pelican-graph.pelican-graph-pages.workers.dev",
+    # 2026-12-08 12:07 CST 轮热点榜自查补封（browser.open 实测确认）：
+    # Hacker Blink（shmulc8.github.io/hacker-blink）是眨眼翻页的 HN
+    # 阅读器玩具：单文件页面，核心玩法就是眨眼/按空格翻 HN 帖子，
+    # 没有转换、生成、编辑、计算等工具功能；按游戏口径（纯游戏与
+    # 玩具一律拦，带工具属性的游戏化工具可留）拦。只拦这一条精确
+    # 链接，不封整个 github.io 域名
+    "https://shmulc8.github.io/hacker-blink",
+    # 2026-12-08 12:07 CST 轮日归档自查补封（browser.open 实测确认）：
+    # Akinly for builders（akinly.ai/builders）是 Claude Code 插件：
+    # 须在终端执行 claude plugin install 安装才能用，网页本身是
+    # 笔记列表（经验帖合集），站上没有能直接用的工具；按“需要下载
+    # 安装的不算”与“不收文章/帖子”拦。只拦这一条精确链接，不封
+    # akinly.ai 整个域名
+    "https://akinly.ai/builders",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

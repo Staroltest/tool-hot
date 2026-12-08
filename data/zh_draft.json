@@ -23320,5 +23320,11 @@
     "en_oneliner": "Type a name and get a one-of-a-kind animated birthday GIF with the name drawn into the artwork.",
     "zh_title": "BirthdayGIF",
     "zh_oneliner": "输入名字，30 秒生成一张名字画进图里的专属生日 GIF，六种风格、三种心情可选。"
+  },
+  "https://ledgerdove.pages.dev": {
+    "en_title": "Show HN: Ledgerdove – Schedule C bookkeeping that runs in the browser",
+    "en_oneliner": "Import bank CSVs, auto-sort them into Schedule C categories, log mileage and estimate quarterly taxes — all in your browser, with no account and no subscription.",
+    "zh_title": "Ledgerdove：浏览器里的个体户记账工具",
+    "zh_oneliner": "导入银行 CSV 自动按 Schedule C 分类、记里程、算季度预缴税，数据只留在浏览器里，不用注册也不用订阅。"
   }
 }
