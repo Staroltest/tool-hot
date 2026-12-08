@@ -23722,5 +23722,17 @@
     "en_title": "Blokay",
     "zh_oneliner": "让 AI 直接查你的生产数据库，同时用护栏管住它能看什么、能改什么。",
     "zh_title": "Blokay：给 AI 接入生产数据库的安全护栏"
+  },
+  "https://wolfi.studio/en-us": {
+    "en_oneliner": "Upload a MIDI file of a piano piece and it builds a daily practice plan matched to your level, so you can work through the whole piece step by step.",
+    "en_title": "Show HN: Wolfi turns a MIDI file into a daily plan for learning a piano piece",
+    "zh_oneliner": "上传一首钢琴曲的 MIDI 文件，它按你的水平排出一份每天练什么的计划，跟着练就能把整首曲子啃下来。",
+    "zh_title": "Wolfi：把 MIDI 曲谱变成每日练琴计划"
+  },
+  "https://octantes.github.io/scavenger": {
+    "en_oneliner": "A bookmarklet plus an online canvas: grab ready-made components from any web page, wire them together, and export the result as a single standalone HTML file.",
+    "en_title": "Show HN: Three Tools to Hotwire the Web",
+    "zh_oneliner": "一个书签小工具加在线画布：从任何网页上抓下现成的组件，拼一拼、连一连，最后导出成一个能独立打开的 HTML 文件。",
+    "zh_title": "Scavenger：从任意网页上抠组件拼成自己的页面"
   }
 }
