@@ -3212,6 +3212,12 @@ BLOCKED_EXACT = {
     # 名，pages.dev 上其他工具不受影响（2026-12-08 15:37 CST 轮：
     # 已混入当日时间线，实测确认）
     "tessera-96w.pages.dev",
+    # Keyframes：getkeyframes.com 是付费视频剪辑包售卖页（Shop Now、
+    # $99/$199、“One-time, download instantly”“Everything in one
+    # download”），卖的是下载文件包，点开没有能直接用的工具；须配合
+    # Claude Code/Codex 在本地用，本身也不是浏览器工具（2026-12-08
+    # 18:37 CST 轮，browser.open 实测确认；已混入当日热点榜）
+    "getkeyframes.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
