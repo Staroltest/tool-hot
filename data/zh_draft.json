@@ -23662,5 +23662,65 @@
     "en_title": "ZZP Bewijskluis – free 2-minute Wet DBA self-employment check",
     "zh_oneliner": "荷兰个体户花两分钟自测是否符合 Wet DBA 自雇法规，免费在线完成。",
     "zh_title": "ZZP Bewijskluis：荷兰自由职业合规自测"
+  },
+  "https://happywangen.com": {
+    "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
+    "en_title": "HappyWanGen",
+    "zh_oneliner": "输入一段文字或几张参考图，就能用阿里通义万相模型一次生成最长 45 秒的电影感视频，对白和音效都能同步生成。",
+    "zh_title": "HappyWanGen：用阿里通义万相生成电影感 AI 视频"
+  },
+  "https://clipping-ai.com": {
+    "en_oneliner": "Turn podcasts, interviews, or livestreams into ready-to-post shorts, with cuts placed between complete sentences while your video stays on your device.",
+    "en_title": "Show HN: Clipping AI – Turn long videos into shorts without cutting mid-sentence",
+    "zh_oneliner": "把播客、访谈或直播长视频自动切成适合短视频平台的片段，剪辑点落在完整句子之间，视频本身留在本地渲染。",
+    "zh_title": "Clipping AI：长视频一键剪成不断句的短视频"
+  },
+  "https://dappbuilder.org/launchpad": {
+    "en_oneliner": "One shared ecosystem for meme coin launchpads, where tokens swap freely across platforms and trades go straight to the token contract.",
+    "en_title": "Show HN: A single ecosystem for all meme coin launchpads",
+    "zh_oneliner": "把各个 Meme 币发射平台连进同一个生态，代币跨平台自由兑换，买卖直接向合约地址转账就能完成。",
+    "zh_title": "DappBuilder Launchpad：打通各 Meme 币发射平台的统一入口"
+  },
+  "https://pwfauth.com": {
+    "en_oneliner": "Issue license keys for your software, cap devices per key, and revoke a key to shut down a running app on the spot.",
+    "en_title": "Show HN: PWF Auth – Software licensing API with live kill switch",
+    "zh_oneliner": "给自己卖的软件发授权码、设设备数量，发现滥用一键吊销，正在运行的软件会立刻停用。",
+    "zh_title": "PWF Auth：带实时吊销开关的软件授权服务"
+  },
+  "https://postatron.com/?ref=producthunt": {
+    "en_oneliner": "Hand your social accounts to an AI agent that posts and engages for you across eight platforms.",
+    "en_title": "Postatron",
+    "zh_oneliner": "把社交账号交给 AI 智能体打理，内容发布、互动回复覆盖 8 个平台。",
+    "zh_title": "Postatron：让 AI 智能体替你运营 8 个社交平台"
+  },
+  "https://agnost.ai/evals/?ref=producthunt": {
+    "en_oneliner": "Continuous evals for your AI agents that keep themselves up to date as your product changes.",
+    "en_title": "Evals by Agnost AI",
+    "zh_oneliner": "给 AI 智能体做持续评测，评测用例自己跟上产品的变化，不用人工反复维护。",
+    "zh_title": "Agnost AI Evals：会自我维护的 AI 智能体评测"
+  },
+  "https://remix.one/?ref=producthunt": {
+    "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
+    "en_title": "Remix 2.0",
+    "zh_oneliner": "从想法出发，智能体在你的真实应用上做调研、做测试、再发布上线，全程不用你动手改代码。",
+    "zh_title": "Remix 2.0：AI 智能体在你的真实应用上完成从想法到上线"
+  },
+  "https://www.offiz.net/?ref=producthunt": {
+    "en_oneliner": "A virtual company staffed by specialized AI departments and managers that divide up your business tasks.",
+    "en_title": "Offiz",
+    "zh_oneliner": "一个由专业 AI 部门和经理组成的虚拟公司，帮你分工处理公司里的各项事务。",
+    "zh_title": "Offiz：由各部门 AI 经理组成的 AI 公司"
+  },
+  "https://makelead.io/en?ref=producthunt": {
+    "en_oneliner": "An AI sales rep that finds prospects, starts the conversation, and books meetings onto your calendar.",
+    "en_title": "Makelead",
+    "zh_oneliner": "像雇了一位 AI 销售代表，主动找客户、聊需求，最后把会议约到你的日程上。",
+    "zh_title": "Makelead：帮你约到会议的 AI 销售代表"
+  },
+  "https://blokay.com/?ref=producthunt": {
+    "en_oneliner": "Let AI query your production database while guardrails control exactly what it can see and change.",
+    "en_title": "Blokay",
+    "zh_oneliner": "让 AI 直接查你的生产数据库，同时用护栏管住它能看什么、能改什么。",
+    "zh_title": "Blokay：给 AI 接入生产数据库的安全护栏"
   }
 }
