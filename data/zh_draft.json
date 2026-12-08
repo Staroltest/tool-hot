@@ -455,6 +455,12 @@
     "zh_oneliner": "输入网址，从发现、下单到售后五个维度打分，测测 AI 智能体能不能在你的网站上独立完成一单生意。",
     "zh_title": "Agent Fit Check：网站 AI 智能体适配度检测"
   },
+  "https://agentic-santa.com": {
+    "en_oneliner": "Hand gift shopping to your LLM: it picks a present to your taste and buys it online, so you can skip the browsing.",
+    "en_title": "Show HN: Agentic Santa – let your LLM buy you a gift",
+    "zh_oneliner": "把买礼物的事交给你的大模型，它会按你的喜好在线挑礼物、下单，送礼不用自己逛。",
+    "zh_title": "Agentic Santa：让你的大模型帮你买礼物"
+  },
   "https://agenticcomputingbook.com": {
     "en_oneliner": "An online book on applying agentic engineering to scientific computing.",
     "en_title": "Agentic Engineering for Scientific Computing",
@@ -8567,6 +8573,12 @@
     "zh_oneliner": "新闻直播进行时实时核查刚说过的话，有说法就当场贴出核查结果。",
     "zh_title": "Fack’d：直播新闻实时核查"
   },
+  "https://factorytou.rs": {
+    "en_oneliner": "A map and directory of 10,500 working factory tours you can browse by location to find a production line worth visiting.",
+    "en_title": "Show HN: Map and directory of 10,500 working factory tours",
+    "zh_oneliner": "一张收录 10500 个仍在营业的工厂参观点的地图，按地点浏览，想看生产线长什么样先从这里找。",
+    "zh_title": "Factory Tours：10500 个在营工厂参观地图"
+  },
   "https://facturawiz.com": {
     "en_oneliner": "Upload a PDF invoice, let AI extract the billing fields for your review, then download Facturae and EN 16931 e-invoices that meet Spain's new rules — no account, pay per invoice.",
     "en_title": "FacturaWiz",
@@ -9160,6 +9172,12 @@
     "en_title": "Rama Fingerprinting of HTTP, TLS, QUIC and IP",
     "zh_oneliner": "免费的浏览器指纹检测服务，一键查看你的 HTTP、TLS、QUIC 与 IP 指纹报告。",
     "zh_title": "Rama Fingerprinting：查你的浏览器指纹"
+  },
+  "https://fracktron.com/nothoughts": {
+    "en_oneliner": "A bio-acoustic relaxation room that runs in your browser: Web Audio soundscapes plus optional Bluetooth heart-rate variability tracking.",
+    "en_title": "Show HN: No Thoughts – Web Audio bio-acoustic relaxation room with BLE HRV",
+    "zh_oneliner": "打开浏览器就进一间生物声学放松室，用 Web Audio 生成舒缓音景，还能接蓝牙心率带看心率变异性。",
+    "zh_title": "No Thoughts：生物声学放松室"
   },
   "https://framefromvideo.com": {
     "en_oneliner": "Enter a timestamp and save that exact video frame as a full-size PNG.",
@@ -10756,6 +10774,12 @@
     "en_title": "Hisbat Al Dafaa — Arabic Bakery Box Cost Calculator",
     "zh_oneliner": "阿拉伯语家庭烘焙成本小工具，把批量成本与包装费折算成每盒多少钱。",
     "zh_title": "Hisbat Al Dafaa 烘焙成本计算器"
+  },
+  "https://hitpdx.com": {
+    "en_oneliner": "A local events guide for Portland with hierarchical filtering, so finding something to do tonight takes seconds.",
+    "en_title": "Show HN: HitPDX – local events with hierarchical filtering",
+    "zh_oneliner": "波特兰本地活动一览，按层级分类筛选，想找今晚去哪玩，从这里筛最快。",
+    "zh_title": "HitPDX：波特兰本地活动多层筛选"
   },
   "https://hitto.ai": {
     "en_oneliner": "Turn a text prompt into an AI song with a music video.",
@@ -15419,6 +15443,12 @@
     "zh_oneliner": "把市面上的便携式电站按每可用瓦时多少钱排个序，买大容量电源前先比比谁更划算。",
     "zh_title": "便携式电站按每可用瓦时价格排名"
   },
+  "https://pqshift.dev/scan": {
+    "en_oneliner": "Paste any public GitHub repo URL to scan it online for post-quantum TLS gaps, no signup needed.",
+    "en_title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup",
+    "zh_oneliner": "贴上任意公开 GitHub 仓库地址，就能在线扫描它有没有后量子 TLS 安全缺口，不用注册。",
+    "zh_title": "PQShift：扫描公开 GitHub 仓库的后量子 TLS 缺口"
+  },
   "https://prepulsar.com": {
     "en_oneliner": "Manage social media accounts with AI help, from scheduling to publishing, all in one place.",
     "en_title": "PrePulsar",
@@ -18442,6 +18472,12 @@
     "en_title": "ThumbHD",
     "zh_oneliner": "粘贴 YouTube 视频链接，就能下载最高清的封面缩略图，还附带安全区检查和点击率分析等创作工具。",
     "zh_title": "ThumbHD：YouTube 封面缩略图下载"
+  },
+  "https://tickdelta.com": {
+    "en_oneliner": "See SEC filings word for word: it diffs versions so you can spot exactly what changed and where.",
+    "en_title": "Show HN: Tickdelta – word-for-word diffs of what changed in SEC filings",
+    "zh_oneliner": "把 SEC 上市公司文件的改动逐字逐句标出来，新旧版本哪里改了、改了什么，一眼看清。",
+    "zh_title": "Tickdelta：SEC 文件逐字逐句看改了什么"
   },
   "https://tickerhood.adityakarad.com": {
     "en_oneliner": "Enter where you live and see how local stock markets have performed over the years, shown on a map.",
