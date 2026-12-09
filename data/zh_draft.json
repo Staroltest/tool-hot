@@ -16091,6 +16091,12 @@
     "zh_oneliner": "把机器写的 Lean 形式化证明翻译成人类能读的数学叙述，人工与 AI 两个版本并排对照。",
     "zh_title": "QED Codex：Lean 证明通俗化解读库"
   },
+  "https://qframe3d.com/en": {
+    "en_oneliner": "Turns Quadro climbing-frame instructions into rotatable 3D step-by-step animations — 9 classic models free forever, and local .qdf blueprints parse right in the browser.",
+    "en_title": "QFrame 3D – Deadlock-free 3D assembly planner for modular climbing frames",
+    "zh_oneliner": "把 Quadro 攀爬架的搭建说明书做成可旋转的 3D 分步动画，9 套经典模型永久免费，还能直接在浏览器里解析本地 .qdf 图纸。",
+    "zh_title": "QFrame 3D：模块化攀爬架 3D 拼装规划器"
+  },
   "https://qiyi.si": {
     "en_oneliner": "A collection of 216 free online tools for PDF, images, audio, and video that all run locally in your browser with no uploads.",
     "en_title": "Show HN: Qiyi – Browser-only tools for PDF, images, audio and video, no uploads",
@@ -17308,6 +17314,12 @@
     "en_title": "SEOApp by Sustenta Web",
     "zh_oneliner": "面向 AI 搜索时代的 SEO 审计平台：查技术 SEO、测 llms.txt 与 AI 爬虫放行情况，还能全站爬链接找 404 和重定向链。",
     "zh_title": "SEOApp by Sustenta Web"
+  },
+  "https://seoulrama.select1.app": {
+    "en_oneliner": "A low-poly 3D diorama of Seoul showing live subway trains in real time — tap a train to see its destination and next station.",
+    "en_title": "Seoulrama – Low-poly Seoul with live trains",
+    "zh_oneliner": "把整个首尔做成低多边形立体模型，实时显示正在运行的地铁位置，点一列车就能看到行车方向和下一站。",
+    "zh_title": "Seoulrama：低多边形首尔实时地铁图"
   },
   "https://septicsizechart.com": {
     "en_oneliner": "Septic tank size charts by bedroom count, with each state's minimum-size rule — a handy reference for builders.",

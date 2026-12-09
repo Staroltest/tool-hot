@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-10 06:37 CST 轮自查补封：browser.open 实测确认——
+    # NearAuth（nearauth.ai）：持续身份验证 SaaS，须在手机和电脑上
+    # 各装 app 才能用（“installs the NearAuth.ai app on their phone
+    # and computer”），本轮链到的 /continuous-authentication 只是产品
+    # 说明文章页，页上没有任何点开就能用的工具，按“需要下载安装 /
+    # 不收文章页”拦；离线验过全库 8745 条，仅命中本条，0 误伤
+    "nearauth.ai",
     # 2026-12-10 02:07 CST 轮自查补封：browser.open 实测确认——
     # TechGenerous（techgenerous.com）：“A directory of 68 genuinely
     # free AI tool alternatives”，免费 AI 工具目录站，只链向别的工具，
