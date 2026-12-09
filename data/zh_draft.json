@@ -1025,6 +1025,12 @@
     "zh_oneliner": "在浏览器里做参数化 3D 建模，还能直接跑应力分析和气流仿真，设计、测试、出图都在一个页面里完成。",
     "zh_title": "Amni-CAD：浏览器里的参数化 CAD，带应力与气流仿真"
   },
+  "https://amnify.ai/?ref=producthunt": {
+    "en_oneliner": "AI agents that find security issues and fix them via pull requests.",
+    "en_title": "Amnify",
+    "zh_oneliner": "AI 智能体主动找出代码里的安全问题，并以 PR 的形式给出修复。",
+    "zh_title": "Amnify：发现安全问题并直接提修复 PR"
+  },
   "https://amz.do": {
     "en_oneliner": "A short-link tool for Amazon sellers: turn a listing into a Super URL opened through a search keyword, hand out coupon codes on a landing page, and track every real click by country, device and channel.",
     "en_title": "amz.do",
@@ -2201,6 +2207,12 @@
     "zh_oneliner": "上传照片，AI 自动找到人脸打码，也能自己画笔、画形状或贴表情遮住车牌和隐私细节，全程在浏览器本地处理不上传。",
     "zh_title": "Show HN：Blur Photo：在线图片打码"
   },
+  "https://blutui.com/?ref=producthunt": {
+    "en_oneliner": "An AI web development tool built for agencies, generating and refining client websites right in the browser.",
+    "en_title": "Blutui",
+    "zh_oneliner": "面向代理机构的 AI 网站开发工具，在浏览器里直接生成并打磨客户网站。",
+    "zh_title": "Blutui：为代理机构打造的 AI 建站工具"
+  },
   "https://board.blink.cash": {
     "en_oneliner": "Describe a trade in plain words, see its rules as blocks, and run it right in the browser.",
     "en_title": "Build a trading bot in 10 seconds",
@@ -3112,6 +3124,12 @@
     "en_title": "Cloudbrowser",
     "zh_oneliner": "在云端跑 Chrome 等浏览器供 AI 智能体使用，保留登录状态、可暂停续跑，还能并行开多个会话。",
     "zh_title": "Cloudbrowser：给 AI 智能体的云端浏览器"
+  },
+  "https://cloudswap.ai/?ref=producthunt": {
+    "en_oneliner": "Match every agent job to the cheapest cloud that fits it and cut compute costs.",
+    "en_title": "CloudSwap",
+    "zh_oneliner": "为每个 AI 智能体任务自动匹配性价比最高的云资源，省下算力开销。",
+    "zh_title": "CloudSwap：给 AI 任务找最便宜的云"
   },
   "https://coavon.com": {
     "en_oneliner": "Bring your team workflow into one workspace — projects, clients, documents, files, and chat on a single account. Start free, with 14 days of Pro.",
@@ -9773,6 +9791,12 @@
     "zh_oneliner": "六个 AI 智能体每天帮你研究目标公司、找到决策人并起草求职邮件，审核通过后从你的邮箱直接发出。",
     "zh_title": "Get Job Faster AI：AI 求职代办"
   },
+  "https://getmina.ai/?ref=producthunt": {
+    "en_oneliner": "An AI sales teammate that works the whole call alongside your reps.",
+    "en_title": "Mina 2.0",
+    "zh_oneliner": "像销售队友一样全程参与每一通电话，帮销售代表跟进到底。",
+    "zh_title": "Mina 2.0：全程跟进销售电话的 AI 队友"
+  },
   "https://getopenhealth.org": {
     "en_oneliner": "Look up doctor ratings and hospital prices from public CMS records, so you know the cost before you go.",
     "en_title": "OpenHealth: doctor ratings and hospital prices from public CMS records",
@@ -10504,6 +10528,12 @@
     "en_title": "How much is data worth?",
     "zh_oneliner": "数据是资产还是负债，这个问题没有标准答案，作者试着从几个角度算一算数据的价值，帮你换个思路看自己手里的数据。",
     "zh_title": "数据到底值多少钱？"
+  },
+  "https://growdesk.io/?ref=producthunt": {
+    "en_oneliner": "See what ChatGPT says about your business, then fix it.",
+    "en_title": "GrowDesk",
+    "zh_oneliner": "先看 ChatGPT 对你的业务怎么说，再动手把短板补上。",
+    "zh_title": "GrowDesk：看看 ChatGPT 怎么评价你的生意"
   },
   "https://growpython.com": {
     "en_oneliner": "An AI agent that finds prospects, runs LinkedIn and email outreach, and follows up until the sales call is booked.",
@@ -11566,6 +11596,12 @@
     "en_title": "Anatomy of a trojan: backdooring an LLM by editing few dormant neurons",
     "zh_oneliner": "不用重训整个模型，只动少数几个休眠神经元就能植入后门，拆解这种隐蔽的木马手法。",
     "zh_title": "木马解剖：只改几个休眠神经元就能给 LLM 埋后门"
+  },
+  "https://intel.fencer.dev/?ref=producthunt": {
+    "en_oneliner": "Find exploited vulnerabilities in your dependencies, free.",
+    "en_title": "Fencer Intel",
+    "zh_oneliner": "免费扫描项目依赖，找出其中已被实际利用的安全漏洞。",
+    "zh_title": "Fencer Intel：免费查依赖里的可利用漏洞"
   },
   "https://interactivegta6map.com": {
     "en_oneliner": "A fan-made interactive map of Leonida for GTA 6: pan and zoom in the browser to browse 20 marked casinos, racetracks and cash-out spots, no download or sign-up needed.",
@@ -12635,6 +12671,12 @@
     "zh_oneliner": "图片处理全在本地浏览器完成，不上传服务器，去水印、去背景都行，注重隐私也能放心用。",
     "zh_title": "LocalRemove：本地去水印去背景"
   },
+  "https://lockwave.live/?ref=producthunt": {
+    "en_oneliner": "Spin a 3D globe, tap a dot, and hear live radio from that spot.",
+    "en_title": "Lockwave",
+    "zh_oneliner": "转动 3D 地球仪，点一个小点就能收听当地的实时电台。",
+    "zh_title": "Lockwave：转一转地球仪，听全球直播电台"
+  },
   "https://logformatter.com": {
     "en_oneliner": "A free online log analyzer and viewer — paste or upload logs to parse, filter, and format JSON, logfmt, syslog, and access logs, privately in your browser.",
     "en_title": "LogFormatter",
@@ -12934,6 +12976,12 @@
     "en_title": "Mailing Jornalístico: Press Mailing Platform",
     "zh_oneliner": "巴西的新闻媒体库平台，按版面和地区挑记者名单、发通稿，再追踪报道有没有登出来。",
     "zh_title": "Mailing Jornalístico：给记者发通稿的媒体库"
+  },
+  "https://mailmanager.site/?ref=producthunt": {
+    "en_oneliner": "Let AI file old and new mail in Gmail or Outlook, keeping your inbox tidy.",
+    "en_title": "MailManager",
+    "zh_oneliner": "用 AI 自动整理 Gmail 和 Outlook 里的新旧邮件，收件箱不再杂乱。",
+    "zh_title": "MailManager：AI 帮你归档 Gmail 与 Outlook 邮件"
   },
   "https://mailtopdf.top/en": {
     "en_oneliner": "Drop EML or MBOX mailbox files into the browser and turn them into PDFs — one per email or one merged file — all processed locally, nothing uploaded.",
@@ -15401,6 +15449,12 @@
     "zh_oneliner": "挑个主题、填 24 条内容，一键生成能打印、能分享的定制宾果卡，课堂派对都好用。",
     "zh_title": "BingoBloom：宾果卡片生成器"
   },
+  "https://player-roots.com/?ref=producthunt": {
+    "en_oneliner": "Explore footballers' birthplaces and family roots on a 3D globe.",
+    "en_title": "Player Roots",
+    "zh_oneliner": "在 3D 地球仪上查看足球运动员的出生地与家族根源。",
+    "zh_title": "Player Roots：足球运动员的故乡 3D 地图"
+  },
   "https://playglagol.tech": {
     "en_oneliner": "Classic books retold as short visual novels you tap through — in the original text, so reading feels like playing.",
     "en_title": "Show HN: Glagol – Classic books as short visual novels, in the original text",
@@ -16228,6 +16282,12 @@
     "en_title": "Show HN : Relay – Share documents with context for the recipient's AI",
     "zh_oneliner": "发给对方的不只是文件，还有这份文件为什么这样写的背景，对方的 AI 据此答疑，需要你拍板的决定再传回来。",
     "zh_title": "Relay：发文档时把背后的上下文一起发给对方的 AI"
+  },
+  "https://releasebase.io/?ref=producthunt": {
+    "en_oneliner": "Turn commits into polished release notes, ready to ship.",
+    "en_title": "ReleaseBase",
+    "zh_oneliner": "把代码提交记录打磨成漂亮的发布说明，写好就能直接发布。",
+    "zh_title": "ReleaseBase：提交记录一键变成发布说明"
   },
   "https://remix.one/?ref=producthunt": {
     "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
@@ -18700,6 +18760,12 @@
     "en_title": "The Tattoo Generator",
     "zh_oneliner": "用文字描述想要的纹身，AI 在浏览器里直接生成设计参考，还能按风格浏览灵感、导出给纹身师的说明简报。",
     "zh_title": "纹身图案生成器"
+  },
+  "https://thetrove.io/reports?ref=producthunt": {
+    "en_oneliner": "Get a free report showing what AI tells people about you.",
+    "en_title": "Career Visibility Report by Trove",
+    "zh_oneliner": "免费生成一份职业可见度报告，看看 AI 是如何向别人介绍你的。",
+    "zh_title": "Career Visibility Report by Trove：查查 AI 怎么评价你"
   },
   "https://thewebtools.vercel.app": {
     "en_oneliner": "A set of offline web tools for PDFs, images and QR codes — install it as a PWA and it works without a connection.",
@@ -21245,6 +21311,12 @@
     "zh_oneliner": "回顾早期 Beowulf 集群的历史，讲清这套用普通电脑搭超级计算机的方案是怎么来的，适合对计算历史感兴趣的读者。",
     "zh_title": "早期的 Beowulf 集群"
   },
+  "https://www.context-link.ai/?ref=producthunt": {
+    "en_oneliner": "Keep company context in sync across multiple tools, so nothing gets lost when you switch.",
+    "en_title": "Context Link",
+    "zh_oneliner": "把公司上下文在多个工具之间保持同步，换工具也不丢信息。",
+    "zh_title": "Context Link：让公司信息在各工具间同步"
+  },
   "https://www.convictiontrade.ai/?ref=producthunt": {
     "en_oneliner": "Describe a market idea, backtest it, and let AI agents trade it.",
     "en_title": "Conviction",
@@ -23375,6 +23447,12 @@
     "zh_oneliner": "针对几百种健康状况查找补充剂干预方案，每条结论都有人工审核的循证依据，医生、营养师和运动人士都能直接用。",
     "zh_title": "SupplementDEX：有循证依据的膳食补充剂数据库"
   },
+  "https://www.switchagents.ai/?ref=producthunt": {
+    "en_oneliner": "Bring AI agents into Slack or Teams so they work alongside your team like teammates.",
+    "en_title": "Switch AI",
+    "zh_oneliner": "把 AI 智能体接进 Slack 或 Teams，让它们像队友一样直接参与团队协作。",
+    "zh_title": "Switch AI：Slack 与 Teams 里的 AI 队友"
+  },
   "https://www.talyn.dev/?ref=producthunt": {
     "en_oneliner": "Run Claude Code and Codex in parallel cloud sandboxes — AI coding agents, side by side.",
     "en_title": "Talyn",
@@ -23681,6 +23759,12 @@
     "zh_oneliner": "粘贴目标客户的网址，它先做出聊天助手、潜在客户与广告图，再把成品页发给对方看。",
     "zh_title": "Versabot Pitch：先把活干出来再谈客户"
   },
+  "https://www.vevos.ai:443/?ref=producthunt": {
+    "en_oneliner": "Give your AI agents a playbook — and proof they actually followed it.",
+    "en_title": "Vevos",
+    "zh_oneliner": "给 AI 智能体一份操作手册，并留存它们确实照做的证据。",
+    "zh_title": "Vevos：给 AI 智能体立规矩、留证据"
+  },
   "https://www.vibefield.ai": {
     "en_oneliner": "Turns LLM chats into an infinitely zoomable canvas, so you can drag topics around and keep sprawling conversations organized.",
     "en_title": "Show HN: Vibefield, a zooming user interface for LLMs",
@@ -23758,6 +23842,12 @@
     "en_title": "A browser API for choosing and running local AI models",
     "zh_oneliner": "一个面向浏览器的 API，让网页能直接挑选并运行设备上的本地 AI 模型，不用走云端。",
     "zh_title": "一个浏览器 API：挑选并运行本地 AI 模型"
+  },
+  "https://www.whalesync.com/workflows?ref=producthunt": {
+    "en_oneliner": "Let an AI agent build your automations while Whalesync keeps them running reliably.",
+    "en_title": "Whalesync Workflows",
+    "zh_oneliner": "用 AI 智能体搭建自动化流程，Whalesync 负责让它们稳定跑起来。",
+    "zh_title": "Whalesync Workflows：AI 搭建自动化流程"
   },
   "https://www.whatupsf.com": {
     "en_oneliner": "A web radio you just open and listen to, playing only artists performing in San Francisco tonight — a quick way to find a live show.",

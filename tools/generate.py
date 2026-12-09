@@ -3303,6 +3303,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 17:07 CST 轮自查补封（精确链接，不封域名）——
+    # Little Snitch 7（obdev.at/products/littlesnitch/index.html）：
+    # browser.open 实测是 macOS 网络监控与应用防火墙产品页，文末即
+    # “Download your 30-day free trial”，须下载安装才能用，按“需要下载
+    # 安装的工具不算”拦；Bothy（bothybrowser.com）：browser.open 实测
+    # 是 Windows 私密浏览器产品页，“Download and install”走 Microsoft
+    # Store 或下载 BothySetup.exe 安装，须下载安装才能用，同口径拦；
+    # 两条都是 12-07/12-08 日归档里漏进来的桌面应用（未进热点榜与首页
+    # 时间线）；只拦这两条精确链接，不封 obdev.at 与 bothybrowser.com
+    # 整个域名；离线验过全库 8600 条，各仅命中自身 1 条，0 误伤
+    "https://obdev.at/products/littlesnitch/index.html?ref=producthunt",
+    "https://bothybrowser.com/?ref=producthunt",
     # 2026-12-09 15:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮 Ignlab 批量新到里混进 11 条泄漏，其中 3 条纯每日 trivia 游
     # 戏已混入热点榜：Chuggy Game（山地列车每日反向 trivia）、Movie
