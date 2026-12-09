@@ -22457,6 +22457,12 @@
     "zh_oneliner": "连上那块 26 年前的 GeForce 2，看语言模型推理时显存如何实时变化，还能直接向它提问。",
     "zh_title": "GeForce 2 推理显存实时视图"
   },
+  "https://www.mikgroup.ch/ai-agent-check": {
+    "en_oneliner": "Check in seconds whether your website is ready for AI agents — it scans robots.txt, sitemap, llms.txt, JSON-LD and MCP discovery endpoints.",
+    "en_title": "AI Agent Check by MIK Group",
+    "zh_oneliner": "几秒钟测出你的网站能否被 ChatGPT、Claude 等 AI 智能体顺利发现和理解，逐项检查 robots.txt、llms.txt 与结构化数据。",
+    "zh_title": "AI Agent Check：测测你的网站是否已为 AI 智能体准备好"
+  },
   "https://www.milliondollarmonalisa.com": {
     "en_oneliner": "Buy a $1 pixel on the Mona Lisa and leave your logo and link on it — a Million Dollar Homepage homage, repainted pixel by pixel.",
     "en_title": "Show HN: The Million Dollar Homepage, but on the Mona Lisa",
