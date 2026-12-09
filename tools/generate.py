@@ -6044,6 +6044,22 @@ BLOCKED_URLS = {
     "https://paidpost.net/?ref=producthunt",
     "https://paidpost.net?ref=producthunt",
     "https://paidpost.net",
+    # 2026-12-09 12:07 CST 轮热点榜自查补封（browser.open 实测确认，精确链
+    # 接，不封域名）——
+    # Tessera（dawnofthe.dad/tessera）：每日多联骨牌拼图游戏（"Daily
+    # Polyomino Packing"、Gift Tray 拼图），玩的是游戏本身，不是能直接
+    # 用的工具，按游戏口径一律拦
+    # Vyoma SLM（slm.vyoma.digital）：SaaS 许可证管理平台营销首页
+    # （"Monetize Your Products"、零集成反向代理与 AES-GCM 许可证防护，
+    # 须接入自家产品/注册账号才能用），页上没有任何能直接在浏览器里用
+    # 的工具，按“不收售卖页/纯 API 平台”拦；只拦这一条精确链接，不封
+    # vyoma.digital 整个域名
+    "https://dawnofthe.dad/tessera",
+    "https://dawnofthe.dad/tessera/",
+    "https://www.dawnofthe.dad/tessera",
+    "https://slm.vyoma.digital",
+    "https://slm.vyoma.digital/",
+    "https://www.slm.vyoma.digital",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
