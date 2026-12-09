@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 08:37 CST 轮复核：热点榜混入，browser.open 实测确认——
+    # UncensoredHub（uncensoredhub.org）：143 个“无审查 AI 平台”的可
+    # 筛选索引/目录站，本身不提供任何能直接用的工具，只链向别的平台，
+    # 按“不收目录页”拦；离线验过全库 8475 条，仅命中本条，0 误伤
+    "uncensoredhub.org",
     # 2026-12-09 08:07 CST 轮自查补封：本轮热点榜混入 5 条泄漏，均经
     # curl 实测确认；离线验过全库 8474 条，每条各只命中目标 1 条，0 误伤
     # Gelato（usegelato.github.io）：“Gelato for Scoop”，Windows 包管理器，
