@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 21:07 CST 轮自查补封：curl 实测确认——
+    # Continuance（continuance.ai）：作者首部小说《Continuance》的
+    # 宣传站（“A novel by Chris Bennett”“Get the book”），带互动
+    # 叙事体验但本身不是工具，页上没有任何点开就能用的工具，按
+    # “不是工具网站”拦；离线验过全库 8647 条，仅命中本条，0 误伤
+    "continuance.ai",
     # 2026-12-09 20:47 CST 轮自查补封：browser.open 实测确认——
     # Eddocu（eddocu.com）：PDF/Word/PPT 编辑器，Mac/Windows/Linux/
     # Android 均须直接下载安装（离线原生核心、Mac App Store），根地址
@@ -3328,6 +3334,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 21:07 CST 轮自查补封（精确链接，不封域名）——
+    # Blog in WASM Linux（mabbs.github.io/linux）：curl 实测确认是
+    # “Mayx's Blog”个人博客跑在浏览器里的 WASM Linux 终端上，内容
+    # 本身就是博客文章，按“不收博客”拦；只拦这一条精确链接，不封
+    # mabbs.github.io 整个域名；离线验过全库 8647 条，仅命中本条，
+    # 0 误伤
+    "https://mabbs.github.io/linux",
     # 2026-12-09 18:37 CST 轮自查补封（精确链接，不封域名）——
     # Atlas of Spheres 的 /lean 子页（spheres.konradvoelkel.com/lean）：
     # browser.open 实测是“Formalization roadmap”长文/表格页，讲同伦

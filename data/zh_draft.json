@@ -173,6 +173,12 @@
     "zh_oneliner": "把刷社交媒体时的所见、所想和感受记下来，帮你看清信息如何影响自己的情绪与判断，笔记只保存在本地。",
     "zh_title": "Agora：记录社交媒体如何影响你的反思笔记本"
   },
+  "https://acmeterminal.com": {
+    "en_oneliner": "A calm, interactive cyclopedia of knowledge bases, organized across nine domains from language and administration to horticulture and technology.",
+    "en_title": "Show HN: Acme Terminal – A calm reference cyclopedia of custom instruments",
+    "zh_oneliner": "一座可以慢慢翻的交互式百科，按语言、管理、园艺、材料等九大领域整理知识库。",
+    "zh_title": "Acme Terminal：沉稳的交互式知识百科"
+  },
   "https://acrpacket.com/check": {
     "en_oneliner": "Checks VPAT accessibility conformance reports for free and flags the problems, handy for writing or reviewing a report.",
     "en_title": "ACR Packet: free red-flag checker for VPAT accessibility reports",
@@ -1511,6 +1517,12 @@
     "zh_oneliner": "填入你的网址，它会派一个前沿 AI 智能体真刀真枪地试着闯你的网站，再告诉你它完成了哪些操作、风险有多高。",
     "zh_title": "Proof of Human：测测 AI 智能体能否绕过你的网站安全防线"
   },
+  "https://astartech.ai/quickstart": {
+    "en_oneliner": "Upload a Gym environment to train PPO, DQN or SAC agents on GPUs, then get an API for the trained agent.",
+    "en_title": "Show HN: Vibe – Upload a Gym Environment, Train PPO/DQN/SAC on GPUs, Get an API",
+    "zh_oneliner": "传一个 Gym 环境就能在 GPU 上训练 PPO、DQN 或 SAC 智能体，训完直接拿到可调用的 API。",
+    "zh_title": "Vibe：上传 Gym 环境，在 GPU 上训练强化学习智能体"
+  },
   "https://astrodaivika.com": {
     "en_oneliner": "Explore your birth chart with classical Indian Jyotish astrology, laid out planet by planet.",
     "en_title": "AstroDaivika.com",
@@ -2261,6 +2273,12 @@
     "zh_oneliner": "给手艺人和小型服务商用的报价开票应用，在手机上写好报价发给客户，对方一点就确认，做完活再补发票。",
     "zh_title": "Bojit：给水电工的免费报价开票应用"
   },
+  "https://bolanguage.github.io/bo/playground": {
+    "en_oneliner": "Run Bo, a stack-based experimental language, right in your browser — with examples and puzzles that show the stack changing as you type.",
+    "en_title": "Show HN: Playground the explore – data is code where language postfix purely A",
+    "zh_oneliner": "在浏览器里直接运行 Bo 这门栈式实验语言，带示例和谜题，写几行就能看到栈的变化。",
+    "zh_title": "Bo Playground：在线试玩 Bo 编程语言"
+  },
   "https://bookella.app/?ref=producthunt": {
     "en_oneliner": "A reading tracker that logs what you read and how much, helping the habit stick.",
     "en_title": "Bookella",
@@ -2398,6 +2416,12 @@
     "en_title": "Blog: Preventing Cross-Service UDP Loops in QUIC",
     "zh_oneliner": "Google 安全团队的文章，讲 QUIC 协议里跨服务 UDP 循环是怎么产生的、又该怎么防住。",
     "zh_title": "Google：如何防止 QUIC 跨服务 UDP 循环"
+  },
+  "https://build.builditomi.com": {
+    "en_oneliner": "Describe the app you want in one sentence and it builds the full-stack version — frontend, backend and database — ready to try out of the box.",
+    "en_title": "Omi Build",
+    "zh_oneliner": "一句话说清想要的应用，它就搭出带后端和数据库的完整全栈版本，开箱就能试。",
+    "zh_title": "Omi Build：一句话生成能赚钱的网页应用"
   },
   "https://buildcalckit.com": {
     "en_oneliner": "Free construction calculators for DIY projects — work out materials and measurements before you build.",
@@ -12821,6 +12845,12 @@
     "zh_oneliner": "扮演被 AI 抢走工作的工程师，在浏览器里砍树解压的网页小游戏。",
     "zh_title": "Lumberjack：被 AI 抢了饭碗的工程师砍树记"
   },
+  "https://lumbni.tech": {
+    "en_oneliner": "Ask in plain English and it searches your mail, writes replies, checks your calendar or finds files — a free AI assistant built for India.",
+    "en_title": "Show HN: Show HN: Lumbni a Free Grok Bot Alternative for My Mom",
+    "zh_oneliner": "一句话让它去翻邮件、写回信、查日程或找文件，免费的 AI 助手，专为印度用户打造。",
+    "zh_title": "Lumbni：Gmail、日历与云盘的免费 AI 助手"
+  },
   "https://lumiumai.github.io/svelto": {
     "en_oneliner": "Write Svelte components in the browser using any scripting language — even Lua runs live against the real DOM — and see the result instantly.",
     "en_title": "Show HN: Svelto, a Language-Agnostic Svelte",
@@ -16642,6 +16672,12 @@
     "en_title": "RoamSEO",
     "zh_oneliner": "面向独立开发者与小团队的平价 SEO 数据工具，查关键词、反链和排名，还能通过 MCP 接给 AI 助手用。",
     "zh_title": "RoamSEO：平价关键词、反链与排名数据"
+  },
+  "https://robnu.com": {
+    "en_oneliner": "Manage orders, labels, stock and payouts across all your marketplaces on one screen, instead of hopping between dashboards.",
+    "en_title": "Robnu",
+    "zh_oneliner": "一个屏幕管遍所有开店平台的订单、面单、库存和回款，少在各个后台之间来回切换。",
+    "zh_title": "Robnu：多平台卖家的订单库存一屏管家"
   },
   "https://robofyi.com": {
     "en_oneliner": "Compare robot foundation models, datasets, and hardware side by side, so you can size up your options before committing to a stack.",
@@ -20885,6 +20921,12 @@
     "zh_oneliner": "让大模型玩 Codenames 风格的猜词游戏，按表现排出竞技名次，还能回放每一步的评分过程。",
     "zh_title": "Word Spies：用猜词游戏给大模型打分"
   },
+  "https://work.builditomi.com": {
+    "en_oneliner": "Describe the goal in one sentence and it turns research, docs, sheets and decks into finished work you can hand to clients.",
+    "en_title": "Omi Work",
+    "zh_oneliner": "一句话交代目标，它就把调研、文档、表格和演示文稿做成能直接交给客户的成品。",
+    "zh_title": "Omi Work：帮你交活的 AI 工作台"
+  },
   "https://work.builditomi.com/?ref=producthunt": {
     "en_oneliner": "Give it a goal and it plans, researches, and hands back finished documents, sheets, and slides — no step-by-step babysitting.",
     "en_title": "Omi Work",
@@ -21358,6 +21400,12 @@
     "en_title": "Early Beowulf Cluster",
     "zh_oneliner": "回顾早期 Beowulf 集群的历史，讲清这套用普通电脑搭超级计算机的方案是怎么来的，适合对计算历史感兴趣的读者。",
     "zh_title": "早期的 Beowulf 集群"
+  },
+  "https://www.consistent-character-ai.com": {
+    "en_oneliner": "Generate images and videos with a consistent character from text or a reference image — new accounts get 4 free credits to try it first.",
+    "en_title": "Consistent Character AI",
+    "zh_oneliner": "用文字或参考图生成角色始终如一的图片和视频，新账号送 4 个免费额度，先试再说。",
+    "zh_title": "Consistent Character AI：角色始终如一的 AI 绘图与视频"
   },
   "https://www.context-link.ai/?ref=producthunt": {
     "en_oneliner": "Keep company context in sync across multiple tools, so nothing gets lost when you switch.",
@@ -22390,6 +22438,12 @@
     "en_title": "Offiz",
     "zh_oneliner": "一个由专业 AI 部门和经理组成的虚拟公司，帮你分工处理公司里的各项事务。",
     "zh_title": "Offiz：由各部门 AI 经理组成的 AI 公司"
+  },
+  "https://www.onbox.ing/en": {
+    "en_oneliner": "A customer support agent you set up with one prompt from Claude Code or Codex, answering your customers on every channel.",
+    "en_title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+    "zh_oneliner": "一句话就能配好的客服智能体，在各个渠道替你回客户，专为 AI 原生创业团队打造。",
+    "zh_title": "Onbox：从 Claude Code 里搭起来的客服智能体"
   },
   "https://www.onesize.media": {
     "en_oneliner": "Crop and resize one picture for every social network at once, entirely in the browser, then download all sizes in one ZIP.",
