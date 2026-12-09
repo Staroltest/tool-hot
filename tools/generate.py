@@ -6060,6 +6060,18 @@ BLOCKED_URLS = {
     "https://slm.vyoma.digital",
     "https://slm.vyoma.digital/",
     "https://www.slm.vyoma.digital",
+    # 2026-12-09 13:07 CST 轮热点榜自查补封（browser.open 实测确认，精确链
+    # 接，不封域名）——
+    # Fab Tycoon（fabtycoon.app）：半导体工厂大亨游戏（自述 타이쿤 게임，
+    # 空地建厂、按按钮走芯片制造 8 大工序），玩的是游戏本身，不是能直
+    # 接用的工具，按游戏口径一律拦
+    # Cloude Data（cloudedata.com）：云托管售卖页（80% Off Hosting、
+    # 定价、免费 SSL、注册登录入口），页上没有任何能直接在浏览器里用
+    # 的工具，按“不收售卖页”口径拦
+    "https://fabtycoon.app",
+    "https://www.fabtycoon.app",
+    "https://cloudedata.com",
+    "https://www.cloudedata.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
