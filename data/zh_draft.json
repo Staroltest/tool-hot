@@ -8807,6 +8807,12 @@
     "zh_oneliner": "帮影院做线上营销、卖票并实时看数据的工具，从发现影片到买票一气呵成。",
     "zh_title": "Filmgrail：影院营销与售票工具"
   },
+  "https://filmstills.io": {
+    "en_oneliner": "Search nearly 4.9M stills from 4,100+ films by a description, a reference image, or a line of dialogue to pinpoint the exact shot.",
+    "en_title": "Filmstills – Search 4,000 Films by Text, Reference Image, or Line",
+    "zh_oneliner": "收录 4100 多部电影的近 490 万张剧照，用一句话、一张图或一句台词就能定位到具体镜头。",
+    "zh_title": "Filmstills – 用文字或图片搜电影剧照"
+  },
   "https://filmtaste.app": {
     "en_oneliner": "Tell it four films you love and it recommends the next one to watch — handy when you can't pick a movie.",
     "en_title": "FilmTaste – discover a film from four favorites",
@@ -10786,6 +10792,12 @@
     "en_title": "Show HN: No-equipment workout generator with 3D-to-2D SVG figures",
     "zh_oneliner": "按你的时间与目标生成徒手 HIIT 训练计划，动作配有 3D 转 2D 的示意图，还自带间歇计时器。",
     "zh_title": "HIIT Builder：无需器械的 HIIT 训练生成器"
+  },
+  "https://himitsushell.com": {
+    "en_oneliner": "Turn shell scripts into obfuscated binaries with a built-in interpreter, keeping your script source from being easily read.",
+    "en_title": "HimitsuShell – Shell Script to Obfuscated Binary",
+    "zh_oneliner": "把 Shell 脚本转成混淆后的二进制文件，内置解释器直接执行，保护脚本源码不被轻易读取。",
+    "zh_title": "HimitsuShell – Shell 脚本混淆加密工具"
   },
   "https://hiringnow.ai/?ref=producthunt": {
     "en_oneliner": "An AI job search agent that scans 247,000+ company career pages every 5 minutes, matches fresh jobs to your profile, tailors your resume, and auto-applies only after your approval.",

@@ -174,6 +174,28 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 08:07 CST 轮自查补封：本轮热点榜混入 5 条泄漏，均经
+    # curl 实测确认；离线验过全库 8474 条，每条各只命中目标 1 条，0 误伤
+    # Gelato（usegelato.github.io）：“Gelato for Scoop”，Windows 包管理器，
+    # 须用 PowerShell 脚本安装，不是能在浏览器里直接用的工具，按“需要下载
+    # 安装”拦；标题门同步加 for scoop 规则
+    "usegelato.github.io",
+    # Agent Accepted（agentaccepted.com）：“57% of websites block consumer
+    # AI agents”，各公司 AI 代理政策的可搜索索引/目录站，查的是别人编好的
+    # 政策清单，不是能直接用的工具，按“不收目录页”拦
+    "agentaccepted.com",
+    # Protocolis（protocolis.co）：“A browser engine that tells the agent
+    # when its click did nothing”，面向 AI 代理的商务营销页（卖 llms.txt
+    # 店面与自主购买），页上没有点开就能用的工具，按“不是工具网站”拦
+    "protocolis.co",
+    # Agent Commerce Ratings（agentcommerceratings.com）：31,695 家网店的
+    # AI 代理就绪度评分索引/排行榜，纯索引站，不是能直接用的工具，按
+    # “不收目录页”拦
+    "agentcommerceratings.com",
+    # Factory Tours（factorytou.rs）：“Map and directory of 10,500 working
+    # factory tours”，标题自称 directory，工厂参观指南目录站，按“不收
+    # 目录页”拦
+    "factorytou.rs",
     # 2026-12-09 02:07 CST 轮复核：日归档混入，browser.open 实测确认——
     # Andromeda Surgical（andromedasurgical.com）：手术机器人公司官网，
     # 只有技术介绍、时间线与团队页，没有点开就能用的工具，按“不是工具
@@ -2795,6 +2817,13 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-09 08:07 CST 轮自查补封：Niklas Buschmann 个人博客
+    # （niklasbuschmann.github.io），/leverage 是 2022 年“Leveraging the
+    # S&P 500”博文页（带 NEXT POST / PREVIOUS POST 导航），带交互图表的
+    # 文章、不是能直接用的工具，按“不收文章”拦；整站是个人博客，只拦根域
+    # （与 balajsaleem.github.io 先例一致）；离线验过全库 8474 条，仅命中
+    # 本条，0 误伤
+    "niklasbuschmann.github.io",
     "vercel.com",
     # Codecaine：官网首页是 Mac 桌面应用营销页（主推 .dmg 下载），
     # 标题说的“AI Landing Page Builder”与实测产品（给已有代码做可视化
@@ -3264,6 +3293,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 08:07 CST 轮自查补封（精确链接，不封域名）——
+    # SiteForensic PQC Index（siteforensic.tech/pqc-index）：“State of
+    # Post-Quantum Readiness Index”，58 个域名的后量子就绪度指数报告页，
+    # 纯报告/指数页、不是能直接用的工具（真正能用的扫描器在 pqshift.dev
+    # /scan，已另收）；按“不收文章/报告”拦，只拦这一条，
+    # siteforensic.tech 其他页不受影响；离线验过全库 8474 条，仅命中本条，
+    # 0 误伤
+    "https://siteforensic.tech/pqc-index",
     # 2026-12-09 07:37 CST 轮自查补封（精确链接，不封域名）——
     # Santa Tracker（stowaway.live/santa-tracker）：圣诞老人飞行
     # 体验站，坐进虚拟机舱看圣诞老人飞，纯娱乐体验、没有任何工具
@@ -6197,6 +6234,14 @@ _TITLE_BLOCK_RES = [
         # 网页工具标题里不会出现“on Mac”（2026-11-18 08:07 CST 轮：MacAudio；
         # 离线验过 522 条在榜条目，只拦 MacAudio 一条，0 误伤）
         r"\bon\s+mac\b",
+        # “for Scoop”（如“Show HN: Gelato for Scoop”）：Scoop 是 Windows
+        # 包管理器，“for Scoop”只会指给 Scoop 用的桌面包管理器/替代品，
+        # 网页工具标题里不会这样写（2026-12-09 08:07 CST 轮：Gelato 已进
+        # 热点榜，实测为须 PowerShell 安装的 Windows 包管理器；域名门同步
+        # 封 usegelato.github.io；离线验过全库 8474 条，标题含此写法 2 条，
+        # 全是同一 Gelato 产品——官网与 GitHub 仓库页（仓库页早已被拦），
+        # 0 误伤）
+        r"\bfor\s+scoop\b",
         # “平台 + editor/utilities”（如“Show HN: DepthField Photo – a Mac photo
         # editor that knows what you clicked”）：平台名后跟 editor 只会指
         # 该平台的原生桌面编辑器，网页版编辑器标题里不会这样写；“Mac photo
