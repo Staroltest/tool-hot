@@ -947,6 +947,12 @@
     "zh_oneliner": "把日语漫画页上传上去，自动识别对话框里的文字并翻译成英文或简体中文，再排版回原图里。",
     "zh_title": "AI 漫画翻译"
   },
+  "https://aivd.ai": {
+    "en_oneliner": "Type a sentence or upload an image, pick a model like Veo 3.1, Seedance 2.5 or Kling 4.0, and generate a video clip with native sound right in the browser; sign-up includes one free trial.",
+    "en_title": "aivd.ai",
+    "zh_oneliner": "输入一句话或一张图，选 Veo 3.1、Seedance 2.5 或 Kling 4.0 等模型，就能在线生成带原生声音的视频片段，注册送一次免费试用。",
+    "zh_title": "aivd.ai：文字或图片生成带声视频"
+  },
   "https://aivideogeneratoronline.com": {
     "en_oneliner": "Turn text into video with sound using Seedance and Kling — see the price first, get refunds on failures, no watermark.",
     "en_title": "AI Video Generator Online",
@@ -16943,6 +16949,12 @@
     "zh_oneliner": "帮你在捷克找到能领的福利和公共补助，条件、申请办法一次查清楚。",
     "zh_title": "Salus：捷克福利与公共补助查询"
   },
+  "https://sam-3d.com": {
+    "en_oneliner": "Upload a single photo to reconstruct a 3D object, person or whole scene, and export it as GLB, FBX or OBJ for games, e-commerce and AR work.",
+    "en_title": "SAM 3D",
+    "zh_oneliner": "上传一张照片就能重建出 3D 物体、人物或整个场景，可导出 GLB、FBX、OBJ 等格式，直接用于游戏、电商和 AR 制作。",
+    "zh_title": "SAM 3D：单张图片转 3D 模型"
+  },
   "https://samemoon.world/?ref=producthunt": {
     "en_oneliner": "Free bedtime stories for children who had to leave home — one story before sleep to feel a little safer.",
     "en_title": "Same Moon",
@@ -17794,6 +17806,12 @@
     "en_title": "Show HN: Snowglobe.ski – A Ski and Snowboarding Trip Planner",
     "zh_oneliner": "按时间、雪况、预算和滑雪场规模挑出最适合的雪山和出行周，行程怎么排最划算一目了然。",
     "zh_title": "Snowglobe.ski：滑雪旅行规划器"
+  },
+  "https://socialcharm.io": {
+    "en_oneliner": "Upload a webinar or podcast recording and let AI pick the best moments, add captions and post copy, and cut them into ready-to-publish short clips — 60 free minutes a month.",
+    "en_title": "Show HN: Social Charm – turn webinars and meeting recordings into short clips",
+    "zh_oneliner": "上传一场网络研讨会或播客录像，AI 自动挑出精彩片段、加上字幕和配文，剪成可直接发布的短视频，每月免费 60 分钟。",
+    "zh_title": "Social Charm：长视频一键剪成短视频"
   },
   "https://socialgtm.app": {
     "en_oneliner": "Social listening for X, Reddit, Hacker News, Bluesky, and LinkedIn: find people asking for a tool like yours, reply in your voice, and track every lead.",

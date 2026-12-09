@@ -6276,6 +6276,25 @@ BLOCKED_URLS = {
     # Fab Tycoon（半导体工厂大亨游戏）同类
     "https://rigged.today",
     "https://www.rigged.today",
+    # 2026-12-10 04:07 CST 轮当日归档自查补封（browser.open 实测确认，精确链
+    # 接，不封域名）——
+    # CAST 手册页（causal-analysis-based-on-system-theory.github.io/en-001）：
+    # CAST 事故分析方法的手册摘要长文（目标/分析步骤/控制结构/STAMP 模型
+    # 章节），通篇是读的内容、没有任何能直接用的工具，按“不收文章”拦
+    # MyBillSense（mybillsense.com）：25%+ 折扣商品聚合页，站上只有商品
+    # 列表与跳往 Amazon 的联盟链接，本身不是能直接用的工具，是折扣商品
+    # 目录/售卖页，按“不收目录页/售卖页”拦
+    # Dive（dive.islam.museum）：伊斯兰历史博物馆的水下沉浸体验站，访客
+    # 只能游览观赏、没有转换/生成/编辑等工具功能，不是能直接用的工具，
+    # 按“只收工具网站”口径拦
+    # Extry（extry.ai）：独立出版物目录站（18,730 个 newsletters、博客与
+    # webcomics，按主题分类浏览），是目录站不是工具本身，按“不收目录页”拦
+    "https://causal-analysis-based-on-system-theory.github.io/en-001",
+    "https://mybillsense.com",
+    "https://www.mybillsense.com",
+    "https://dive.islam.museum",
+    "https://extry.ai",
+    "https://www.extry.ai",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
