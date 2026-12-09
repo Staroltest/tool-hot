@@ -8195,12 +8195,6 @@
     "zh_oneliner": "《经济学人》分析 Anthropic 筹备中的巨额上市将如何改变大模型厂商的竞争格局，给 OpenAI 带来新的压力。",
     "zh_title": "Anthropic 大规模 IPO 给 OpenAI 施压"
   },
-  "https://eddocu.com/about": {
-    "en_oneliner": "Edit PDF, Word and PowerPoint files right in your browser, with AI to rewrite, translate and summarize — free for personal use, no ads.",
-    "en_title": "Eddocu",
-    "zh_oneliner": "在浏览器里直接改 PDF、Word 和 PPT 文档，还能让 AI 帮你改写段落、翻译幻灯片、总结长报告，个人免费无广告。",
-    "zh_title": "Eddocu"
-  },
   "https://edibilia.org/map": {
     "en_oneliner": "A map of wild edible plants and fungi near you — check what's forageable before you head out.",
     "en_title": "Show HN: Mapped wild edible plants and fungi near you",
@@ -22210,6 +22204,12 @@
     "en_title": "LLM Releases, Token Limits, and Pricing Since GPT 3.5",
     "zh_oneliner": "一份梳理：从 GPT-3.5 到现在，各家大模型的发布节奏、上下文 Token 上限与价格是怎么一路变化的。",
     "zh_title": "从 GPT-3.5 以来的大模型发布、Token 上限与定价变迁"
+  },
+  "https://www.mikeayles.com/geforce2llm": {
+    "en_oneliner": "Watch a 26-year-old GeForce 2's VRAM change live as it runs a language model — and ask the model something yourself.",
+    "en_title": "Show HN: Live view of VRAM on GeForce 2 during language model inference",
+    "zh_oneliner": "连上那块 26 年前的 GeForce 2，看语言模型推理时显存如何实时变化，还能直接向它提问。",
+    "zh_title": "GeForce 2 推理显存实时视图"
   },
   "https://www.milliondollarmonalisa.com": {
     "en_oneliner": "Buy a $1 pixel on the Mona Lisa and leave your logo and link on it — a Million Dollar Homepage homage, repainted pixel by pixel.",

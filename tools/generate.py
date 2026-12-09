@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 20:47 CST 轮自查补封：browser.open 实测确认——
+    # Eddocu（eddocu.com）：PDF/Word/PPT 编辑器，Mac/Windows/Linux/
+    # Android 均须直接下载安装（离线原生核心、Mac App Store），根地址
+    # 与 /about 都是营销页、点开没有任何能直接用的工具，网页版须登录
+    # 且不在该链接上；按“需要下载安装 / 不收营销页”拦；离线验过全库
+    # 8627 条，仅命中本条，0 误伤
+    "eddocu.com",
     # 2026-12-09 19:37 CST 轮自查补封：curl 实测确认——
     # Citable（getcitable.com）：面向消费品牌的 B2B AI 购物分析 SaaS
     # 营销页，卖的是品牌增长服务（“Talk to a founder”），所谓免费审
