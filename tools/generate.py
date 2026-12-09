@@ -3334,6 +3334,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 00:07 CST 轮热点榜自查补封（精确链接，不封域名）——
+    # 本轮新到的 10 条里 4 条是泄漏，逐站实测确认：Rosetta
+    # （rosetta.rcx86.me）是开权重反编译模型发布页（基准分数、权重介
+    # 绍），页上没有能直接用的在线反编译工具，模型需下载权重才能用，
+    # 按“不收需要下载的工具”拦；Ormem（ormem.app/api.html）是纯 API
+    # 平台落地页（curl 示例 + API key），不是能在浏览器里直接用的工
+    # 具，文档路径门已同步加 "api.html" 规则；AegisVault
+    # （masum8711.github.io/AegisVault-Sites/security.html）是 iPhone
+    # 加密保险库应用的安全设计文档页，产品本身是 iOS 应用、页上没有
+    # 可用的在线工具；Rarest Place（rarest.place）是每日地理竞猜纯游
+    # 戏（浏览器实测确认：每天 5 道提示、每题 30 秒、计分排名，无其他
+    # 可用工具），按游戏口径一律拦，标题门已同步加 geography game
+    # 规则；四条都只拦精确链接，不封域名；离线验过全库 8699 条，新增
+    # 规则各仅命中自身 1 条，0 误伤
+    "https://rosetta.rcx86.me",
+    "https://ormem.app/api.html",
+    "https://masum8711.github.io/AegisVault-Sites/security.html",
+    "https://rarest.place",
     # 2026-12-09 23:07 CST 轮热点榜/时间线自查补封（精确链接，不封域名）——
     # 本轮新到的 9 条里 6 条是泄漏，逐站 curl 实测确认：Underseal
     # （underseal.io）是 FHE 文本分类 API，首页是内测门禁页（"Early
@@ -6292,7 +6310,12 @@ ARTICLE_PATH_SEGMENTS = {
 # 服务器介绍页，0 误伤）
 DOC_PATH_SEGMENTS = {
     "developers", "developer", "api", "api-docs", "apidocs",
-    "reference", "openapi", "swagger",
+    "reference", "openapi", "swagger", "api.html",
+    # “api.html”路径段：链到 /api.html 的是 API 文档页，不是工具本身
+    # （2026-12-10 00:07 CST 轮：Ormem 链到 ormem.app/api.html，
+    # 纯 API 平台落地页（curl 示例 + API key），文档路径段 "api" 够
+    # 不着带 .html 后缀的写法；离线验过全库 8699 条，只多拦这一条，
+    # 0 误伤）
     # “doc”路径段：链到 /doc/... 的是文档页，不是工具本身
     # （2026-11-20 03:07 CST 轮：Ufatfs 链到 fossil 仓库的
     # /ufatfs/doc/trunk/README.md；离线验过全库 940 条过门条目，
@@ -6891,6 +6914,12 @@ def title_gate(*titles):
         # 热点榜；离线验过全库 7107 条，只多拦 Middle Word Hub 与
         # Mystery Beast（Reddit 站内游戏帖）2 条，0 误伤）
         if re.search(r"\bguessing\s+game\b", low):
+            return False, "game_title"
+        # “geography game”（如“a daily geography game where the rarest
+        # answer wins”）：每日地理竞猜类纯游戏，按游戏口径一律拦
+        # （2026-12-10 00:07 CST 轮：Rarest Place 已进热点榜；离线验过
+        # 全库 8699 条，只多拦这一条，0 误伤）
+        if re.search(r"\bgeography\s+game\b", low):
             return False, "game_title"
         # "clicker game(s)"（如"Free idle clicker games you can play in
         # your browser"）：放置点击类纯游戏站，按游戏口径一律拦；与

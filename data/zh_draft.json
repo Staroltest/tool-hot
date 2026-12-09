@@ -107,6 +107,12 @@
     "zh_oneliner": "收录 AI 时代所有带名字的远程代码执行漏洞：修复情况、影响范围、发现者，一目了然。",
     "zh_title": "2shell AI 时代远程执行漏洞名录"
   },
+  "https://3ammarketer.com/data/model-pricing/calculator": {
+    "en_oneliner": "Work out what LLM API calls will cost across 452 models, with a dated price history for comparing rates over time.",
+    "en_title": "Show HN: LLM API cost calculator with a dated price history for 452 models",
+    "zh_oneliner": "算调用大模型 API 要花多少钱，覆盖 452 个模型，还附带按日期记录的价格变动历史，方便比价。",
+    "zh_title": "LLM API 成本计算器：452 个模型的价格历史"
+  },
   "https://3dfile.app": {
     "en_oneliner": "Open and view 3D models right in the browser, and convert between formats — no modelling software needed.",
     "en_title": "3dfile – free online 3D model viewer and converter",
@@ -3958,6 +3964,12 @@
     "en_title": "Design System Gallery – Compare 65 Design Systems on One Page",
     "zh_oneliner": "把 65 套设计系统的同一示例页并排摆开，还能输入自己的网址实时换肤预览，挑风格不用再一个个站翻。",
     "zh_title": "Design System Gallery：一页对比 65 套设计系统"
+  },
+  "https://designtattoostencil.com": {
+    "en_oneliner": "Turn a photo or a short prompt into clean tattoo transfer linework, with mirroring, line-weight controls, and true-to-size multi-page printing for skin transfer.",
+    "en_title": "Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print",
+    "zh_oneliner": "把照片或一句话变成干净的纹身转印线稿，能镜像、调线条粗细，还能按真实厘米尺寸分页打印，方便转印到皮肤上。",
+    "zh_title": "Design Tattoo Stencil：免费 AI 纹身转印图案制作器"
   },
   "https://deskr.trade/what": {
     "en_oneliner": "Crypto perpetuals analytics with a public scorecard for tracking trading performance.",
@@ -10463,6 +10475,12 @@
     "zh_oneliner": "美国战争部把首席数字与人工智能官办公室改名为超级智能办公室，释放出 AI 战略升级的信号。",
     "zh_title": "战争部将 CDAO 更名为超级智能办公室"
   },
+  "https://govfoto.com": {
+    "en_oneliner": "Take passport and visa photos at home on your phone, auto-cropped to each country's official size requirements.",
+    "en_title": "Show HN: GovFoto – passport and visa photos taken at home, cut to size",
+    "zh_oneliner": "在家用手机拍证件照，按各国护照和签证的尺寸要求自动裁切，不用跑照相馆。",
+    "zh_title": "GovFoto：在家拍护照与签证照片"
+  },
   "https://gpt-image2.net": {
     "en_oneliner": "Generate and edit images in your browser with GPT Image 2, with sharp text rendering and up to 4K output, free to try without signing up.",
     "en_title": "GPT Image 2 AI",
@@ -14302,6 +14320,12 @@
     "en_title": "Nightcore Maker",
     "zh_oneliner": "上传自己的歌，一键加速升调做成 Nightcore 风格，免费就能导出。",
     "zh_title": "Nightcore Maker：在线做 Nightcore 加速版"
+  },
+  "https://nik-idc.github.io/tabui/demo": {
+    "en_oneliner": "Render and edit guitar tablature right in the browser, and embed the player in your own site.",
+    "en_title": "Show HN: TabUI – Embeddable guitar tablature renderer and editor",
+    "zh_oneliner": "在网页里渲染和编辑吉他谱的小工具，可以直接嵌进自己的网站，弹奏显示和指法编辑都在浏览器里完成。",
+    "zh_title": "TabUI：可嵌入的吉他谱渲染与编辑器"
   },
   "https://nimbra.brainer.one": {
     "en_oneliner": "Helps small B2B sales teams turn existing prospect lists into focused shortlists — import a CSV, filter by industry, role, location and company size, then export the selected records, with the workspace currently free to use.",
@@ -19277,6 +19301,12 @@
     "zh_oneliner": "免费的在线工具合集，计算器、PDF 和图片转换、生成器、开发工具都有，免注册、无水印。",
     "zh_title": "ToolsVato 免费在线工具箱"
   },
+  "https://tooltrace.io": {
+    "en_oneliner": "Verify whether an email address is real and reachable, with the SMTP handshake evidence and a deliverability score behind every verdict, plus automatic dedup on bulk lists up to 50,000 rows.",
+    "en_title": "Show HN: ToolTrace – an email verifier that shows its SMTP evidence",
+    "zh_oneliner": "验证邮箱地址是否真实可达，每个结论都附上 SMTP 握手证据和送达评分，批量验 5 万条也能自动去重。",
+    "zh_title": "ToolTrace：看得见 SMTP 证据的邮箱验证器"
+  },
   "https://toolwavee.com": {
     "en_oneliner": "A free collection of online tools for SEO, editing and everyday tasks — fast and ready to use.",
     "en_title": "Tool Wavee",
@@ -22030,6 +22060,12 @@
     "en_title": "Hazana AI",
     "zh_oneliner": "用 AI 查公司、网站和品牌，对比竞品、监控网站变化，还能基于自家网站数据训练智能体。",
     "zh_title": "Hazana AI：网站与公司情报研究"
+  },
+  "https://www.helprange.com/demo?room=ai": {
+    "en_oneliner": "A data room demo where guests connect their own AI over MCP to read files read-only, with every access logged and nothing modified.",
+    "en_title": "Show HN: Data room guests connect their own AI over MCP – read-only, logged",
+    "zh_oneliner": "资料室演示页：访客可以接自己的 AI 通过 MCP 只读查阅文件，所有访问都有记录，文件本身不会被改动。",
+    "zh_title": "HelpRange：访客自带 AI 以只读方式查阅资料室"
   },
   "https://www.hifrank.ai": {
     "en_oneliner": "AI-moderated voice interviews with your customers — share a link, then read the transcripts and themes.",
