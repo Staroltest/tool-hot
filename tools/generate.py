@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 14:07 CST 轮自查补封：browser.open 实测确认——
+    # Wronit（itswronit.com）：AI 与数据咨询服务公司官网（纽约/班加罗尔），
+    # 卖咨询、数据工程与 AI 落地服务，页上没有任何点开就能用的工具，
+    # 按“不是工具网站”拦；离线验过全库 8498 条，仅命中本条，0 误伤
+    "itswronit.com",
     # 2026-12-09 08:37 CST 轮复核：热点榜混入，browser.open 实测确认——
     # UncensoredHub（uncensoredhub.org）：143 个“无审查 AI 平台”的可
     # 筛选索引/目录站，本身不提供任何能直接用的工具，只链向别的平台，
@@ -3298,6 +3303,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 14:07 CST 轮自查补封（精确链接，不封域名）——
+    # Anna（annaos.org/show）：“Your people and your agents, one messenger”
+    # 的互动演示/宣讲页，产品本身是邀请制内测、点开用不了工具，按“仅限邀
+    # 请、进不去”拦（与 labs.google Tabletop 先例一致）；只拦这一条，
+    # annaos.org 其他页不受影响；离线验过全库 8498 条，仅命中本条，0 误伤
+    "https://annaos.org/show",
     # 2026-12-09 08:07 CST 轮自查补封（精确链接，不封域名）——
     # SiteForensic PQC Index（siteforensic.tech/pqc-index）：“State of
     # Post-Quantum Readiness Index”，58 个域名的后量子就绪度指数报告页，

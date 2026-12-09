@@ -11159,6 +11159,12 @@
     "zh_oneliner": "电子元器件现货采购与 BOM 报价工具，覆盖上万种芯片与被动元件型号，可直接查价询价。",
     "zh_title": "ICDepo"
   },
+  "https://icelab.sh": {
+    "en_oneliner": "Video search for robotics teams: indexes multi-camera recordings into timelines you can search by text, image, or example clip, jumping straight to the exact moment of a failure or edge case.",
+    "en_title": "Ice Lab – Fastest, Most Accurate Multi-Modal Search",
+    "zh_oneliner": "给机器人团队用的视频搜索工具，把多机位录像建成可按文字、图片或示例片段检索的时间轴，直接跳到故障与边缘场景的准确时间点。",
+    "zh_title": "Ice Lab：机器人视频多模态搜索"
+  },
   "https://icondusk.com": {
     "en_oneliner": "Free icons for websites, apps and presentations — browse themed sets, recolor and download as SVG or PNG.",
     "en_title": "Icondusk",
@@ -14123,6 +14129,12 @@
     "zh_oneliner": "收藏的网页自动存副本、查死链，还能用 AI 搜出来，攒下的资料再也不会找不着。",
     "zh_title": "not24get.me：会记住的书签库"
   },
+  "https://notedis.com": {
+    "en_oneliner": "Add one script to a website and clients can screenshot, annotate, and send feedback right on the page, with the URL and browser details landing in your dashboard.",
+    "en_title": "Notedis – Client Feedback Tool",
+    "zh_oneliner": "给网站加一段代码，客户就能直接在页面上截图圈注提反馈，附带页面地址与浏览器信息汇总到你的看板。",
+    "zh_title": "Notedis：网站反馈截图批注工具"
+  },
   "https://notedoors.com": {
     "en_oneliner": "Make a free Advent calendar for friends, with a little note behind every door.",
     "en_title": "Note Doors",
@@ -16360,6 +16372,12 @@
     "en_title": "Show HN: Music of the Primes – hear 1000 zeros of the Riemann zeta function",
     "zh_oneliner": "把黎曼 zeta 函数的前 1000 个零点谱成音乐，数学之美直接用耳朵听。",
     "zh_title": "Music of the Primes：把黎曼 zeta 函数的零点变成音乐"
+  },
+  "https://ringreviewapp.com": {
+    "en_oneliner": "For home-service pros: automatically asks customers for Google reviews after each finished job and texts back missed calls within 30 seconds, so no job slips to a competitor.",
+    "en_title": "RingReview",
+    "zh_oneliner": "面向水管工、电工等上门服务商，完工后自动短信邮件请客户留 Google 好评，漏接的电话 30 秒内自动短信回复，不让订单流失。",
+    "zh_title": "RingReview：自动邀评与漏接来电短信回复"
   },
   "https://ripperskipper.com": {
     "en_oneliner": "A wakeboarding game that runs right in the browser — carve, ollie, spin, flip and grab your way through tricks with the keyboard.",
