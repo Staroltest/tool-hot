@@ -174,6 +174,18 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-10 02:07 CST 轮自查补封：browser.open 实测确认——
+    # TechGenerous（techgenerous.com）：“A directory of 68 genuinely
+    # free AI tool alternatives”，免费 AI 工具目录站，只链向别的工具，
+    # 本身不提供任何能直接用的工具，按“不收目录页”拦；标题门同步加
+    # “a directory of”规则；离线验过全库 8723 条，标题规则新拦 3 条
+    # 全是目录站（Darkroomfinder、Jiayu Atlas、TechGenerous），0 误伤
+    "techgenerous.com",
+    # TrendRepo（trendrepo.web.app）：“Track real-time GitHub repo
+    # velocity”，热门 GitHub 仓库发现/目录站，主内容是仓库列表与链向
+    # GitHub 的链接，按“不收目录页”拦；离线验过全库 8723 条，仅命中
+    # 本条，0 误伤
+    "trendrepo.web.app",
     # 2026-12-09 21:07 CST 轮自查补封：curl 实测确认——
     # Continuance（continuance.ai）：作者首部小说《Continuance》的
     # 宣传站（“A novel by Chris Bennett”“Get the book”），带互动
@@ -3340,6 +3352,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 02:07 CST 轮自查补封（精确链接，不封域名）——
+    # Image Battle（nocodefunctions.com/image-battle）：“Blind test
+    # of 12 AI image models”，12 个 AI 绘图模型的盲测问卷页，收集用户
+    # 偏好投票的研究调查，不是能直接用的工具，按“不收问卷测评”拦；
+    # nocodefunctions.com 本身是盲测研究制作平台，仍可收；标题门同步
+    # 加 blind test 规则；离线验过全库 8723 条，标题规则仅命中本条，
+    # 0 误伤
+    "https://nocodefunctions.com/image-battle",
     # 2026-12-10 00:07 CST 轮热点榜自查补封（精确链接，不封域名）——
     # 本轮新到的 10 条里 4 条是泄漏，逐站实测确认：Rosetta
     # （rosetta.rcx86.me）是开权重反编译模型发布页（基准分数、权重介
@@ -6971,6 +6991,22 @@ def title_gate(*titles):
         # 7998 条，只多拦 GameMog 这一条，0 误伤）
         if re.search(r"\bopen-world\s+game\b", low):
             return False, "game_title"
+        # “a directory of …”（如“TechGenerous – A directory of 68
+        # genuinely free AI tool alternatives”）：标题自称目录站，只链向
+        # 别的工具、本身不提供任何能直接用的工具，按“不收目录页”拦；
+        # 须在豁免之前拦（2026-12-10 02:07 CST 轮：TechGenerous 已进
+        # 热点榜；离线验过全库 8723 条，只多拦 Darkroomfinder、
+        # Jiayu Atlas（已精确链接封禁）、TechGenerous 3 条，全是目录站，
+        # 0 误伤）
+        if re.search(r"\ba\s+directory\s+of\b", low):
+            return False, "directory_title"
+        # “blind test”（如“Blind test of 12 AI image models, ranked
+        # with MaxDiff”）：盲测问卷/投票调查，收集用户偏好投票的研究页，
+        # 不是能直接用的工具，按“不收问卷测评”拦；须在豁免之前拦
+        # （2026-12-10 02:07 CST 轮：Image Battle 已进当日归档；离线验
+        # 过全库 8723 条，只多拦这一条，0 误伤）
+        if re.search(r"\bblind\s+test\b", low):
+            return False, "survey_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；
