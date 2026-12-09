@@ -11429,6 +11429,12 @@
     "zh_oneliner": "上传图片点一下就能取到精确颜色值，设计配色随手可取，全程在浏览器里完成。",
     "zh_title": "ImageColorPicker AI：图片取色工具"
   },
+  "https://imageeditor-ai.com": {
+    "en_oneliner": "Upload a photo, describe the edit in words, and AI applies it — no layers or masks to learn.",
+    "en_title": "Image Editor AI",
+    "zh_oneliner": "上传图片后用一句话说清要改哪里，AI 直接改好，不用学图层和蒙版。",
+    "zh_title": "Image Editor AI 文字改图工具"
+  },
   "https://imageedittext.com": {
     "en_oneliner": "Click the words inside a picture and retype them — fonts, colors and backgrounds are redrawn to match the original, so price tags, screenshot copy and posters can be fixed without redoing the design.",
     "en_title": "ImageEditText",
@@ -11470,6 +11476,12 @@
     "en_title": "Image to Image – Free AI Image-to-Image Generator",
     "zh_oneliner": "上传参考图并写下想要的改动，就能生成新图，多个模型可以换着试，产品照和人像都拿手。",
     "zh_title": "Image to Image：免费 AI 以图生图工具"
+  },
+  "https://imagetoimageai.run": {
+    "en_oneliner": "Upload a photo, describe the change in words, and AI edits it right in your browser — no download needed.",
+    "en_title": "Image to Image AI",
+    "zh_oneliner": "上传一张照片，用一句话说清想要的效果，AI 直接在线改图，不用下载安装。",
+    "zh_title": "Image to Image AI 图生图工具"
   },
   "https://imagetovideoai.pro": {
     "en_oneliner": "Turn a still image into a short cinematic clip: multiple AI models, first- and last-frame control, voiceover and camera moves.",
@@ -12964,6 +12976,12 @@
     "en_title": "Magi 2",
     "zh_oneliner": "输入一句话提示，30 秒生成带原生音效的 1080p AI 视频。",
     "zh_title": "Magi 2：30 秒生成 1080p AI 视频"
+  },
+  "https://magi-2aivideo.com": {
+    "en_oneliner": "Generate 1080p video clips up to 30 seconds with synced dialogue, sound effects, and music, in six aspect ratios.",
+    "en_title": "MAGI 2 AI Video Generator",
+    "zh_oneliner": "生成最长 30 秒的 1080p 视频片段，对白、音效和音乐都自动同步，支持六种画幅。",
+    "zh_title": "MAGI 2 AI 视频生成器"
   },
   "https://magi2.info": {
     "en_oneliner": "Generate 4–30 second 1080p AI videos from text or image prompts, with multiple styles and synchronized sound.",
@@ -15172,6 +15190,12 @@
     "en_title": "Pet Bartender",
     "zh_oneliner": "传一张宠物照片，AI 让它戴上小圆眼镜当调酒师，15 秒演完 1 美元、5 美元、50 美元三轮调酒，竖屏带声，可直接下载发短视频。",
     "zh_title": "Pet Bartender：把宠物变成调酒师的 AI 视频"
+  },
+  "https://petpicto.com": {
+    "en_oneliner": "Upload separate photos of you and your pet, and AI blends them into one shared portrait in the style you pick.",
+    "en_title": "PetPicto",
+    "zh_oneliner": "分别上传你和宠物的照片，AI 把你们合成一张同框合影，多种风格可以比较着选。",
+    "zh_title": "PetPicto 宠物合影生成器"
   },
   "https://petsignal.ai": {
     "en_oneliner": "Upload a photo or short video of your dog or cat and AI checks it against 20 documented body-language signals to spot stress early.",
@@ -19325,6 +19349,12 @@
     "zh_oneliner": "把任何视频或音频转成文字稿，会议录音、讲座视频整理起来快得多。",
     "zh_title": "音视频转文字生成器"
   },
+  "https://transcriptlab.dev": {
+    "en_oneliner": "Paste a YouTube link to read its transcript with timestamps, or upload audio and video for speech-to-text.",
+    "en_title": "TranscriptLab",
+    "zh_oneliner": "粘贴 YouTube 链接就能看带时间戳的文字稿，也可以上传音视频转写成可搜索的文本。",
+    "zh_title": "TranscriptLab 视频转文字稿"
+  },
   "https://transept.ai/?ref=producthunt": {
     "en_oneliner": "Translate your book in your own voice and prove authorship.",
     "en_title": "Transept AI: Book Translation in Your Voice",
@@ -20926,6 +20956,12 @@
     "en_title": "Show HN: Word Gambits, Daily Puzzle Capture Chess Pieces to Form Words",
     "zh_oneliner": "每天一局的吃子拼词棋谜：吃掉棋子拼出三个单词，最后棋盘上只剩一子。",
     "zh_title": "Word Gambits：吃子拼词的每日棋谜"
+  },
+  "https://wordhub.top": {
+    "en_oneliner": "Learn vocabulary through etymology and spaced repetition, with words explained in context so they stick.",
+    "en_title": "WordHub",
+    "zh_oneliner": "用词源讲解加间隔重复记单词，查词时直接在语境里看用法，记得更牢。",
+    "zh_title": "WordHub 词根记单词"
   },
   "https://wordsintomusic.com": {
     "en_oneliner": "Turn a sentence or your own lyrics into a full song with vocals — pick the genre, instruments and language, then listen and download the MP3.",

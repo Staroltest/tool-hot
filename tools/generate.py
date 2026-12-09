@@ -5937,6 +5937,11 @@ BLOCKED_URLS = {
     "https://www.rankkiwi.com",
     "https://frangi.ai",
     "https://www.frangi.ai",
+    # 2026-12-09 22:37 CST 轮：AI Punch（aipunch.pages.dev）自述是
+    # “free Chrome extension”，按“浏览器扩展一律拦”口径拦；只拦
+    # 精确链接，不封 pages.dev 整个域名；简介门已同步加扩展规则
+    "https://aipunch.pages.dev",
+    "https://www.aipunch.pages.dev",
     # 2026-12-07 16:07 CST 轮精选自查补封（browser.open 实测确认）：
     # HelpRange MCP Server（helprange.com/mcp-server）只是 MCP 接入
     # 说明页（把 URL 粘贴进 Claude/ChatGPT/Cursor，再登录授权），页上
@@ -6938,6 +6943,12 @@ _SUMMARY_EXEMPT = ("no install", "no download", "no installation",
                     "web-based", "browser-based", "web app", "browser app",
                     "joins from a link", "not a native", "and web",
                     "works inside", "marketplace",
+                    # “without installing …”（如 LinkToText“without installing
+                    # a browser extension”）与“available as a website”（如
+                    # Flipshope“available as a website, a Chrome extension,
+                    # and Android and iPhone apps”）都说明有网页端可用，
+                    # 扩展只是伴生品，不拦（2026-12-09 22:37 CST 轮）
+                    "without installing", "available as a website",
                     "免安装", "无需安装", "不用安装", "无需下载", "不用下载")
 _SUMMARY_BLOCK_RES = [
     re.compile(p, re.IGNORECASE) for p in (
@@ -6951,6 +6962,20 @@ _SUMMARY_BLOCK_RES = [
         r"\brequires?\s+(macos|windows\s+10|windows\s+11|ios|android)\b",
         r"\bon\s+your\s+(mac|windows|iphone|ipad|android)\b",
         r"\bon\s+(android|ios)\b",
+        # 浏览器扩展味简介（2026-12-09 22:37 CST 轮：AI Punch 简介全文
+        # 写“free Chrome extension”，标题与短简介都不露痕迹，实测也
+        # 没拦住，进了热点榜；此前只 title_gate 认“Chrome extension”，
+        # 简介门没有对应规则）。只认“产品本身就是扩展”的写法，避免
+        # 误拦只把扩展当伴生品或分析对象的真工具站（如 ExtensionSafe
+        # “a browser extension is safe to install”、Flipshope
+        # “available as a website, a Chrome extension …”、
+        # LinkToText“without installing a browser extension”——
+        # 后两类已由上方豁免保住）；离线验过全库 8667 条，新拦 20 条
+        # （AI Punch、ReelsBlocker、TransposeAny 等 19 个真扩展 +
+        # 1 篇 Dev.to 文章，本就被别的门拦），0 误伤。
+        r"\bis\s+an?\s+(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
+        r"\b(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])\s+(for|that|which)\b",
+        r"\binstall(ing)?\s+(a\s+)?(the\s+)?(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
     )
 ]
 
