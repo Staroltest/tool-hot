@@ -3334,6 +3334,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 21:37 CST 轮热点榜自查补封（精确链接，不封域名）——
+    # Onbox（www.onbox.ing/en）：browser.open 实测是 79 美元/月起的
+    # AI 客服智能体服务售卖页（通篇功能介绍＋定价＋FAQ），产品本体
+    # 不在网站上用、须在 Claude Code/Codex 里加 MCP 服务后跑在自家
+    # 渠道里，页上除售前演示对话外没有任何能直接用的工具，按“不收
+    # 售卖页/着陆页”口径拦；只拦这两条精确链接，不封 onbox.ing 整
+    # 个域名；离线验过全库 8647 条，仅命中 www 版 1 条，0 误伤
+    "https://www.onbox.ing/en",
+    "https://onbox.ing/en",
     # 2026-12-09 21:07 CST 轮自查补封（精确链接，不封域名）——
     # Blog in WASM Linux（mabbs.github.io/linux）：curl 实测确认是
     # “Mayx's Blog”个人博客跑在浏览器里的 WASM Linux 终端上，内容
