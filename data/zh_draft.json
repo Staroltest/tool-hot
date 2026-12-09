@@ -17351,6 +17351,12 @@
     "zh_oneliner": "在 Excalidraw 画布上直接拖出 shadcn/ui 组件，手绘出网页线框稿，跳过 Figma 也能先把页面结构想清楚。",
     "zh_title": "Shadcn Draw：用 Excalidraw 手绘 Shadcn 风格网页原型"
   },
+  "https://shadersea.pages.dev": {
+    "en_oneliner": "An interactive motion design tool that randomizes shader effects with a keypress.",
+    "en_title": "ShaderSea – an interactive motion design tool",
+    "zh_oneliner": "按空格随机生成着色器动效，可在线预览与调整动态视觉效果的交互式设计工具。",
+    "zh_title": "ShaderSea：交互式动态设计工具"
+  },
   "https://shadilink.in": {
     "en_oneliner": "Build a bespoke Indian wedding invitation website with multi-day ceremony timelines, family-unit RSVPs, and one-tap WhatsApp sharing.",
     "en_title": "ShadiLink",
@@ -20441,6 +20447,12 @@
     "zh_oneliner": "侦探主题的 GraphQL 互动教程，在破案任务中一步步练习字段、参数、别名与片段，边玩边掌握查询写法。",
     "zh_title": "DossierQL：边破案边学 GraphQL"
   },
+  "https://virissimo.info/wpm": {
+    "en_oneliner": "A typing trainer that runs in your browser — press F and J to start the mandatory typing training.",
+    "en_title": "Words per Microraptor – mandatory typing training",
+    "zh_oneliner": "直接在浏览器里练打字的训练工具，按下 F 和 J 即可开始强制打字练习。",
+    "zh_title": "Words per Microraptor：强制打字训练"
+  },
   "https://vistella.xyz": {
     "en_oneliner": "Online AI image generation and editing tool: describe an idea or upload an image to create visuals with multiple models, pay-as-you-go with credits that never expire.",
     "en_title": "Vistella: Generate and Edit Images from a Sentence",
@@ -20488,6 +20500,12 @@
     "en_title": "vocalremover.cc",
     "zh_oneliner": "用 AI 把歌曲里的人声和伴奏分开，直接在浏览器里处理音频。",
     "zh_title": "人声分离器"
+  },
+  "https://vocalspark.app/vocal-range-test": {
+    "en_oneliner": "A free vocal range test and pitch monitor that runs entirely in your browser.",
+    "en_title": "VocalSpark – free browser-local vocal range test and pitch monitor",
+    "zh_oneliner": "完全在浏览器本地运行的免费音域测试工具，可测音域范围并实时监测音高。",
+    "zh_title": "VocalSpark：免费浏览器端音域测试与音高监测"
   },
   "https://voice-remover.com": {
     "en_oneliner": "Pull the spoken voice out of interviews, podcasts, or narration and export it as a standalone WAV for editing and dubbing.",
