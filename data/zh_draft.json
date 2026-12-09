@@ -9083,6 +9083,12 @@
     "zh_oneliner": "免费检查 XML 网站地图，揪出影响搜索引擎收录的索引问题，粘贴链接就能出报告。",
     "zh_title": "Floxolab Sitemap Checker：免费 XML 网站地图检查工具"
   },
+  "https://flpsed.org/blick": {
+    "en_oneliner": "Pick a mountain photo and fly to its viewpoint: mark two known peaks to work out the camera orientation and focal length, and see each peak named in a 3D scene.",
+    "en_title": "Gipfelblick – Mountain Photos and Their Orientation in 3D",
+    "zh_oneliner": "挑一张山峰照片飞到拍摄点，标出两个已知山峰就能算出拍摄方位与焦距，在 3D 场景里看清每座山峰的名字和朝向。",
+    "zh_title": "Gipfelblick：山峰照片 3D 方位识别"
+  },
   "https://flux3-ai.com": {
     "en_oneliner": "Generate and edit images, then turn them into videos with native audio, all in one workspace powered by the Flux 3 multimodal model.",
     "en_title": "Flux 3 Generator",
@@ -16018,6 +16024,12 @@
     "en_title": "Show HN: Rank your own college football Top 25 and compare it to the AP Poll",
     "zh_oneliner": "拖一拖球队就能排出自己的大学橄榄球 Top 25 和季后赛对阵，再跟 AP 榜单和 CFP 排名对照着看。",
     "zh_title": "RankCFB：自己排一份大学橄榄球 Top 25，跟官方榜单比比"
+  },
+  "https://rankpup.com": {
+    "en_oneliner": "It finds the long-tail keywords your buyers search for, writes sourced long-form articles, deletes any link it cannot verify, and publishes them to your blog — the first article is free.",
+    "en_title": "Rankpup – AI SEO Agent That Writes and Publishes Articles",
+    "zh_oneliner": "替你找买家会搜的长尾词、写好带来源的长文，核查不过的链接直接删掉，再自动发到你的博客上，首篇免费。",
+    "zh_title": "Rankpup：自动写 SEO 文章的 AI 助手"
   },
   "https://ransomnews.com/burger-king-tweet-bitly-link-hijack-2026": {
     "en_oneliner": "An old Bitly link in a Burger King tweet was hijacked to point elsewhere, and this article warns that short links from years ago can become ready-made phishing springboards once they expire and change hands.",
