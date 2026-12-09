@@ -11921,6 +11921,12 @@
     "zh_oneliner": "录短视频不用一遍过，分段录、每段保留最佳表现，拼出一条满意的成片。",
     "zh_title": "Justone.video：一段一段录短视频，每段只留最好的一条"
   },
+  "https://juw12.github.io/makerstall": {
+    "en_oneliner": "Type any GitHub username to instantly generate a stall showcasing that maker's projects — an easy way to share a portfolio of work.",
+    "en_title": "Makerstall: Type a GitHub Name, Get That Maker's Stall",
+    "zh_oneliner": "输入任意 GitHub 用户名，一键生成这个创作者的作品展示小摊，方便把自己的项目合集分享出去。",
+    "zh_title": "Makerstall：输入 GitHub 用户名，生成创作者作品小摊"
+  },
   "https://jvns.ca/blog/2017/11/20/groups": {
     "en_oneliner": "A classic 2017 explainer from Julia Evans on how Linux groups actually work — still worth reading for newcomers.",
     "en_title": "How do groups work on Linux? (2017)",
