@@ -2069,6 +2069,12 @@
     "zh_oneliner": "一篇前瞻文章，谈 AI 如何重塑工程团队的管理方式，适合带团队的技术管理者参考。",
     "zh_title": "AI 将如何改变 2027 年的工程管理"
   },
+  "https://blackaudit.app": {
+    "en_oneliner": "Paste the link to an AI-built app for a free scan of common security holes before you ship it.",
+    "en_title": "BlackAudit: Free Security Scan for Vibe-Coded Apps",
+    "zh_oneliner": "把 AI 生成的应用链接贴进去，就能免费扫一遍常见安全漏洞，看看上线前有没有明显短板。",
+    "zh_title": "BlackAudit：给 AI 写出来的应用做免费安全扫描"
+  },
   "https://blackforge.so": {
     "en_oneliner": "Price charts show where a coin traded. BlackForge shows what sat behind it.",
     "en_title": "BlackForge: what's behind the price",
@@ -12053,6 +12059,12 @@
     "zh_oneliner": "自动跑一遍你选定的关键用户旅程，把每处问题的证据收齐，让团队看清哪些能发、哪些还得修，再拍板上线。",
     "zh_title": "KaDeep AI：发布就绪度检测"
   },
+  "https://kafelingo.com/?lang=all&code=HN": {
+    "en_oneliner": "Practice speaking a language in a small group and get a report pointing out your mistakes so you can fix them next time.",
+    "en_title": "KafeLingo: Practice Speaking in Small Groups, with a Mistake Report",
+    "zh_oneliner": "跟几个人一组练口语说外语，练完拿到一份标出你哪里说错了的报告，下次照着改。",
+    "zh_title": "KafeLingo：小组练口语，练完给你一份错题报告"
+  },
   "https://kagi.com/products/mail?ref=producthunt": {
     "en_oneliner": "Private email that puts people who need you first.",
     "en_title": "Kagi Mail: Private Email",
@@ -12634,6 +12646,12 @@
     "en_title": "Line Distro: K-Pop Line Distribution Maker",
     "zh_oneliner": "免费做 K-Pop 歌曲的歌词分配图和视频，饭圈做应援物料的好帮手。",
     "zh_title": "Line Distro：K-Pop 歌词分配图制作器"
+  },
+  "https://linestobefound.com": {
+    "en_oneliner": "An interactive poetry library where every reader's marks stay on the page, so reading poetry becomes a conversation.",
+    "en_title": "Lines to Be Found: An Interactive Poetry Library That Keeps Every Reader's Mark",
+    "zh_oneliner": "一个可以边读边留痕的互动诗歌库，每位读者的标记都留得下来，读诗也能有来有往。",
+    "zh_title": "Lines to Be Found：能留读者批注的互动诗歌馆"
   },
   "https://lingoaudit.com": {
     "en_oneliner": "Audit UI copy and translations for stiff phrasing, cultural clashes and strings that overflow the layout.",
@@ -14422,6 +14440,12 @@
     "en_title": "Notes",
     "zh_oneliner": "本地优先的 Markdown 笔记应用，边写边实时预览，笔记存在本地不上传。",
     "zh_title": "Notes：本地优先 Markdown 笔记"
+  },
+  "https://notes.stage-6.io": {
+    "en_oneliner": "Notes live locally and the app opens ready to write — a clean, no-frills notebook that stays out of your way.",
+    "en_title": "Stage 6 Notes: A Local-First Note-Taking App That Does Not Suck",
+    "zh_oneliner": "笔记存在本地、打开就写，没有多余功能，就是个干净好用的在线笔记本。",
+    "zh_title": "Stage 6 Notes：本地优先、不臃肿的笔记应用"
   },
   "https://notesonordering.substack.com": {
     "en_oneliner": "An essay on how systems reorder their priorities: once failure gets expensive, what is worth protecting and what can be let go changes too.",
@@ -18641,6 +18665,12 @@
     "zh_oneliner": "一款在线税务测算器，输入工资、Roth 转换和抚养人数，实时算出联邦税和加州税，拖动图表就能预览不同选择对税单的影响。",
     "zh_title": "TaxVant：自己动手算税，看看每个理财决定对税单的影响"
   },
+  "https://taxvett.com/vies-status": {
+    "en_oneliner": "See at a glance which EU countries' VAT validation services are down before you issue a cross-border invoice.",
+    "en_title": "TaxVett: Which EU Country's VAT Check Is Down?",
+    "zh_oneliner": "一眼看出欧盟各国 VAT 验证接口现在通不通，做跨境开票前先来查一下。",
+    "zh_title": "TaxVett：查哪个欧盟国家的 VAT 验证服务挂了"
+  },
   "https://tcpl.runmucom.com": {
     "en_oneliner": "Helps small agencies compare ad spend with the leads that qualify, book or become customers — import lead, CRM and campaign CSVs, check the mapping and export a client report, all processed in the browser with no account needed.",
     "en_title": "TrueCPL: Match Ad Spend to Qualified Leads",
@@ -20825,6 +20855,12 @@
     "zh_oneliner": "查美国 223 个学区的开学日、结课日与假期安排，家长排假一眼就能对上。",
     "zh_title": "When Is School Out：美国学区放假日历查询"
   },
+  "https://whentools.com": {
+    "en_oneliner": "A collection of small tools that work instantly in your browser — fix text formatting, exercise your brain, or run a stopwatch.",
+    "en_title": "WhenTools: Instant Tools That Run in Your Browser",
+    "zh_oneliner": "一堆不用安装、点开就能用的浏览器小工具，改文本格式、练脑力、计时都能顺手做。",
+    "zh_title": "WhenTools：浏览器里即开即用的小工具合集"
+  },
   "https://wheretoretire.app": {
     "en_oneliner": "Enter your savings, age and country and a map shows where your money could last a lifetime, with lifestyle and pension assumptions you can tune.",
     "en_title": "Show HN: A map of where your savings would last a lifetime",
@@ -21406,6 +21442,12 @@
     "en_title": "CanSMS",
     "zh_oneliner": "在线收短信验证码：免费公开号码即开即用，也可买临时或长期虚拟号，还提供 API。",
     "zh_title": "CanSMS：在线接收短信验证码"
+  },
+  "https://www.celesketch.com": {
+    "en_oneliner": "Hand your codebase to an agent and get a 3D diagram of your app's architecture you can spin around to see how modules connect.",
+    "en_title": "Celesketch: Have Your Agent Draw Your App's Architecture in 3D",
+    "zh_oneliner": "把代码库交给智能体，它会画出一张可以旋转查看的 3D 架构图，理清模块关系一看就懂。",
+    "zh_title": "Celesketch：让 AI 智能体把你的应用架构画成 3D 图"
   },
   "https://www.chasetab.com": {
     "en_oneliner": "Follow up on unpaid invoices for freelancers automatically, so getting paid stays polite and painless.",
@@ -23698,6 +23740,12 @@
     "en_title": "Teleprompter.today",
     "zh_oneliner": "免费的在线提词器，基础功能不用注册也没有广告，录视频、演讲都用得上。",
     "zh_title": "Teleprompter.today：免费在线提词器"
+  },
+  "https://www.tensix.in/is-my-site-ai-ready": {
+    "en_oneliner": "Enter a URL to check whether your site is ready to be cited and crawled by AI, scored against the author's IETF draft.",
+    "en_title": "Is My Site AI-Ready?: Check Whether Your Site Is Ready for AI",
+    "zh_oneliner": "输入网址就能检查网站是否做好了被 AI 引用和抓取的准备，按作者起草的 IETF 规范逐项打分。",
+    "zh_title": "Is My Site AI-Ready?：测测你的网站能不能被 AI 引用"
   },
   "https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-sentinel-envelope-plus-protect-software-against-ai": {
     "en_oneliner": "Thales has launched Sentinel Envelope Plus to protect software against AI-assisted hacking, targeting increasingly automated software attacks.",

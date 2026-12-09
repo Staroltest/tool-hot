@@ -802,6 +802,12 @@ BLOCKED_DOMAINS = {
     # interactive guide 规则
     # （2026-11-28 19:07 CST 轮：热点榜第 1 条混入，浏览器实测确认）
     "machinerylearning.eu",
+    # designdrills.pages.dev：系统设计分章指南站（“Free system design
+    # guide (49 chapters, 4 languages)”、4 条学习路径、49 章、每章标完成
+    # 进度），是分章讲解的阅读/学习内容不是能直接用的工具，与已封的
+    # machinerylearning.eu、Headstart 同类；标题门同步加 N chapters 规则
+    # （2026-12-10 01:07 CST 轮：热点榜第 2 条混入，浏览器实测确认）
+    "designdrills.pages.dev",
     # damn.academy：在线学习平台（“A learning platform…with professions
     # and courses”，DevOps 工程师课程、理论+考试），是课程站不是能直接用
     # 的工具；标题门同步加 open source course 规则
@@ -6863,6 +6869,13 @@ _TITLE_BLOCK_RES = [
         # codebook quantization 博客文，均未在榜），在榜条目只多拦这一条，
         # 0 误伤；域名门同步封 machinerylearning.eu）
         r"\binteractive guide\b",
+        # “N chapters”（如“Free system design guide (49 chapters, 4
+        # languages)”）：标题报章节数只会是分章指南/课程，是阅读型学习
+        # 内容不是能直接用的工具，网页工具标题里不会出现
+        # （2026-12-10 01:07 CST 轮：DesignDrills 已进热点榜第 2 条，
+        # 浏览器实测确认是 49 章系统设计指南站；离线验过全库 8713 条在库
+        # 条目，只多拦这一条，0 误伤；域名门同步封 designdrills.pages.dev）
+        r"\b\d+\s+chapters\b",
         # “interactive course”（如“Show HN: A free interactive course on
         # AI agent governance”）：互动课程是教学内容不是能直接用的工具，
         # 网页工具标题里不会出现
