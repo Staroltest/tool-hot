@@ -3275,6 +3275,12 @@
     "zh_oneliner": "粘贴自己的网址，在真实页面上预览 48 套配色与 19 组字体搭配，挑中了直接交给编程工具落地。",
     "zh_title": "Colorit：给你的网站换 48 套配色实时预览"
   },
+  "https://commonplace-technologies.github.io/kernel/testbed": {
+    "en_oneliner": "Write a script in your browser, hit Run, and watch it grow a paper-folded architectural model you can inspect face by face, edge by edge.",
+    "en_title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+    "zh_oneliner": "在浏览器里写一段脚本、点运行，就能生成纸面折叠般的建筑模型，还能点选面、边、角逐个检查。",
+    "zh_title": "Kernel：基于纸面建模的建筑建模内核在线试验台"
+  },
   "https://compress100.com": {
     "en_oneliner": "Compress JPG, PNG, WebP or GIF to 100KB or another size right in the browser — processing stays on your device, no account needed.",
     "en_title": "Compress100 – compress images to 100KB in the browser",
@@ -3484,6 +3490,12 @@
     "en_title": "Creatify Max",
     "zh_oneliner": "把产品链接或一句话交给 AI，自动生成能投放的广告素材，边跑边优化，省掉来回改稿的时间。",
     "zh_title": "Creatify Max：AI 广告智能体"
+  },
+  "https://creatune.ai/instrumental-music-maker": {
+    "en_oneliner": "Describe the mood, genre and instruments you have in mind and get an original vocal-free track in about a minute — free to start, no credit card required.",
+    "en_title": "Creatune",
+    "zh_oneliner": "说出想要的情绪、风格和乐器，一分钟左右就能生成一首没有人声的原创纯音乐，可商用、免信用卡。",
+    "zh_title": "Creatune：用一句话生成纯音乐的 AI 配乐工具"
   },
   "https://creditandgpa.com": {
     "en_oneliner": "Free AP score and GPA calculators, plus an AP credit search covering 2,000+ colleges.",
@@ -19774,6 +19786,12 @@
     "en_title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
     "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。",
     "zh_title": "UnboundedFigures：人人都能参与的数学协作空间"
+  },
+  "https://unfold.mom": {
+    "en_oneliner": "A reading tool that breaks a sentence into clickable ideas — click one and it unfolds into an explanation right where it sits, and each explanation can unfold further as you dig deeper.",
+    "en_title": "Show HN: Unfold mom recursively unfolds phrases as you dig down on topic",
+    "zh_oneliner": "把句子拆成一个个可点开的想法，点哪里、哪里就地展开成解释，解释还能继续展开，越读越深。",
+    "zh_title": "Unfold：点开词句就地展开解释的递归阅读工具"
   },
   "https://unicodekruti.com": {
     "en_oneliner": "Convert Hindi text between Unicode and KrutiDev font encodings online — paste and convert in one click.",

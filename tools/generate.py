@@ -3334,6 +3334,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 22:07 CST 轮热点榜自查补封（精确链接，不封域名）——
+    # Advent of Outages（petalformllc.com/apps/infrasim/advent）：curl
+    # 实测页内 JSON-LD 自声明 "@type":["VideoGame","WebApplication"]、
+    # applicationCategory GameApplication，是 "InfraSim: System
+    # Design Game" 的一部分；每天修一个坏系统是日历解谜游戏，纯游戏
+    # 不是能直接用的工具，按游戏口径拦；只拦这一条精确链接，不封
+    # petalformllc.com 整个域名
+    "https://petalformllc.com/apps/infrasim/advent",
+    # 2026-12-09 22:07 CST 轮热点榜自查补封（精确链接，不封域名）——
+    # gp-elite 的 Colab 演示笔记本（colab.research.google.com/github/
+    # ariel95500-create/gp-elite/.../kepler_units.ipynb）：工具本体是
+    # 需 pip 安装的 Python 符号回归库，链接是 GitHub 仓库例子的笔记本
+    # 页，不是点开就能用的工具网站，按“不收仓库页/需下载安装”拦；
+    # 只拦这一条精确链接，不封 colab.research.google.com 整个域名
+    "https://colab.research.google.com/github/ariel95500-create/gp-elite/blob/main/examples/case_studies/kepler_units.ipynb",
     # 2026-12-09 21:37 CST 轮热点榜自查补封（精确链接，不封域名）——
     # Onbox（www.onbox.ing/en）：browser.open 实测是 79 美元/月起的
     # AI 客服智能体服务售卖页（通篇功能介绍＋定价＋FAQ），产品本体
