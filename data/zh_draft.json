@@ -8195,6 +8195,12 @@
     "zh_oneliner": "《经济学人》分析 Anthropic 筹备中的巨额上市将如何改变大模型厂商的竞争格局，给 OpenAI 带来新的压力。",
     "zh_title": "Anthropic 大规模 IPO 给 OpenAI 施压"
   },
+  "https://eddocu.com/about": {
+    "en_oneliner": "Edit PDF, Word and PowerPoint files right in your browser, with AI to rewrite, translate and summarize — free for personal use, no ads.",
+    "en_title": "Eddocu",
+    "zh_oneliner": "在浏览器里直接改 PDF、Word 和 PPT 文档，还能让 AI 帮你改写段落、翻译幻灯片、总结长报告，个人免费无广告。",
+    "zh_title": "Eddocu"
+  },
   "https://edibilia.org/map": {
     "en_oneliner": "A map of wild edible plants and fungi near you — check what's forageable before you head out.",
     "en_title": "Show HN: Mapped wild edible plants and fungi near you",
@@ -11519,6 +11525,12 @@
     "zh_oneliner": "在线把图片放大而不糊，上传图片选好倍数就能下载高清大图。",
     "zh_title": "Increase Image Size：在线放大图片"
   },
+  "https://indexcyborg.com": {
+    "en_oneliner": "AI only cites pages it knows — this tool puts page indexing on autopilot, no manual submission needed.",
+    "en_title": "Show HN: AI only cites pages it knows, so index pages on autopilot",
+    "zh_oneliner": "AI 只引用它认识的页面，这个工具让页面收录自动跑起来，不用手动提交。",
+    "zh_title": "IndexCyborg：让 AI 自动收录你的页面"
+  },
   "https://indexerpro.net": {
     "en_oneliner": "Built for backlinks that never get crawled — it pushes your links to search engines so they get indexed sooner.",
     "en_title": "IndexerPro: Get Your Backlinks Crawled Faster",
@@ -12646,6 +12658,12 @@
     "en_title": "Livery",
     "zh_oneliner": "给多租户产品做的交易邮件编辑器，每个客户都能用自己的品牌发确认信和收据，不用写代码。",
     "zh_title": "Livery：白标交易邮件编辑器"
+  },
+  "https://living-paris.fr": {
+    "en_oneliner": "A 3D miniature city of Paris built from open data — wander its streets and buildings right in your browser.",
+    "en_title": "Show HN: Living Paris, a 3D miniature of Paris built from open data",
+    "zh_oneliner": "用开放数据搭出的巴黎 3D 微缩城市，在浏览器里漫游街道与建筑。",
+    "zh_title": "Living Paris：用开放数据建的巴黎 3D 微缩模型"
   },
   "https://llmcost.pitropatro.com": {
     "en_oneliner": "Covers 45 models and prompt caching to work out exactly what an agent run costs in tokens.",
@@ -19990,6 +20008,12 @@
     "en_title": "VanSchema",
     "zh_oneliner": "规划露营车改装方案，配改装计算器，布局、水电与预算一次算明白。",
     "zh_title": "VanSchema：房车改装规划器"
+  },
+  "https://vardiansec.com/check-your-stack": {
+    "en_oneliner": "Enter your exact versions to find which CVEs really affect you — and why.",
+    "en_title": "Show HN: Gaviero – Which CVEs affect your exact versions, and why",
+    "zh_oneliner": "输入你用的确切版本号，查出哪些 CVE 真正影响你，并讲清为什么。",
+    "zh_title": "Gaviero：查你的确切版本受哪些 CVE 影响"
   },
   "https://variation.app": {
     "en_oneliner": "A real-time audio compression web app — tweak any setting and hear the result instantly, with files staying on your machine and bulk export supported.",

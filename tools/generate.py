@@ -174,6 +174,17 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 18:37 CST 轮自查补封：browser.open 实测确认——
+    # GrowAsleep（growasleep.com）：每月 99 美元起的 SEO/内容代运营
+    # 服务售卖页（每天代写文章、代发工具、代跟进线索），页上没有任何
+    # 点开就能用的工具，按“不是工具网站 / 不收售卖页”拦；离线验过
+    # 全库 8612 条，仅命中本条，0 误伤
+    "growasleep.com",
+    # 2026-12-09 18:37 CST 轮自查补封：browser.open 实测确认——
+    # GetGulfJob（getgulfjob.com）：阿联酋求职版，19,931+ 职位列表的
+    # 招聘目录站，本身不提供任何能直接用的工具，只链向职位详情，
+    # 按“不收目录页”拦；离线验过全库 8612 条，仅命中本条，0 误伤
+    "getgulfjob.com",
     # 2026-12-09 14:07 CST 轮自查补封：browser.open 实测确认——
     # Wronit（itswronit.com）：AI 与数据咨询服务公司官网（纽约/班加罗尔），
     # 卖咨询、数据工程与 AI 落地服务，页上没有任何点开就能用的工具，
@@ -3303,6 +3314,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 18:37 CST 轮自查补封（精确链接，不封域名）——
+    # Atlas of Spheres 的 /lean 子页（spheres.konradvoelkel.com/lean）：
+    # browser.open 实测是“Formalization roadmap”长文/表格页，讲同伦
+    # 论形式化目标的清单与进展，不是点开就能用的工具，按“不收文章”
+    # 拦；只拦这一条精确链接，根域 spheres.konradvoelkel.com 是交互
+    # 图谱本身，不封；离线验过全库 8612 条，仅命中本条，0 误伤
+    "https://spheres.konradvoelkel.com/lean",
     # 2026-12-09 17:07 CST 轮自查补封（精确链接，不封域名）——
     # Little Snitch 7（obdev.at/products/littlesnitch/index.html）：
     # browser.open 实测是 macOS 网络监控与应用防火墙产品页，文末即
