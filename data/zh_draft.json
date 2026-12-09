@@ -19739,6 +19739,12 @@
     "zh_oneliner": "每天公布一个跟随美国 CPI 的记账单位数值，写进长期合同里，租金和贷款就能自动跟上通胀，1913 年以来的数值都能查。",
     "zh_title": "Condor：跟随 CPI 的美元记账单位"
   },
+  "https://useagentpulse.com": {
+    "en_oneliner": "Web analytics that tells human visitors apart from AI agents, so you can see how much of your traffic is really people.",
+    "en_title": "AgentPulse – web analytics that tells people apart from AI agents",
+    "zh_oneliner": "网站分析工具，能分辨访问者是真人还是 AI 爬虫，帮你看清流量里到底有多少是机器人在逛。",
+    "zh_title": "AgentPulse：区分真人与 AI 爬虫的网站分析"
+  },
   "https://usebeck.com": {
     "en_oneliner": "Keep projects, tasks, calendars and client reviews in one workspace, with a 14-day free trial.",
     "en_title": "Beck",

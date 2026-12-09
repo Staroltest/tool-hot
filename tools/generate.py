@@ -6108,6 +6108,13 @@ BLOCKED_URLS = {
     "https://www.fabtycoon.app",
     "https://cloudedata.com",
     "https://www.cloudedata.com",
+    # 2026-12-09 16:37 CST 轮时间线自查补封（标题自述，精确链接，不封域名）——
+    # Rigged（rigged.today）：标题自写“A three-minute game about GPUs,
+    # potato chips, and export controls”，三分钟芯片出口管制主题小游戏，
+    # 纯游戏，按游戏口径一律拦；与已封的 End User（走私 AI 芯片游戏）、
+    # Fab Tycoon（半导体工厂大亨游戏）同类
+    "https://rigged.today",
+    "https://www.rigged.today",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
