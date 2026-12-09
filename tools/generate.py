@@ -3303,6 +3303,31 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 15:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮 Ignlab 批量新到里混进 11 条泄漏，其中 3 条纯每日 trivia 游
+    # 戏已混入热点榜：Chuggy Game（山地列车每日反向 trivia）、Movie
+    # Krillion（每日电影 trivia）、MedRare（每日医学 trivia），按游戏口
+    # 径一律拦；BO6 Terminus Calculator 是 CoD 僵尸图谜题解码器，按游
+    # 戏攻略/答案站口径拦；Wallpapers.com 是壁纸下载图库；Malfoid Video
+    # 是同人角色漫画/图片/视频内容站；Yixuela 是中小学互动课件（教育内
+    # 容）；Nexora Aero 是雇佣 AI 搭建者/购买现成 workflow 的中介市场；
+    # Celetel（browser.open 实测）是企业 CPaaS 消息平台营销页，无浏览
+    # 器内可直接用的工具，按纯 API 平台口径拦；MyRomanPixel（browser.open
+    # 实测）是 NASA Roman 像素探索体验页，纯娱乐体验；Outdoor Sourcing
+    # Radar（browser.open 实测）是付费进口报告售卖页（$49/期），页内
+    # landed cost 计算器只是演示点缀，按售卖页口径拦；离线验过全库
+    # 8547 条，各仅命中自身 1 条，0 误伤
+    "https://chuggygame.com",
+    "https://moviekrillion.com",
+    "https://medrare.app",
+    "https://www.bo6terminuscalculator.com",
+    "https://wallpapers.com",
+    "https://malfoid.video",
+    "https://www.yixuela.cn",
+    "https://nexoraaero.com",
+    "https://www.celetel.com",
+    "https://myromanpixel.com",
+    "https://outdoor-sourcing-radar-pilots.zippy-bow-2418.chatgpt.site",
     # 2026-12-09 14:07 CST 轮自查补封（精确链接，不封域名）——
     # Anna（annaos.org/show）：“Your people and your agents, one messenger”
     # 的互动演示/宣讲页，产品本身是邀请制内测、点开用不了工具，按“仅限邀
