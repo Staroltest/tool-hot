@@ -9635,6 +9635,12 @@
     "zh_oneliner": "输入每月能还多少钱，对比雪球法和雪崩法两种还债策略，逐月预测多久能还清。",
     "zh_title": "Debt Payoff Plan：免费还债计划计算器"
   },
+  "https://geteverythinggpt.com": {
+    "en_oneliner": "Remove visible watermarks from Gemini images and Veo videos for free, right in your browser — everything runs locally and files never leave your device — plus extras like a prompt optimizer and an AI-text humanizer.",
+    "en_title": "Get Everything GPT",
+    "zh_oneliner": "在浏览器里免费去掉 Gemini 图片和 Veo 视频上的可见水印，全程本地处理、文件不上传，还附带提示词优化、文本去 AI 味等小工具。",
+    "zh_title": "Get Everything GPT：免费去除 Gemini 图片与视频水印"
+  },
   "https://getfintrack.online": {
     "en_oneliner": "Track expenses, plan budgets, and import bank statements — tell the AI assistant what you spent in plain words and ask about your money anytime.",
     "en_title": "FinTrack: Expense Tracker & Budget App with an AI Assistant",
