@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-09 19:37 CST 轮自查补封：curl 实测确认——
+    # Citable（getcitable.com）：面向消费品牌的 B2B AI 购物分析 SaaS
+    # 营销页，卖的是品牌增长服务（“Talk to a founder”），所谓免费审
+    # 计须创建账号后才能跑，首页没有任何点开就能用的工具，按“不是
+    # 工具网站 / 不收售卖页”拦；离线验过全库 8622 条，仅命中本条，
+    # 0 误伤
+    "getcitable.com",
     # 2026-12-09 18:37 CST 轮自查补封：browser.open 实测确认——
     # GrowAsleep（growasleep.com）：每月 99 美元起的 SEO/内容代运营
     # 服务售卖页（每天代写文章、代发工具、代跟进线索），页上没有任何

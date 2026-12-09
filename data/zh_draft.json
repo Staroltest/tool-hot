@@ -10403,6 +10403,12 @@
     "zh_oneliner": "上传一张照片，生成一段回到 2013 年、在码头与三位主角告别的 GTA 5 纪念视频。",
     "zh_title": "Goodbye GTA 5 AI：一张照片生成 GTA 5 告别视频"
   },
+  "https://goodhookset.com/bite-times": {
+    "en_oneliner": "Enter a U.S. ZIP code to see today's solunar fishing windows and forecast, free online.",
+    "en_title": "Bite Times",
+    "zh_oneliner": "输入美国邮编，查今日月相钓鱼窗口与预报，免费在线看。",
+    "zh_title": "Bite Times 钓鱼最佳时间表"
+  },
   "https://gotcashback.com": {
     "en_oneliner": "Compare cashback rates across 44 portals for 30,000+ stores, plus discounted gift cards — free, no account needed.",
     "en_title": "GotCashback",
@@ -18653,6 +18659,12 @@
     "zh_oneliner": "全套免费硬件检测都在浏览器里跑，键盘、鼠标、屏幕、音箱、手柄逐项测。",
     "zh_title": "TestMyGears：浏览器硬件检测"
   },
+  "https://tetrarch.eu": {
+    "en_oneliner": "Ask Claude, ChatGPT, Gemini and Grok at once, compare where their answers disagree, and get one verdict from the AI you trust most.",
+    "en_title": "Show HN: Tetrarch, a council of 4 rival AIs that shows where they disagree",
+    "zh_oneliner": "一次向 Claude、ChatGPT、Gemini 和 Grok 提问，对比四家回答的分歧，再由你信任的 AI 给出综合结论。",
+    "zh_title": "Tetrarch：四个 AI 同台辩论"
+  },
   "https://text2handwriting.site": {
     "en_oneliner": "Turn typed English or Hindi text into handwriting-style pages — homework and cards that look handwritten.",
     "en_title": "Niblume",
@@ -20566,6 +20578,12 @@
     "en_title": "WaveTinker – 39 Audio Tools That Run in the Browser",
     "zh_oneliner": "把音频文件拖进浏览器就能用，39 种效果随便叠加——慢速混响、夜核、低音增强、8D 环绕、变调变速，全部本地处理不上传。",
     "zh_title": "WaveTinker：39 个浏览器内音频工具"
+  },
+  "https://wearfits.me": {
+    "en_oneliner": "Upload a selfie, paste product links from different online shops, and try on the whole outfit online — three free try-ons a month.",
+    "en_title": "Show HN: Wearfits.me – Try on outfits mixed from different online shops",
+    "zh_oneliner": "传一张自拍照，贴上不同网店的单品链接，直接在线试穿整套搭配，每月免费试穿三次。",
+    "zh_title": "Wearfits.me：在线试穿多家网店的衣服"
   },
   "https://weartryon.com": {
     "en_oneliner": "A client-side virtual try-on tool for e-commerce: upload a photo and try on clothes right in the browser, no data leaves your device.",
