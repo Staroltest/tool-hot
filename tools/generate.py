@@ -3364,6 +3364,24 @@ BLOCKED_URLS = {
     # 内容是诗本身，标注意味社交互动而非工具功能，不是能直接用的工具
     # 网站，按“只收工具网站”口径拦；只拦这一条链接，不封域名
     "https://linestobefound.com",
+    # 2026-12-10 07:37 CST 轮自查补封（精确链接，不封域名）——
+    # Digital Twin Security（digitaltwinsecurity.ai）：机器人安全测试
+    # 服务的纯营销页，通篇是测试案例介绍与 Book a demo，产品本体需
+    # 预约演示后经 Python SDK 接入，站上没有任何能直接用的工具，
+    # 与已封的 Rokkhe / usefolio.ai 同类，按“售卖页 / 预约演示不收”
+    # 口径拦；只拦这一条链接，不封域名
+    "https://digitaltwinsecurity.ai",
+    # 2026-12-10 07:37 CST 轮日归档自查补封（精确链接，不封域名）——
+    # Checkcraft（checkcraft.ru/en）：API 与日志测试桌面应用
+    # （Windows/Linux 约 144 MB 安装包下载），页上交互示例只是演示，
+    # 工具本体不在浏览器里用，按“需要下载安装的不算”口径拦；只拦
+    # 这一条链接，不封域名
+    "https://checkcraft.ru/en",
+    # ClearFills（clearfills.com）：券商 MCP 前置风控代理，需本地
+    # uvx 安装或 Docker 自托管运行，站上只有介绍、文档与定价，没有
+    # 能直接在浏览器里用的工具，按“需要下载安装 / 自托管不收”口径
+    # 拦；只拦这一条链接，不封域名
+    "https://clearfills.com",
     # Living Paris（living-paris.fr）：用开放数据建的巴黎 3D 微缩模型，
     # 只能围观浏览的交互可视化，没有转换、生成、编辑、计算等工具功能，
     # 与已封的 lead-explosion 互动地图同类，按“只收工具网站”口径拦；

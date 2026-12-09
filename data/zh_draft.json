@@ -19739,6 +19739,12 @@
     "zh_oneliner": "输入一句西语或英文，90 多种花体、粗体、哥特体随手挑，复制粘贴就能用在社交资料里。",
     "zh_title": "Tus Letras Aesthetic：花体字生成器"
   },
+  "https://tutki.app": {
+    "en_oneliner": "Online LaTeX editor that shows your updated PDF under a second after each edit, supports ten co-authors, and lets AI agents like Claude write the paper with you.",
+    "en_title": "Tutki – LaTeX editor with sub-second compile and agentic support",
+    "zh_oneliner": "在线 LaTeX 编辑器，改动后不到一秒就能看到新 PDF，支持十人协作，还能接 Claude 等 AI 助手一起写论文。",
+    "zh_title": "Tutki：亚秒级编译、支持 AI 助手的 LaTeX 编辑器"
+  },
   "https://tutti-studio.com": {
     "en_oneliner": "Open PDF sheet music online to play, transpose, and share it — practice without printing a stack of scores.",
     "en_title": "Tutti",
