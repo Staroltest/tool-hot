@@ -9353,6 +9353,12 @@
     "zh_oneliner": "给朋友的 24 格降临节日历：每天一个小惊喜，12 月里用 24 种小方式表达惦记。",
     "zh_title": "Friendship Advent Calendar：友情降临节日历"
   },
+  "https://friendvent.com": {
+    "en_oneliner": "A no-signup advent calendar your friend group fills in together — each person claims a day and hides a surprise.",
+    "en_title": "Show HN: A no-signup advent calendar your friend group fills in",
+    "zh_oneliner": "不用注册就能和朋友一起填的圣诞倒数日历，每人认领一天藏个惊喜。",
+    "zh_title": "Friendvent：不用注册的群友共填倒数日历"
+  },
   "https://frontier-lab-observatory.lucentcarrot1.chatgpt.site": {
     "en_oneliner": "A filterable visual timeline of model and product releases from the major AI labs, browsable by lab, type, and time range.",
     "en_title": "Show HN: Frontier Observatory – A visual timeline of what the AI labs ship",
@@ -10648,6 +10654,12 @@
     "en_title": "HappyWan – Text-to-Video Creation in the Browser",
     "zh_oneliner": "在浏览器里输入一句话或传一张图，就能生成带镜头感和声音的短片，还能用参考图保持角色和场景一致。",
     "zh_title": "HappyWan：浏览器里用文字或图片生成视频"
+  },
+  "https://happywanai.art": {
+    "en_oneliner": "Turn text, images, or multi-reference boards into cinematic 1080p AI clips with synced sound, all in your browser.",
+    "en_title": "HappyWan",
+    "zh_oneliner": "文字、图片或多参考素材一键生成带同步音效的 1080p 电影级 AI 短片，全程在浏览器里完成。",
+    "zh_title": "HappyWan：浏览器里的 AI 电影视频工作室"
   },
   "https://happywangen.com": {
     "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
@@ -12460,6 +12472,12 @@
     "en_title": "Listvane",
     "zh_oneliner": "扫描网店的公开页面，提前找出 Google Merchant Center 可能判违规的地方，免费给出评分和问题数量。",
     "zh_title": "Listvane"
+  },
+  "https://liturgiadelashoras.one": {
+    "en_oneliner": "A Spanish Liturgy of the Hours prayer calendar that shows each day's prayers by hour — open it and pray.",
+    "en_title": "Show HN: Liturgia de las Horas – Calendario de oración",
+    "zh_oneliner": "西班牙语时辰礼仪祈祷日历，每天按时辰呈现当日祷文，打开即用。",
+    "zh_title": "Liturgia de las Horas：每日时辰祈祷日历"
   },
   "https://live-face-swap.net": {
     "en_oneliner": "Swap faces live through your webcam — pick a character and perform in real time, no downloads and no pre-recorded footage.",
@@ -17584,6 +17602,12 @@
     "en_title": "SpinBuild: AI app builder",
     "zh_oneliner": "说一句话，AI 给你搭出真正能用的全栈产品。",
     "zh_title": "SpinBuild：AI 全栈应用搭建"
+  },
+  "https://spinthewheel.date": {
+    "en_oneliner": "A free online picker wheel that keeps the result visible while it spins — handy for giveaways, roll calls, and random groups.",
+    "en_title": "Show HN: Spin the Wheel – a free picker wheel that never covers the result",
+    "zh_oneliner": "免费在线抽奖转盘，转动时结果始终清晰可见，适合抽奖、点名和随机分组。",
+    "zh_title": "Spin the Wheel：结果不被转盘遮住的免费抽奖转盘"
   },
   "https://splitbillcalculator.app": {
     "en_oneliner": "Split a bill fairly in seconds — enter the total and the headcount and see who owes what.",
