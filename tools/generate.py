@@ -3352,6 +3352,29 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 04:37 CST 轮自查补封（精确链接，不封域名）——
+    # Lines to Be Found（linestobefound.com）：读诗、标诗句的诗歌选集站，
+    # 内容是诗本身，标注意味社交互动而非工具功能，不是能直接用的工具
+    # 网站，按“只收工具网站”口径拦；只拦这一条链接，不封域名
+    "https://linestobefound.com",
+    # Living Paris（living-paris.fr）：用开放数据建的巴黎 3D 微缩模型，
+    # 只能围观浏览的交互可视化，没有转换、生成、编辑、计算等工具功能，
+    # 与已封的 lead-explosion 互动地图同类，按“只收工具网站”口径拦；
+    # 只拦这一条链接，不封域名
+    "https://living-paris.fr",
+    # Solid（solid.tech）：AI 智能体服务的售卖页（定价档、Try Solid、
+    # Schedule a demo），页上没有任何能直接用的工具，与已封的
+    # Capstacker、Rokkhe 同类，按“不收售卖页”口径拦；?ref=producthunt
+    # 与裸链接都拦，不封域名
+    "https://solid.tech/?ref=producthunt",
+    "https://solid.tech",
+    # 2026-12-10 04:37 CST 轮自查补封（精确链接，不封域名）——
+    # HAM: A Radio Story（experienceham.com）：源站自述“narrative-driven
+    # radio mystery set in a West Texas basement”，单人叙事解谜游戏，玩的
+    # 是游戏本身，不是能直接用的工具，按游戏口径（纯游戏一律拦）拦；
+    # 标题门与实测信号都拦不住的语义泄漏（标题只写“Radio Story”），
+    # 只拦这一条链接，不封域名
+    "https://experienceham.com",
     # 2026-12-10 02:07 CST 轮自查补封（精确链接，不封域名）——
     # Image Battle（nocodefunctions.com/image-battle）：“Blind test
     # of 12 AI image models”，12 个 AI 绘图模型的盲测问卷页，收集用户
