@@ -10067,10 +10067,14 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
         hreflang = (f'<link rel="alternate" hreflang="zh-CN" href="{esc(canon)}">\n'
                     f'<link rel="alternate" hreflang="x-default" href="{esc(canon)}">\n')
     feed_href = site_url + ("/en/feed.xml" if lang == "en" else "/feed.xml")
+    locale = "en_US" if lang == "en" else "zh_CN"
+    alt_locale = "zh_CN" if lang == "en" else "en_US"
     og = (f'<meta property="og:title" content="{esc(title)}">\n'
           f'<meta property="og:description" content="{esc(description)}">\n'
           f'<meta property="og:type" content="{og_type}">\n'
           f'<meta property="og:url" content="{esc(canon)}">\n'
+          f'<meta property="og:locale" content="{locale}">\n'
+          f'<meta property="og:locale:alternate" content="{alt_locale}">\n'
           f'<meta property="og:image" content="{site_url}/og.png">\n'
           f'<meta property="og:image:width" content="1200">\n'
           f'<meta property="og:image:height" content="630">\n'
@@ -11584,7 +11588,8 @@ def build_geo_audit(site, root, site_url, today_iso):
 
     def _item_ok(_h):
         return bool(_h) and '"dateModified"' in _h and '"datePublished"' in _h \
-            and 'og:type" content="article"' in _h
+            and 'og:type" content="article"' in _h \
+            and 'og:locale" content="' in _h
 
     item_html = _read_text(_newest_html(os.path.join(root, "items")))
     en_item_html = _read_text(_newest_html(os.path.join(root, "en", "items")))
@@ -11635,6 +11640,8 @@ def build_geo_audit(site, root, site_url, today_iso):
     # 12）OG / Twitter 卡片：中英首页须有 og:title/description/type/url/image
     # （og:image 须为站内 og.png，1200×630）与 twitter:card=summary_large_image，
     # 且 og.png 文件须存在（2026-12-04 手动改写后纳入自检，防回归）。
+    # 另须有与语言一致的 og:locale 及另一语言的 og:locale:alternate
+    # （2026-12-09 补，防双语 OG 语言标注缺失回归）。
     _og_img = site_url.rstrip("/") + "/og.png"
     _og_need = ('property="og:title"', 'property="og:description"',
                 'property="og:type"', 'property="og:url"',
@@ -11646,10 +11653,14 @@ def build_geo_audit(site, root, site_url, today_iso):
     _og_ok = (index_html and en_index_html
               and all(b in index_html for b in _og_need)
               and all(b in en_index_html for b in _og_need)
+              and 'property="og:locale" content="zh_CN"' in index_html
+              and 'property="og:locale:alternate" content="en_US"' in index_html
+              and 'property="og:locale" content="en_US"' in en_index_html
+              and 'property="og:locale:alternate" content="zh_CN"' in en_index_html
               and os.path.exists(os.path.join(root, "og.png")))
     if _og_ok:
         _check("og", "首页 Open Graph / Twitter 卡片", "pass",
-               "中英首页 og:title/description/type/url/image 齐全，"
+               "中英首页 og:title/description/type/url/image/locale 齐全，"
                "og:image 为站内 og.png（1200×630），twitter:card=summary_large_image")
     elif index_html or en_index_html:
         _check("og", "首页 Open Graph / Twitter 卡片", "fail",
@@ -11665,6 +11676,7 @@ def build_geo_audit(site, root, site_url, today_iso):
             and 'hreflang="zh-CN"' in _h and 'hreflang="en"' in _h \
             and 'hreflang="x-default"' in _h \
             and 'property="og:title"' in _h \
+            and 'property="og:locale"' in _h \
             and f'property="og:image" content="{_og_img}"' in _h \
             and 'name="twitter:card" content="summary_large_image"' in _h
 
