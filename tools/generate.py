@@ -3381,6 +3381,14 @@ BLOCKED_URLS = {
     "https://900seconds.co",
     "https://thestickerkitchen.com",
     "https://askfirefighter.com",
+    # 2026-12-10 01:37 CST 轮热点榜自查补封（精确链接，不封域名）——
+    # Vibe（astartech.ai/quickstart）是文字版快速入门指南页，浏览器
+    # 实测确认页上没有能直接用的工具功能，只有导航、链接和静态代码
+    # 块，实际训练要去 vibe.astartech.ai 注册账号、绑支付卡、下载
+    # cue-env.zip 才能用，按“不收文档页/需要下载的工具”拦；文档路径
+    # 门已同步加 "quickstart" 规则；只拦这一条精确链接，不封
+    # astartech.ai 域名；离线验过全库 8713 条，只多拦这一条，0 误伤
+    "https://astartech.ai/quickstart",
     # 2026-12-09 22:07 CST 轮热点榜自查补封（精确链接，不封域名）——
     # Advent of Outages（petalformllc.com/apps/infrasim/advent）：curl
     # 实测页内 JSON-LD 自声明 "@type":["VideoGame","WebApplication"]、
@@ -6327,6 +6335,13 @@ DOC_PATH_SEGMENTS = {
     # /ufatfs/doc/trunk/README.md；离线验过全库 940 条过门条目，
     # 只多拦这一条，0 误伤）
     "doc",
+    # “quickstart”路径段：链到 /quickstart 的是文字版快速入门指南，
+    # 不是能在浏览器里直接用的工具本身（2026-12-10 01:37 CST 轮：
+    # Vibe 链到 astartech.ai/quickstart，浏览器实测确认页上没有输入
+    # 框、上传控件或训练按钮，只有文字指南和代码示例，实际训练要去
+    # 另一应用注册账号、绑支付卡、下载环境文件；离线验过全库 8713 条，
+    # 过门条目里只多拦这一条，0 误伤）
+    "quickstart",
 }
 # 注册/登录味路径段：链到注册、登录页的是账号入口，不是能在浏览器里
 # 直接用的工具本身（2026-12-02 21:07 CST 轮：AlgebrixIdentity 链到
