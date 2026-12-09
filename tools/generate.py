@@ -3334,6 +3334,29 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-09 23:07 CST 轮热点榜/时间线自查补封（精确链接，不封域名）——
+    # 本轮新到的 9 条里 6 条是泄漏，逐站 curl 实测确认：Underseal
+    # （underseal.io）是 FHE 文本分类 API，首页是内测门禁页（"Early
+    # access December 9th"、须用 SHA-256 哈希 "unlock" 解锁进入），点
+    # 开用不了任何工具，纯 API 平台按 11-18 清理口径拦；Decypher Hunt
+    # 链到的 neuvem.io/advisories/nv-2026-0001 是单条漏洞披露文章页
+    # （CVE-2026-134928 报告），不是工具本身，按“不收文章”拦；Trunk
+    # Dynamic CI（trunk.io/dynamic-ci）是 CI 服务营销页（Get started /
+    # Book a demo / Sign in），须接 GitHub 仓库才能用，页上没有能直接
+    # 用的工具，按“不收售卖页/着陆页”拦；900seconds.co 是约见同行
+    # builders 的配对服务候补页（"Opening soon"、"Save my spot"），不
+    # 是工具；The Sticker Kitchen（thestickerkitchen.com）是 10 美元
+    # 一张邮寄实物贴纸的售卖页，上传照片只是下单定制流程，按“不收售
+    # 卖页”拦；Firefighter（askfirefighter.com）是跑在 WhatsApp 上的
+    # 品牌 AI 助手服务营销页，产品不在浏览器里用，按“不收售卖页/着陆
+    # 页”拦；六条都只拦精确链接，不封域名；离线验过全库 8686 条，各
+    # 仅命中自身 1 条，0 误伤
+    "https://underseal.io",
+    "https://neuvem.io/advisories/nv-2026-0001",
+    "https://trunk.io/dynamic-ci",
+    "https://900seconds.co",
+    "https://thestickerkitchen.com",
+    "https://askfirefighter.com",
     # 2026-12-09 22:07 CST 轮热点榜自查补封（精确链接，不封域名）——
     # Advent of Outages（petalformllc.com/apps/infrasim/advent）：curl
     # 实测页内 JSON-LD 自声明 "@type":["VideoGame","WebApplication"]、

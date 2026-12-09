@@ -2387,6 +2387,12 @@
     "zh_oneliner": "录屏、剪辑、压缩、转 GIF 等视频图片工具全在浏览器里完成，文件不出本机，不用注册也没有广告。",
     "zh_title": "Brume：视频、GIF、图片工具全在浏览器里跑"
   },
+  "https://brume.tools/image-editor": {
+    "en_oneliner": "Layers, filters and cropping all run in your browser — your images never leave your device. Open it and start editing, no sign-up needed.",
+    "en_title": "Brume – Image Editor That Runs in the Browser, Nothing Uploaded",
+    "zh_oneliner": "图层、滤镜、裁剪都在浏览器里完成，图片全程留在本机，打开就能修图，不用注册。",
+    "zh_title": "Brume：浏览器里的图片编辑器，图片不上传"
+  },
   "https://bryananthonio.com/blog/straight-line-predicts-how-fast-my-laptop-generates-llm-tokens": {
     "en_oneliner": "The author found that LLM token speed on a laptop can be predicted with a straight line, and shares how the measurement works — useful if you care about local model performance.",
     "en_title": "A Straight Line Predicts How Fast My Laptop Generates LLM Tokens",
@@ -3946,6 +3952,12 @@
     "en_title": "Curio: A Design Style Library for AI",
     "zh_oneliner": "挑一种设计风格，把它的 DESIGN.md 发给 AI 智能体，网站、幻灯片和报告几秒钟就换上这套风格。",
     "zh_title": "Curio：给 AI 智能体的设计风格库"
+  },
+  "https://designsystemgallery.com": {
+    "en_oneliner": "Line up the same sample page in 65 design systems side by side, or paste your own URL to preview it restyled live — no more hopping between sites to pick a style.",
+    "en_title": "Design System Gallery – Compare 65 Design Systems on One Page",
+    "zh_oneliner": "把 65 套设计系统的同一示例页并排摆开，还能输入自己的网址实时换肤预览，挑风格不用再一个个站翻。",
+    "zh_title": "Design System Gallery：一页对比 65 套设计系统"
   },
   "https://deskr.trade/what": {
     "en_oneliner": "Crypto perpetuals analytics with a public scorecard for tracking trading performance.",
@@ -18838,6 +18850,12 @@
     "en_title": "The Nomad Creator",
     "zh_oneliner": "给长期旅居者做的互动城市指南，按护照查签证可待天数，还能对比房租、网速、学校医院，每条数据都标明官方来源。",
     "zh_title": "The Nomad Creator"
+  },
+  "https://theorbiteconomy.com/satellites": {
+    "en_oneliner": "A satellite-network tracker built on CelesTrak snapshots — see where orbiting satellites sit and who they belong to, right in your browser.",
+    "en_title": "A Satellite-Network Tracker Built from CelesTrak Snapshots",
+    "zh_oneliner": "基于 CelesTrak 快照做的卫星网络追踪页，在轨卫星的分布与归属一目了然，航天爱好者可以直接打开浏览。",
+    "zh_title": "卫星网络追踪器：用 CelesTrak 数据看在轨卫星网络"
   },
   "https://therefor.us": {
     "en_oneliner": "Keep their voice and memories, then come back and talk with the one you miss, right in the browser.",
