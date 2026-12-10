@@ -9011,6 +9011,12 @@
     "zh_oneliner": "围栏要多少块板、多少根柱子和五金件，量好尺寸一算就知道，院子工程先算后买。",
     "zh_title": "Fence Calculator：木围栏用量计算器"
   },
+  "https://fenshot.com/read": {
+    "en_oneliner": "A chess PDF reader that turns every diagram in the book into a playable board, so you can follow along and try moves without leaving the page.",
+    "en_title": "Fenshot: Chess PDF Reader That Turns Every Diagram into a Board",
+    "zh_oneliner": "读国际象棋 PDF 时，书里的每个棋图都会变成一块能摆的棋盘，边读边推演，不用另开软件。",
+    "zh_title": "Fenshot：国际象棋 PDF 阅读器，棋图一键变棋盘"
+  },
   "https://ferd.ca/control-and-complexity-tension-in-systems-design.html": {
     "en_oneliner": "An essay on systems design about the tension between control and complexity, and how designers should trade off between the two.",
     "en_title": "Control and complexity: tension in systems design",
