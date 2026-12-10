@@ -174,6 +174,22 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-11 04:07 CST 轮自查补封：curl 实测确认——
+    # Merrai（merrai.co）：官网是等候名单/注册页（Sign up for early
+    # access），点开没有能直接在浏览器里用的工具界面；HN 原文还写明需
+    # 下载 Mac 桌面应用（Merrai Desktop.dmg），按“不收营销页/需下载”
+    # 拦；已混入本轮热点榜
+    "merrai.co",
+    # 2026-12-11 04:07 CST 轮自查补封：curl 实测确认——
+    # Ecom Agent OS（ecomagents.ai）：跳转到 Headcount AI 售卖页（一次性
+    # 付费 ₹2,999 解锁 42 个营销智能体），纯付费售卖页，点开没有任何能
+    # 直接在浏览器里用的工具界面，按“不收营销页/售卖页”拦；已混入本轮
+    # 热点榜
+    "ecomagents.ai",
+    # 2026-12-11 04:07 CST 轮自查补封：curl 实测确认——
+    # Wrenfield（wrenfield.excom.dev）：家具电商演示店（商品、购物车、
+    # 结账），不是工具网站，按“不收电商/演示店”拦；已混入本轮热点榜
+    "wrenfield.excom.dev",
     # 2026-12-10 22:37 CST 轮自查补封：浏览器实测确认——
     # Puzzle Answer Today（puzzleanswertoday.com）：LinkedIn Queens
     # 谜题答案站 + 可玩的 Queens 谜题游戏（720 块棋盘、每日谜题），纯游戏
