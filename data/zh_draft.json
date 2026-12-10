@@ -17813,6 +17813,12 @@
     "zh_oneliner": "用一句话描述工作量，它按天生成整月工时日志：日期、小时数与专业规范的任务描述，还支持 MCP 接 Claude 与 Claude Code。",
     "zh_title": "ShiftLog.it：一句话描述，生成整月工时日志"
   },
+  "https://shimoi.art": {
+    "en_oneliner": "Upload a photo and play with 10 image effects right in your browser — pixel art, glitch, duotone, ASCII, halftone, low poly and more — plus compression and resizing, all free with no sign-up.",
+    "en_title": "Shimoi.art",
+    "zh_oneliner": "上传一张照片，就能在浏览器里玩像素、故障风、双色调、ASCII、半调、低多边形等 10 种图片特效，还能压缩和调整尺寸，全免费不用注册。",
+    "zh_title": "Shimoi.art：免费图片特效工具合集"
+  },
   "https://shipshapescan.com": {
     "en_oneliner": "Paste your app's URL for a passive security scan that flags the risks hiding in AI-written code, no changes needed.",
     "en_title": "ShipShape Scan: A Passive Security Check for Vibe-Coded Apps",
