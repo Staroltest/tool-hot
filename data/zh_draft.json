@@ -8975,6 +8975,12 @@
     "zh_oneliner": "无需注册，为朋友装满一罐虚拟曲奇并送出，附上一句暖心留言。",
     "zh_title": "Fill My Cookie Box：给朋友的虚拟曲奇罐"
   },
+  "https://filmexo.com": {
+    "en_oneliner": "Generate 4-30 second 1080p videos in the browser with the MAGI-2 model, from text, first and last frames, or multiple reference images, with lip-synced dialogue and sound effects built in.",
+    "en_title": "Filmexo: MAGI-2 AI Video Generator",
+    "zh_oneliner": "在浏览器里用 MAGI-2 模型生成 4 到 30 秒的 1080p 视频，文字、首尾帧或多张参考图都能当输入，对白口型和音效直接同步生成。",
+    "zh_title": "Filmexo：MAGI-2 AI 视频生成器"
+  },
   "https://filmgrail.com": {
     "en_oneliner": "A toolkit for cinemas to market films, sell tickets, and track results in real time.",
     "en_title": "Filmgrail",
@@ -19996,6 +20002,12 @@
     "en_title": "UnicodeKruti",
     "zh_oneliner": "在线互转 Unicode 与 KrutiDev 印地语字体编码，粘贴文字一键转换，排版再也不乱码。",
     "zh_title": "UnicodeKruti：Unicode 与 KrutiDev 互转"
+  },
+  "https://unive.ai": {
+    "en_oneliner": "Manage a whole college application in the browser: polish essays, evaluate your profile, match schools and scholarships, and follow a personalized application roadmap.",
+    "en_title": "Unive AI: AI College Admissions Assistant",
+    "zh_oneliner": "在浏览器里打理整份大学申请：改文书、评 profile、匹配学校和奖学金，按个人情况排好申请路线图。",
+    "zh_title": "Unive AI：AI 大学申请助手"
   },
   "https://unlab.run": {
     "en_oneliner": "Boot a whole network of Linux machines in a browser tab — Alpine or Debian VMs wired together, with files staying local.",
