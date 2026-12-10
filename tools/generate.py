@@ -174,6 +174,75 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Smooth AI（trysmooth.ai）：实时会议英语助手，但明确是桌面应用
+    # （“Smooth AI is a desktop app”“Virtual audio driver install
+    # required”“runs right on your computer”），须下载安装才能用，按
+    # “需要下载安装 / 桌面应用”拦；2026-12-10 00:07 轮入库后一直缺
+    # 翻译；离线验过全库 8806 条，仅命中本条，0 误伤
+    "trysmooth.ai",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Nawtara（nawtara.com）：乐谱扫描播放器，只有 iPhone/iPad/
+    # Android 应用（App Store 与 Google Play 徽章），“On your phone”，
+    # 没有网页版工具，按“手机应用”拦；2026-12-10 00:07 轮入库后一直
+    # 缺翻译；离线验过全库 8806 条，仅命中本条，0 误伤
+    "nawtara.com",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Trunk Dynamic CI（trunk.io）：CI 优化服务营销页，用法是注册并
+    # 在仓库上装两个 GitHub App、配 API key、改工作流，链到的页上没
+    # 有任何点开就能用的工具，按“需要安装配置 / 不收营销页”拦；
+    # trunk.io 整站都是此类开发平台服务，封域名；2026-12-10 00:07
+    # 轮入库后一直缺翻译；离线验过全库 8806 条，仅命中 Dynamic CI
+    # 这一页（HN 与 PH 两个来源），0 误伤
+    "trunk.io",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Global Weather Data（global-weather-data.com）：全球气象数据站，
+    # 取数方式只有 API 或下载按钮（“via API or download buttons”、
+    # “Direct CSV download or API access”），首页没有点开就能用的工具
+    # 界面，按“纯 API 平台 / 不收下载页”拦；2026-12-10 00:07 轮入
+    # 库后一直缺翻译；离线验过全库 8806 条，仅命中本条，0 误伤
+    "global-weather-data.com",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Laminary（laminary.dev）：团队 AI 协作层营销页，产品是浏览器标
+    # 签里的控制室 + MCP 连接器，但须先加入 Beta 排队等邮件通知才能
+    # 用（“We let teams in a few at a time. You get an email when it's
+    # your turn”），链到的首页没有任何点开就能用的工具，按“不收营销
+    # 页 / 未开放使用”拦；已混入本轮首页时间线，且自 2026-12-09 入库
+    # 起一直缺翻译；离线验过全库 8806 条，仅命中本条，0 误伤
+    "laminary.dev",
+    # 2026-12-10 16:37 CST 轮自查补封：实时浏览器实测确认——
+    # Doppel AI（doppelai.co）：AI 虚拟形象视频生成营销页，整页只有
+    # 营销文案、演示截图与注册/登录入口，所谓 Studio 界面是静态样机
+    # 图片，没有可实际输入的文本框、上传控件或生成按钮，须创建账号
+    # 后才能用，点开没有任何能直接用的工具，按“不收营销页”拦；本轮
+    # 已混入热点榜；离线验过全库 8807 条，仅命中本条，0 误伤
+    "doppelai.co",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Encore（encore.dev）：后端框架 + 云部署平台营销页，用法是装 CLI、
+    # 在代码里声明基础设施、连自己的 AWS/GCP 部署，首页没有任何点开
+    # 就能用的工具，按“需要下载安装 / 不是工具网站”拦；本轮已混入
+    # 当日归档；离线验过全库 8807 条，仅命中本条，0 误伤
+    "encore.dev",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # SendMQ（sendmq.com）：纯 HTTP API 平台（后台任务队列、签名
+    # Webhook、定时 Cron API），须在自己的应用里调 API 才能用，首页
+    # 是营销页 + 定价，点开没有任何能直接用的工具，按“纯 API 平台”
+    # 拦；本轮已混入当日归档；离线验过全库 8807 条，仅命中本条，0 误伤
+    "sendmq.com",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # camelRun（camelai.com/run）：AI agent 云运行时，须改代码换
+    # baseURL、拿 API key 调接口或接 MCP，页上全是 curl/SDK 示例与定
+    # 价，点开没有任何能直接用的工具，按“纯 API 平台”拦；本轮已混
+    # 入当日归档；camelai.com 整站都是该开发平台，封域名；离线验过
+    # 全库 8807 条，仅命中本条，0 误伤
+    "camelai.com",
+    # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
+    # Kafelingo（kafelingo.com）：预约制小组外语口语课服务，须注册、
+    # 按固定时间参加线上会话、订阅付费，首页只有课程介绍与定价，点开
+    # 没有任何能直接用的工具，按“不是工具网站 / 服务售卖页”拦；已混
+    # 入当日归档（2026-12-09 17:08 UTC 入库）；离线验过全库 8807 条，
+    # 仅命中本条，0 误伤
+    "kafelingo.com",
     # 2026-12-10 06:37 CST 轮自查补封：browser.open 实测确认——
     # NearAuth（nearauth.ai）：持续身份验证 SaaS，须在手机和电脑上
     # 各装 app 才能用（“installs the NearAuth.ai app on their phone
@@ -3390,6 +3459,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 16:37 CST 轮自查补封（精确链接，不封域名）——
+    # Arena AI Race 2026（arena.ai/ai-race-2026）是“谁将赢得 AI 竞赛”
+    # 投票页 + 排行榜 + 时间线，只有投票互动，没有任何能直接用的工具，
+    # 按“不是工具网站”拦。只拦这一条，arena.ai 主站（模型对比竞技场）
+    # 不受影响；2026-12-10 00:07 轮入库后一直缺翻译；离线验过全库
+    # 8806 条，仅命中本条，0 误伤
+    "https://arena.ai/ai-race-2026?ref=producthunt",
     # 2026-12-10 16:07 CST 轮自查补封（精确链接，不封域名）——
     # Tavus PAL Portal（www.tavus.io/kiosk）是实体 AI 自助终端硬件产品：
     # 实测页上通篇是透明 OLED 触屏、定向麦克风、深度摄像头等硬件参数与

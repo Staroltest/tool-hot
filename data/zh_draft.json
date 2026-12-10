@@ -8225,6 +8225,12 @@
     "zh_oneliner": "在 Claude 或 ChatGPT 里直接指挥 WhatsApp 和短信 drip 营销，按时间表自动推送，帮一场发布会把报名者拉回现场。",
     "zh_title": "DripRaven WhatsApp drip 营销工具"
   },
+  "https://driveclue.com": {
+    "en_oneliner": "Enter a make, model and year to see a 0-100 lemon score for every model year, graded from official U.S. owner complaints, recalls and crash-test data.",
+    "en_title": "Show HN: Used-car years to avoid, from 960k NHTSA complaints, with open data",
+    "zh_oneliner": "输入品牌、车型和年份，就能看到该车每个年份的 0 到 100 分避坑评分，评分依据是美国官方的车主投诉、召回与碰撞测试数据。",
+    "zh_title": "DriveClue：查二手车哪些年份要避开"
+  },
   "https://drywallcalculatorpro.com": {
     "en_oneliner": "A free drywall calculator for sheet counts and cost estimates — enter your wall size and get the numbers.",
     "en_title": "Drywall Calculator Pro",
@@ -8536,6 +8542,12 @@
     "en_title": "Epoxy Planner: Epoxy Resin Calculator",
     "zh_oneliner": "算环氧树脂用量的在线工具，输入尺寸就能估算浇注体积、套装规格和成本，河流桌、地面、涂层等项目可以分开规划。",
     "zh_title": "Epoxy Planner：环氧树脂用量计算器"
+  },
+  "https://equity.withmantle.com/tools/round-calculator?ref=producthunt": {
+    "en_oneliner": "Enter pre-money valuation, round size and option pool to instantly see pro-forma ownership, dilution and price per share for your next priced round — try it with the built-in example scenario, no sign-up needed.",
+    "en_title": "Mantle | Funding Round Calculator",
+    "zh_oneliner": "输入投前估值、融资额和期权池，实时算出新一轮融资后的股权结构、稀释比例和每股价格，内置示例场景不用注册就能试。",
+    "zh_title": "Mantle：融资轮次计算器"
   },
   "https://era835viewer.com": {
     "en_oneliner": "Read X12 835 ERA files locally and balance EFT deposits, entirely in your browser.",
@@ -11740,6 +11752,12 @@
     "en_title": "InfraThrone DevOps Park: Live DevOps Labs",
     "zh_oneliner": "在真实的线上故障演练里动手修复 300 多个生产事故，练 DevOps 排障就靠它。",
     "zh_title": "InfraThrone DevOps Park：DevOps 故障实战训练场"
+  },
+  "https://ink.ego.ist/?ref=producthunt": {
+    "en_oneliner": "Paste in AI-generated text and Ink rewrites it in clear, natural language while keeping the facts, figures and citations intact — try it free right on the page.",
+    "en_title": "Ink",
+    "zh_oneliner": "把 AI 生成的文字贴进去，它会改掉机器味的套话与节奏，同时保住原文的事实、数字和引用，打开网页就能免费试三回。",
+    "zh_title": "Ink：把 AI 味的文字改回人话"
   },
   "https://inkroom.ai/en": {
     "en_oneliner": "Generate product photos with AI, edit from reference images, and batch out SKU variants — all in the web studio.",
@@ -15892,6 +15910,12 @@
     "en_title": "Plux",
     "zh_oneliner": "免费的智能旅行规划工具，在线做逐日行程、多币种预算与费用分摊，还能导出 PDF 或同步日历。",
     "zh_title": "Plux 旅行规划器"
+  },
+  "https://pocketroll35.pages.dev/?ref=producthunt": {
+    "en_oneliner": "A 35mm film camera that runs in your browser: pick a body, load a film stock, shoot one frame at a time, then develop the roll to reveal your prints.",
+    "en_title": "PocketRoll 35",
+    "zh_oneliner": "把手机变成一台 35mm 胶片机，直接在浏览器里选机身、装胶卷、一张一张按快门，冲洗后才能看到成片，颗粒与漏光都跟着胶片走。",
+    "zh_title": "PocketRoll 35：手机里的 35mm 胶片相机"
   },
   "https://pockettools.in/home": {
     "en_oneliner": "63 PDF, image and dev tools in one pocket-sized site — everything runs locally in your browser, your files never leave your device.",
