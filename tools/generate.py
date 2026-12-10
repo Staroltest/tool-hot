@@ -6343,6 +6343,11 @@ BLOCKED_URLS = {
     "https://dive.islam.museum",
     "https://extry.ai",
     "https://www.extry.ai",
+    # 2026-12-10 10:37 CST 轮自查补封（条目自述确认）：Hanzi Gacha
+    #（chinamaxxing.site）是浏览器抽卡小游戏，抽简体汉字、攒收藏，
+    # 纯游戏、不是能直接用的工具，按游戏口径一律拦；只拦这一条链接，
+    # 不封域名
+    "https://chinamaxxing.site",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
