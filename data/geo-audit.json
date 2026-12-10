@@ -48,7 +48,7 @@
    "key": "mcp",
    "label": "MCP 端点可达性",
    "status": "warn",
-   "detail": "端点 https://tool-hot.pages.dev/mcp 本轮在线验证未成功（RemoteDisconnected），可达性待确认"
+   "detail": "端点 https://tool-hot.pages.dev/mcp 有响应但未返回 serverInfo，本轮记警告"
   },
   {
    "key": "mirror",
