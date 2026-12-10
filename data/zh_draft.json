@@ -18929,6 +18929,12 @@
     "zh_oneliner": "免费对比两人的完整星盘，逐项分析相位与宫位，给出 0 到 100 的配对分数。",
     "zh_title": "SynastryScore：免费合盘配对打分"
   },
+  "https://syntax.energy/quantum": {
+    "en_oneliner": "Play with real experiment data from IBM quantum chips and interactive models of ideal, noise-free chips, all in your browser.",
+    "en_title": "Show HN: Quantum Lab – real experiments on IBM quantum chips, in your browser",
+    "zh_oneliner": "在浏览器里查看真实 IBM 量子芯片跑出的实验数据，还能用交互模型模拟理想无噪声芯片，对照看看真实量子计算长什么样。",
+    "zh_title": "Quantum Lab：真实量子芯片实验互动站"
+  },
   "https://synthcamp.net/mastering": {
     "en_oneliner": "Master your audio for free right in the browser — files never leave your machine, and you export the finished track when done.",
     "en_title": "SynthCamp Mastering: Free Mastering in the Browser",
