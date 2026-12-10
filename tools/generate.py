@@ -3359,6 +3359,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 04:07 CST 轮自查补封（精确链接，不封域名）——
+    # HelpRange 数据室演示页（helprange.com/demo?room=ai）：虚拟数据室
+    # SaaS 的演示 / 营销页，需邮箱 + 6 位验证码才能进样例间，产品本体是
+    # 付费数据室服务（Deal $87/月），站上没有任何能直接用的工具，按
+    # “只有营销页没有可用工具”口径拦；只拦这一条链接，不封域名
+    "https://www.helprange.com/demo?room=ai",
+    # Earthskip（earthskip.com/?place=starbase&trace=hn）：浏览器里 1:1
+    # 还原 SpaceX Starbase 的 3D 虚拟世界，只能走动围观、传送、购物、
+    # 赚金币，没有转换、生成、编辑、计算等工具功能，与已封的
+    # Living Paris 互动 3D 模型同类，且带游戏玩法，按“只收工具网站”
+    # 与游戏口径拦；只拦这一条链接，不封域名
+    "https://earthskip.com/?place=starbase&trace=hn",
     # 2026-12-10 11:11 CST 轮自查补封（精确链接，不封域名）——
     # Rarest Daily（rarestdaily.com）：每日 trivia 竞猜纯游戏，7 道题、
     # 25 秒一题、按答案稀有度计分，玩的就是游戏本身，没有工具功能，
