@@ -6599,6 +6599,11 @@ BLOCKED_URLS = {
     # 陪伴聊天、不是能直接用的工具，与已封的 Wolha 同类口径拦；
     # 只拦这一条链接，不封域名
     "https://aiemma.online",
+    # 2026-12-11 01:07 CST 轮自查补封（浏览器实测确认）：The Linguistical
+    # Mines of Madness（mines.specr.net）是五种语言的文字扫雷游戏（自述
+    # "a word game in five languages"），纯游戏、不是能直接用的工具，
+    # 按游戏口径一律拦；只拦这一条链接，不封域名
+    "https://mines.specr.net",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

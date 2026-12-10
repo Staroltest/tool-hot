@@ -8999,6 +8999,12 @@
     "zh_oneliner": "在浏览器里把一张 A4 纸排成可折叠的 8 页小志，打印裁剪折叠就能做成。",
     "zh_title": "Fanzines：一张 A4 纸折出 8 页小志"
   },
+  "https://farseer.space/s/FhBrE_xDU4QM": {
+    "en_oneliner": "Zoom through the night sky like a map, exploring Roman Space Telescope images down to the finest nebula detail.",
+    "en_title": "Farseer: Explore Roman Space Telescope Images",
+    "zh_oneliner": "像逛地图一样缩放浏览罗马空间望远镜拍下的夜空影像，星云细节一路放大都能看清。",
+    "zh_title": "Farseer：缩放浏览罗马空间望远镜影像"
+  },
   "https://farvoices.com": {
     "en_oneliner": "Live signals from NASA's Deep Space Network sung as a choir — open it and listen to antennas talking to distant spacecraft.",
     "en_title": "Show HN: A choir that sings NASA's Deep Space Network traffic, live",
@@ -11962,6 +11968,12 @@
     "en_title": "Interview Coach",
     "zh_oneliner": "对着会追问的 AI 面试官开口练，按你的目标岗位出题，练完给反馈和下一步计划。",
     "zh_title": "Interview Coach：AI 面试陪练"
+  },
+  "https://interviewengine.in": {
+    "en_oneliner": "An AI interview tool for hiring teams: candidates take an AI video interview in the browser, and the team gets a scored report with evidence.",
+    "en_title": "InterviewEngine",
+    "zh_oneliner": "给招聘团队用的 AI 面试工具，候选人在浏览器里完成 AI 视频面试，团队拿到带评分与证据的报告。",
+    "zh_title": "InterviewEngine：AI 视频面试筛选工具"
   },
   "https://interviewlint.com": {
     "en_oneliner": "A technical interview platform built around how candidates think, with online questions and evaluation of their problem-solving approach.",
@@ -16294,6 +16306,12 @@
     "en_title": "PrivyFile",
     "zh_oneliner": "在浏览器里查看并清除图片、PDF 与文档里的元数据，文件不用上传。",
     "zh_title": "PrivyFile 文件元数据清理"
+  },
+  "https://probping.com/spreads": {
+    "en_oneliner": "Compare Polymarket and Kalshi prediction-market spreads side by side, adjusted for fees, with each market's resolution rules.",
+    "en_title": "ProbPing: Polymarket vs. Kalshi Fee-Adjusted Spreads",
+    "zh_oneliner": "把 Polymarket 和 Kalshi 两边的预测市场价差按手续费调整后摆在一起比，还能看到各自的结算规则。",
+    "zh_title": "ProbPing：Polymarket 与 Kalshi 费率调整后价差对比"
   },
   "https://product-story-testsuite.wasmer.app": {
     "en_oneliner": "A coding agent builds an API through 18 releases of changing product requirements, graded by hidden tests, comparing languages, models and harnesses.",
