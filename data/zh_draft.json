@@ -14411,6 +14411,12 @@
     "zh_oneliner": "Nix 官方手册里的 eval-profiler 进阶主题，讲怎么定位 Nix 表达式求值慢在哪里。",
     "zh_title": "Nix：用 eval-profiler 做求值性能分析"
   },
+  "https://nixieterminal.com": {
+    "en_oneliner": "Enter your income, expenses and assets and test your early-retirement plan's success rate against real market history or Monte Carlo simulations, in a trading-terminal-style interface.",
+    "en_title": "Show HN: I built a trading terminal style FIRE simulation suite",
+    "zh_oneliner": "输入自己的收入、支出和资产，用真实历史市场数据或蒙特卡洛模拟测算提前退休计划的成功率，界面做成交易终端的样式。",
+    "zh_title": "Nixie Terminal：交易终端风格的 FIRE 退休模拟器"
+  },
   "https://nltimes.nl/2026/11/15/least-12-dutch-websites-warn-malicious-ad-code-tried-hack-old-iphones": {
     "en_oneliner": "At least 12 Dutch websites found malicious code hidden in their ads, targeting older iPhones — a reminder to update before browsing.",
     "en_title": "Dutch websites warn of malicious ad code that tried to hack old iPhones",
