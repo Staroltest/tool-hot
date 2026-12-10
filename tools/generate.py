@@ -11329,14 +11329,17 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
         mid_href = "/en/" if lang == "en" else "/"
     else:
         mid_href = "/en/all.html" if lang == "en" else "/all.html"
+    cat_label = it.get("category_label") or it.get("category", "")
     ld_blocks = [
-        {"@context": "https://schema.org", "@type": "Article",
-         "headline": title, "description": desc,
+        {"@context": "https://schema.org", "@type": "WebApplication",
+         "name": title, "description": desc,
+         "url": it["link"],
+         "applicationCategory": cat_label,
          "datePublished": pub.astimezone(timezone.utc).isoformat(),
          "dateModified": pub.astimezone(timezone.utc).isoformat(),
          "inLanguage": "en" if lang == "en" else "zh-CN",
          "author": {"@type": "Organization", "name": it["source"]},
-         "publisher": {"@type": "Organization", "name": _name(site, lang)},
+         "provider": {"@type": "Organization", "name": _name(site, lang)},
          "mainEntityOfPage": canonical},
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
          "itemListElement": [
@@ -11378,14 +11381,10 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
         cards = "".join(feed_item(r, base="../", lang=lang) for r in related)
         related_html = (f'<section class="item-sec"><h2>{_L(lang, "相关条目", "Related items")}</h2>'
                         f'<div class="item-related-list">{cards}</div></section>')
-    pub_iso = pub.astimezone(timezone.utc).isoformat()
-    article_head = (f'<meta property="article:published_time" content="{pub_iso}">\n'
-                    f'<meta property="article:modified_time" content="{pub_iso}">\n'
-                    f'<meta property="article:author" content="{esc(_name(site, lang))}">\n')
     return (page_open(site, "all", f"{title} · {_name(site, lang)}", desc,
                       prefix="index.html", base="../", canonical=canonical,
                       page_cls=" page-reading", ld_blocks=ld_blocks,
-                      og_type="article", extra_head=article_head,
+                      og_type="website",
                       lang=lang, rel_path=f"items/{it['id']}.html")
             + f'<article class="item-page" data-item-id="{esc(it["id"])}">'
             + f'<button type="button" class="item-back" id="backBtn" data-home="../index.html">{_L(lang, "← 返回", "← Back")}</button>'
@@ -11967,17 +11966,18 @@ def build_geo_audit(site, root, site_url, today_iso):
 
     def _item_ok(_h):
         return bool(_h) and '"dateModified"' in _h and '"datePublished"' in _h \
-            and 'og:type" content="article"' in _h \
+            and '"@type": "WebApplication"' in _h \
+            and 'og:type" content="website"' in _h \
             and 'og:locale" content="' in _h
 
     item_html = _read_text(_newest_html(os.path.join(root, "items")))
     en_item_html = _read_text(_newest_html(os.path.join(root, "en", "items")))
     if _item_ok(item_html) and _item_ok(en_item_html):
-        _check("item", "详情页 Article（抽查最新 1 篇）", "pass",
-               "中英详情页含 datePublished / dateModified，og:type=article")
+        _check("item", "详情页 WebApplication（抽查最新 1 篇）", "pass",
+               "中英详情页含 datePublished / dateModified，WebApplication 结构化数据，og:type=website")
     elif item_html or en_item_html:
-        _check("item", "详情页 Article（抽查最新 1 篇）", "fail",
-               "详情页缺 dateModified 或 og:type 不是 article")
+        _check("item", "详情页 WebApplication（抽查最新 1 篇）", "fail",
+               "详情页缺 dateModified/WebApplication 或 og:type 不是 website")
     else:
         _check("item", "详情页 Article（抽查最新 1 篇）", "warn", "未找到详情页可抽查")
 
