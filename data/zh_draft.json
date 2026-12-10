@@ -12215,6 +12215,12 @@
     "zh_oneliner": "每小时直接从雇主招聘系统里抓最新职位，关掉的岗位立刻下架，点申请就跳到雇主自己的页面。",
     "zh_title": "Jobs Every Hour：每小时更新的招聘搜索"
   },
+  "https://johnnywon.github.io/palmOS.css/duo": {
+    "en_oneliner": "A faithful recreation of the Palm OS interface in pure CSS — open the page and experience the classic handheld UI right in your browser.",
+    "en_title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
+    "zh_oneliner": "一套纯 CSS 实现的 Palm OS 界面复刻，打开网页就能体验经典掌上电脑的操作界面。",
+    "zh_title": "PalmOS.css：用 CSS 忠实还原 Palm OS 界面"
+  },
   "https://jon.bo/posts/outdoor-computing-101": {
     "en_oneliner": "A beginner's guide to taking your computing outdoors, from gear choices to the real-world experience.",
     "en_title": "Outdoor Computing 101",
