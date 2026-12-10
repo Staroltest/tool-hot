@@ -3359,6 +3359,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 13:37 CST 轮自查补封（精确链接，不封域名）——
+    # WhenTools（whentools.com 根地址）：curl 实测是纯目录页，页上
+    # 只有 12 条链向站内子工具的链接（/sierra/writes/、/tooly/
+    # pomodoro/ 等），没有任何能直接用的工具输入界面，按“不收
+    # 目录页”口径拦；子工具在各自子路径上，仍可收，只拦根地址
+    # 这一条链接，不封 whentools.com 整个域名；已混入本轮及上一
+    # 轮热点榜（prev_rank 15），补封后重新生成即从榜单与日归档清除
+    "https://whentools.com",
     # 2026-12-10 04:07 CST 轮自查补封（精确链接，不封域名）——
     # HelpRange 数据室演示页（helprange.com/demo?room=ai）：虚拟数据室
     # SaaS 的演示 / 营销页，需邮箱 + 6 位验证码才能进样例间，产品本体是

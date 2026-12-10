@@ -749,6 +749,12 @@
     "zh_oneliner": "上传漫画页或整章 ZIP，自动识别日漫、韩漫、国漫的对话气泡并翻成英文或简体中文，还能在气泡里直接改译文、导出高清 PNG。",
     "zh_title": "AI Manga Translator：漫画翻译工具"
   },
+  "https://aiminecraftskincreator.com": {
+    "en_oneliner": "Describe a character or upload a photo and get a Minecraft skin, preview it free in 3D in the browser, then export a 64×64 PNG that works in both Java and Bedrock.",
+    "en_title": "AI Minecraft Skin Creator",
+    "zh_oneliner": "一句话或一张照片生成 Minecraft 皮肤，浏览器里免费 3D 预览，导出 Java 与基岩版通用的 64×64 PNG。",
+    "zh_title": "AI Minecraft Skin Creator"
+  },
   "https://aimodelcalendar.com": {
     "en_oneliner": "One calendar collecting shutdown dates and replacements for AI models from five providers, with reminders before a model goes away.",
     "en_title": "Show HN: AI Model Calendar – Official deprecation dates across 5 providers",
