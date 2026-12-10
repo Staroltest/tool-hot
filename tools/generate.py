@@ -3359,6 +3359,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 15:07 CST 轮自查补封（精确链接，不封域名）——
+    # LekhaWekha（lekhawekha.com/uk）是外包会计服务营销页：curl 实测
+    # 通篇是“白标外包交付、20 小时免费试用、预约电话”的人力服务介绍，
+    # 没有任何能直接在浏览器里用的工具界面，按“不收营销页/服务页”拦。
+    # 已混入本轮热点榜；只拦这一条，lekhawekha.com 其他页不受影响
+    "https://lekhawekha.com/uk",
     # 2026-12-10 14:07 CST 轮自查补封（精确链接，不封域名）——
     # Ultra-wideband pt. 1（awill.co/uwb-pt1）是讲解超宽带原理的互动
     # 科普文章：文末写明“pt 2 coming soon”“thank you for reading

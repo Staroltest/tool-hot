@@ -12311,6 +12311,12 @@
     "zh_oneliner": "帮独立升学顾问收齐学生的活动、推荐信、截止日期和材料，招生资料装进一个档案袋。",
     "zh_title": "Kivora：升学顾问招生管理"
   },
+  "https://klassikerschrauber.com/diy-ersparnis-rechner": {
+    "en_oneliner": "Work out how much you save by fixing your classic car yourself instead of sending it to the shop.",
+    "en_title": "Klassikerschrauber DIY Savings Calculator",
+    "zh_oneliner": "算一算自己动手修老车能比送修省下多少钱，修车预算先做到心里有数。",
+    "zh_title": "Klassikerschrauber DIY 省钱计算器"
+  },
   "https://klingvideo.app": {
     "en_oneliner": "A free Kling AI video generator that turns text or images into cinematic clips.",
     "en_title": "KlingVideo",
@@ -12766,6 +12772,12 @@
     "en_title": "LinkedInRank",
     "zh_oneliner": "粘贴 LinkedIn 档案链接，几秒就拿到百分制评分和最该改的地方，像招聘者一样审视你的档案，免费免注册。",
     "zh_title": "LinkedInRank：免费给你的 LinkedIn 档案打分"
+  },
+  "https://linkeeme.com/tools/stripe-fee-calculator": {
+    "en_oneliner": "Work out exactly how much Stripe takes from a payment, so you know what actually lands in your account.",
+    "en_title": "Linkeeme Stripe Fee Calculator",
+    "zh_oneliner": "算一笔 Stripe 收款实际要扣多少手续费，到手多少钱一目了然。",
+    "zh_title": "Linkeeme Stripe 手续费计算器"
   },
   "https://linkorva.com": {
     "en_oneliner": "An AI agent that runs in your own Chrome, submitting your product to fitting directories and drafting outreach pitches so it gets found in search and AI answers.",
@@ -14843,6 +14855,12 @@
     "zh_oneliner": "OpenAI 的一篇研究笔记：尝试用格点方法来定义粒子物理的标准模型，给理论物理的计算开了一条新路。",
     "zh_title": "在格点上定义标准模型的一小步"
   },
+  "https://openams.com/scout": {
+    "en_oneliner": "An AI assistant for insurance agencies that keeps policies, renewals, and commissions in one calm place.",
+    "en_title": "Scout by OpenAMS",
+    "zh_oneliner": "面向保险代理机构的 AI 助手，保单、续保和佣金都收在一个地方打理。",
+    "zh_title": "Scout by OpenAMS"
+  },
   "https://openbutterfly.com": {
     "en_oneliner": "An interactive map of AI data centers worldwide, covering 217 sites with their size, location, water stress and grid carbon intensity — every figure sourced and confidence-rated.",
     "en_title": "Show HN: OpenButterfly – Tracking the environmental impact of the AI ecosystem",
@@ -15502,6 +15520,12 @@
     "en_title": "pic23d: Image to STL Converter",
     "zh_oneliner": "免费把图片转成 STL 3D 模型，全程在浏览器里跑，导出来就能 3D 打印。",
     "zh_title": "pic23d：图片转 STL 模型工具"
+  },
+  "https://pic2kmz.com": {
+    "en_oneliner": "Turn photos into KMZ files to overlay them on Google Earth and see exactly where each shot was taken.",
+    "en_title": "Pic2KMZ",
+    "zh_oneliner": "把照片转成 KMZ 文件，直接叠加到 Google Earth 地图上查看拍摄位置。",
+    "zh_title": "Pic2KMZ"
   },
   "https://pickandspin-free.netlify.app": {
     "en_oneliner": "Fifteen free no-signup picker and spinner tools for teachers, giveaways, and game night.",
@@ -17146,6 +17170,12 @@
     "en_title": "Show HN: Scene — A handbook of camera angles, shots and film technique",
     "zh_oneliner": "158 种电影拍摄技法配小模拟器，景别、角度、运镜、光线一次讲清，拍片前先来这里试试机位。",
     "zh_title": "Scene：电影镜头语言互动手册"
+  },
+  "https://scenenow.app": {
+    "en_oneliner": "Hang out with friends live in a shared online space, gathered around an activity — no app needed.",
+    "en_title": "Scene",
+    "zh_oneliner": "和朋友在线上同一个虚拟空间里聚会，围着一项活动边聊边玩，不用装应用。",
+    "zh_title": "Scene"
   },
   "https://schottentotten.com/?src=hn": {
     "en_oneliner": "Play Schotten Totten, the two-player card strategy game, online against real opponents — a Lichess for the card table.",
@@ -21833,6 +21863,12 @@
     "zh_oneliner": "输入网址，20 秒从外部视角扫描你的网站配置、邮件防护和公开服务，打出百分制安全评分。",
     "zh_title": "CyberScore Labs：20 秒测出网站安全分"
   },
+  "https://www.cyndra.ai/tools/ai-policy-generator": {
+    "en_oneliner": "Generate a compliant AI use policy in minutes and get your team's AI rules written down properly, once and for all.",
+    "en_title": "Cyndra AI Policy Generator",
+    "zh_oneliner": "几分钟内生成符合规范的 AI 使用政策，帮团队把 AI 合规这件事一次写清楚。",
+    "zh_title": "Cyndra AI 政策生成器"
+  },
   "https://www.daftak.com/sharing": {
     "en_oneliner": "Share a doc and let readers follow just the parts they care about, and see exactly what changed whenever you update it.",
     "en_title": "Show HN: Daftak – Share a doc; readers follow any part and see what changed",
@@ -24071,6 +24107,12 @@
     "zh_oneliner": "给你的 AI 智能体准备好的模板库，照着填就能让智能体按你的规矩干活。",
     "zh_title": "tinytldr：给 AI 智能体的提示词模板"
   },
+  "https://www.tirehow.com": {
+    "en_oneliner": "Enter a tire sidewall code to calculate its dimensions, then compare two sizes side by side.",
+    "en_title": "TireHow",
+    "zh_oneliner": "输入轮胎侧壁代码就算出尺寸、直径和侧壁高度，还能对比两种规格的差别。",
+    "zh_title": "TireHow"
+  },
   "https://www.tomhutman.nl/sdf-world": {
     "en_oneliner": "Explore and edit a soft 3D world in your browser, rendered in real time with Rust and WebGPU.",
     "en_title": "Show HN: SDF World – Exploring and editing a soft 3D world in Rust and WebGPU",
@@ -24262,6 +24304,12 @@
     "en_title": "I built a site that shows every satellite that passed over any location",
     "zh_oneliner": "输入地球上任意地点，看看有哪些成像、气象、雷达和载人卫星从它上空飞过。",
     "zh_title": "watched.earth：查任意地点上空飞过的卫星"
+  },
+  "https://www.web2labs.com/studio": {
+    "en_oneliner": "Find the clips worth cutting from spoken recordings, so creators spend less time scrubbing through audio.",
+    "en_title": "Web2Labs Studio",
+    "zh_oneliner": "从语音录音里快速找到值得剪成短片的片段，帮创作者省下翻录音的时间。",
+    "zh_title": "Web2Labs Studio"
   },
   "https://www.web8.io": {
     "en_oneliner": "A website builder the author built from scratch — put pages together in the browser without writing code.",
