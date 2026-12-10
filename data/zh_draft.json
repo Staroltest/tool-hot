@@ -8189,6 +8189,12 @@
     "zh_oneliner": "作者小时候玩过 Doom2D，一直想做个发个链接就能玩的版本，如今用 Rust 重写了一遍，直接在浏览器里跑。",
     "zh_title": "我用 Rust 重写了 Doom2D Forever，浏览器里就能玩"
   },
+  "https://dopic.app/tools/watermark-remover": {
+    "en_oneliner": "One-click AI watermark remover: upload an image to erase logos, date stamps, and stock watermarks, with fast local in-browser processing.",
+    "en_title": "Dopic",
+    "zh_oneliner": "一键 AI 去水印，上传图片就能抹掉 logo、日期戳和图库水印，支持本地浏览器快速处理。",
+    "zh_title": "Dopic"
+  },
   "https://doridian.github.io/QRDial": {
     "en_oneliner": "Generate 4-way rotary polyglot QR codes in your browser — one disk, a different message every quarter turn, with engraving files ready to export.",
     "en_title": "Show HN: 4-way rotary polyglot QR codes",
