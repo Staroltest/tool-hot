@@ -3502,6 +3502,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 23:07 CST 轮自查补封（精确链接，不封域名）——
+    # Haven（havenweb.org 根地址）是自托管私人博客 + 订阅阅读器：
+    # 实测页上明写“free for you to run on your own server”“run it
+    # on a Raspberry Pi”，须自己部署服务器才能用，另有每月 5 美元
+    # 的代托管服务，点开没有任何能直接在浏览器里用的工具界面，
+    # 按“不收自托管工具”拦；已混入本轮热点榜第 19 名；只拦这一条，
+    # havenweb.org 其他页不受影响；离线验过全库 8,911 条，仅命中
+    # 本条，0 误伤
+    "https://havenweb.org",
+    # 2026-12-10 23:07 CST 轮自查补封（精确链接，不封域名）——
+    # Magic Mixtures（magicmixtures.com 根地址）是放松类液体分类
+    # 益智纯游戏：浏览器实测打开即 LEVEL 1，5 支试管按颜色整理液体
+    # 通关，只有 Undo/Restart/Sound 按钮，没有音轨、乐器、节拍或混音
+    # 台等任何工具属性，标题自称“relaxing game with piano and magic”
+    # 也是游戏，按“纯游戏不算工具，一律拦”拦；已混入本轮日归档；只拦
+    # 这一条，magicmixtures.com 其他页不受影响；离线验过全库 8,911 条，
+    # 仅命中本条，0 误伤
+    "https://www.magicmixtures.com",
     # 2026-12-10 22:37 CST 轮自查补封（精确链接，不封域名）——
     # DockReceipt（getdockreceipt.com 根地址）是 CLI 发版审计工具
     # （dockreceipt scan 跑在 CI 里，须下载安装），首页只是营销页 +

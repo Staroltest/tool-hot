@@ -11045,6 +11045,12 @@
     "zh_oneliner": "在浏览器里输入一句话或传一张图，就能生成带镜头感和声音的短片，还能用参考图保持角色和场景一致。",
     "zh_title": "HappyWan：浏览器里用文字或图片生成视频"
   },
+  "https://happywana.com": {
+    "en_oneliner": "Generate 2–45 second AI videos with synchronized audio from text or images, up to 1080p, with a free 5-second trial clip for new accounts.",
+    "en_title": "HappyWan AI Video Generator",
+    "zh_oneliner": "用文字或图片生成 2 到 45 秒带同步音效的 AI 视频，最高 1080p，新账号可免费试一条 5 秒短片。",
+    "zh_title": "HappyWan：AI 视频生成工作室"
+  },
   "https://happywanai.art": {
     "en_oneliner": "Turn text, images, or multi-reference boards into cinematic 1080p AI clips with synced sound, all in your browser.",
     "en_title": "HappyWan",
@@ -20092,6 +20098,12 @@
     "en_title": "Show HN: I built a tool to animate your code",
     "zh_oneliner": "贴上代码、写一句想弄明白的问题，它就生成带旁白的动态图解，讲清代码各部分是怎么配合工作的。",
     "zh_title": "Codeclip：把代码变成会动的讲解视频"
+  },
+  "https://tryhousepaint.com": {
+    "en_oneliner": "Upload a photo of your house or room and try real paint shades from Sherwin-Williams, Benjamin Moore and more in seconds, then export a color schedule for your HOA or painter.",
+    "en_title": "TryHousePaint – Try Real Paint Colors on Your House Photo",
+    "zh_oneliner": "上传一张房子或房间照片，20 秒就能试上立邦、宣伟等品牌的真实色号，还能导出给 HOA 和油漆工的配色单。",
+    "zh_title": "TryHousePaint：给自家照片试真实油漆色"
   },
   "https://tryinboxai.com": {
     "en_oneliner": "AI email triage with human-reviewed replies.",
