@@ -8381,6 +8381,12 @@
     "zh_oneliner": "用自己的域名收发邮件，几分钟搞定，不用折腾服务器配置。",
     "zh_title": "Emayler：用自己的域名收发邮件，零折腾"
   },
+  "https://embarko.ai": {
+    "en_oneliner": "Instant hosting for apps your AI agent builds: paste one prompt, and your app goes live at a shareable link.",
+    "en_title": "Show HN: Embarko – The shared home for work created with AI",
+    "zh_oneliner": "让 AI 智能体把做好的应用直接部署上线，拿到一个能分享的链接，团队做的东西都有个共同的家。",
+    "zh_title": "Embarko：AI 做好的应用一键上线"
+  },
   "https://emwaver.ai": {
     "en_oneliner": "Plug in a microcontroller, describe what you want, and it writes the firmware and app and flashes the board — all from Chrome, no IDE.",
     "en_title": "Show HN: EMWaver – build and flash MCU firmware from just Chrome, no IDE",
@@ -8716,6 +8722,12 @@
     "en_title": "Fableclip",
     "zh_oneliner": "给一个主题就能自动写稿、配音、配图并定时发布整套无脸视频，适合批量做系列内容。",
     "zh_title": "Fableclip：AI 无脸视频自动生成器"
+  },
+  "https://faceanalysis.io/tools/ai-attractiveness-test": {
+    "en_oneliner": "Free face-rating tool that measures symmetry and proportions in your photo right in the browser, with the numbers shown, not just a score.",
+    "en_title": "AI Attractiveness Test",
+    "zh_oneliner": "上传一张正面照，浏览器里直接测面部对称与比例，给出 0 到 100 分和四项分项，每一步的测量线都画在照片上，免费不用注册。",
+    "zh_title": "AI Attractiveness Test：AI 颜值测试"
   },
   "https://faceblur.org": {
     "en_oneliner": "Upload a video and every face is tracked automatically — keep the people you choose clear and blur everyone else, all in your browser.",
@@ -18101,6 +18113,12 @@
     "zh_oneliner": "汇总球面同伦群研究成果的交互图谱，覆盖八种同伦理论并附 Lean 形式化证明。",
     "zh_title": "Atlas of Spheres：球面同伦群图谱"
   },
+  "https://spicaseo.com": {
+    "en_oneliner": "SEO autopilot for your websites: it reads your site and Google data, tells you what to write and fix, drafts it, and waits for your OK.",
+    "en_title": "SpicaSEO",
+    "zh_oneliner": "连上你的网站，它会告诉你该写什么、该修什么，草稿写好等你点头再发布，7 天免费试用，不用绑卡。",
+    "zh_title": "SpicaSEO：网站 SEO 自动驾驶"
+  },
   "https://spinbuild.ai": {
     "en_oneliner": "The AI app builder for real, full-stack products — describe it and get a working app.",
     "en_title": "SpinBuild: AI app builder",
@@ -18736,6 +18754,12 @@
     "en_title": "TarotPause",
     "zh_oneliner": "不用注册就能抽一次牌，选三张或六张塔罗牌，让 AI 结合你的问题解读牌意，每天最多免费占卜三次。",
     "zh_title": "TarotPause：免费 AI 塔罗占卜"
+  },
+  "https://tatany.app": {
+    "en_oneliner": "AI tattoo design studio: turn words or a photo into tattoo artwork in 12 styles, then preview it on your own skin before you book.",
+    "en_title": "Tatany",
+    "zh_oneliner": "一句话或一张照片生成纹身图案，12 种风格、14 个身体位置任选，还能把图案试戴到自己皮肤上看看效果再决定。",
+    "zh_title": "Tatany：AI 纹身设计工作室"
   },
   "https://tattooletter.site": {
     "en_oneliner": "Type a name or phrase and preview it live in 20+ tattoo lettering styles, then copy the text or download a transparent PNG to show your artist.",

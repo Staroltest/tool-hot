@@ -3359,6 +3359,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 14:07 CST 轮自查补封（精确链接，不封域名）——
+    # Ultra-wideband pt. 1（awill.co/uwb-pt1）是讲解超宽带原理的互动
+    # 科普文章：文末写明“pt 2 coming soon”“thank you for reading
+    # drafts of this post”，通篇讲时域频域与脉冲原理，互动滑块只是
+    # 配图演示，本身不是能直接用的工具；按“不收文章”拦。已混入本轮
+    # 热点榜第 10 名；只拦这一条，awill.co 其他页不受影响
+    "https://awill.co/uwb-pt1",
+    # 2026-12-10 14:07 CST 轮自查补封（精确链接，不封域名）——
+    # Navigators Insights（insights.navigatorslab.com/trends）是跨频道
+    # 新闻趋势信号板：聚合新闻、播客与创作者的热点故事与榜单，本质
+    # 是新闻站、不是能直接用的工具；按“不收新闻”拦。2026-12-03 入库
+    # 后一直缺翻译，本轮自查发现；只拦这一条，
+    # insights.navigatorslab.com 其他页不受影响；离线验过全库 8718 条，
+    # 两条新封禁仅命中各自目标，0 误伤
+    "https://insights.navigatorslab.com/trends",
     # 2026-12-10 13:37 CST 轮自查补封（精确链接，不封域名）——
     # WhenTools（whentools.com 根地址）：curl 实测是纯目录页，页上
     # 只有 12 条链向站内子工具的链接（/sierra/writes/、/tooly/
