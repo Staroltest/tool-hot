@@ -3390,6 +3390,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 16:07 CST 轮自查补封（精确链接，不封域名）——
+    # Tavus PAL Portal（www.tavus.io/kiosk）是实体 AI 自助终端硬件产品：
+    # 实测页上通篇是透明 OLED 触屏、定向麦克风、深度摄像头等硬件参数与
+    # “Request a kiosk”“先电话沟通再报价”，点开没有任何能直接在浏览器
+    # 里用的工具界面，按“不收营销页/硬件产品页”拦。已混入本轮首页时间线；
+    # 只拦这一条，tavus.io 其他页不受影响
+    "https://www.tavus.io/kiosk?ref=producthunt",
     # 2026-12-10 15:07 CST 轮自查补封（精确链接，不封域名）——
     # LekhaWekha（lekhawekha.com/uk）是外包会计服务营销页：curl 实测
     # 通篇是“白标外包交付、20 小时免费试用、预约电话”的人力服务介绍，

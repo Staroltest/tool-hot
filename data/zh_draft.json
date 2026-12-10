@@ -2651,6 +2651,12 @@
     "zh_oneliner": "用大白话讲买车、ADHD 友好周计划和不规律收入理财的指南站，附免费计算器和可打印的多巴胺菜单。",
     "zh_title": "Calm Plan Studio"
   },
+  "https://camelai.com/run?ref=producthunt": {
+    "en_oneliner": "Spin up reliable AI agents fast, with any model — and pay nothing while idle.",
+    "en_title": "camelRun by camelAI",
+    "zh_oneliner": "快速启动可靠的 AI 智能体，支持任意模型，闲置时不花钱。",
+    "zh_title": "camelRun by camelAI"
+  },
   "https://canaryfile.com": {
     "en_oneliner": "Send files with post-quantum end-to-end encryption, right in the browser, no sign-up for either side.",
     "en_title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
@@ -8452,6 +8458,12 @@
     "en_title": "Enclessa",
     "zh_oneliner": "欧洲托管的团队协作，私信通话全程加密。",
     "zh_title": "Enclessa"
+  },
+  "https://encore.dev/?ref=producthunt": {
+    "en_oneliner": "Let your agent ship to production in your own cloud, from code to live in one step.",
+    "en_title": "Encore",
+    "zh_oneliner": "让 AI 智能体把代码部署到你自己的云上，从开发到上线一步到位。",
+    "zh_title": "Encore"
   },
   "https://endlessle.com": {
     "en_oneliner": "A free rare-answer trivia game in your browser — seven prompts per dive, rarer answers dive deeper, with no daily cap.",
@@ -17512,6 +17524,12 @@
     "en_title": "SemChat.io",
     "zh_oneliner": "不用学复杂面板，用聊天的方式问它网站怎么获得更多流量，关键词、竞品、行动计划一次给齐。",
     "zh_title": "SemChat：聊天式 SEO 助手"
+  },
+  "https://sendmq.com/?ref=producthunt": {
+    "en_oneliner": "One API for background jobs, webhooks and schedules — with automatic retries and a full delivery trace.",
+    "en_title": "SendMQ",
+    "zh_oneliner": "一个 API 搞定后台任务、Webhook 与定时调度，失败自动重试、全程可查。",
+    "zh_title": "SendMQ"
   },
   "https://sensaro.ai": {
     "en_oneliner": "A lightweight web analytics tool built by someone fed up with GA4 — connect Stripe to see which pages and channels actually bring in revenue.",
