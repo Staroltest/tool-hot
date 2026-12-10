@@ -3971,6 +3971,12 @@
     "zh_oneliner": "生成会念出孩子名字的圣诞老人专属视频，给孩子一份惊喜。",
     "zh_title": "Dear Santa"
   },
+  "https://decodebox.owasp.org": {
+    "en_oneliner": "An online decoding workbench from OWASP, putting encoding, decoding and security analysis in one place — open it and start using it.",
+    "en_title": "Show HN: OWASP DecodeBox – A Workbench for Decoding and Security Analysis",
+    "zh_oneliner": "OWASP 出品的在线解码工作台，编码解码与安全分析收在一处，打开就能用。",
+    "zh_title": "OWASP DecodeBox：解码与安全分析工作台"
+  },
   "https://dedistock.com": {
     "en_oneliner": "A live tracker of dedicated servers actually in stock right now, checked every 10 minutes, with prices, filters, and Telegram alerts when one appears.",
     "en_title": "Dedistock – Cheap dedicated servers you can order",
