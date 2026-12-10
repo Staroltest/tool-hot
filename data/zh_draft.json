@@ -14183,6 +14183,12 @@
     "zh_oneliner": "一个平台接入多个 AI 模型，不用来回切换，想比效果、换模型都方便。",
     "zh_title": "Murer AI：一个平台用多个模型"
   },
+  "https://muscle.fyi": {
+    "en_oneliner": "An interactive 3D atlas of human muscles — click any muscle to see the exercises that train it, a handy reference for workouts.",
+    "en_title": "Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them",
+    "zh_oneliner": "交互式 3D 人体肌肉图谱，点一块肌肉就能看到练它的动作，健身查动作很直观。",
+    "zh_title": "Muscle.fyi：3D 肌肉图谱，点开看每块肌肉对应的训练动作"
+  },
   "https://music.rorz.io/stretch": {
     "en_oneliner": "Drop in an audio file and stretch it with the PaulStretch algorithm into ethereal soundscapes — tweak a few knobs and export production-ready WAV.",
     "en_title": "Show HN: PaulStretch Editor",
@@ -20698,6 +20704,12 @@
     "en_title": "Vaki",
     "zh_oneliner": "替民宿房东全天候接待客人，用对方的母语自动答疑，不用半夜爬起来回消息。",
     "zh_title": "Vaki：24 小时用客人母语自动回复"
+  },
+  "https://valentineask.com": {
+    "en_oneliner": "Make a free Valentine’s Day ask link in seconds — a runaway No button and a wax-seal envelope turn it into a shareable card.",
+    "en_title": "ValentineAsk",
+    "zh_oneliner": "免费生成情人节表白链接，带会跑开的“不要”按钮和火漆封口信封，几秒做出一张能分享的表白卡。",
+    "zh_title": "ValentineAsk：情人节表白链接生成器"
   },
   "https://vanschema.com": {
     "en_oneliner": "Plan a campervan conversion with built-in calculators, sorting layout, power, water and budget in one place.",
