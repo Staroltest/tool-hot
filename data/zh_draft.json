@@ -12323,6 +12323,12 @@
     "zh_oneliner": "说清要求、上传素材，它就按你的品牌把每个镜头逐项设计并动起来，改一处只变一处，重新渲染结果不变。",
     "zh_title": "Klistra：按规格书做 AI 动效与视频的完整工作室"
   },
+  "https://kliv.dev": {
+    "en_oneliner": "Describe your idea in plain words and Kliv builds a working app you can publish, charge for, and keep improving by chatting.",
+    "en_title": "Kliv",
+    "zh_oneliner": "用一句话描述你的想法，Kliv 就帮你做出能跑起来的完整应用，还能直接发布上线、接支付。",
+    "zh_title": "Kliv：用一句话造出完整应用"
+  },
   "https://kliv.dev?ref=smollaunch": {
     "en_oneliner": "Describe your idea in words and Kliv turns it into a working app.",
     "en_title": "Kliv: Describe an Idea, Get a Working App",
