@@ -17189,6 +17189,12 @@
     "zh_oneliner": "把智能体的运行记录拖进来，就能找出哪次调用卡住、死循环或反复报错，文件只在浏览器里处理，不上传。",
     "zh_title": "Rokan：AI 智能体运行记录检查器"
   },
+  "https://rollpass.paulmassendari.me": {
+    "en_oneliner": "A password generator built for speed and one-handed typing — every password uses only comfortable key combinations, made for the lock screens you unlock dozens of times a day.",
+    "en_title": "Show HN: Rollpass – a password generator made for speed and one-handed typing",
+    "zh_oneliner": "专为单手快速输入设计的密码生成器，生成的密码只用顺手的按键组合，打字行云流水，适合每天反复手输的锁屏密码。",
+    "zh_title": "Rollpass：为单手速打设计的密码生成器"
+  },
   "https://rooloans.com": {
     "en_oneliner": "Live Australian construction loan and progressive-draw mortgage comparisons from daily rate feeds.",
     "en_title": "RooLoans: Australian Construction Loan Comparisons",
