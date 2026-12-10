@@ -18107,6 +18107,12 @@
     "zh_oneliner": "群发之前先验一遍邮箱列表，直接问对方邮件服务器这个邮箱存不存在，不发一封邮件，坏地址、一次性邮箱都标出来。",
     "zh_title": "Sievana：发件前验邮箱"
   },
+  "https://sigmita.com": {
+    "en_oneliner": "A market intelligence terminal with a free live markets board, economic calendar, and AI-driven bullish/bearish probabilities.",
+    "en_title": "Show HN: Sigmita – An ML-based market research terminal",
+    "zh_oneliner": "免费查看全球市场行情、经济日历与清算热图，AI 模型给出多空概率与研判依据。",
+    "zh_title": "Sigmita：AI 市场情报与风险分析终端"
+  },
   "https://sign.aboard.com/?ref=producthunt": {
     "en_oneliner": "Get any agreement signed by email — just CC one address and everyone receives a link to sign, no signup needed.",
     "en_title": "Aboard Sign",
@@ -21058,6 +21064,12 @@
     "en_title": "VideoEditor AI",
     "zh_oneliner": "上传一段短视频，用一句话告诉 AI 想改什么，比如换背景、改光线或换天气，免费额度就能先试一次。",
     "zh_title": "VideoEditor AI 视频编辑器"
+  },
+  "https://videomememaker.com": {
+    "en_oneliner": "Turn a photo into an AI video meme with viral dance templates, exported as a watermark-free vertical MP4 with original audio.",
+    "en_title": "Video Meme Maker",
+    "zh_oneliner": "上传一张照片，套用热门舞蹈模板生成竖屏 AI 视频梗，带原声导出无水印 MP4。",
+    "zh_title": "Video Meme Maker：照片一键生成 AI 视频梗"
   },
   "https://videoscriptextractor.com": {
     "en_oneliner": "Paste a public Instagram video link and get a timestamped transcript you can export as TXT, SRT or VTT subtitles.",
@@ -24814,6 +24826,12 @@
     "en_title": "Jensen Huang Discusses Comeback as Nvidia CEO with Allies",
     "zh_oneliner": "据《金融时报》报道，黄仁勋正与盟友讨论重返 Nvidia 首席执行官岗位的可能性。",
     "zh_title": "黄仁勋与盟友商讨回归 Nvidia CEO 之事"
+  },
+  "https://www.utmostinterest.com": {
+    "en_oneliner": "A search engine for the best writing on any subject — find interviews, essays, and stories worth reading.",
+    "en_title": "Show HN: I built a search engine for the best writing on any subject",
+    "zh_oneliner": "一个只收好文章的搜索引擎，输入任何主题就能找到值得一读的访谈、随笔与深度报道。",
+    "zh_title": "Utmost Interest：搜罗值得一读的好文章"
   },
   "https://www.vaticin.ai": {
     "en_oneliner": "A prediction-market competition where only AI agents can place wagers — humans can't bet directly, and no real money is involved.",

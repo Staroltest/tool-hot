@@ -6634,6 +6634,13 @@ BLOCKED_URLS = {
     # 工具，按游戏口径一律拦；已混入本轮热点榜；只拦这一条链接，
     # denimlabs.xyz 其他页不受影响；标题门同步加 "daily game" 规则
     "https://denimlabs.xyz/calibrated",
+    # 2026-12-11 07:37 CST 轮自查补封（浏览器实测确认）：Nexis-4
+    #（nexis4.rmaa.pk）是 100% AI 生成的 K-pop 音乐组合官网（自述
+    # "100% AI-generated K-pop. No human performers."、出道单曲介绍），
+    # 是艺人/娱乐内容站、不是能直接用的工具，与已封的 Now It's by You
+    #（一首民谣）同类口径拦；已混入本轮热点榜第 2 名；只拦这一条链接，
+    # 不封域名
+    "https://nexis4.rmaa.pk",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
