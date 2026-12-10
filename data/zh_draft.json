@@ -22283,6 +22283,12 @@
     "zh_oneliner": "特拉华州在讨论要不要允许由 AI 来管理公司，这一步要是落地，公司治理的责任归属与董事义务都得重新写规则。",
     "zh_title": "特拉华州正在考虑 AI 管理的公司"
   },
+  "https://www.jobfloor.ai": {
+    "en_oneliner": "An AI job-matching tool: upload your CV and it explains why each role fits you, with a match score for every job.",
+    "en_title": "Jobfloor",
+    "zh_oneliner": "AI 求职匹配工具，上传简历后逐条告诉你为什么适合这份工作，每个岗位还会给一个匹配分数。",
+    "zh_title": "Jobfloor"
+  },
   "https://www.justpuffin.tech/?ref=producthunt": {
     "en_oneliner": "Give your AI agent its own email address, Discord and Telegram seats and a calendar: it drafts replies from your documents and nothing goes out until you approve it.",
     "en_title": "Puffin",
