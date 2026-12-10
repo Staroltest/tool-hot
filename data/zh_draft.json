@@ -2639,6 +2639,12 @@
     "zh_oneliner": "用大白话讲买车、ADHD 友好周计划和不规律收入理财的指南站，附免费计算器和可打印的多巴胺菜单。",
     "zh_title": "Calm Plan Studio"
   },
+  "https://canaryfile.com": {
+    "en_oneliner": "Send files with post-quantum end-to-end encryption, right in the browser, no sign-up for either side.",
+    "en_title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+    "zh_oneliner": "用抗量子加密在浏览器里点对点发送文件，端到端加密，收发双方无需注册。",
+    "zh_title": "Canaryfile：抗量子加密文件传输"
+  },
   "https://cancommander.com/switch-2-tesla": {
     "en_oneliner": "Someone hooked a Nintendo Switch 2 up to a Tesla Model 3 — a cross-device hardware hack worth a look for tinkerers.",
     "en_title": "Driving a Tesla Model 3 with a Nintendo Switch 2",
@@ -8231,6 +8237,12 @@
     "zh_oneliner": "看 3D 航拍图猜这是世界哪个角落的地理游戏，有每日挑战、城市与地标等多种玩法，浏览器里直接开玩。",
     "zh_title": "EarthChasers：从 3D 航拍图猜真实地点"
   },
+  "https://earthskip.com/?place=starbase&trace=hn": {
+    "en_oneliner": "Explore a 1:1-scale 3D model of SpaceX Starbase in your browser, rendered live with Three.js.",
+    "en_title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+    "zh_oneliner": "在浏览器里以 1:1 比例漫游 SpaceX 星舰基地的三维模型，用 Three.js 实时渲染。",
+    "zh_title": "Earthskip：浏览器里 1:1 漫游 SpaceX 星舰基地"
+  },
   "https://easyimageresizertools.com": {
     "en_oneliner": "A free online image tool that resizes and compresses images right in your browser.",
     "en_title": "Easy Image Resizer Tools",
@@ -9484,6 +9496,12 @@
     "en_title": "FreeTyper",
     "zh_oneliner": "免费的打字速度测试，打开就能测，不用注册账号。",
     "zh_title": "FreeTyper 打字速度测试"
+  },
+  "https://freeupscaler.app": {
+    "en_oneliner": "Free online image upscaler that sharpens and enlarges photos right in your browser, no sign-up needed.",
+    "en_title": "FreeUpscaler.app",
+    "zh_oneliner": "免费在线图片放大工具，直接在浏览器里提升图片分辨率，无需注册。",
+    "zh_title": "FreeUpscaler.app"
   },
   "https://frenchdojo.com": {
     "en_oneliner": "Practice French by reading real texts one word at a time, with synced audio and guided spoken retelling.",
