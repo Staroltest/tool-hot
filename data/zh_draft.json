@@ -9767,6 +9767,12 @@
     "zh_oneliner": "点开就是一块全屏白色，测屏幕坏点、补光拍照、检查屏幕划痕都能用，手机电脑电视都行。",
     "zh_title": "Fullscreen White：免费全屏白屏工具"
   },
+  "https://fundedthisweek.com": {
+    "en_oneliner": "Daily startup raises from SEC Form D filings, with fund noise stripped out.",
+    "en_title": "FundedThisWeek – Daily SEC Form D Startup Raises",
+    "zh_oneliner": "每天汇总 SEC Form D 披露的初创公司融资，去掉基金噪音，只看真实的融资动态。",
+    "zh_title": "FundedThisWeek：每日 SEC Form D 初创融资动态"
+  },
   "https://funeralprogrammaker.com": {
     "en_oneliner": "Build a funeral program step by step with AI, preview the full proof before you pay, and get a print-ready PDF.",
     "en_title": "Funeral Program Maker",
@@ -13066,6 +13072,12 @@
     "en_title": "Show HN: Living Paris, a 3D miniature of Paris built from open data",
     "zh_oneliner": "用开放数据搭出的巴黎 3D 微缩城市，在浏览器里漫游街道与建筑。",
     "zh_title": "Living Paris：用开放数据建的巴黎 3D 微缩模型"
+  },
+  "https://llm-track.com/demo": {
+    "en_oneliner": "See which customer's LLM usage costs more than they pay.",
+    "en_title": "LLMtrack – See Which Customer's LLM Usage Costs More Than They Pay",
+    "zh_oneliner": "看清哪个客户的 LLM 用量成本已经超过了他付的钱，亏本客户一目了然。",
+    "zh_title": "LLMtrack：客户 LLM 用量成本追踪"
   },
   "https://llmcost.pitropatro.com": {
     "en_oneliner": "Covers 45 models and prompt caching to work out exactly what an agent run costs in tokens.",
@@ -18292,6 +18304,12 @@
     "en_title": "A live word cloud of what the internet is talking about right now, updated every minute",
     "zh_oneliner": "把此刻全网正在聊的话题做成一朵实时词云，每分钟刷新一次，瞥一眼就知道互联网在热议什么。",
     "zh_title": "Snapshot：全网热议实时词云"
+  },
+  "https://snapshot.hamsterbase.com": {
+    "en_oneliner": "Convert HTML, Mhtml and WebArchive snapshots to Markdown or PDF, locally in your browser.",
+    "en_title": "Convert Web Snapshots to Markdown/PDF Locally",
+    "zh_oneliner": "把 HTML、Mhtml 与 WebArchive 网页快照在本地转成 Markdown 或 PDF，不用上传。",
+    "zh_title": "网页快照本地转 Markdown/PDF"
   },
   "https://snazo.org": {
     "en_oneliner": "Turn long videos into short AI clips for free with no watermark, ready to post on social media.",

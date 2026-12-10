@@ -6604,6 +6604,12 @@ BLOCKED_URLS = {
     # "a word game in five languages"），纯游戏、不是能直接用的工具，
     # 按游戏口径一律拦；只拦这一条链接，不封域名
     "https://mines.specr.net",
+    # 2026-12-11 03:07 CST 轮自查补封（标题自述确认）：Calibrated
+    #（denimlabs.xyz/calibrated）是每日感官游戏（"a daily game with
+    # no words or trivia, just your senses"），纯游戏、不是能直接用的
+    # 工具，按游戏口径一律拦；已混入本轮热点榜；只拦这一条链接，
+    # denimlabs.xyz 其他页不受影响；标题门同步加 "daily game" 规则
+    "https://denimlabs.xyz/calibrated",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -7296,6 +7302,15 @@ def title_gate(*titles):
         # （2026-12-10 00:07 CST 轮：Rarest Place 已进热点榜；离线验过
         # 全库 8699 条，只多拦这一条，0 误伤）
         if re.search(r"\bgeography\s+game\b", low):
+            return False, "game_title"
+        # “daily game”（如“Calibrated – a daily game with no words or
+        # trivia, just your senses”）：每日游戏类纯游戏，按游戏口径一
+        # 律拦（2026-12-11 03:07 CST 轮：Calibrated 已进热点榜；
+        # 离线验过全库 8953 条，标题含此写法共 5 条——Calibrated、
+        # Cooked Yet（猜真图还是 AI 图）、Geography Daily Game
+        # Revisited（HN 站内帖）、enduser.fun（LLM 猜答案游戏）、
+        # Daily Game Online（游戏站），全是纯游戏，0 误伤）
+        if re.search(r"\bdaily\s+game\b", low):
             return False, "game_title"
         # "clicker game(s)"（如"Free idle clicker games you can play in
         # your browser"）：放置点击类纯游戏站，按游戏口径一律拦；与
