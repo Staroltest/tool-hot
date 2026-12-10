@@ -1499,6 +1499,12 @@
     "zh_oneliner": "收录 500 多条经过实战检验的 AI 绘画提示词，拿来就能用，不用自己从头试。",
     "zh_title": "artprompt：500+ 实测 AI 绘画提示词"
   },
+  "https://ascii.kushagraswami.com": {
+    "en_oneliner": "Drop any image into your browser and watch it become animated ASCII art, with the effect dials right at hand.",
+    "en_title": "Show HN: ASCII Studio, turn any image into animated ASCII art in the browser",
+    "zh_oneliner": "把任意图片拖进浏览器，立刻变成会动的 ASCII 字符画，效果参数随手可调。",
+    "zh_title": "ASCII Studio：图片一键转成动态 ASCII 艺术"
+  },
   "https://ashareeri.tinkeringdao.dev": {
     "en_oneliner": "An open-source civic, road and live radar map for Kerala you can explore right in your browser.",
     "en_title": "Ashareeri",
@@ -12173,6 +12179,12 @@
     "zh_oneliner": "借《葬送的芙莉莲》里的魔法 Zoltraak 聊军事创新，讲一种新武器如何从被轻视到改写战场规则。",
     "zh_title": "Zoltraak 与军事创新的动力学"
   },
+  "https://jibhop.com/cruise-price-calendar": {
+    "en_oneliner": "A Google Flights-style calendar for cruises: scan prices across sailings at a glance and pick the cheapest departure date.",
+    "en_title": "Show HN: I built a Google Flights-style price calendar for cruises",
+    "zh_oneliner": "像 Google Flights 查机票那样，用日历一眼看清各航次邮轮的价格高低，挑最便宜的出发日期。",
+    "zh_title": "Jibhop 邮轮价格日历：像查机票一样查邮轮价"
+  },
   "https://jihoo12.github.io/github-town": {
     "en_oneliner": "Enter a GitHub username and your repositories become a walkable 3D town — each repo a building you can explore with WASD.",
     "en_title": "I made GitHub Town, a 3D town built from your GitHub repositories",
@@ -13756,6 +13768,12 @@
     "en_title": "MeetFolks: AI Notetaker for In-Person Meetings",
     "zh_oneliner": "专为面对面会议做的 AI 笔记工具，会后自动整理纪要，不用再边聊边记。",
     "zh_title": "MeetFolks：线下会议 AI 记录员"
+  },
+  "https://meets.chat": {
+    "en_oneliner": "Before a Luma event, let AI find the people worth meeting and introduce you, so you arrive already connected instead of starting from zero.",
+    "en_title": "Show HN: Let AI intro you to ppl going to the same Luma events",
+    "zh_oneliner": "参加同一场 Luma 活动前，让 AI 帮你找到值得认识的人并代为引荐，线下见面不再从零破冰。",
+    "zh_title": "Meets.chat：用 AI 帮你认识同场 Luma 活动的参与者"
   },
   "https://meetshiro.com": {
     "en_oneliner": "Write a whole book in your browser: arrange chapters on cards, draft in a quiet editor, keep your world and research organized, let AI read the full manuscript and help revise, then export EPUB and print-ready PDF.",
