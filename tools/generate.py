@@ -174,6 +174,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-10 22:37 CST 轮自查补封：浏览器实测确认——
+    # Puzzle Answer Today（puzzleanswertoday.com）：LinkedIn Queens
+    # 谜题答案站 + 可玩的 Queens 谜题游戏（720 块棋盘、每日谜题），纯游戏
+    # / 游戏答案站，按“纯游戏不算工具”拦；已混入本轮热点榜
+    "puzzleanswertoday.com",
+    # 2026-12-10 22:37 CST 轮自查补封：浏览器实测确认——
+    # Quantar Network（quantarnetwork.com）：抗量子 Layer-1 区块链项目
+    # 营销/募资页（种子轮 $2.5M、QTR 代币、路线图、可下载钱包），点开
+    # 没有任何能直接在浏览器里用的工具界面，按“不收营销页”拦
+    "quantarnetwork.com",
     # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
     # Quick Reaction Games（quick-reaction-games.com）：纯浏览器反应
     # 游戏站（Reaction Time Test、F1 Reaction Test、Aim Trainer 等），
@@ -3492,6 +3502,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 22:37 CST 轮自查补封（精确链接，不封域名）——
+    # DockReceipt（getdockreceipt.com 根地址）是 CLI 发版审计工具
+    # （dockreceipt scan 跑在 CI 里，须下载安装），首页只是营销页 +
+    # 定价，点开没有任何能直接在浏览器里用的工具界面，按“不收下载
+    # 安装类工具 / 不收营销页”拦；只拦根地址，/verify 在线验签页是
+    # 能直接在浏览器里用的工具，信源直接链到时仍可收；离线验过全库
+    # 8,899 条，仅命中本条，0 误伤
+    "https://getdockreceipt.com",
     # 2026-12-10 17:07 CST 轮自查补封（精确链接，不封域名）——
     # The Venue Shortlist（the-venue-shortlist.gosh-pochitalin.chatgpt.site）：
     # ChatGPT 生成的静态页面，curl 实测只有 Cloudflare JS 验证页

@@ -173,6 +173,12 @@
     "zh_oneliner": "各传一张照片，AI 让两人跳起 A2O LITE NEON 同步双人舞，15 秒竖屏或横屏视频直接下载。",
     "zh_title": "A2O LITE NEON：两张照片生成霓虹双人舞视频"
   },
+  "https://a7s.ai": {
+    "en_oneliner": "A lightweight web analytics tool that separates human visitors, AI crawlers and AI-assistant traffic, and lets you ask about your numbers from your editor.",
+    "en_title": "Show HN: A7s – An alternative to Plausible, built for the AI agent era",
+    "zh_oneliner": "轻量网站统计工具，把人类访客、AI 爬虫和 AI 助手带来的流量分开算，还能在编辑器里直接问数据。",
+    "zh_title": "A7s：面向 AI 助手时代的网站统计"
+  },
   "https://abster121.github.io/agora": {
     "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
     "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
@@ -2656,6 +2662,12 @@
     "en_title": "Calligraphy Font Generator",
     "zh_oneliner": "输入文字就能生成各种书法风格的字体效果，复制或下载都能用。",
     "zh_title": "书法字体生成器"
+  },
+  "https://callmeloui.github.io/dulling-index": {
+    "en_oneliner": "A live tracker of the capability gap between public models and top private ones, so shifts in the gap are visible at a glance.",
+    "en_title": "Show HN: The Dulling Index – Live tracker for the public/private AI gap",
+    "zh_oneliner": "实时追踪公开模型与私有顶尖模型之间的能力差距，差距变化一目了然。",
+    "zh_title": "The Dulling Index：公开与私有 AI 的差距追踪"
   },
   "https://callsantaclaus.app": {
     "en_oneliner": "Open your browser and have a real-time voice or video chat with an AI Santa — a festive toy for kids, with open-source code.",
@@ -8368,6 +8380,12 @@
     "en_title": "Ebitta: Free Stock Screener for India",
     "zh_oneliner": "免费的印度 NSE、BSE 选股工具，初上市突破、动量龙头、52 周新高和筹码集中度都能扫，多屏共振一眼可见，浏览不用注册。",
     "zh_title": "Ebitta：印度股市免费选股器"
+  },
+  "https://echomention.com": {
+    "en_oneliner": "A daily digest of everything mentioning you across Hacker News, Bluesky, YouTube and the news, so you stop hunting through each one.",
+    "en_title": "Show HN: EchoMention – Daily digest of mentions on HN, Bluesky, YouTube and news",
+    "zh_oneliner": "每天把 Hacker News、Bluesky、YouTube 和新闻里提到你的内容汇总成一份摘要，不用再到处翻。",
+    "zh_title": "EchoMention：全网提及每日摘要"
   },
   "https://echora.audio": {
     "en_oneliner": "Text to speech, voice cloning, speech to text and vocal isolation in one AI audio studio; trial credits on sign-up, handy for voiceovers and podcasts.",
@@ -17729,6 +17747,12 @@
     "zh_oneliner": "搜索流量变了什么、为什么变、下一步修什么，都有证据可查的 SEO 分析工具，修完还会回头验证效果。",
     "zh_title": "SerpUp：搜索流量变动分析，找原因、排修复、验效果"
   },
+  "https://serversnag.com": {
+    "en_oneliner": "Watch the server configuration you want and get notified the moment it is back in stock, instead of checking the stock page yourself.",
+    "en_title": "Show HN: ServerSnag get notified on sold-out servers",
+    "zh_oneliner": "盯着你想要的服务器配置，一旦补货就立刻通知你，不用自己天天去刷库存页。",
+    "zh_title": "ServerSnag：缺货服务器到货提醒"
+  },
   "https://setenforce.org": {
     "en_oneliner": "Scan any domain for free across DNS, mail, web and registration, with 110+ checks mapped to 14 security standards.",
     "en_title": "SetEnforce: free domain security and compliance check",
@@ -21046,6 +21070,12 @@
     "en_title": "I built a website that sends your voice message to Voyager 1. It only gets as far as AWS S3, but it takes 24 hours to \"arrive\"",
     "zh_oneliner": "录一段语音发给旅行者 1 号：其实只到 AWS S3，但要等 24 小时才算送达。",
     "zh_title": "给旅行者 1 号发语音"
+  },
+  "https://voicefinder.io/en": {
+    "en_oneliner": "An AI voice platform with 800+ voices in 55+ languages — direct tone, pauses and sound effects with bracketed notes, and dub videos too.",
+    "en_title": "Voicefinder",
+    "zh_oneliner": "800 多个声音、55 种语言的 AI 配音平台，写上方括号就能指挥语气、停顿和音效，还能给视频配音。",
+    "zh_title": "Voicefinder：像导演一样指挥的 AI 配音"
   },
   "https://voicefleet.ai": {
     "en_oneliner": "An AI voice receptionist that answers your inbound calls.",
