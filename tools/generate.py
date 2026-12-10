@@ -2880,6 +2880,37 @@ BLOCKED_DOMAINS = {
     # 点开没有能直接用的工具，按“售卖页/预约演示不收”口径拦，与
     # foldeo.cc 同类
     "theartificialorganisation.com",
+    # 2026-12-10 07:37 CST 轮自查补封：热点榜混入，browser.open 实测确认——
+    # HappyWan API（happywanapi.net）：托管的 HappyWan 视频生成 REST API，
+    # 用法是注册领 hw_live_ 密钥、调接口按秒计费，页上只有 API 文档、定价
+    # 与成本计算器，Playground 只是示例调用；纯 API 平台按 11-18 清理
+    # 先例一律拦；离线验过全库 8772 条，仅命中本条，0 误伤
+    "happywanapi.net",
+    # Alder（meetalder.com）：B2B 应收账款 AI 员工营销页，只有产品介绍
+    # 与“Book a demo”，须接 ERP、开户 onboarding 才能用，访客点开没有
+    # 能直接用的工具，按“不是工具网站”拦；离线验过全库 8772 条，
+    # 仅命中本条，0 误伤
+    "meetalder.com",
+    # Bambu Bar（bambubar.app）：浏览器实测确认——Mac/Windows 菜单栏桌面
+    # 应用（“Drop it in Applications”“Run the installer”），监控 3D 打印机
+    # 须下载安装，一次性 $9.99 授权，按“需要下载安装的工具不算”拦；
+    # 离线验过全库 8772 条，仅命中本条，0 误伤
+    "bambubar.app",
+    # MentorPass（mentorpass.co）：浏览器实测确认——电商导师 1:1 咨询预约
+    # 市集（按场次付费约专家通话），卖的是真人咨询服务，站内没有能直接
+    # 用的工具，按“不收目录/服务市集”拦；离线验过全库 8772 条，
+    # 仅命中本条，0 误伤
+    "mentorpass.co",
+    # EstateLark（estatelark.com）：浏览器实测确认——遗嘱认证房产线索数据
+    # 库订阅服务（$99/月起），卖的是按县订阅的线索名单与跟进计划，站内
+    # 没有点开就能用的工具，按“不收目录/数据售卖页”拦；离线验过全库
+    # 8772 条，仅命中本条，0 误伤
+    "estatelark.com",
+    # StaticBox（staticbox.co）：浏览器实测确认——给 AI 智能体的云端常驻
+    # Chrome 租赁服务（固定住宅 IP、$5/月），访客须通过 agent 接入，站内
+    # 没有点开就能用的工具，按“不是工具网站”拦；离线验过全库 8772 条，
+    # 仅命中本条，0 误伤
+    "staticbox.co",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
