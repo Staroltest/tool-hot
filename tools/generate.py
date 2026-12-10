@@ -6588,6 +6588,17 @@ BLOCKED_URLS = {
     # 纯游戏、不是能直接用的工具，按游戏口径一律拦；只拦这一条链接，
     # 不封域名
     "https://chinamaxxing.site",
+    # 2026-12-11 00:07 CST 轮自查补封（浏览器实测确认）：The Monkey
+    # AIsland（monkeyaisland.theagilemonkeys.com）是 point-and-click
+    # 解谜冒险游戏（加载画面自述“PLEASE INSERT DISK 22”），纯游戏、
+    # 不是能直接用的工具，按游戏口径一律拦；只拦这一条链接，不封域名
+    "https://monkeyaisland.theagilemonkeys.com",
+    # 2026-12-11 00:07 CST 轮自查补封（浏览器实测确认）：AI Emma
+    #（aiemma.online）是 18+ AI 虚拟伴侣视频/语音聊天服务（自述
+    # “real-time AI video, voice, and text companion for adults”），
+    # 陪伴聊天、不是能直接用的工具，与已封的 Wolha 同类口径拦；
+    # 只拦这一条链接，不封域名
+    "https://aiemma.online",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

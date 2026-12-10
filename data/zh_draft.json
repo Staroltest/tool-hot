@@ -815,6 +815,12 @@
     "zh_oneliner": "上传自己的照片，再加最多五件衣服参考图或一句话描述，AI 直接把一整套穿搭效果穿到你身上预览。",
     "zh_title": "AI Outfit Changer：在自己照片上试穿整套衣服"
   },
+  "https://aiperksmap.vercel.app": {
+    "en_oneliner": "A map of AI tool perks around the world — pick where you're based to see the free credits and deals available to you.",
+    "en_title": "AI Perks Map",
+    "zh_oneliner": "一张标出各地 AI 工具福利的地图，选好所在地区，就能看到当地能领的免费额度与优惠。",
+    "zh_title": "AI Perks Map：各地 AI 福利地图"
+  },
   "https://aiphotoshootnow.com": {
     "en_oneliner": "Private themed portrait sets generated in the browser — pick a fixed nine-scene pack or describe a custom theme, paying per photo with one-time credits.",
     "en_title": "AI Photoshoot Now: Themed AI Portraits in the Browser",
@@ -3166,6 +3172,12 @@
     "en_title": "Clientjoy",
     "zh_oneliner": "自由职业者和小型工作室用的客户管理工具，从接线索、跟进项目到开发票都在一个地方，不用再来回切换表格和邮件。",
     "zh_title": "Clientjoy：从线索到收款的客户工作管理"
+  },
+  "https://clipalio.com/en/editor": {
+    "en_oneliner": "Edit video right in your browser — nothing uploads to a server, just open it and start cutting.",
+    "en_title": "Clipalio: Edit Video in Your Browser, No Uploads",
+    "zh_oneliner": "在浏览器里直接剪视频，素材不用上传到服务器，打开就能剪。",
+    "zh_title": "Clipalio：浏览器里剪视频，不用上传"
   },
   "https://clipjack.gg/?ref=producthunt": {
     "en_oneliner": "Paste a Twitch, Kick or YouTube stream link, or drop a recording, and get vertical, captioned clips of the best moments in minutes, ready for Shorts.",
@@ -8477,6 +8489,12 @@
     "zh_oneliner": "欧洲托管的短链工具，自定义域名短链、二维码和访问统计一次配齐。",
     "zh_title": "Elido：短链与二维码"
   },
+  "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly": {
+    "en_oneliner": "Turn a 2D floor plan into a constructible 3D building model and inspect the assembly details — a clearer way for designers to iterate.",
+    "en_title": "ElixiCAD: Turn a 2D Floor Plan into a Constructible 3D Building",
+    "zh_oneliner": "把 2D 平面图变成可施工的 3D 建筑模型，还能查看装配细节，设计师改图更直观。",
+    "zh_title": "ElixiCAD：2D 平面图转可施工 3D 建筑"
+  },
   "https://elyro.ai": {
     "en_oneliner": "Drop your AI agent into a simulated company with months of history and grade what it got right, missed, or made up.",
     "en_title": "Elyro: Test Your AI Agents Inside a Simulated Company",
@@ -8860,6 +8878,12 @@
     "en_title": "FaceBlur",
     "zh_oneliner": "上传视频就能自动追踪每一张脸，想保留谁就点谁，其余全部打码，处理过程不离开浏览器。",
     "zh_title": "FaceBlur：视频人脸自动打码"
+  },
+  "https://facebookresearch.github.io/compression_bench": {
+    "en_oneliner": "Run compression benchmarks in the browser with WASM to compare algorithms — no install needed.",
+    "en_title": "Compression_bench: Bounding Kolmogorov Complexity with WASM",
+    "zh_oneliner": "用 WASM 在浏览器里跑压缩算法基准测试，对比不同算法的压缩效果，不用装任何东西。",
+    "zh_title": "Compression_bench：浏览器里跑压缩基准测试"
   },
   "https://facehide.org": {
     "en_oneliner": "Blur faces and anonymize people in videos with AI, right in your browser — no upload needed.",
@@ -10841,6 +10865,12 @@
     "zh_oneliner": "给 Next.js + Supabase 应用的自动安全扫描：每次推送都查暴露的密钥、缺失的行级权限与未保护的服务端操作，抓到直接给修复方案。",
     "zh_title": "GuardLayer：Next.js + Supabase 安全扫描"
   },
+  "https://guavapixels.com": {
+    "en_oneliner": "A front end for Nano Banana 3 — bring your own key and generate or edit images right in the browser.",
+    "en_title": "GuavaPixels: A Front End for Nano Banana 3 — BYOK",
+    "zh_oneliner": "Nano Banana 3 的前端，用自己的 Key 就能在浏览器里作图改图。",
+    "zh_title": "GuavaPixels：自带 Key 用 Nano Banana 3 作图"
+  },
   "https://guitarist.tools": {
     "en_oneliner": "An open-source guitar practice studio in the browser: split songs into stems, practice with different tones, and play through NAM amp rigs. No install needed.",
     "en_title": "Guitar Practice Studio: Stem Extraction and Amp Sims",
@@ -11608,6 +11638,12 @@
     "en_title": "Show HN: Ignis – A browser-native LLM and multimodal inference engine",
     "zh_oneliner": "在浏览器里直接运行大语言模型和多模态推理，不用安装，也不用把数据发到服务器。",
     "zh_title": "Show HN：Ignis：浏览器里直接跑的大模型与多模态推理引擎"
+  },
+  "https://ihateaudio.com": {
+    "en_oneliner": "A set of lightweight audio tools that run in your browser — 55KB pages, no uploads, with ffmpeg.wasm loaded only when needed.",
+    "en_title": "Audio Tools in the Browser",
+    "zh_oneliner": "一堆轻量音频工具都在浏览器里跑，页面只有 55KB，剪音频、转格式都不用上传，ffmpeg 只在需要时才加载。",
+    "zh_title": "ihateaudio：浏览器音频小工具合集"
   },
   "https://ihateimg.cv": {
     "en_oneliner": "Compress, convert and crop images entirely in your browser — your files never leave your device, so nothing is uploaded.",
@@ -15094,6 +15130,12 @@
     "en_title": "OpenDingo: Free Website Security and Privacy Check",
     "zh_oneliner": "输入任意网址就能拿到一份免费的安全与隐私体检报告，查第三方代码里可被劫持的域名、基础安全配置和追踪器是否等用户拒绝后才加载，无需注册、没有广告。",
     "zh_title": "OpenDingo：免费网站安全与隐私检查"
+  },
+  "https://opendqv.com": {
+    "en_oneliner": "Validate data quality in the cloud, catching dirty data before it reaches your warehouse.",
+    "en_title": "OpenDQV Cloud for Data Quality Validation",
+    "zh_oneliner": "在云端校验数据质量，帮团队在数据进仓库之前先把脏数据拦下来。",
+    "zh_title": "OpenDQV Cloud：云端数据质量校验"
   },
   "https://openedda.is": {
     "en_oneliner": "Read both Eddas side by side in Old Norse, Icelandic, and English, passage by passage, right in your browser.",
@@ -21773,6 +21815,12 @@
     "zh_oneliner": "输入油价和税费，算一算一升汽油里到底有多少是真油钱。",
     "zh_title": "1 Liter：一升汽油到底多少钱？"
   },
+  "https://www.2027chinesezodiac.com": {
+    "en_oneliner": "Calculate your 2027 Chinese zodiac and BaZi chart using exact solar terms — enter your birth date and time to see the result.",
+    "en_title": "2027 Chinese Zodiac and BaZi Calculator Using Exact Solar Terms",
+    "zh_oneliner": "按精确节气算 2027 年生肖与八字，输入生辰就能看到排盘结果。",
+    "zh_title": "2027 生肖与八字计算器：按精确节气排盘"
+  },
   "https://www.2027newyearai.com/?ref=smollaunch": {
     "en_oneliner": "Turn one photo into a Hello 2027 card — new year, new look.",
     "en_title": "2027 New Year AI: New Year photo cards",
@@ -22846,6 +22894,12 @@
     "en_title": "Show HN: Invora – Free KoSIT XRechnung 3.0 / ZUGFeRD 2.2 Validator and REST API",
     "zh_oneliner": "免费校验 XRechnung 3.0 与 ZUGFeRD 2.2 电子发票是否合规，浏览器里直接上传验证，也提供 REST API。",
     "zh_title": "Invora：免费 XRechnung / ZUGFeRD 电子发票校验器"
+  },
+  "https://www.isochrone.dk": {
+    "en_oneliner": "Compute Danish public transport isochrones in the browser — pick a spot and see how far you can get by transit and in how long.",
+    "en_title": "Isochrone.dk: Danish Public Transport Isochrones in the Browser",
+    "zh_oneliner": "在浏览器里算丹麦公交等时线，点一个地方就知道坐公交多久能到哪。",
+    "zh_title": "Isochrone.dk：丹麦公交等时线地图"
   },
   "https://www.jdsupra.com/legalnews/delaware-considers-ai-managed-companies-7749604": {
     "en_oneliner": "Delaware is considering whether companies can be managed by AI, and if that goes ahead, the rules on who bears responsibility and what directors owe will need rewriting.",
