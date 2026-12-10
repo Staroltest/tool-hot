@@ -12911,6 +12911,12 @@
     "zh_oneliner": "做一个 AI 数字员工，用视频、语音或文字接待访客、筛选线索、约会议、写跟进。",
     "zh_title": "Lilidi Twin：AI 数字员工"
   },
+  "https://limbo.watch": {
+    "en_oneliner": "Surfaces maintainer-published security advisories still waiting for GitHub review, so you can look them up by ecosystem or catch them in CI before your scanner does.",
+    "en_title": "Limbowatch: Security Advisories Your Scanner Can't See Yet",
+    "zh_oneliner": "把维护者已发布、GitHub 还没审核入库的安全公告提前揪出来，按生态随手可查，也能接进 CI 在构建时提醒升级。",
+    "zh_title": "Limbowatch：扫描器还看不到的安全公告"
+  },
   "https://limfx.ai/?ref=producthunt": {
     "en_oneliner": "Enter a math problem and follow step-by-step reasoning beside interactive figures that move as the solution unfolds, or upload a whole paper for batch solutions.",
     "en_title": "LimFx – understand math with interactive visuals",
@@ -19816,6 +19822,12 @@
     "en_title": "Show HN: Everything else is DOWN while Tokenmobiles stays neutral",
     "zh_oneliner": "一个代币行情站，号称别家都挂了的时候它依然稳定在线。",
     "zh_title": "Tokenmobiles：别家宕机时它还稳着"
+  },
+  "https://tokenpath.dev": {
+    "en_oneliner": "A hands-on LLM playground for software engineers moving into AI: run GPT-2 right in the browser and work through 48 interactive stations from tokens to agents.",
+    "en_title": "TokenPath: LLM Playground for Transitioning Engineers",
+    "zh_oneliner": "给转行做 AI 的软件工程师准备的交互式实训场：直接在浏览器里跑 GPT-2、动手调采样，48 个交互站点从分词一路讲到智能体。",
+    "zh_title": "TokenPath：转行工程师的 LLM 交互式实训场"
   },
   "https://tokentinder.com": {
     "en_oneliner": "Swipe left or right through meme coins on the Robinhood chain — discovering tokens feels just like a dating app.",
