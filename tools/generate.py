@@ -3359,6 +3359,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 11:11 CST 轮自查补封（精确链接，不封域名）——
+    # Rarest Daily（rarestdaily.com）：每日 trivia 竞猜纯游戏，7 道题、
+    # 25 秒一题、按答案稀有度计分，玩的就是游戏本身，没有工具功能，
+    # 按游戏口径（纯游戏一律拦）拦；与已封的 Rarest Place 同类；只拦
+    # 这一条链接，不封域名
+    "https://rarestdaily.com",
+    # NexAIz 免费 API 目录（nexaiz.com/free-apis）：“Free APIs directory”，
+    # 按使用场景罗列 API 主题、链向各 API 收录页的目录页，本身不是能
+    # 直接用的工具，按“不收目录页”口径拦；只拦这一条链接，不封域名
+    "https://nexaiz.com/free-apis",
     # 2026-12-10 04:37 CST 轮自查补封（精确链接，不封域名）——
     # Lines to Be Found（linestobefound.com）：读诗、标诗句的诗歌选集站，
     # 内容是诗本身，标注意味社交互动而非工具功能，不是能直接用的工具
