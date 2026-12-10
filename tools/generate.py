@@ -174,6 +174,39 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Quick Reaction Games（quick-reaction-games.com）：纯浏览器反应
+    # 游戏站（Reaction Time Test、F1 Reaction Test、Aim Trainer 等），
+    # 按“纯游戏不算工具”拦；已混入本轮热点榜
+    "quick-reaction-games.com",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Pinzo（pinzo.io）：AI 曝光与 Google 商家资料管理平台营销页，
+    # 只有登录/定价/功能介绍，点开没有任何能直接在浏览器里用的工具
+    # 界面，按“不收营销页/服务页”拦
+    "pinzo.io",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # MailFlash（mailflash.org）：交易邮件 API 服务（$15/月起，需注册
+    # 接 API），纯 API 平台、页上没有能直接用的工具，按“不收纯 API
+    # 平台”拦；已混入本轮热点榜
+    "mailflash.org",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Paper Route（trypaperroute.com）：“房产内容员工”代运营服务营销页
+    # （代做 Reels/轮播图、定价/登录），点开没有任何能直接在浏览器里
+    # 用的工具界面，按“不收营销页/服务页”拦
+    "trypaperroute.com",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Game Drop Dates（gamedropdates.com）：游戏发售日资讯站（GTA 6
+    # PC 发售日追踪文章），不是能直接用的工具，按“不收新闻/资讯”拦
+    "gamedropdates.com",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Craft RPGs（craftrpgs.com）：AI 角色扮演游戏平台（Build and Play
+    # AI RPGs），纯游戏，按“纯游戏不算工具”拦
+    "craftrpgs.com",
+    # 2026-12-10 17:07 CST 轮自查补封：curl 实测确认——
+    # Little Bites of Cocoa（littlebitesofcocoa.com）：iOS/Mac 开发技巧
+    # 博客存档（文章站），按“不收文章/博客”拦；本轮已入库但未进日归档，
+    # 补封防再入
+    "littlebitesofcocoa.com",
     # 2026-12-10 16:37 CST 轮自查补封：browser.open 实测确认——
     # Smooth AI（trysmooth.ai）：实时会议英语助手，但明确是桌面应用
     # （“Smooth AI is a desktop app”“Virtual audio driver install
@@ -3459,6 +3492,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-10 17:07 CST 轮自查补封（精确链接，不封域名）——
+    # The Venue Shortlist（the-venue-shortlist.gosh-pochitalin.chatgpt.site）：
+    # ChatGPT 生成的静态页面，curl 实测只有 Cloudflare JS 验证页
+    # （Just a moment...），点开无可用工具，按“不是工具网站”拦；只拦
+    # 这一条，chatgpt.site 是共享托管域，绝不封整个域名
+    "https://the-venue-shortlist.gosh-pochitalin.chatgpt.site",
     # 2026-12-10 16:37 CST 轮自查补封（精确链接，不封域名）——
     # Arena AI Race 2026（arena.ai/ai-race-2026）是“谁将赢得 AI 竞赛”
     # 投票页 + 排行榜 + 时间线，只有投票互动，没有任何能直接用的工具，
