@@ -1757,6 +1757,12 @@
     "zh_oneliner": "把 PDF 银行对账单转成对得平的 Excel、CSV 或 QuickBooks 文件，记账对账省下手工录入。",
     "zh_title": "BalanceTab：银行对账单转 Excel"
   },
+  "https://baliseresearch.com/paper-trail": {
+    "en_oneliner": "Compare 19 LLMs, agent harnesses and context layers on the same enterprise document tasks, with a leaderboard you can filter by cost, latency and accuracy.",
+    "en_title": "Show HN: Paper Trail – Open benchmark of 19 LLMs, harnesses and context layers",
+    "zh_oneliner": "在同一批企业文档题目上横向对比 19 个大模型、智能体框架与上下文层，排行榜可按成本、延迟和准确率自由筛选。",
+    "zh_title": "Paper Trail：19 个大模型与企业文档智能体的公开评测榜"
+  },
   "https://bananaproai.app": {
     "en_oneliner": "Generate stunning 4K AI visuals in your browser with accurate text rendering — no install needed.",
     "en_title": "Banana Pro AI",
@@ -14009,6 +14015,12 @@
     "zh_oneliner": "快而现代的 Hacker News 网页阅读器：看头条、Ask、Show 和评论都行，还支持键盘快捷键。",
     "zh_title": "MHN：现代版 Hacker News 阅读器"
   },
+  "https://myhn.mertdev.dev": {
+    "en_oneliner": "Type in your HN username and it re-ranks Hacker News's top 200 stories around what you comment on, submit and favorite.",
+    "en_title": "Show HN: MyHN – HN Personalised with Jev",
+    "zh_oneliner": "输入你的 HN 用户名，它会根据你的评论、提交和收藏，把 Hacker News 热榜前 200 条按你的口味重新排序。",
+    "zh_title": "MyHN：按你的口味重排 Hacker News"
+  },
   "https://mylasecurity.app": {
     "en_oneliner": "Agent governance for small teams — Myla checks every tool call your AI agents make, asks a person before anything consequential, and finds the agents no one is watching.",
     "en_title": "Myla Security",
@@ -20038,6 +20050,12 @@
     "en_title": "Upronix – Free uptime monitoring and visual status page builder",
     "zh_oneliner": "免费监测网站在线状态，还能拖出一个直观的状态页向外展示。",
     "zh_title": "Upronix：免费运行监测与可视化状态页"
+  },
+  "https://urban-sac.parisosuch.com": {
+    "en_oneliner": "Pan, rotate and search Sacramento's urban layers and building massing on the real street grid in 3D.",
+    "en_title": "Show HN: Sacramento Urban Layers",
+    "zh_oneliner": "在真实街道网格上拖动平移、旋转查看萨克拉门托的城市图层与建筑体量，还能按斜杠键搜索地点。",
+    "zh_title": "Sacramento Urban Layers：萨克拉门托城市图层 3D 浏览"
   },
   "https://urlshortly.com": {
     "en_oneliner": "Short links that show who clicked, plus QR codes and link-in-bio pages.",
