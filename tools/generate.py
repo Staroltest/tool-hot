@@ -3014,6 +3014,14 @@ BLOCKED_DOMAINS = {
     # 与成本计算器，Playground 只是示例调用；纯 API 平台按 11-18 清理
     # 先例一律拦；离线验过全库 8772 条，仅命中本条，0 误伤
     "happywanapi.net",
+    # 2026-12-11 06:07 CST 轮自查补封：热点榜混入，browser.open 实测确认——
+    # Muart API（muart.ai）：统一生成式媒体 REST API 平台（图片/视频/音频），
+    # 用法是注册领 API 密钥、curl 调 /v1/generations 按量计费，另有 SKILL.md
+    # 与远程 MCP 服务器供 AI 智能体调用；页上“Try a model in the browser”
+    # 只是模型选择器，工具本身须凭密钥调接口才能用，访客点开没有能直接
+    # 用的工具；纯 API 平台按 11-18 清理先例一律拦；离线验过全库 8976 条，
+    # 仅命中本条，0 误伤
+    "muart.ai",
     # Alder（meetalder.com）：B2B 应收账款 AI 员工营销页，只有产品介绍
     # 与“Book a demo”，须接 ERP、开户 onboarding 才能用，访客点开没有
     # 能直接用的工具，按“不是工具网站”拦；离线验过全库 8772 条，

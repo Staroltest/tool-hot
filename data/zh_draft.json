@@ -1811,6 +1811,12 @@
     "zh_oneliner": "在线生成 4K 高清 AI 图片，文字渲染精准不乱码，打开浏览器就能画。",
     "zh_title": "Banana Pro AI：4K AI 绘图，文字渲染精准"
   },
+  "https://bananaproai.app/ai-pose-changer": {
+    "en_oneliner": "Upload a photo and let AI change the subject's pose — a new stance without reshooting.",
+    "en_title": "Banana Pro AI Pose Changer",
+    "zh_oneliner": "上传一张照片，用 AI 换掉人物的姿势，换个动作不用重新拍。",
+    "zh_title": "Banana Pro AI 换姿势：AI 一键改照片姿势"
+  },
   "https://bankfiletool.com": {
     "en_oneliner": "Convert PDF or image bank statements into Excel or CSV in seconds, no signup needed.",
     "en_title": "Bank File Tool",
@@ -2536,6 +2542,12 @@
     "en_title": "Bulk Transcript",
     "zh_oneliner": "批量转录 Instagram Reels、YouTube Shorts 和 TikTok 短视频，一次处理多个。",
     "zh_title": "Bulk Transcript"
+  },
+  "https://bulx.ai": {
+    "en_oneliner": "Enter an idea or market move and let up to 1,024 AI agents with distinct personalities simulate the most likely outcome — with the reasoning behind it.",
+    "en_title": "Bulx Sims: 1,024 AI Agents React to an Idea",
+    "zh_oneliner": "输入一个想法或市场变化，上千个各有性格的 AI 智能体轮番推演，给出最可能的结果和理由。",
+    "zh_title": "Bulx Sims：1024 个 AI 智能体推演一个想法"
   },
   "https://burncdonline.com": {
     "en_oneliner": "A Windows 98-style virtual mix CD burner that runs entirely in the browser — pick tracks, arrange them, and burn your own mix CD online.",
