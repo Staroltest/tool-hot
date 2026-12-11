@@ -3571,6 +3571,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 00:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 5 条中 3 条语义泄漏，browser.open 逐条实测确认：
+    # AudioEngBench（continuo.fm/benchmark）是 AI agent 多麦克风
+    # 混音基准的报告/结果页，访客在页面上没有任何能直接用的
+    # 工具，按“只收能直接用的工具网站”拦（continuo.fm 其他页
+    # 不受影响）；Name 100 Men Challenge
+    # （name100challenge.com/men）是 12 分钟说出 100 位名人
+    # 男性的限时回忆纯游戏，按“纯游戏不算工具”拦；
+    # Rely（think-twice.me/public/rely/beta）是 Factorio 类
+    # 工厂建造纯游戏，HN 摘要自述“enjoy the full game”，同拦
+    "https://continuo.fm/benchmark",
+    "https://name100challenge.com/men",
+    "https://think-twice.me/public/rely/beta",
     # 2026-12-11 23:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 11 条中 4 条语义泄漏，browser.open 实测确认：
     # Fmulder.net（fmulder.net）是 X-Files 粉丝档案站（218 个案件

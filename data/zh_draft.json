@@ -10445,6 +10445,12 @@
     "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
     "zh_title": "GitHub Wrapped 2026"
   },
+  "https://github-unwrapped.netlify.app": {
+    "en_oneliner": "Type any GitHub username, no login needed, and turn their public contributions, languages and streaks into nine animated cards.",
+    "en_title": "GitHub Unwrapped: Turn a GitHub Profile into an Animated Story",
+    "zh_oneliner": "输入任意 GitHub 用户名，无需登录，就能把他的公开贡献、语言和连续打卡做成九张动画卡片。",
+    "zh_title": "GitHub Unwrapped：把 GitHub 主页做成动画故事"
+  },
   "https://github-wrapped-red.vercel.app": {
     "en_oneliner": "Enter any GitHub username to turn a year of contributions into a playable year-in-review story.",
     "en_title": "GitHub Wrapped: A Year on GitHub as a Playable Story",
@@ -21988,6 +21994,12 @@
     "en_title": "Watermark Remover",
     "zh_oneliner": "上传图片一键去掉水印，免费不用注册，处理完直接下载干净的图片。",
     "zh_title": "Watermark Remover：在线去水印"
+  },
+  "https://wattfar.com": {
+    "en_oneliner": "Estimate an EV's real motorway range from speed, temperature, wind and load, so you know how far it will actually go before you set off.",
+    "en_title": "Wattfar: Estimate Your EV's Real Motorway Range",
+    "zh_oneliner": "按车速、气温、风力、载重等条件估算电动车在高速上的真实续航，出发前先算清楚能跑多远。",
+    "zh_title": "Wattfar：估算电动车高速真实续航"
   },
   "https://wavelengthflow.com": {
     "en_oneliner": "Talk through a process and get an editable flow diagram everyone can follow.",
