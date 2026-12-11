@@ -3581,6 +3581,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 05:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 6 条中 3 条语义泄漏，标题与 HN 摘要已自述：
+    # Trust me bro（trustissues.fun）是与陌生人玩 60 秒真假话的
+    # 纯游戏；Guess three words（todayinthree.com/today）是猜三词
+    # 揭晓日期冷知识的词汇纯游戏；Box2D fluids
+    # （birchlabs.co.uk/mizuha-cosmos）是 Mizuha's Pocket Cosmos
+    # 流体物理沙盒观光演示，摘要自述无目标、纯游览，属游戏/演示
+    # 不是工具。三条均按“纯游戏不算工具”口径一律拦，只拦精确
+    # 链接、不封域名
+    "https://trustissues.fun",
+    "https://todayinthree.com/today",
+    "https://birchlabs.co.uk/mizuha-cosmos",
     # 2026-12-12 05:07 CST 轮自查补封（精确链接，不封域名）——
     # Redhook's Revenge II（redhook.specr.net）是 1993 年 DOS 海盗
     # 问答棋盘游戏的官方续作，页面自述为 trivia board game，
