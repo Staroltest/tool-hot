@@ -9401,6 +9401,12 @@
     "zh_oneliner": "群聊里的 AI 分账助手，帮一群人把共同开销算得清清楚楚。",
     "zh_title": "finerd split 群聊分账"
   },
+  "https://finevoice.org": {
+    "en_oneliner": "Try it right in your browser with no signup: turn text into lifelike speech, clone a voice instantly, or design your own, with 120 characters per generation on the free plan.",
+    "en_title": "Fine Voice: Online AI Voice Generator",
+    "zh_oneliner": "不用注册就能在浏览器里试：输入文字生成拟真语音，还能即时克隆声音或自己设计音色，免费版每次可生成 120 个字符。",
+    "zh_title": "Fine Voice：在线 AI 语音生成器"
+  },
   "https://fireply.ai": {
     "en_oneliner": "Writes replies on X in your own voice, so you never have to agonize over wording when you want to respond.",
     "en_title": "Fireply AI",

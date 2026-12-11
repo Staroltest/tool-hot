@@ -174,6 +174,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-11 19:37 CST 轮自查补封：browser.open 实测确认——
+    # FileFerret（fileferret.net）：Windows 桌面文件搜索程序，搜本机
+    # 硬盘、恢复已删除文件、监控文件变化，需下载安装，不是浏览器里
+    # 能直接用的工具，按“不收桌面应用/需下载”拦；已混入本轮热点榜
+    "fileferret.net",
+    # 2026-12-11 19:37 CST 轮自查补封：源站摘要确认——
+    # EastRouter（eastrouter.com）：纯 API 平台，一个 key 调 GLM、
+    # Kimi、DeepSeek、MiniMax 接口，只有端点和预付费计费，没有浏览
+    # 器工具界面，按纯 API 口径拦；已混入当日时间线
+    "eastrouter.com",
     # 2026-12-11 00:37 CST 轮自查补封：浏览器实测确认——
     # Krea 2（krea-2.pro）：自称“this independent website”的 Krea 2
     # 仿站，并非官方 krea.ai，整站是营销文案 + 卖点数套餐
