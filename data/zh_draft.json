@@ -2093,6 +2093,12 @@
     "zh_oneliner": "贴一段文档、定好选项，模型按概率告诉你每个答案有多可信，还能在页面上直接试玩。",
     "zh_title": "Zuse：27 种欧洲语言的决策模型"
   },
+  "https://birdspeech.mitpit.com": {
+    "en_oneliner": "Upload a voice clip or speak into the mic and hear it sung back as birdsong, with pitch, timbre and trill controls.",
+    "en_title": "BirdSpeech: Turn Your Voice into Birdsong",
+    "zh_oneliner": "上传一段人声或对着麦克风说话，实时把它变成鸟鸣，还能调音高、音色和颤音。",
+    "zh_title": "BirdSpeech：把人声变成鸟鸣"
+  },
   "https://birthdaycountdown.me": {
     "en_oneliner": "Create a birthday countdown and share one link — friends each wrap a short note behind a day, and you unwrap one every morning until your birthday.",
     "en_title": "Birthday Countdown Your Friends Fill With Notes",

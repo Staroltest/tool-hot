@@ -174,6 +174,23 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-11 00:37 CST 轮自查补封：浏览器实测确认——
+    # Krea 2（krea-2.pro）：自称“this independent website”的 Krea 2
+    # 仿站，并非官方 krea.ai，整站是营销文案 + 卖点数套餐
+    # （$9.9–$44.9/月、每月出图上限），按“不收仿站/售卖页”拦；
+    # 已混入本轮热点榜
+    "krea-2.pro",
+    # 2026-12-11 00:37 CST 轮自查补封：curl 实测确认——
+    # Utmost Interest（utmostinterest.com）：自述“We read all of it.
+    # You read the best of it.”，是人工精选文章阅读站（贴链接投稿、
+    # 按人/主题聚合文章），不是能直接用的工具，按“不收文章/新闻站”拦；
+    # 已混入本轮热点榜
+    "utmostinterest.com",
+    # 2026-12-11 00:37 CST 轮自查补封：curl 实测确认——
+    # FundedThisWeek（fundedthisweek.com）：融资新闻榜（"31 Startups
+    # That Just Raised"、每周融资列表 + 订阅提醒），是新闻资讯站，
+    # 不是能直接用的工具，按“不收新闻”拦；已混入本轮热点榜
+    "fundedthisweek.com",
     # 2026-12-11 04:07 CST 轮自查补封：curl 实测确认——
     # Merrai（merrai.co）：官网是等候名单/注册页（Sign up for early
     # access），点开没有能直接在浏览器里用的工具界面；HN 原文还写明需
@@ -6641,6 +6658,12 @@ BLOCKED_URLS = {
     #（一首民谣）同类口径拦；已混入本轮热点榜第 2 名；只拦这一条链接，
     # 不封域名
     "https://nexis4.rmaa.pk",
+    # 2026-12-11 00:37 CST 轮自查补封（curl 实测确认）：iPhone Duo
+    #（johnnywon.github.io/palmOS.css/duo）是 palmOS.css 框架的互动
+    # 概念演示页（自述 "Interactive concept with a CSS 3D skin"），
+    # 展示用的复古系统皮肤，不是能直接用的工具；已混入本轮热点榜；
+    # 只拦这一条链接，不封域名
+    "https://johnnywon.github.io/palmOS.css/duo",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -6682,6 +6705,12 @@ ARTICLE_PATH_SEGMENTS = {
     # 离线验过全库 6553 条历史条目，blog-posts 仅此 1 条，blog-post 仅
     # science.org 一篇讲 LLM 的文章，0 误伤）
     "blog-posts", "blog-post",
+    # “reports”研究报告页（2026-12-11 00:37 CST 轮：
+    # wattlas.io/reports/phantom-mw-2026 是“核查 804 个美国数据中心
+    # 许可”的研究报告长文（数据表 + 方法说明 + 引用格式），不是能直接
+    # 用的工具，却进了热点榜第 1 条；离线验过全库 8993 条历史条目，
+    # 含 reports 路径段的仅此 1 条，0 误伤）
+    "reports",
     # “how-it-works”原理解释页（2026-12-04 14:37 CST 轮：
     # thinpack.dev/how-it-works 是“怎么把 tsc 打进 9 MiB”的原理解释页，
     # 却进了热点榜第 2 条；离线验过全库 7114 条历史条目，含 how-it-works
