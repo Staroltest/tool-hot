@@ -3581,6 +3581,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 02:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 6 条中 4 条语义泄漏：Allhands.fun（allhands.fun）
+    # 是远程团队休息用的 5 分钟小游戏合集，HN 摘要自述为 games，
+    # 按“纯游戏不算工具”拦；Zen Garden（zen-garden.app）是
+    # 抽牌拼禅意花园的 gamified app，HN 摘要自述，同拦；
+    # Car-Forum（car-forum.hesamian.com）是车主讨论论坛，内容
+    # 社区不是工具；Get OpenAI's Patented Scrolling
+    # （kylestanfield.com/gpt-scroll）是讽刺 ChatGPT 滚动故障的
+    # 戏仿落地页，卖点是 npm install 的开发者库，浏览器实测本页
+    # 没有处理用户内容的工具功能，按玩笑/演示页 + 须安装库拦，
+    # 只拦这一条，kylestanfield.com 其他页不受影响
+    "https://www.allhands.fun",
+    "https://zen-garden.app",
+    "https://car-forum.hesamian.com",
+    "https://kylestanfield.com/gpt-scroll",
     # 2026-12-12 00:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 5 条中 3 条语义泄漏，browser.open 逐条实测确认：
     # AudioEngBench（continuo.fm/benchmark）是 AI agent 多麦克风

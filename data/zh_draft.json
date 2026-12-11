@@ -14807,6 +14807,12 @@
     "zh_oneliner": "在世界地图上猜国家名字，边玩边记住各国的位置。",
     "zh_title": "Name the World：世界地图猜国家测验"
   },
+  "https://nanabanana3.com": {
+    "en_oneliner": "Edit photos by describing the change in words, generate high-resolution images, and split them into layers",
+    "en_title": "Nano Banana 3: AI Photo Editor and Image Generator",
+    "zh_oneliner": "用一句话描述修改即可编辑照片，也能生成高分辨率图片，还可拆分图层",
+    "zh_title": "Nano Banana 3：AI 照片编辑与生图"
+  },
   "https://nano-banana3.org": {
     "en_oneliner": "Nano Banana 3 AI image generator and photo editor.",
     "en_title": "NanoBanana3",
@@ -16348,6 +16354,12 @@
     "en_title": "PingWise: uptime monitoring",
     "zh_oneliner": "三大洲探针帮你盯着网站在线：挂了马上知道。",
     "zh_title": "PingWise：网站在线监控"
+  },
+  "https://pinin.ai": {
+    "en_oneliner": "Upload a photo to repair damage and restore its color, bringing old pictures back to a clear state",
+    "en_title": "Pinin: Photo Restoration and Colorization",
+    "zh_oneliner": "上传照片即可修复破损、补回色彩，把旧照片恢复成清晰的样子",
+    "zh_title": "Pinin：老照片修复与上色"
   },
   "https://pinonephoto.com": {
     "en_oneliner": "Pin photos to a shared map of everyday discoveries — browse the places other people found worth sharing.",
