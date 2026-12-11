@@ -10891,6 +10891,41 @@ def en_view(it):
     return v
 
 
+# 主页面专属 meta description（2026-12-11 流量改进）：此前 hot/all/starred/
+# more/changelog/archive/about/terms/privacy 共用同一条站点描述，搜索结果里
+# 无法区分页面；每页给一条贴合自身内容的双语描述（英文版零中文）。
+PAGE_DESCRIPTIONS = {
+    "hot": ("今日最热的 20 个能直接用的工具网站，按热度排名，每半小时更新——只收点开就能用的工具，不收文章、新闻和下载类应用。",
+            "The 20 hottest tool websites you can use right now, ranked by heat and updated every 30 minutes — only tools that work in the browser, no articles, news or downloads."),
+    "all": ("最近 30 天收录的全部工具网站，按时间倒序，可按 AI、开发、设计、效率、数据、开源分类筛选与搜索，点开就能用。",
+            "Every tool website collected in the past 30 days, newest first — filter or search by AI, developer, design, productivity, data and open-source tools you can use right away."),
+    "starred": ("你收藏的工具网站保存在这里，只存在自己的浏览器里，不上传、不跨设备同步。",
+                "Your saved tool websites, stored only in your own browser — nothing uploaded, no cross-device sync."),
+    "more": ("收藏、外观、RSS 订阅、数据 JSON、日报周报月报与关于本站的入口都在这里。",
+             "Saved items, appearance, RSS feed, data JSON, daily, weekly and monthly digests, and about this site — all in one place."),
+    "changelog": ("工具站 HOT 每次改版的记录：收录规则、信源与页面功能的变化都在这里。",
+                  "Every Tool Site HOT change on record: listing rules, sources and page features."),
+    "archive": ("工具站 HOT 日报、周报与月报的往期合订本，按期号回看每天精选的能直接用的工具网站。",
+                "Past daily, weekly and monthly digests of Tool Site HOT — browse each issue's picks of tool websites you can use right away."),
+    "topics": ("按主题浏览能直接用的工具网站：AI、开发、设计、效率、数据、开源等标签下最近 30 天收录的工具。",
+               "Browse tool websites you can use right away by topic — AI, developer, design, productivity, data, open source and more, from the past 30 days."),
+    "about": ("工具站 HOT 是什么、怎么做、谁做的：只收点开就能用的工具网站的收录标准、信源与 MCP 接入说明。",
+              "What Tool Site HOT is, how it works and who makes it — the listing standard for browser-ready tools, its sources and MCP access."),
+    "terms": ("使用工具站 HOT 前请了解：本站只展示标题、一句简介与原文链接，不转载全文，内容版权归原作者。",
+              "Before using Tool Site HOT: only titles, one-line summaries and outbound links are shown; full text is never republished and content belongs to its authors."),
+    "privacy": ("工具站 HOT 如何对待你的数据：不收集、不上传个人信息，收藏与已读只保存在你自己的浏览器里。",
+                "How Tool Site HOT treats your data: no personal information is collected or uploaded; saved and read records stay in your own browser."),
+}
+
+
+def _page_desc(site, lang, key):
+    """取主页面专属描述；未知 key 回退站点描述。"""
+    pair = PAGE_DESCRIPTIONS.get(key)
+    if pair:
+        return pair[1] if lang == "en" else pair[0]
+    return (site.get("description_en") or site["description"]) if lang == "en" else site["description"]
+
+
 def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_at, counts, lang="zh"):
     if lang == "en":
         selected = [en_view(it) for it in selected]
@@ -11073,7 +11108,7 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
         '</div></div>')
     title = (f'{site.get("title_en") or site["title"]} · All Items' if lang == "en"
              else f'{site["title"]} · 全部动态')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "all")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {len(pool)} items in the past 30 days · '
             f'Only titles and summaries are shown; click a title for details and the outbound link.</span>'
             if lang == "en" else
@@ -11218,7 +11253,7 @@ def render_starred(site, lang="zh"):
             + "</span>")
     title = (f'{site.get("title_en") or site["title"]} · Saved' if lang == "en"
              else f'{site["title"]} · 收藏')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "starred")
     return (page_open(site, "starred", title, description, prefix="index.html",
                       canonical=site_url + ("/en/starred.html" if lang == "en" else "/starred.html"),
                       lang=lang, rel_path="starred.html")
@@ -11270,7 +11305,7 @@ def render_more(site, changelog_version, lang="zh"):
         f'<span class="m-label">{_L(lang, "隐私", "Privacy")}</span><span class="m-arrow">›</span></a>')
     title = (f'{site.get("title_en") or site["title"]} · My' if lang == "en"
              else f'{site["title"]} · 我的')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "more")
     note = (_L(lang, "RSS 用 feed.xml 订阅（精选 20 条，每半小时更新）。",
                "Subscribe to the RSS feed at feed.xml (top 20 featured, updated every 30 minutes).")
             + _L(lang, "想自己拉全量数据：<a href=\"data/days/index.json\">data/days/</a> 按天分块存放最近 30 天的条目，",
@@ -11313,7 +11348,7 @@ def render_changelog(site, entries, lang="zh"):
             f"<ul>{lis}</ul></article>")
     title = (f'{site.get("title_en") or site["title"]} · Changelog' if lang == "en"
              else f'{site["title"]} · 更新日志')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "changelog")
     return (page_open(site, "changelog", title, description, prefix="index.html",
                       canonical=site_url + ("/en/changelog.html" if lang == "en" else "/changelog.html"),
                       lang=lang, rel_path="changelog.html")
@@ -11365,7 +11400,7 @@ def render_archive(site, daily_entries, weekly_entries, monthly_entries, lang="z
 
     title = (f'{site.get("title_en") or site["title"]} · Archive' if lang == "en"
              else f'{site["title"]} · 往期存档')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "archive")
     if lang == "en":
         lede = "The bound volumes of the daily, weekly and monthly digests."
         if site.get("launch_date"):
@@ -11432,8 +11467,7 @@ def render_topics_index(site, tag_counts, lang="zh"):
         for label, slug, n in tag_counts)
     title = (f'{site.get("title_en") or site["title"]} · Topics' if lang == "en"
              else f'{site["title"]} · 主题')
-    description = ("Browse tools you can use right away, by topic." if lang == "en"
-                   else "按主题浏览能直接用的工具。")
+    description = _page_desc(site, lang, "topics")
     return (page_open(site, "topics", title, description, prefix="index.html",
                       canonical=site_url + ("/en/topics.html" if lang == "en" else "/topics.html"),
                       lang=lang, rel_path="topics.html")
@@ -11453,7 +11487,7 @@ def render_simple_page(site, active, title, lede, blocks, canonical_path, lang="
         body += (f'<h2 class="sec">{esc(h)}</h2>' if h else "") + ps
     page_title = (f'{site.get("title_en") or site["title"]} · {title}' if lang == "en"
                   else f'{site["title"]} · {title}')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, canonical_path.rsplit(".", 1)[0])
     return (page_open(site, active, page_title, description, prefix="index.html",
                       canonical=site_url + ("/en/" if lang == "en" else "/") + canonical_path,
                       lang=lang, rel_path=rel_path or canonical_path)
@@ -11753,7 +11787,7 @@ def render_hot(site, hot, generated_at, counts, cfg, lang="zh"):
             f'下降 2 名以上为回落，只挪 1 名算持平；首次上榜标“新”。</p></section>')
     title = (f'{site.get("title_en") or site["title"]} · Hot List' if lang == "en"
              else f'{site["title"]} · 热点榜')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "hot")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
             f'Heat decays with the score over time; trends compare with the previous list.</span>'
             if lang == "en" else
