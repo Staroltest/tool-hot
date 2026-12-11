@@ -8489,6 +8489,12 @@
     "zh_oneliner": "在浏览器里以 1:1 比例漫游 SpaceX 星舰基地的三维模型，用 Three.js 实时渲染。",
     "zh_title": "Earthskip：浏览器里 1:1 漫游 SpaceX 星舰基地"
   },
+  "https://easegen.ai": {
+    "en_oneliner": "Turn a photo or a prompt into video, chaining storyboards, characters and multiple generation models on one canvas for short dramas and clips.",
+    "en_title": "EaseGen: AI Video Generation Studio",
+    "zh_oneliner": "把照片或一句提示变成视频，在同一画布里串起分镜、角色与多款生成模型，做短剧和短视频。",
+    "zh_title": "EaseGen：AI 视频生成工作室"
+  },
   "https://easyimageresizertools.com": {
     "en_oneliner": "A free online image tool that resizes and compresses images right in your browser.",
     "en_title": "Easy Image Resizer Tools",

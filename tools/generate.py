@@ -3555,6 +3555,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 16:37 CST 轮自查补封（精确链接，不封域名）——
+    # BYDFi（www.bydfi.com）是加密货币交易所（现货/合约交易平台，
+    # 须开户入金交易），browser.open 实测首页为交易所营销与行情页，
+    # 不是点开就能用的工具网站，按语义泄漏拦；全库仅命中自身 1 条
+    "https://www.bydfi.com",
     # 2026-12-11 16:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到条目中 5 条语义泄漏，browser.open 逐条实测确认：
     # Nitrobase（nitrobase.app）是自托管 PaaS/BaaS 控制面板，须在
