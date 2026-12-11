@@ -3571,6 +3571,20 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 23:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 11 条中 4 条语义泄漏，browser.open 实测确认：
+    # Fmulder.net（fmulder.net）是 X-Files 粉丝档案站（218 个案件
+    # 文件查询），内容站不是工具；Frontpage Science
+    # （frontpagescience.com）是按领域聚合 HN 讨论的科研论文
+    # 聚合站（页面无可抽取文本，标题已自述），内容聚合不是工具；
+    # Unplug Stays（unplugstays.com）是国家公园周边 7,162 处住宿
+    # 的评分目录/列表站，目录页不是工具；Contexa Faith
+    # （contexa-faith.pages.dev）是 240 个宗教传统关系的可视化
+    # 信息地图，只能浏览内容、没有完成任务的工具功能
+    "https://www.fmulder.net",
+    "https://frontpagescience.com",
+    "https://unplugstays.com",
+    "https://contexa-faith.pages.dev",
     # 2026-12-11 22:37 CST 轮自查补封（精确链接，不封域名）——
     # Synkopa（miskibin.github.io/synkopa）是免费开源桌面 DAW 的
     # 产品介绍/下载页，页面标注 Windows/macOS/Linux 并提供

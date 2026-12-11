@@ -755,6 +755,12 @@
     "zh_oneliner": "上传一张照片就能生成带纹理的 3D 模型，7 个 AI 引擎同场对比，在浏览器里旋转检查后导出 GLB、OBJ 或 STL。",
     "zh_title": "AI Image to 3D：一张照片生成 3D 模型"
   },
+  "https://aiimagetovideogenerator.org": {
+    "en_oneliner": "Upload a photo and generate a short video right in the browser, handy for adding motion to still images before posting.",
+    "en_title": "Turn Photos into Short Videos in the Browser",
+    "zh_oneliner": "上传照片就能在浏览器里生成一段短视频，适合给静态图片加上动感发到社交平台。",
+    "zh_title": "把照片变成短视频的浏览器工具"
+  },
   "https://aiipworld.com": {
     "en_oneliner": "Free online tools that turn HTML or a web address into a PDF or an image.",
     "en_title": "AIIPWorld: web page to PDF or image",
@@ -2519,6 +2525,12 @@
     "zh_oneliner": "偏暗、逆光的照片在浏览器里提亮修好，不用装修图软件。",
     "zh_title": "Brightener Lab：照片提亮工具"
   },
+  "https://brightlabs.app/crawler-check": {
+    "en_oneliner": "Enter a URL to compare what Googlebot, GPTBot, and a regular browser actually see on a JavaScript site, making crawl issues easy to spot.",
+    "en_title": "Compare What Crawlers and Browsers See on JavaScript Sites",
+    "zh_oneliner": "输入网址就能对比 Googlebot、GPTBot 与普通浏览器在 JavaScript 网站上实际看到的内容差异，排查抓取问题很直观。",
+    "zh_title": "对比爬虫与浏览器看到的网页内容"
+  },
   "https://briproof.com": {
     "en_oneliner": "A client portal for designers: clients open one link to fill the brief, upload files, pin feedback right on the design and approve a version — no account needed.",
     "en_title": "Briproof",
@@ -2855,6 +2867,12 @@
     "zh_oneliner": "免费查车架号：召回、投诉、原厂配置单与出厂清单一次看全。",
     "zh_title": "Car Codebook 车辆档案查询"
   },
+  "https://cardfromall.com": {
+    "en_oneliner": "Start a group greeting card without signing up, let remote teammates each add a message, and send it as one card.",
+    "en_title": "CardFromAll: No-Signup Group Greeting Cards for Remote Teams",
+    "zh_oneliner": "不用注册就能发起一张集体贺卡，让远程团队成员各自留言签名，最后合成一张送出去。",
+    "zh_title": "CardFromAll：免注册的团队集体贺卡"
+  },
   "https://cardmark.net": {
     "en_oneliner": "Count how many decks of cards your phone shuffles in one second — a CPU benchmark anyone can understand, with rankings against your exact model, no app to install.",
     "en_title": "Show HN: 1-second WASM phone benchmark (2k runs: Apple 1-core, Android multi",
@@ -3022,6 +3040,12 @@
     "en_title": "Show HN: ChartSense AI, structured chart analysis for crypto markets",
     "zh_oneliner": "对加密货币行情图做结构化分析，把走势拆解成清晰的结论，帮你读懂图表背后的信号。",
     "zh_title": "ChartSense AI：加密市场图表结构化分析"
+  },
+  "https://chatawards.lol": {
+    "en_oneliner": "Drop in a WhatsApp group chat export to generate fun award cards like Night Owl and group Legend, processed entirely in your local browser.",
+    "en_title": "Chat Awards: Awards for Your WhatsApp Group Chat",
+    "zh_oneliner": "把 WhatsApp 群聊导出文件丢进页面，就能生成夜猫子、群魂等趣味奖项卡片，全程只在本地浏览器里处理。",
+    "zh_title": "Chat Awards：给 WhatsApp 群聊颁奖"
   },
   "https://chatform.in": {
     "en_oneliner": "A free conversational form builder that asks one question at a time, so people actually finish your forms.",
@@ -3790,6 +3814,12 @@
     "en_title": "Crochet Pattern Generator: Photo to Crochet Chart",
     "zh_oneliner": "免费把照片转成钩针图解，逐行文字说明加纱线清单，方块毯、斜纹和挂毯都支持。",
     "zh_title": "Crochet Pattern Generator：照片转钩针图解"
+  },
+  "https://crochetpatterngrid.com": {
+    "en_oneliner": "Click cells on a grid to sketch out a crochet pattern and work out the layout before you pick up your hook.",
+    "en_title": "Crochet Pattern Grid: Design Crochet Patterns on a Grid",
+    "zh_oneliner": "在网格上点选填色就能画出钩针编织图案，适合先把花样排版想清楚再动手钩。",
+    "zh_title": "Crochet Pattern Grid：钩针图案网格设计器"
   },
   "https://crocone.github.io/flying-test": {
     "en_oneliner": "Describe an aircraft or upload its picture, and the stand simulates in the browser whether it will fly and hold together, then hands you a report.",
@@ -25085,6 +25115,12 @@
     "zh_oneliner": "在并行的云端沙箱里同时跑 Claude Code 和 Codex，多个 AI 编程助手一起干活。",
     "zh_title": "Talyn：并行跑多个 AI 编程智能体"
   },
+  "https://www.teacake.app": {
+    "en_oneliner": "Spread ideas freely across a canvas and connect them however they fit, made for people who think in jumps rather than outlines.",
+    "en_title": "Teacake: A Visual Workspace for Non-Linear Thinkers",
+    "zh_oneliner": "把想法自由摊在画布上随意连接排布，适合思路跳跃、不爱按条目列大纲的人整理项目。",
+    "zh_title": "Teacake：为非线性思考准备的视觉工作区"
+  },
   "https://www.teadifyz.ai/?ref=smollaunch": {
     "en_oneliner": "Automate Google Ads and Meta Ads with AI — from campaign creation and targeting to optimization, analytics, and lead management in one dashboard.",
     "en_title": "TEadifyz.ai",
@@ -25996,6 +26032,12 @@
     "en_title": "Show HN: Strata Architecture",
     "zh_oneliner": "作者从 CPU 架构与指令集获得灵感，提出一种全新的指令集架构设想，探讨如果换一种 ISA，计算机会是什么样子。",
     "zh_title": "Strata Architecture：受 CPU 架构启发的新指令集设想"
+  },
+  "https://ytdistill.hrideshmg.com": {
+    "en_oneliner": "Turn a YouTube lecture video into an article with fitting images, so you can absorb the content fast when there is no time to watch.",
+    "en_title": "Read YouTube Lectures as Illustrated Articles",
+    "zh_oneliner": "把 YouTube 讲座视频转成带恰当配图的文章来读，适合没时间看完整视频时快速吸收内容。",
+    "zh_title": "把 YouTube 讲座读成配图文章"
   },
   "https://yuque.ai": {
     "en_oneliner": "Private browser tools for PDFs and images: open a tool, finish the task and download the result, with most tools running entirely on your device.",
