@@ -581,6 +581,12 @@
     "zh_oneliner": "看到一张图，丢进来就反推出生成它的提示词，学 AI 画图从抄作业开始。",
     "zh_title": "AhaPrompt：图片反推提示词"
   },
+  "https://ai-anime-generator.io": {
+    "en_oneliner": "Describe a character or upload a photo and get anime portraits, turnarounds and reference sheets — 3 free images a day.",
+    "en_title": "AI Anime Generator",
+    "zh_oneliner": "写一句话或上传照片，AI 就生成动漫角色立绘、转身图和设定表，每天可免费试 3 张。",
+    "zh_title": "AI Anime Generator：AI 动漫角色生成器"
+  },
   "https://ai-call.co/?ref=producthunt": {
     "en_oneliner": "An AI receptionist that answers and places business calls for you.",
     "en_title": "AI Call",
