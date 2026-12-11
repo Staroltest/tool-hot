@@ -3571,6 +3571,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 22:37 CST 轮自查补封（精确链接，不封域名）——
+    # Synkopa（miskibin.github.io/synkopa）是免费开源桌面 DAW 的
+    # 产品介绍/下载页，页面标注 Windows/macOS/Linux 并提供
+    # Download 按钮，浏览器实测没有可操作的 DAW 界面，须下载
+    # 安装桌面软件，按“不收下载安装类”拦；已混入本轮热点榜；
+    # 只拦这一条，github.io 其他页不受影响
+    "https://miskibin.github.io/synkopa",
     # 2026-12-11 18:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到条目中 5 条语义泄漏，browser.open 逐条实测（Nitro
     # Cities 页无可抽取文本，标题与 HN 摘要已自述为驾驶游戏），

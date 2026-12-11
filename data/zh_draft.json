@@ -3269,6 +3269,12 @@
     "zh_oneliner": "把 Clay 接进 Claude 或 ChatGPT，说句话就能建站、上线、换域名，版本、表单和统计都替你管好。",
     "zh_title": "Clay.site：在 Claude、ChatGPT 里说话就能建站上线的托管服务"
   },
+  "https://cleanbasis.gianfrancopolicari.workers.dev": {
+    "en_oneliner": "Drop a brokerage 1099-B PDF into your browser to check the totals box by box and convert it into a file importable by Drake Tax, TurboTax, or FreeTaxUSA, with nothing uploaded to a server.",
+    "en_title": "Cleanbasis: 1099-B Checking and Conversion",
+    "zh_oneliner": "把券商的 1099-B PDF 拖进浏览器，逐栏核对合计并转成可导入 Drake Tax、TurboTax 或 FreeTaxUSA 的文件，文件不上传服务器。",
+    "zh_title": "Cleanbasis：1099-B 税表核对与转换"
+  },
   "https://cleanbleep.com": {
     "en_oneliner": "An online profanity censor for video and audio — swear words are found automatically and bleeped or muted in minutes.",
     "en_title": "CleanBleep: online profanity censor",
@@ -9653,6 +9659,12 @@
     "zh_oneliner": "一个 Chrome 字体查找工具，看到喜欢的网页字体，一点就能知道它叫什么。",
     "zh_title": "Fontsight：Chrome 字体查找器"
   },
+  "https://fontx.app": {
+    "en_oneliner": "Type some text to generate copy-and-paste fancy fonts and text effects, handy for social media names and signatures.",
+    "en_title": "FontX: Fancy Font Generator Online",
+    "zh_oneliner": "输入文字就能生成可直接复制粘贴的花式字体和文字特效，适合社交平台昵称和个性签名。",
+    "zh_title": "FontX：在线花式字体生成器"
+  },
   "https://foolscap.works": {
     "en_oneliner": "A writing app that reads your book and helps you think it through, but never writes a word for you.",
     "en_title": "Foolscap: a writing app that reads your book and never writes for you",
@@ -14531,6 +14543,12 @@
     "zh_oneliner": "把用户和 AI 智能体发来的反馈收进一处，自动去重、排序，顺手转成待办任务。",
     "zh_title": "Show HN：收集并分流用户与 AI 智能体的反馈"
   },
+  "https://motionany.ai": {
+    "en_oneliner": "Create motion graphics and short promo videos right in your browser, with no editing software to install.",
+    "en_title": "MotionAny: Motion Graphics and Short Promo Videos Online",
+    "zh_oneliner": "在浏览器里做动态图形和短促的宣传视频，不用装剪辑软件就能出片。",
+    "zh_title": "MotionAny：在线动态图形与短视频制作"
+  },
   "https://motionflare.ai/?ref=producthunt": {
     "en_oneliner": "Paste a product URL and AI builds a demo video or commercial from your real UI screenshots and brand colors; the free plan previews a watermarked 10-second cut in the browser.",
     "en_title": "Motionflare: Turn Any URL into a Product Video",
@@ -16997,6 +17015,12 @@
     "zh_oneliner": "给每日竞答玩家准备的提示与候选答案检查器，照着日期查就行。",
     "zh_title": "Quiet Trivia：每日竞答提示助手"
   },
+  "https://qulrayak.com": {
+    "en_oneliner": "No registration needed: create a board, share the link with your team, and collect feedback, agree on decisions, and track action items, in Arabic and English.",
+    "en_title": "Qul Rayak: Free Team Retrospective Boards",
+    "zh_oneliner": "不用注册，建一块板子把链接发给团队，就能收集反馈、商量决定并跟进行动项，支持阿拉伯语和英文。",
+    "zh_title": "Qul Rayak：免费团队复盘板"
+  },
   "https://quotecubby.com/calculator": {
     "en_oneliner": "Free quote calculator for cleaners and home services: enter the home size and room count to get a suggested price, time on site and hourly rate, then copy the quote to your client.",
     "en_title": "QuoteCubby – Free quote calculators for cleaners and home services",
@@ -17338,6 +17362,12 @@
     "en_title": "Remotely Good: Social-Impact Remote Job Board",
     "zh_oneliner": "专注社会公益领域的远程和混合工作招聘板，1000 多个在招岗位、约 350 家机构，免费注册浏览。",
     "zh_title": "Remotely Good：公益远程工作招聘板"
+  },
+  "https://removeany.ai": {
+    "en_oneliner": "Brush over unwanted objects, passersby, and marks to erase them from a photo, all in the browser.",
+    "en_title": "RemoveAny: Erase Unwanted Objects from Photos Online",
+    "zh_oneliner": "用画笔涂抹就能把照片里多余的物体、路人和痕迹擦掉，全程在网页里完成。",
+    "zh_title": "RemoveAny：在线擦除照片多余物体"
   },
   "https://removebackgroundmusic.app": {
     "en_oneliner": "An online AI tool that strips background music from video and audio files and keeps the voice — upload MP4, MOV, MP3, WAV or M4A and download a clean voice track, with 5 free credits for new accounts.",
@@ -17777,6 +17807,12 @@
     "zh_oneliner": "按 AP Lang 评分标准逐项给作文打分，每条 rubric 都附具体反馈，知道下一稿改哪里。",
     "zh_title": "Rubricfy：AP Lang 作文评分反馈"
   },
+  "https://runner.ar/demo": {
+    "en_oneliner": "A web-based material requirements planner for plants: explode finished goods by formula to work out raw-material needs and production schedules, with a public demo you can open and try, in Spanish.",
+    "en_title": "RunnerAr: MRP for Raw Materials and Production Planning",
+    "zh_oneliner": "面向工厂的网页版物料需求计划：按配方拆解成品、推算原料需求和生产排程，公开演示可直接打开试用，界面为西班牙语。",
+    "zh_title": "RunnerAr：工厂原料与生产计划 MRP"
+  },
   "https://runtimeguardrails.ai": {
     "en_oneliner": "A runtime security checkup for AI agents: ten questions scored against the OWASP checklist to surface gaps, plus a calculator for the latency cost of each guardrail.",
     "en_title": "RuntimeGuardrails.ai",
@@ -18034,6 +18070,12 @@
     "en_title": "Draw a quick doodle for the next visitor",
     "zh_oneliner": "现代版留言簿：随手画张涂鸦，留给下一位访客看。",
     "zh_title": "scribbles：给下一位访客留张涂鸦"
+  },
+  "https://scribeany.ai": {
+    "en_oneliner": "Turn audio, video, or public video links into editable transcripts, handy for interviews and meeting notes.",
+    "en_title": "ScribeAny: Audio and Video Transcription",
+    "zh_oneliner": "把音频、视频或公开视频链接转成可编辑的文字稿，整理访谈和会议记录更省事。",
+    "zh_title": "ScribeAny：音视频转文字"
   },
   "https://scribvoice.com": {
     "en_oneliner": "Turn voice recordings into transcripts in minutes, with 38 languages, speaker labels, timestamps and SRT export.",
@@ -21610,6 +21652,12 @@
     "en_title": "Show HN: NetLoom, a live view into the Nano block lattice",
     "zh_oneliner": "实时可视化 Nano 加密货币的 block lattice，网络上的交易与账户活动一目了然。",
     "zh_title": "NetLoom：实时查看 Nano block lattice"
+  },
+  "https://vizany.ai": {
+    "en_oneliner": "Paste a CSV table or a plain-text description to build editable bar, line, and pie charts, then export watermark-free SVG or high-resolution PNG with no sign-up.",
+    "en_title": "VizAny: AI Chart Generator",
+    "zh_oneliner": "粘贴 CSV 表格或一段文字说明，就能生成可编辑的柱状图、折线图和饼图，还能导出无水印的 SVG 或高清 PNG，不用注册。",
+    "zh_title": "VizAny：AI 图表生成器"
   },
   "https://vizbite.com": {
     "en_oneliner": "Pick a fruit or vegetable, spin its 3D cross-section to see the nutrients inside, and tap any nutrient to learn what it does in your body — powered by USDA data.",
