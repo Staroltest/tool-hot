@@ -3581,6 +3581,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 03:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 4 条中 3 条语义泄漏，实测确认：
+    # HeadStart（headstart.decoupled.cam/announcement）是 Windows/
+    # Linux 桌面应用的发布公告长文，页面明写 Download and run，
+    # 须下载安装才能用（网页上只有摄像头追踪小演示），按“不收
+    # 下载安装类/文章”拦；PDF Hound 示例页
+    # （pdfhound.com/examples/pdf-teardown）是 PDF 无障碍修复的
+    # 交互式讲解/示例页，访客只能浏览修复前后对照、不能处理
+    # 自己的 PDF，不是能直接用的工具，按示例/文章页拦，
+    # pdfhound.com 其他页不受影响；Print Place
+    # （place.tomgroenwoldt.de）浏览器实测是 r/place 式多人协作
+    # 像素画布，画满后由真 3D 打印机打印并直播，核心是放像素
+    # 娱乐、没有处理用户任务的工具功能，按“纯游戏不算工具”拦
+    "https://headstart.decoupled.cam/announcement",
+    "https://pdfhound.com/examples/pdf-teardown",
+    "https://place.tomgroenwoldt.de",
     # 2026-12-12 02:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 6 条中 4 条语义泄漏：Allhands.fun（allhands.fun）
     # 是远程团队休息用的 5 分钟小游戏合集，HN 摘要自述为 games，

@@ -19517,6 +19517,12 @@
     "zh_oneliner": "把音频或视频上传上去就能得到带说话人和时间戳的文字稿，外加一份 AI 摘要，每天可免费转一个 30 分钟以内的文件，无需注册。",
     "zh_title": "Sum：音频转文字，还能自动生成摘要"
   },
+  "https://sunopole.synthegrid.com": {
+    "en_oneliner": "Poland's first independent search engine in 14 years — open the page and search right away, without relying on big-tech indexes.",
+    "en_title": "Sunopole: Poland's independent search engine",
+    "zh_oneliner": "波兰时隔 14 年再现的独立搜索引擎，打开网页就能直接搜索，不依赖大厂索引。",
+    "zh_title": "Sunopole：波兰独立搜索引擎"
+  },
   "https://sunshowers.io/posts/nextest-install-scripts": {
     "en_oneliner": "The author of Rust test runner nextest walks through the design choices behind its install scripts, and how to make installs smooth across platforms.",
     "en_title": "Designing nextest's install scripts",
