@@ -8765,6 +8765,12 @@
     "zh_oneliner": "维基百科上关于代号 Sundial 的巨型氢弹计划的条目，讲了它为何只停留在纸面。",
     "zh_title": "日晷（武器）"
   },
+  "https://en.zonneuren.nl": {
+    "en_oneliner": "A 3D simulation built on Dutch lidar and building models showing how many hours of sun each side of a home gets over a year — handy for checking balcony light before buying.",
+    "en_title": "3D Sun Exposure Simulation for Dutch Homes",
+    "zh_oneliner": "用荷兰全境激光雷达与建筑模型做 3D 模拟，查一栋房子各面一年能晒到多少小时太阳，买房看阳台采光很实用。",
+    "zh_title": "荷兰住宅 3D 日照模拟"
+  },
   "https://enclessa.app": {
     "en_oneliner": "EU-hosted teamwork with encrypted direct messages and calls.",
     "en_title": "Enclessa",
@@ -18839,6 +18845,12 @@
     "zh_oneliner": "用 AI 把长视频剪成短片，免费且没有水印，适合直接发社交平台。",
     "zh_title": "CleanCut：无水印 AI 短视频剪辑"
   },
+  "https://snipmill.com": {
+    "en_oneliner": "Compress, trim and convert video and audio in the browser, and turn speech into text, all in one place for everyday media files.",
+    "en_title": "Snipmill: Compress, Trim, Convert and Transcribe Media",
+    "zh_oneliner": "在浏览器里压缩、裁剪和转换视频与音频，还能把语音转成文字，一站式处理日常媒体文件。",
+    "zh_title": "Snipmill：压缩、裁剪、转换并转录音视频"
+  },
   "https://snowchive.org": {
     "en_oneliner": "Nearly three thousand published Snowden documents in one place, browsable by agency, country, person, and journalist, including the NSA's internal newsletter.",
     "en_title": "Show HN: Snowchive – Snowden archive of all published documents",
@@ -19234,6 +19246,12 @@
     "en_title": "StarInterview",
     "zh_oneliner": "写下你的面试回答，AI 按 STAR 结构逐项打分、告诉你哪里要加数字和细节，免费练，不用注册。",
     "zh_title": "StarInterview：STAR 面试回答陪练"
+  },
+  "https://starport.im/geminids": {
+    "en_oneliner": "Work out the best local viewing window and radiant altitude for the 2026 Geminids from your location, so you know when to look up.",
+    "en_title": "Geminids 2026: Local Viewing Window Calculator",
+    "zh_oneliner": "按你的位置算出 2026 年双子座流星雨的最佳观测时段和辐射点高度，提前定好抬头看天的时间。",
+    "zh_title": "Geminids 2026：双子座流星雨本地观测窗口计算器"
   },
   "https://stass.github.io/erXos": {
     "en_oneliner": "Boot this Erlang-based microkernel OS right in your browser — run the shell, write Erlang code, and watch process scheduling, with nothing to install.",
