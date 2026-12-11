@@ -22187,6 +22187,12 @@
     "zh_oneliner": "上传音频视频或直接在浏览器里录音，用 Whisper 把语音转成可搜索、可编辑的文字稿，支持 100 多种语言，还能导出字幕和文档。",
     "zh_title": "Whisper AI：在线语音转文字"
   },
+  "https://whisperweb.art": {
+    "en_oneliner": "Record or upload audio right in the page and transcribe it locally in your browser with the Whisper model, in 100+ languages, without sending audio to a server.",
+    "en_title": "Whisper Web: Speech to Text in Your Browser",
+    "zh_oneliner": "打开网页就能录音或上传音频，用 Whisper 模型在浏览器本地转成文字，支持 100 多种语言，音频不用传到服务器。",
+    "zh_title": "Whisper Web：浏览器里的语音转文字"
+  },
   "https://who-let-the-dog-out.brainer.one": {
     "en_oneliner": "Share recurring household chores and swap tasks when plans change.",
     "en_title": "Who let the dog out",
