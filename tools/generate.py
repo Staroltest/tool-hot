@@ -3555,6 +3555,27 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 18:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到条目中 5 条语义泄漏，browser.open 逐条实测（Nitro
+    # Cities 页无可抽取文本，标题与 HN 摘要已自述为驾驶游戏），
+    # 离线验过全库，每条仅命中自身，0 误伤：
+    # TrovePin（trovepin.com）是 GTA 6 游戏攻略/互动地图站（车辆、
+    # 武器、收集品点位、作弊码、保险箱密码），按游戏攻略站拦；
+    # Vk-evolve（accursedgalaxy.github.io/vk-evolve）是 Vulkan
+    # 着色器调优指南与补丁页，须在本地跑 llama-bench CLI 并装
+    # skill，不是浏览器里能直接用的工具；
+    # Botarium（botarium.org）是蜜罐机器人“野外图鉴”内容站
+    # （prototype），没有可直接用的工具界面；
+    # Nitro Cities（nitrocities.com）是在奥克兰/Bondi 真实地图上
+    # 的特技驾驶纯游戏，按“纯游戏不算工具”拦；
+    # Monid Free Social API（monid.ai/lp/free-social-api）是纯
+    # API 平台落地页（一个 key 调 Reddit/TikTok/YouTube 接口、
+    # 给 agent 装 SKILL.md），没有浏览器工具界面，同纯 API 口径拦
+    "https://trovepin.com",
+    "https://accursedgalaxy.github.io/vk-evolve",
+    "https://botarium.org",
+    "https://nitrocities.com",
+    "https://monid.ai/lp/free-social-api",
     # 2026-12-11 16:37 CST 轮自查补封（精确链接，不封域名）——
     # BYDFi（www.bydfi.com）是加密货币交易所（现货/合约交易平台，
     # 须开户入金交易），browser.open 实测首页为交易所营销与行情页，

@@ -1961,6 +1961,12 @@
     "zh_oneliner": "集合各类 AI 美妆与颜值工具，还能直接测颜值，找到适合自己的那一款。",
     "zh_title": "BeautyLove AI：AI 颜值工具箱"
   },
+  "https://behavly.io/?ref=producthunt": {
+    "en_oneliner": "An agentic analytics and lifecycle email platform for SaaS teams, bringing user-behavior insight and automated outreach into one web workspace.",
+    "en_title": "Behavly: Agentic Analytics and Lifecycle Email for SaaS",
+    "zh_oneliner": "面向 SaaS 团队的智能分析与生命周期邮件平台，把用户行为洞察和自动触达放在同一个网页里。",
+    "zh_title": "Behavly：SaaS 智能分析与生命周期邮件"
+  },
   "https://bellripple.com": {
     "en_oneliner": "A quiet 3D temple garden in your browser. Walk, sit, bow, and ring the bell, alone or with others. Free, no account.",
     "en_title": "Bellripple – a quiet Korean temple garden in the browser",
@@ -11261,6 +11267,12 @@
     "zh_oneliner": "文字、图片或多参考素材一键生成带同步音效的 1080p 电影级 AI 短片，全程在浏览器里完成。",
     "zh_title": "HappyWan：浏览器里的 AI 电影视频工作室"
   },
+  "https://happywanapp.org": {
+    "en_oneliner": "Turn a written idea or a still image into a short video of up to about 45 seconds with native audio, right in your browser with no desktop software to install.",
+    "en_title": "HappyWan: Online AI Video Generator",
+    "zh_oneliner": "在浏览器里把一句话或一张静图变成最长约 45 秒、带原生音频的短视频，不用装桌面软件。",
+    "zh_title": "HappyWan：在线 AI 视频生成器"
+  },
   "https://happywangen.com": {
     "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
     "en_title": "HappyWanGen",
@@ -11986,6 +11998,12 @@
     "en_title": "ImgAI",
     "zh_oneliner": "一个浏览器里的 AI 图片视频工作台，文生图、修图、产品图、虚拟试穿和爆款视频模板都在这儿，OpenAI、Google、FLUX 等多个模型共用一个积分余额。",
     "zh_title": "ImgAI"
+  },
+  "https://imgai.pro": {
+    "en_oneliner": "Upload a photo and describe the change in plain words, or generate from a text prompt, see the credit cost before you generate, and download the result.",
+    "en_title": "IMG AI: Online AI Photo Editing and Image Generation",
+    "zh_oneliner": "上传照片用一句话说清想改哪里，或从文字提示直接生图，生成前能看到点数消耗，结果可下载保存。",
+    "zh_title": "IMG AI：在线 AI 修图与生图"
   },
   "https://imgdesk.org": {
     "en_oneliner": "An AI image workspace that creates and edits images from text, photos, or real examples — portraits, product shots, and style changes all in one place.",
@@ -15328,6 +15346,12 @@
     "en_title": "Ombak",
     "zh_oneliner": "从真实案例出发的 AI 视频图片生成器，套用创作者的提示词、换上自己的照片，几分钟做出一条带声音的短视频。",
     "zh_title": "Ombak"
+  },
+  "https://omni-video.com": {
+    "en_oneliner": "Generate video from a text prompt or up to three reference images, choosing the model, duration, resolution, and aspect ratio in one web workflow.",
+    "en_title": "Omni Video: AI Video Generator",
+    "zh_oneliner": "用文字提示或最多三张参考图生成视频，可选模型、时长、分辨率和画幅，在网页里完成整套创作流程。",
+    "zh_title": "Omni Video：AI 视频生成器"
   },
   "https://omnistew.io": {
     "en_oneliner": "A 3D multiplayer real-time strategy game written in Rust that runs right in your browser — no download, just open and play.",
@@ -22648,6 +22672,12 @@
     "en_title": "Clamor",
     "zh_oneliner": "把全网社交声量和文化讨论实时翻译成品牌能直接行动的结论，告诉你该做什么、为什么。",
     "zh_title": "Clamor"
+  },
+  "https://www.clarify.ai/signals?ref=producthunt": {
+    "en_oneliner": "Brings prospect buying signals straight into your CRM, so sales teams can see who to follow up with first without hunting around.",
+    "en_title": "Clarify Signals: Buying Signals Inside Your CRM",
+    "zh_oneliner": "把潜在客户的购买信号直接送进 CRM，让销售不用四处翻找就能知道该先跟进谁。",
+    "zh_title": "Clarify Signals：CRM 里的购买信号"
   },
   "https://www.clearofficehub.com": {
     "en_oneliner": "Describe the app you need in plain language and get a working enterprise app that runs on your own machines and data, with governance built in.",
