@@ -1571,6 +1571,12 @@
     "zh_oneliner": "每天给你 7 条真实二手市场挂牌，猜猜它们到底标了多少钱，猜得越准分越高，逛闲置市场的人会玩上瘾。",
     "zh_title": "Askingprice.io：每天猜 7 件二手商品标价的小游戏"
   },
+  "https://askmathsolver.com": {
+    "en_oneliner": "Type or photograph a math problem to get each solution step with its reasoning, with core topics solved free and unlimited in your browser.",
+    "en_title": "Ask Math Solver – step-by-step math solver",
+    "zh_oneliner": "输入或拍照上传数学题，逐步给出解法和每步理由，基础题型在浏览器里无限次免费解。",
+    "zh_title": "Ask Math Solver：分步数学解题工具"
+  },
   "https://askthissite.com": {
     "en_oneliner": "Paste any docs URL to get an answer box for that site — ask the documentation questions directly instead of digging through pages.",
     "en_title": "Show HN: I built an answer box for documentation sites (try it on any docs URL)",

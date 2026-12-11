@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-11 20:07 CST 轮自查补封：browser.open 实测确认——
+    # LinkStone（linkstone.org）：站外 SEO 外链代做服务（人工 guest
+    # posts、niche edits、digital PR，按条付费下单），首页库存搜索只是
+    # 选购目录，不是能直接用的工具，按“不收营销页/服务页”拦；已混入
+    # 当日时间线
+    "linkstone.org",
     # 2026-12-11 19:37 CST 轮自查补封：browser.open 实测确认——
     # FileFerret（fileferret.net）：Windows 桌面文件搜索程序，搜本机
     # 硬盘、恢复已删除文件、监控文件变化，需下载安装，不是浏览器里
