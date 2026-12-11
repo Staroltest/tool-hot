@@ -21689,6 +21689,12 @@
     "zh_oneliner": "用一句话描述想法，让 AI 直接画出流程图、思维导图或系统架构图，再和团队在同一块白板上接着改。",
     "zh_title": "WhiBoard：说句话就能画图的 AI 白板"
   },
+  "https://whisper-ai.app": {
+    "en_oneliner": "Upload audio or video, or record right in your browser, and turn speech into searchable, editable transcripts in 100+ languages, ready to export as captions or documents.",
+    "en_title": "Whisper AI",
+    "zh_oneliner": "上传音频视频或直接在浏览器里录音，用 Whisper 把语音转成可搜索、可编辑的文字稿，支持 100 多种语言，还能导出字幕和文档。",
+    "zh_title": "Whisper AI：在线语音转文字"
+  },
   "https://who-let-the-dog-out.brainer.one": {
     "en_oneliner": "Share recurring household chores and swap tasks when plans change.",
     "en_title": "Who let the dog out",
