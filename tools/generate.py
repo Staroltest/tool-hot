@@ -3543,6 +3543,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 10:37 CST 轮自查补封（精确链接，不封域名）——
+    # SinoGate（sinogate.ai）是中国大模型 API 网关：站方自述“One API,
+    # high-speed access”“Call through the OpenAI-compatible API”，站
+    # 上没有能直接在浏览器里用的工具界面，只有注册、买 credits、建
+    # API key、调 API，另有 Codex 插件与 MCP 接入——同 DataXAPI、
+    # Sublyx 口径，纯 API 平台一律拦；已混入本轮热点榜；只拦这一条
+    "https://sinogate.ai",
     # 2026-12-10 23:07 CST 轮自查补封（精确链接，不封域名）——
     # Haven（havenweb.org 根地址）是自托管私人博客 + 订阅阅读器：
     # 实测页上明写“free for you to run on your own server”“run it

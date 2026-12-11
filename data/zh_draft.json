@@ -857,6 +857,12 @@
     "zh_oneliner": "每天追踪买家向 AI 提的问题：打开当天的回答，看它引用了哪些页面，改站之后再对比引用变化，摸清品牌在 AI 答案里的曝光。",
     "zh_title": "AI Ranking Pro：B2B 品牌的 AI 搜索可见度追踪"
   },
+  "https://airap.io": {
+    "en_oneliner": "Turn an idea into an original 48kHz rap song, custom beat, or lip-sync music video, with one free song a day via check-in.",
+    "en_title": "Airap",
+    "zh_oneliner": "输入想法就能生成 48kHz 的原创说唱歌曲、伴奏和对口型音乐视频，每天签到可免费做一首歌。",
+    "zh_title": "Airap：AI 说唱生成器"
+  },
   "https://airapper.ai": {
     "en_oneliner": "Turn any topic into an AI rap song and video — lyrics, vocals and visuals included, diss tracks too.",
     "en_title": "AI Rapper",
@@ -3628,6 +3634,12 @@
     "en_title": "Craoli – describe the job you want in one sentence, it finds real postings",
     "zh_oneliner": "用一句话说清想找的工作，Craoli 直接返回真实在招的岗位，不用再到各大招聘站来回翻找。",
     "zh_title": "Craoli：一句话描述想找的工作，它帮你找到真实招聘"
+  },
+  "https://create0.ai": {
+    "en_oneliner": "Turn one photo into a viral AI trend video, with image generation, motion transfer, and video effects — new accounts get 2 free credits.",
+    "en_title": "Create0",
+    "zh_oneliner": "一张照片就能做出病毒式 AI 短视频，还能生成图片、做动作迁移和视频特效，新账号送 2 个免费额度。",
+    "zh_title": "Create0：AI 照片视频创作室"
   },
   "https://creatide.ai": {
     "en_oneliner": "One account unlocks 20+ top AI models for video, images and music in a single studio — try the same prompt across models and keep the best take.",
@@ -20992,6 +21004,12 @@
     "en_title": "Verse Engine – open a 3D scene in your browser",
     "zh_oneliner": "上传 GLB、FBX 等 3D 文件，几分钟后拿到一个任何设备都能打开的分享链接，小文件还能只在本地浏览器里直接看。",
     "zh_title": "Verse Engine：把 3D 场景变成浏览器链接"
+  },
+  "https://versionsofyou.org": {
+    "en_oneliner": "Upload one photo of yourself and get AI versions of you in 19 styles — action figure, cartoon, anime and more — with 3 free generations every month.",
+    "en_title": "Versions of You – AI versions of you in 19 styles from one photo",
+    "zh_oneliner": "上传一张自己的照片，几秒钟生成手办、卡通、动漫等 19 种风格的分身照，每月送 3 次免费生成。",
+    "zh_title": "Versions of You：19 种风格的 AI 分身照"
   },
   "https://verto.elyxis.vercel.app": {
     "en_oneliner": "Convert audio and video formats right in your browser — files never leave your device and there's no size limit.",
