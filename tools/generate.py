@@ -174,6 +174,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-12 01:07 CST 轮自查补封：browser.open 实测确认——
+    # SearchCon（searchcon.co）：托管 MCP 连接器，把 Search Console/
+    # GA4/Bing 数据接进 Claude、ChatGPT 等 AI 应用里问，网站本身
+    # 没有能直接用的工具界面，按纯 API/MCP 平台口径拦；
+    # The Repo Dude（therepodude.com）：自述是按任务整理的 GitHub
+    # 开源项目目录（independent directory of GitHub projects），
+    # 只能浏览比较仓库条目，按“不收目录页”拦；两条均已混入本轮
+    # 热点榜
+    "searchcon.co",
+    "therepodude.com",
     # 2026-12-11 20:07 CST 轮自查补封：browser.open 实测确认——
     # LinkStone（linkstone.org）：站外 SEO 外链代做服务（人工 guest
     # posts、niche edits、digital PR，按条付费下单），首页库存搜索只是

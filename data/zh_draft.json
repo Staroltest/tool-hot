@@ -2447,6 +2447,12 @@
     "zh_oneliner": "记下读了什么、读了多少的读书追踪器，帮你把阅读习惯一点点养起来。",
     "zh_title": "Bookella：读书打卡追踪器"
   },
+  "https://bookkeepingconverter.com": {
+    "en_oneliner": "Convert bank statement PDFs into Excel, CSV, QBO, Xero and 38+ bookkeeping formats locally in your browser, with no upload and automatic opening-to-closing balance checks.",
+    "en_title": "BookkeepingConverter: Bank Statement Converter",
+    "zh_oneliner": "在浏览器本地把银行 PDF 对账单转成 Excel、CSV、QBO、Xero 等 38 多种记账格式，文件不上传，还自动核对期初到期末余额。",
+    "zh_title": "BookkeepingConverter：银行对账单转换器"
+  },
   "https://boostmails.com": {
     "en_oneliner": "Bring emails from multiple brands on Resend into one inbox so you can manage them in a single place.",
     "en_title": "BoostMails",
@@ -15083,6 +15089,12 @@
     "zh_oneliner": "为协作、生产力与知识共享做的搜索引擎：网页、人员、文件与知识一次搜全，工作区还支持 SSO 与多因素认证。",
     "zh_title": "Niah：协作搜索，一处找全"
   },
+  "https://nicelyseated.com": {
+    "en_oneliner": "Import your guest list, set who sits together and who stays apart, and auto-seat a wedding, event or classroom, with no signup to start.",
+    "en_title": "Nicely Seated: Seating Chart Generator",
+    "zh_oneliner": "导入宾客名单、设好谁同桌谁分开的规则，就能自动排好婚礼、活动或教室的座位，不用注册就能开始。",
+    "zh_title": "Nicely Seated：座位表生成器"
+  },
   "https://nicescribe.com": {
     "en_oneliner": "Transcribe audio and video with word-level sync to the original recording, in 99 languages.",
     "en_title": "Show HN: NiceScribe – Word-synced audio/video transcription (99 languages)",
@@ -22144,6 +22156,12 @@
     "en_title": "WhenTools: Instant Tools That Run in Your Browser",
     "zh_oneliner": "一堆不用安装、点开就能用的浏览器小工具，改文本格式、练脑力、计时都能顺手做。",
     "zh_title": "WhenTools：浏览器里即开即用的小工具合集"
+  },
+  "https://whentoscorp.com": {
+    "en_oneliner": "Pick your state, enter profit and a reasonable salary, and see in real time whether switching a US LLC to an S-Corp pays off, including the tax traps in California, New York City and Washington, D.C. No signup.",
+    "en_title": "When to S-Corp: LLC vs. S-Corp Break-Even Calculator",
+    "zh_oneliner": "选州、填利润和合理工资，实时算出美国 LLC 转 S-Corp 是否划算，连加州、纽约市、华盛顿特区的税务坑都算进去，不用注册。",
+    "zh_title": "When to S-Corp：LLC 与 S-Corp 盈亏平衡计算器"
   },
   "https://wheretoretire.app": {
     "en_oneliner": "Enter your savings, age and country and a map shows where your money could last a lifetime, with lifestyle and pension assumptions you can tune.",
