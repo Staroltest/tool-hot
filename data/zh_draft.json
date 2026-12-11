@@ -1895,6 +1895,12 @@
     "zh_oneliner": "扫一下美国食品的条码，就能对照欧盟禁令，看看里面的成分在欧洲是不是被禁了。",
     "zh_title": "BannedWhere：扫美国食品条码，看欧洲禁了什么"
   },
+  "https://banyanwealthgraph.com/check": {
+    "en_oneliner": "Upload an Apollo, Clay, or Grata CSV, or search a Florida company or DBA directly, to flag stealth private-equity ownership; the first 25 checks are free.",
+    "en_title": "BANYAN: Florida Business Check",
+    "zh_oneliner": "上传 Apollo、Clay 或 Grata 导出的 CSV，或直接搜佛罗里达公司与 DBA，就能筛出隐形私募控股的商家，前 25 家免费核查。",
+    "zh_title": "BANYAN：佛罗里达企业核查工具"
+  },
   "https://baron.by.dai.studio": {
     "en_oneliner": "A WebGL flight simulator with procedurally generated terrain from a seed — hop in and fly over endless landscapes in your browser.",
     "en_title": "WebGL Flight Simulator with seed generated terrain",
@@ -19522,6 +19528,12 @@
     "en_title": "Systemap: architecture you can play",
     "zh_oneliner": "画好架构图，按下播放：数据流、认证、请求路径都动起来给你看。",
     "zh_title": "Systemap：架构图动起来"
+  },
+  "https://t9xt.com": {
+    "en_oneliner": "Paste text or upload a PDF or DOCX to tell human writing from AI-assisted and AI-generated work, with an eye on humanized rewrites too; 5,000 words are free.",
+    "en_title": "t9xt: AI Text Detector",
+    "zh_oneliner": "粘贴文本或上传 PDF、DOCX，就能区分真人写作、AI 辅助与 AI 生成，连改写润色过的稿子也试图识破，免费额度 5,000 词。",
+    "zh_title": "t9xt：AI 文本检测器"
   },
   "https://tabbyml.github.io/weight-space-playground": {
     "en_oneliner": "Watch weight-space programming in action in your browser, powered by WebGPU.",
