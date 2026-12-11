@@ -12401,6 +12401,12 @@
     "zh_oneliner": "一套纯 CSS 实现的 Palm OS 界面复刻，打开网页就能体验经典掌上电脑的操作界面。",
     "zh_title": "PalmOS.css：用 CSS 忠实还原 Palm OS 界面"
   },
+  "https://joinallez.com/app/?from=hn": {
+    "en_oneliner": "Track daily routines and goal completion in the browser, share boards with friends for accountability, and keep checking in even offline.",
+    "en_title": "Allez: Offline-First Routine Tracker with Shared Boards",
+    "zh_oneliner": "在浏览器里记录日常习惯与目标完成度，可与朋友共享看板互相督促，离线也能继续打卡。",
+    "zh_title": "Allez：离线优先的习惯追踪与共享看板"
+  },
   "https://jon.bo/posts/outdoor-computing-101": {
     "en_oneliner": "A beginner's guide to taking your computing outdoors, from gear choices to the real-world experience.",
     "en_title": "Outdoor Computing 101",
