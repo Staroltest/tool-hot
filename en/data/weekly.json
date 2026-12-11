@@ -5,8 +5,8 @@
  "date": "December 12, 2026",
  "date_iso": "2026-12-12",
  "issue": 5,
- "generated_at": "2026-12-11T17:27:09.590216+00:00",
- "summary": "693 items collected in the past 7 days, 10 picks (AI Tools 7, Data Tools 1, Design Tools 1, Open Source Tools 1). Headline: AI Baby Generator.",
+ "generated_at": "2026-12-11T22:08:03.092614+00:00",
+ "summary": "692 items collected in the past 7 days, 10 picks (AI Tools 7, Data Tools 1, Design Tools 1, Productivity Tools 1). Headline: AI Baby Generator.",
  "items": [
   {
    "id": "b6c024c867863e66428a3256bb5f91a3e7a6a45a",
@@ -29,9 +29,9 @@
    "reason": "Covers Tools and AI · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 75.8,
-   "prev_rank": 10,
-   "prev_hot_score": 76.0
+   "hot_score": 72.6,
+   "prev_rank": 16,
+   "prev_hot_score": 72.9
   },
   {
    "id": "f51eb01197340ec4b572cd623ff9e2bc63f0cfdf",
@@ -54,9 +54,9 @@
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 75.8,
-   "prev_rank": 11,
-   "prev_hot_score": 76.0
+   "hot_score": 72.6,
+   "prev_rank": 17,
+   "prev_hot_score": 72.9
   },
   {
    "id": "2801738c59598a77138bd0bbfe73cfac5369e2b8",
@@ -79,9 +79,9 @@
    "reason": "Covers Tools and AI · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 77.3,
-   "prev_rank": 8,
-   "prev_hot_score": 77.5
+   "hot_score": 74.0,
+   "prev_rank": 13,
+   "prev_hot_score": 74.3
   },
   {
    "id": "497ebbd47111f1400ada1e5e7e1a9a2a5da84561",
@@ -104,127 +104,9 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 78.9,
-   "prev_rank": 4,
-   "prev_hot_score": 79.1
-  },
-  {
-   "id": "d4b48dfd8f3f67c7fe28bbabf78a39d7816b8a7a",
-   "title": "Vibe Kids",
-   "link": "https://vibekids.io/?ref=producthunt",
-   "source": "Product Hunt",
-   "source_id": "producthunt",
-   "published": "2026-12-10T20:23:41+00:00",
-   "en_title": "Vibe Kids: AI Coding Studio for Kids",
-   "en_oneliner": "Kids aged 5 to 12 describe a game and an AI helper builds it with them, teaching ideas like variables and loops along the way.",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T1",
-   "tags": [
-    "AI"
-   ],
-   "score": 85,
-   "reason": "Official source · Covers AI · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 69.9,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "9f50751335e53240c55ab6a1cb1c3c85b88b592f",
-   "title": "Behavly",
-   "link": "https://behavly.io/?ref=producthunt",
-   "source": "Product Hunt",
-   "source_id": "producthunt",
-   "published": "2026-12-10T17:40:36+00:00",
-   "en_title": "Behavly: Agentic Analytics and Lifecycle Email for SaaS",
-   "en_oneliner": "An agentic analytics and lifecycle email platform for SaaS teams, bringing user-behavior insight and automated outreach into one web workspace.",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T1",
-   "tags": [
-    "AI"
-   ],
-   "score": 85,
-   "reason": "Official source · Covers AI · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 68.1,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "35a244b5f2ed48e769b11ee41e18d788ab74b717",
-   "title": "Fine Voice",
-   "link": "https://finevoice.org",
-   "source": "MakerHunt",
-   "source_id": "makerhunt",
-   "published": "2026-12-11T11:33:54.423000+00:00",
-   "en_title": "Fine Voice: Online AI Voice Generator",
-   "en_oneliner": "Try it right in your browser with no signup: turn text into lifelike speech, clone a voice instantly, or design your own, with 120 characters per generation on the free plan.",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T2",
-   "tags": [
-    "AI",
-    "Free"
-   ],
-   "score": 85,
-   "reason": "Covers AI and Free · Published within 6 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 80.5,
-   "prev_rank": 3,
-   "prev_hot_score": 80.7
-  },
-  {
-   "id": "557207897a8619d000c76ed48773e698d5cfe020",
-   "title": "Show HN: Read YouTube lectures as articles, illustrated with the right images",
-   "link": "https://ytdistill.hrideshmg.com",
-   "source": "Hacker News Show",
-   "source_id": "hn-show",
-   "published": "2026-12-11T14:22:11+00:00",
-   "en_title": "Read YouTube Lectures as Illustrated Articles",
-   "en_oneliner": "Turn a YouTube lecture video into an article with fitting images, so you can absorb the content fast when there is no time to watch.",
-   "category": "design",
-   "category_label": "Design Tools",
-   "tier": "T2",
-   "tags": [
-    "Tools",
-    "Tutorial"
-   ],
-   "score": 85,
-   "reason": "Covers Tools and Tutorial · Published within 6 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 82.6,
-   "prev_rank": 2,
-   "prev_hot_score": 82.8
-  },
-  {
-   "id": "e0e346489b8230e28dac0dd3a6d8eb70e9464425",
-   "title": "Show HN: Free tool that estimates real motorway range for EVs",
-   "link": "https://wattfar.com",
-   "source": "Hacker News Show",
-   "source_id": "hn-show",
-   "published": "2026-12-11T15:06:48+00:00",
-   "en_title": "Wattfar: Estimate Your EV's Real Motorway Range",
-   "en_oneliner": "Estimate an EV's real motorway range from speed, temperature, wind and load, so you know how far it will actually go before you set off.",
-   "category": "opensource",
-   "category_label": "Open Source Tools",
-   "tier": "T2",
-   "tags": [
-    "Tools",
-    "Free"
-   ],
-   "score": 85,
-   "reason": "Covers Tools and Free · Published within 6 hours",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 83.2,
-   "prev_rank": 1,
-   "prev_hot_score": 83.4
+   "hot_score": 75.5,
+   "prev_rank": 9,
+   "prev_hot_score": 75.9
   },
   {
    "id": "daa1517b8d4626bc10234daa0c898425f3724235",
@@ -247,7 +129,127 @@
    "reason": "Covers Tools and AI · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.2,
+   "hot_score": 55.8,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "f8576ca3cf38ce8e33e148d5dcb5d278a5bf9122",
+   "title": "AI Anime Generator",
+   "link": "https://ai-anime-generator.io",
+   "source": "MakerHunt",
+   "source_id": "makerhunt",
+   "published": "2026-12-11T01:18:28.248000+00:00",
+   "en_title": "AI Anime Generator",
+   "en_oneliner": "Describe a character or upload a photo and get anime portraits, turnarounds and reference sheets — 3 free images a day.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers AI and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 65.9,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "5e8cc5b27b1589680b0a6f2e4bf33368d7da3895",
+   "title": "Grid Maker",
+   "link": "https://gridy.app",
+   "source": "MakerHunt",
+   "source_id": "makerhunt",
+   "published": "2026-12-11T05:07:06.239000+00:00",
+   "en_title": "Grid Maker",
+   "en_oneliner": "Overlay a calibrated square drawing grid on any reference photo right in your browser, so you can copy proportions cell by cell — plus image splitting, poster tiling, and printable grid paper.",
+   "category": "design",
+   "category_label": "Design Tools",
+   "tier": "T2",
+   "tags": [
+    "Tools",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers Tools and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.3,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "f6c9cdd9ad179a5b668edfc4f90cfc5e4050eda1",
+   "title": "AI SEO Audits",
+   "link": "https://aiseoaudits.com",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T06:53:43+00:00",
+   "en_title": "AI SEO Audits: AI Crawler Visibility Check",
+   "en_oneliner": "A free audit of whether AI crawlers can find, read and cite your site's content.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers AI and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 69.4,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "8d48401acb7ac8573eb0088c954d950a6c947445",
+   "title": "Al Noor Quran",
+   "link": "https://www.alnoortuition.com/alquran",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T09:26:56+00:00",
+   "en_title": "Al Noor Quran: Online Quran Learning",
+   "en_oneliner": "Read, listen to recitation, and practice memorization in the browser, with Urdu and English translations and no download.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers AI and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 71.1,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "5260df7418ad97ba20fb2a05feda22d8880a384b",
+   "title": "VSF Workflow Savings Calculator",
+   "link": "https://vsfcapitalstructuring.com/workflow-savings-calculator",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T09:26:56+00:00",
+   "en_title": "VSF Workflow Savings Calculator",
+   "en_oneliner": "Estimate how many staff hours a recurring task could free each year and what that time is worth.",
+   "category": "productivity",
+   "category_label": "Productivity Tools",
+   "tier": "T2",
+   "tags": [
+    "Free",
+    "Workflow"
+   ],
+   "score": 80,
+   "reason": "Covers Free and Workflow · Published within 24 hours",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 71.1,
    "prev_rank": null,
    "prev_hot_score": null
   }

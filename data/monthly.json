@@ -5,8 +5,8 @@
  "date": "2026年12月12日",
  "date_iso": "2026-12-12",
  "issue": 2,
- "generated_at": "2026-12-11T17:27:09.590216+00:00",
- "summary": "过去 30 天共收录 2734 条动态，精选 10 条（AI 工具 7 条、数据工具 1 条、设计工具 1 条、开源工具 1 条）。头条：AI Baby Generator 未来宝宝照片生成器。",
+ "generated_at": "2026-12-11T22:08:03.092614+00:00",
+ "summary": "过去 30 天共收录 2741 条动态，精选 10 条（AI 工具 7 条、数据工具 1 条、设计工具 1 条、效率工具 1 条）。头条：AI Baby Generator 未来宝宝照片生成器。",
  "items": [
   {
    "id": "b6c024c867863e66428a3256bb5f91a3e7a6a45a",
@@ -29,9 +29,9 @@
    "reason": "涉及工具与AI · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 75.8,
-   "prev_rank": 10,
-   "prev_hot_score": 76.0
+   "hot_score": 72.6,
+   "prev_rank": 16,
+   "prev_hot_score": 72.9
   },
   {
    "id": "f51eb01197340ec4b572cd623ff9e2bc63f0cfdf",
@@ -54,9 +54,9 @@
    "reason": "涉及AI与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 75.8,
-   "prev_rank": 11,
-   "prev_hot_score": 76.0
+   "hot_score": 72.6,
+   "prev_rank": 17,
+   "prev_hot_score": 72.9
   },
   {
    "id": "2801738c59598a77138bd0bbfe73cfac5369e2b8",
@@ -79,9 +79,9 @@
    "reason": "涉及工具与AI · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 77.3,
-   "prev_rank": 8,
-   "prev_hot_score": 77.5
+   "hot_score": 74.0,
+   "prev_rank": 13,
+   "prev_hot_score": 74.3
   },
   {
    "id": "497ebbd47111f1400ada1e5e7e1a9a2a5da84561",
@@ -104,127 +104,9 @@
    "reason": "涉及工具与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 78.9,
-   "prev_rank": 4,
-   "prev_hot_score": 79.1
-  },
-  {
-   "id": "d4b48dfd8f3f67c7fe28bbabf78a39d7816b8a7a",
-   "title": "Vibe Kids",
-   "link": "https://vibekids.io/?ref=producthunt",
-   "source": "Product Hunt",
-   "source_id": "producthunt",
-   "published": "2026-12-10T20:23:41+00:00",
-   "zh_title": "Vibe Kids：儿童 AI 编程工作室",
-   "zh_oneliner": "5 到 12 岁的孩子说一句话就能让 AI 帮忙做出游戏，还能在做的过程中学变量、循环这些编程概念。",
-   "category": "ai",
-   "category_label": "AI 工具",
-   "tier": "T1",
-   "tags": [
-    "AI"
-   ],
-   "score": 85,
-   "reason": "官方来源 · 涉及AI · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 69.9,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "9f50751335e53240c55ab6a1cb1c3c85b88b592f",
-   "title": "Behavly",
-   "link": "https://behavly.io/?ref=producthunt",
-   "source": "Product Hunt",
-   "source_id": "producthunt",
-   "published": "2026-12-10T17:40:36+00:00",
-   "zh_title": "Behavly：SaaS 智能分析与生命周期邮件",
-   "zh_oneliner": "面向 SaaS 团队的智能分析与生命周期邮件平台，把用户行为洞察和自动触达放在同一个网页里。",
-   "category": "ai",
-   "category_label": "AI 工具",
-   "tier": "T1",
-   "tags": [
-    "AI"
-   ],
-   "score": 85,
-   "reason": "官方来源 · 涉及AI · 24 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 68.1,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "35a244b5f2ed48e769b11ee41e18d788ab74b717",
-   "title": "Fine Voice",
-   "link": "https://finevoice.org",
-   "source": "MakerHunt",
-   "source_id": "makerhunt",
-   "published": "2026-12-11T11:33:54.423000+00:00",
-   "zh_title": "Fine Voice：在线 AI 语音生成器",
-   "zh_oneliner": "不用注册就能在浏览器里试：输入文字生成拟真语音，还能即时克隆声音或自己设计音色，免费版每次可生成 120 个字符。",
-   "category": "ai",
-   "category_label": "AI 工具",
-   "tier": "T2",
-   "tags": [
-    "AI",
-    "free"
-   ],
-   "score": 85,
-   "reason": "涉及AI与free · 6 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 80.5,
-   "prev_rank": 3,
-   "prev_hot_score": 80.7
-  },
-  {
-   "id": "557207897a8619d000c76ed48773e698d5cfe020",
-   "title": "Show HN: Read YouTube lectures as articles, illustrated with the right images",
-   "link": "https://ytdistill.hrideshmg.com",
-   "source": "Hacker News Show",
-   "source_id": "hn-show",
-   "published": "2026-12-11T14:22:11+00:00",
-   "zh_title": "把 YouTube 讲座读成配图文章",
-   "zh_oneliner": "把 YouTube 讲座视频转成带恰当配图的文章来读，适合没时间看完整视频时快速吸收内容。",
-   "category": "design",
-   "category_label": "设计工具",
-   "tier": "T2",
-   "tags": [
-    "工具",
-    "教程"
-   ],
-   "score": 85,
-   "reason": "涉及工具与教程 · 6 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 82.6,
-   "prev_rank": 2,
-   "prev_hot_score": 82.8
-  },
-  {
-   "id": "e0e346489b8230e28dac0dd3a6d8eb70e9464425",
-   "title": "Show HN: Free tool that estimates real motorway range for EVs",
-   "link": "https://wattfar.com",
-   "source": "Hacker News Show",
-   "source_id": "hn-show",
-   "published": "2026-12-11T15:06:48+00:00",
-   "zh_title": "Wattfar：估算电动车高速真实续航",
-   "zh_oneliner": "按车速、气温、风力、载重等条件估算电动车在高速上的真实续航，出发前先算清楚能跑多远。",
-   "category": "opensource",
-   "category_label": "开源工具",
-   "tier": "T2",
-   "tags": [
-    "工具",
-    "free"
-   ],
-   "score": 85,
-   "reason": "涉及工具与free · 6 小时内发布",
-   "is_new": true,
-   "trend": "same",
-   "hot_score": 83.2,
-   "prev_rank": 1,
-   "prev_hot_score": 83.4
+   "hot_score": 75.5,
+   "prev_rank": 9,
+   "prev_hot_score": 75.9
   },
   {
    "id": "daa1517b8d4626bc10234daa0c898425f3724235",
@@ -247,7 +129,127 @@
    "reason": "涉及工具与AI · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 58.2,
+   "hot_score": 55.8,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "f8576ca3cf38ce8e33e148d5dcb5d278a5bf9122",
+   "title": "AI Anime Generator",
+   "link": "https://ai-anime-generator.io",
+   "source": "MakerHunt",
+   "source_id": "makerhunt",
+   "published": "2026-12-11T01:18:28.248000+00:00",
+   "zh_title": "AI Anime Generator：AI 动漫角色生成器",
+   "zh_oneliner": "写一句话或上传照片，AI 就生成动漫角色立绘、转身图和设定表，每天可免费试 3 张。",
+   "category": "ai",
+   "category_label": "AI 工具",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "free"
+   ],
+   "score": 80,
+   "reason": "涉及AI与free · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 65.9,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "5e8cc5b27b1589680b0a6f2e4bf33368d7da3895",
+   "title": "Grid Maker",
+   "link": "https://gridy.app",
+   "source": "MakerHunt",
+   "source_id": "makerhunt",
+   "published": "2026-12-11T05:07:06.239000+00:00",
+   "zh_title": "Grid Maker 绘图网格工具",
+   "zh_oneliner": "给参考照片叠加可校准的方形绘图网格，照片全程只在本地浏览器里处理，帮你一格一格画准比例，还能切图、拼海报、打印网格纸。",
+   "category": "design",
+   "category_label": "设计工具",
+   "tier": "T2",
+   "tags": [
+    "工具",
+    "free"
+   ],
+   "score": 80,
+   "reason": "涉及工具与free · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 68.3,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "f6c9cdd9ad179a5b668edfc4f90cfc5e4050eda1",
+   "title": "AI SEO Audits",
+   "link": "https://aiseoaudits.com",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T06:53:43+00:00",
+   "zh_title": "AI SEO Audits：AI 爬虫可见性检查",
+   "zh_oneliner": "免费检查 AI 爬虫能不能找到、读懂并引用你的网站内容。",
+   "category": "ai",
+   "category_label": "AI 工具",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "free"
+   ],
+   "score": 80,
+   "reason": "涉及AI与free · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 69.4,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "8d48401acb7ac8573eb0088c954d950a6c947445",
+   "title": "Al Noor Quran",
+   "link": "https://www.alnoortuition.com/alquran",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T09:26:56+00:00",
+   "zh_title": "Al Noor Quran：在线古兰经学习",
+   "zh_oneliner": "在浏览器里读经文、听诵读并练习背诵，附乌尔都语和英文翻译，无需下载。",
+   "category": "ai",
+   "category_label": "AI 工具",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "free"
+   ],
+   "score": 80,
+   "reason": "涉及AI与free · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 71.1,
+   "prev_rank": null,
+   "prev_hot_score": null
+  },
+  {
+   "id": "5260df7418ad97ba20fb2a05feda22d8880a384b",
+   "title": "VSF Workflow Savings Calculator",
+   "link": "https://vsfcapitalstructuring.com/workflow-savings-calculator",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-11T09:26:56+00:00",
+   "zh_title": "VSF 工作流节省计算器",
+   "zh_oneliner": "估算重复任务每年能省下多少工时，以及这些时间折合的人力价值。",
+   "category": "productivity",
+   "category_label": "效率工具",
+   "tier": "T2",
+   "tags": [
+    "free",
+    "工作流"
+   ],
+   "score": 80,
+   "reason": "涉及free与工作流 · 24 小时内发布",
+   "is_new": false,
+   "trend": "same",
+   "hot_score": 71.1,
    "prev_rank": null,
    "prev_hot_score": null
   }
