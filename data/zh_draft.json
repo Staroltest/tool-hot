@@ -14117,6 +14117,12 @@
     "zh_oneliner": "给线上 AI 智能体写一次规则，它会在合适的步骤自动获得该看的上下文，还能衡量每条规则到底有没有帮上忙。",
     "zh_title": "Mirrors：给生产环境 AI 智能体做上下文编排的工具"
   },
+  "https://miso-one.com": {
+    "en_oneliner": "Type some text, pick a voice, and turn it into speech right in your browser — you can try a short clip for free without signing in.",
+    "en_title": "Miso One: Online Text to Speech",
+    "zh_oneliner": "输入文字、挑一个声音，就能在浏览器里把文字合成语音，未登录也能免费试一小段。",
+    "zh_title": "Miso One：在线文字转语音"
+  },
   "https://mixstudio.ai": {
     "en_oneliner": "An AI creative studio for images, video and music, handling multimedia creation all on one page.",
     "en_title": "MixStudio",
@@ -14524,6 +14530,12 @@
     "en_title": "Nano Banana 3 AI Image Generator",
     "zh_oneliner": "输入一句话就用 Nano Banana 3 生成 1K 图片，方形、竖版、宽幅任选，预览满意再下载。",
     "zh_title": "Nano Banana 3 AI 图像生成器"
+  },
+  "https://nanobananai.pro": {
+    "en_oneliner": "Describe an idea or upload a reference photo to generate and edit images right in your browser, with clean, readable text in the results.",
+    "en_title": "Nano Banana: AI Image Generator and Photo Editor",
+    "zh_oneliner": "输入文字描述或上传参考图，就能在浏览器里生成和修改图片，图里的文字也能渲染得清清楚楚。",
+    "zh_title": "Nano Banana：AI 生图与照片编辑"
   },
   "https://napizotools.com": {
     "en_oneliner": "13 free tools for images, PDFs, AI and text — no sign-up, everything runs right in your browser.",
