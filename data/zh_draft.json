@@ -1739,6 +1739,12 @@
     "zh_oneliner": "一键给 TikTok、Reels、Shorts 生成逐词弹出、卡拉 OK 或表情字幕，网页上直接做，也能接进 Premiere Pro 和 After Effects。",
     "zh_title": "AutoCaptions：一键给短视频加逐词动画字幕"
   },
+  "https://autonomous-ventures-production.up.railway.app/calculator": {
+    "en_oneliner": "Estimate current support labour costs and possible automation savings before buying an AI helpdesk.",
+    "en_title": "SupportCost: Support Cost Calculator",
+    "zh_oneliner": "在买 AI 客服系统前，先估算现有客服人力成本和自动化可能省下的钱。",
+    "zh_title": "SupportCost 客服成本计算器"
+  },
   "https://auxiliarymemory.com/2026/11/15/how-i-remember-the-byrds": {
     "en_oneliner": "A piece of reminiscence about The Byrds, the 1960s rock band, as the author remembers them.",
     "en_title": "How I Remember the Byrds",
@@ -3239,6 +3245,12 @@
     "zh_oneliner": "接保洁项目前先算一算：报多少价能中标、做下来能赚多少，免费在线算，不用注册。",
     "zh_title": "CleanTract：商业保洁投标与利润计算器"
   },
+  "https://cleanvoice.app": {
+    "en_oneliner": "Remove background noise from recordings online so voices in interviews, podcasts, and video sound clearer.",
+    "en_title": "Clean Voice: AI Noise Removal",
+    "zh_oneliner": "在线去掉录音里的背景噪音，让访谈、播客和视频里的人声更清晰。",
+    "zh_title": "Clean Voice AI 降噪"
+  },
   "https://clientish.co": {
     "en_oneliner": "An all-in-one client management workspace for agencies and freelancers — clients, projects, billing and support in one place with a client portal.",
     "en_title": "Clientish",
@@ -4066,6 +4078,12 @@
     "en_title": "The End of the Hard-Coded GUI",
     "zh_oneliner": "界面不用再一行行硬编码了，这篇聊了 AI 正在如何改变图形界面的构建方式。",
     "zh_title": "硬编码图形界面的终结"
+  },
+  "https://dealcodes.net/guides/funnel-builder-pricing": {
+    "en_oneliner": "Compare what ClickFunnels monthly and annual billing would each cost over your expected period of use.",
+    "en_title": "DealCodes ClickFunnels Cost Calculator",
+    "zh_oneliner": "对比 ClickFunnels 按月与按年付费在预计使用期内各要花多少钱。",
+    "zh_title": "DealCodes ClickFunnels 成本计算器"
   },
   "https://dealcopia.com": {
     "en_oneliner": "Free shopping calculators and editable trip budgets.",
@@ -11639,6 +11657,12 @@
     "zh_oneliner": "浏览器里的 AI 创作工作台，图片视频都能生成，还能让静态照片动起来，每天也有免费小工具可以试用。",
     "zh_title": "HubVanta：AI 图片与视频生成工作台"
   },
+  "https://hudsentech.com/tools/website-cost-calculator": {
+    "en_oneliner": "Answer four questions for a ballpark price range for a website or web app project.",
+    "en_title": "Hudsen Website Cost Calculator",
+    "zh_oneliner": "回答四个问题，估算一个网站或 Web 应用项目的大致价格区间。",
+    "zh_title": "Hudsen 网站成本计算器"
+  },
   "https://huggingface.co/drmhse/nano-edge-tts": {
     "en_oneliner": "A lightweight Kokoro-based text-to-speech model running at 70x realtime, try it on Hugging Face.",
     "en_title": "Show HN: Nano-Edge-TTS – 70x realtime, Lightweight Kokoro-based TTS model",
@@ -11837,6 +11861,12 @@
     "zh_oneliner": "一个工作台里调用 GPT Image、Nano Banana、Kling、Veo 等 24 个模型，生图生视频都能比着来。",
     "zh_title": "image.cooking：AI 图片视频生成"
   },
+  "https://image2image.app": {
+    "en_oneliner": "Restyle photos, transform visuals, and generate consistent variations with AI, right in the browser.",
+    "en_title": "Image2Image: AI Image Restyling",
+    "zh_oneliner": "在浏览器里用 AI 给照片换风格、做重绘和生成一致的变体。",
+    "zh_title": "Image2Image AI 图片重绘"
+  },
   "https://image3d.io": {
     "en_oneliner": "Upload a photo and get a 3D model online in seconds, with live material previews and export in common formats.",
     "en_title": "Image3D",
@@ -12028,6 +12058,12 @@
     "en_title": "Member-Governed AI Inference Cooperative",
     "zh_oneliner": "Inference Coop 想把 AI 推理做成合作社：由成员共同拥有、共同治理，而不是由一家公司说了算。",
     "zh_title": "成员共治的 AI 推理合作社"
+  },
+  "https://infinityboost.site/music-marketing-budget-calculator": {
+    "en_oneliner": "Split a music ad budget across Spotify, YouTube, and Meta, with daily and weekly amounts for each.",
+    "en_title": "InfinityBoost Music Marketing Budget Calculator",
+    "zh_oneliner": "把音乐广告预算分到 Spotify、YouTube 和 Meta，并拆出每日与每周金额。",
+    "zh_title": "InfinityBoost 音乐推广预算计算器"
   },
   "https://infrathrone.xyz/?ref=producthunt": {
     "en_oneliner": "Fix 300+ real production outages in live DevOps labs.",
@@ -12562,6 +12598,12 @@
     "en_title": "Kerox",
     "zh_oneliner": "在浏览器里调用 Seedance、Seedream、Wan 等多个模型生成图片和视频，不用装软件，网页端或 API 都能用。",
     "zh_title": "Kerox：多模型 AI 图片视频生成器"
+  },
+  "https://kestrelwear.com/tools/moq-timeline-planner": {
+    "en_oneliner": "Work back from an arrival date to plan clothing order quantities, size splits, and production milestone dates.",
+    "en_title": "Kestrel Clothing MOQ & Timeline Planner",
+    "zh_oneliner": "从到货日倒推服装订单的件数、尺码分配和生产各节点日期。",
+    "zh_title": "Kestrel 服装订单量与排期规划"
   },
   "https://kettle.tools/riemann-hypothesis-explorer": {
     "en_oneliner": "Browse the 17-million-line Lean formalization of the Riemann Hypothesis in your browser, searching definitions and tracing proof structure.",
@@ -15473,6 +15515,12 @@
     "zh_oneliner": "浏览器里的逻辑谜题合集，数织、桥、数独、四方、数连全都有，每日谜题免费无广告免注册，还有教程和提示。",
     "zh_title": "Orbitlet：浏览器逻辑谜题合集"
   },
+  "https://orbitsim.fr/pages/travel-lab": {
+    "en_oneliner": "Estimate trip data use, compare roaming with eSIM costs, and check whether your phone supports eSIM, in French.",
+    "en_title": "OrbitSIM Travel Lab: Trip Data Planner",
+    "zh_oneliner": "出行前估算流量用量、对比漫游与 eSIM 成本，还能查手机是否支持 eSIM，界面为法语。",
+    "zh_title": "OrbitSIM Travel Lab：出行流量规划工具"
+  },
   "https://orelon.ai": {
     "en_oneliner": "Turn text or images into cinematic videos with director-style camera control and style presets, ready for social and marketing use.",
     "en_title": "Orelon: AI Cinematic Video Generator",
@@ -16072,6 +16120,12 @@
     "en_title": "Show HN: My fav movies spine generator",
     "zh_oneliner": "输入喜欢的电影名字，就能生成一排像书架上书脊一样的电影海报墙，把你的片单变成一张可以分享的视觉收藏。",
     "zh_title": "PickMovies：把喜欢的电影排成一排书脊"
+  },
+  "https://piclala.com/tools/pixel-art-upscaler": {
+    "en_oneliner": "Enlarge pixel art 2x to 8x while keeping crisp pixel edges and the original colours.",
+    "en_title": "Piclala Pixel Art Upscaler",
+    "zh_oneliner": "把像素画放大 2 到 8 倍，保住硬朗的像素边缘和原有颜色。",
+    "zh_title": "Piclala 像素画放大工具"
   },
   "https://picnext.ai/?ref=smollaunch": {
     "en_oneliner": "Turns a product photo or link into AI product images, short videos and ad creatives ready for listings and campaigns.",
@@ -21575,6 +21629,12 @@
     "zh_oneliner": "对比显卡、估算本地跑大模型要多少显存，买卡或下载模型之前先算清楚能装下哪个。",
     "zh_title": "VRAMGlass：本地大模型显存估算器"
   },
+  "https://vsfcapitalstructuring.com/workflow-savings-calculator": {
+    "en_oneliner": "Estimate how many staff hours a recurring task could free each year and what that time is worth.",
+    "en_title": "VSF Workflow Savings Calculator",
+    "zh_oneliner": "估算重复任务每年能省下多少工时，以及这些时间折合的人力价值。",
+    "zh_title": "VSF 工作流节省计算器"
+  },
   "https://vst.run": {
     "en_oneliner": "Load VST/CLAP instruments and effects right in the browser — no DAW install needed.",
     "en_title": "Play with VST/CLAP Instruments and Effects in the Browser",
@@ -22288,6 +22348,12 @@
     "en_title": "AIUndetectable",
     "zh_oneliner": "把 AI 味重的草稿改写成自然口吻，数字、链接、引用原样保留，改丢的地方会标出来提醒你，每天免费 300 词。",
     "zh_title": "AIUndetectable：AI 文本改写得像人写的"
+  },
+  "https://www.alnoortuition.com/alquran": {
+    "en_oneliner": "Read, listen to recitation, and practice memorization in the browser, with Urdu and English translations and no download.",
+    "en_title": "Al Noor Quran: Online Quran Learning",
+    "zh_oneliner": "在浏览器里读经文、听诵读并练习背诵，附乌尔都语和英文翻译，无需下载。",
+    "zh_title": "Al Noor Quran：在线古兰经学习"
   },
   "https://www.alphascope.app": {
     "en_oneliner": "An AI-powered trading assistant for prediction markets.",
@@ -23873,6 +23939,12 @@
     "zh_oneliner": "上传手绘草图或 PDF，几秒生成可编辑的 2D 平面图和 3D 漫游，带真实尺寸网格与规范检查，浏览器里免费起草。",
     "zh_title": "PlanCaliber：手绘草图转 2D/3D 平面图"
   },
+  "https://www.plusuidesign.com/ascii-art-generator-online": {
+    "en_oneliner": "Turn an image into ASCII art with adjustable width, character sets, and dithering.",
+    "en_title": "Plus UI Image to ASCII Art",
+    "zh_oneliner": "把图片转成 ASCII 字符画，可调宽度、字符集和抖动效果。",
+    "zh_title": "Plus UI 图片转 ASCII 字符画"
+  },
   "https://www.pnnl.gov/news-media/scientists-capture-first-molecular-level-images-water-reorganization-during-reaction": {
     "en_oneliner": "Scientists captured the first molecular-level images of water reorganizing during a reaction — a new window into how water behaves.",
     "en_title": "First Molecular-Level Images of Water Reorganization During a Reaction",
@@ -24484,6 +24556,12 @@
     "en_title": "ReleasePad",
     "zh_oneliner": "自动为你的产品写好更新日志，点一下发布就能上线。",
     "zh_title": "ReleasePad 更新日志生成器"
+  },
+  "https://www.reliefgeek.com/replay": {
+    "en_oneliner": "Read an IRS account transcript or compare two copies for the same tax year to see what changed.",
+    "en_title": "ReliefGeek Replay: IRS Transcript Comparison",
+    "zh_oneliner": "读取 IRS 账户记录，或把同一税年的两份记录对照，看哪些条目变了。",
+    "zh_title": "ReliefGeek Replay 税务记录对照"
   },
   "https://www.remindly.com": {
     "en_oneliner": "A notes app with reminders built in, so you can jot things down and set a nudge in the same place, on Mac, iOS and the web.",
@@ -25210,6 +25288,12 @@
     "en_title": "Web2Labs Studio",
     "zh_oneliner": "从语音录音里快速找到值得剪成短片的片段，帮创作者省下翻录音的时间。",
     "zh_title": "Web2Labs Studio"
+  },
+  "https://www.web2labs.com/tools/title-analyzer": {
+    "en_oneliner": "Score a video title before publishing for hook, clarity, and curiosity, with alternative wordings to try.",
+    "en_title": "Web2Labs Title Analyzer",
+    "zh_oneliner": "发布前给视频标题打分，看看钩子、清晰度和好奇心够不够，并给出可替换的说法。",
+    "zh_title": "Web2Labs 标题分析器"
   },
   "https://www.web8.io": {
     "en_oneliner": "A website builder the author built from scratch — put pages together in the browser without writing code.",

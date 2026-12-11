@@ -3555,6 +3555,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 15:37 CST 轮自查补封（精确链接，不封域名）——
+    # Word Relay（hitgames.io/games/word-relay）是每日单词阶梯纯游戏：
+    # 每次改一个字母凑成四字母词，从起始词走到目标词，没有任何工具
+    # 属性，按“纯游戏不算工具，一律拦”拦；已混入本轮热点榜；只拦
+    # 这一条，hitgames.io 其他页不受影响
+    "https://hitgames.io/games/word-relay",
     # 2026-12-11 15:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 41 条中 6 条语义泄漏，browser.open 逐条实测确认，
     # 离线验过全库 9,069 条，每条仅命中自身，0 误伤：
