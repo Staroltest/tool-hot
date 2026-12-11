@@ -8693,6 +8693,12 @@
     "zh_oneliner": "一行一行给简介文字换上优雅花体，复制就能用。",
     "zh_title": "EleganceFonts 花体字工具"
   },
+  "https://elevenai.app": {
+    "en_oneliner": "Paste a script, pick a voice, and generate natural AI voiceovers in the browser, with multilingual versions and voice cloning for videos, podcasts and courses.",
+    "en_title": "Eleven AI: multilingual AI voiceover studio",
+    "zh_oneliner": "粘贴文案、挑一个声音，就能在浏览器里生成自然的 AI 配音，还支持多语言版本和声音克隆，适合视频、播客与课程旁白。",
+    "zh_title": "Eleven AI：多语言 AI 配音工作室"
+  },
   "https://eli.thegreenplace.net/2009/03/14/some-problems-of-recursive-descent-parsers": {
     "en_oneliner": "A classic write-up on the common problems with recursive descent parsers — worth revisiting if you build parsers or compilers.",
     "en_title": "Some problems of recursive descent parsers",
