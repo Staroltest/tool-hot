@@ -2159,6 +2159,12 @@
     "zh_oneliner": "贴一段文档、定好选项，模型按概率告诉你每个答案有多可信，还能在页面上直接试玩。",
     "zh_title": "Zuse：27 种欧洲语言的决策模型"
   },
+  "https://binos.enzom.dev": {
+    "en_oneliner": "Manage remote SQLite databases in native browser tabs, with URL-addressable databases, tables, and queries.",
+    "en_title": "Binos: SQL GUI for Remote SQLite",
+    "zh_oneliner": "在浏览器里用原生标签页管理远程 SQLite 数据库，库、表和查询都能用网址直达。",
+    "zh_title": "Binos：远程 SQLite 的 SQL 图形界面"
+  },
   "https://birdspeech.mitpit.com": {
     "en_oneliner": "Upload a voice clip or speak into the mic and hear it sung back as birdsong, with pitch, timbre and trill controls.",
     "en_title": "BirdSpeech: Turn Your Voice into Birdsong",
