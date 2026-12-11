@@ -14663,6 +14663,12 @@
     "zh_oneliner": "交互式 3D 人体肌肉图谱，点一块肌肉就能看到练它的动作，健身查动作很直观。",
     "zh_title": "Muscle.fyi：3D 肌肉图谱，点开看每块肌肉对应的训练动作"
   },
+  "https://museai.pro": {
+    "en_oneliner": "Describe what you need in words to generate music, ambient soundscapes and audio effects in your browser, tweak the style, mood and length, then export it ready to use.",
+    "en_title": "Muse AI: An AI Music Studio in Your Browser",
+    "zh_oneliner": "在浏览器里用文字描述生成音乐、氛围音景和音效素材，还能调整风格、情绪与长度后直接导出使用。",
+    "zh_title": "Muse AI：浏览器里的 AI 音乐创作台"
+  },
   "https://music.rorz.io/stretch": {
     "en_oneliner": "Drop in an audio file and stretch it with the PaulStretch algorithm into ethereal soundscapes — tweak a few knobs and export production-ready WAV.",
     "en_title": "Show HN: PaulStretch Editor",
