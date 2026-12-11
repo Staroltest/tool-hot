@@ -3555,6 +3555,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 16:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到条目中 5 条语义泄漏，browser.open 逐条实测确认：
+    # Nitrobase（nitrobase.app）是自托管 PaaS/BaaS 控制面板，须在
+    # 自己的 VPS 上 curl 安装脚本部署 Supabase 等，按“不收自托管/
+    # 下载安装类”拦；SKYWALL（bittrbyte.com）是 OS 级数字限制技术
+    # 的专利授权招商页，点开没有任何能直接用的工具；Koyal TTS
+    # （plivo.com/text-to-speech）是语音智能体 TTS API 页，只能听
+    # 预置样例，自己输入文字“即将开放”，须注册拿 API key，按
+    # “纯 API 平台”拦；Brandfetch for ChatGPT 是 ChatGPT 插件安装
+    # 页（Install plugin），不是独立的工具网站；Claude Explore
+    # （claude.ai/explore）是 Claude 作品画廊/发现页，浏览器实测
+    # 只有精选、分类与合集列表，页面本身没有可直接用的工具界面，
+    # 按“不收目录页”拦（只拦这一条，claude.ai 其他页不受影响）
+    "https://claude.ai/explore?ref=producthunt",
+    "https://nitrobase.app/?ref=producthunt",
+    "https://www.bittrbyte.com/?ref=producthunt",
+    "https://www.plivo.com/text-to-speech/?ref=producthunt",
+    "https://chatgpt.com/plugins/plugin_asdk_app_6afbfd0f8db481918024b631e7ac2bc7?ref=producthunt",
     # 2026-12-11 15:37 CST 轮自查补封（精确链接，不封域名）——
     # Word Relay（hitgames.io/games/word-relay）是每日单词阶梯纯游戏：
     # 每次改一个字母凑成四字母词，从起始词走到目标词，没有任何工具

@@ -10355,6 +10355,12 @@
     "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
     "zh_title": "GitHub Wrapped 2026"
   },
+  "https://github-wrapped-red.vercel.app": {
+    "en_oneliner": "Enter any GitHub username to turn a year of contributions into a playable year-in-review story.",
+    "en_title": "GitHub Wrapped: A Year on GitHub as a Playable Story",
+    "zh_oneliner": "输入任意 GitHub 用户名，就能把他这一年的贡献做成可以一步步播放的年度回顾故事。",
+    "zh_title": "GitHub Wrapped：把一年的 GitHub 变成故事"
+  },
   "https://github.com/AltharIDE/althar": {
     "en_oneliner": "An open-source IDE where AI agents review each other's work — for readers curious about multi-agent development workflows.",
     "en_title": "Show HN: Althar – an open-source IDE where agents review each other's work",
@@ -12586,6 +12592,12 @@
     "en_title": "I built a free interactive atlas of India (500 BCE to today) with Claude Code",
     "zh_oneliner": "拖动时间轴穿越 2500 年印度历史，帝国更迭、旅程与事件都标在同一张互动地图上，点开就能逛。",
     "zh_title": "Bharat Itihaas：2500 年印度历史互动地图"
+  },
+  "https://kdpfit.com": {
+    "en_oneliner": "Work out the cover size and spine width for an Amazon KDP paperback from its page count and paper type, so uploads don't bounce on dimensions.",
+    "en_title": "KDPFit: KDP Cover Size and Spine Width Calculator",
+    "zh_oneliner": "按页数和纸张规格算出 Amazon KDP 平装书的封面尺寸与书脊宽度，免得上传时被尺寸卡住。",
+    "zh_title": "KDPFit：KDP 封面尺寸与书脊宽度计算器"
   },
   "https://keen.cloud": {
     "en_oneliner": "Bring risks, controls and evidence into one web workspace to keep your ISMS organised, with a free 30-day demo instance to try first.",
@@ -15316,6 +15328,12 @@
     "en_title": "OneKDP: AI Book and KDP Cover Generator",
     "zh_oneliner": "AI 生成图书内页和 KDP 封面，附免费的 KDP 计算器和手动编辑工具。",
     "zh_title": "OneKDP：AI 图书与 KDP 封面生成"
+  },
+  "https://onepard.com": {
+    "en_oneliner": "Add a chat entry point to your site so visitors can get things done by talking instead of hunting for buttons.",
+    "en_title": "Onepard: Let Visitors Use Your Website Through Chat",
+    "zh_oneliner": "给网站加一个聊天入口，访客不用自己找按钮，靠对话就能完成站内操作。",
+    "zh_title": "Onepard：让访客用聊天操作你的网站"
   },
   "https://onepostcloud.com": {
     "en_oneliner": "An AI social media autopilot for small businesses: automatic posting to 30 platforms, with AI images, videos, and captions.",
@@ -19253,6 +19271,12 @@
     "zh_oneliner": "估算澳洲土地分割的费用，政府配套费、测量费和工程费分州列清楚。",
     "zh_title": "SubdivideCost：澳洲土地分割成本估算"
   },
+  "https://subspool.com": {
+    "en_oneliner": "Upload a clip and let AI generate captions, or import an SRT/VTT file, tweak the style, and export an MP4 with subtitles burned in.",
+    "en_title": "SubSpool: Add Subtitles to Video Online",
+    "zh_oneliner": "上传视频就能让 AI 自动生成字幕，也能导入 SRT/VTT 修改样式，最后导出烧录好字幕的 MP4。",
+    "zh_title": "SubSpool：在线给视频加字幕"
+  },
   "https://subtitlegenerator.app": {
     "en_oneliner": "Generate subtitles for your videos automatically, saving the line-by-line transcription work, ready to attach to your video.",
     "en_title": "SubtitleGenerator",
@@ -20381,6 +20405,12 @@
     "zh_oneliner": "用你自己的文风翻译整本书，还能证明作者身份。",
     "zh_title": "Transept AI：图书翻译与作者认证工具"
   },
+  "https://translatormax.com": {
+    "en_oneliner": "Translate instantly across more than 60 languages without signing up, with over a hundred extra text tools like Morse code and ASCII art converters.",
+    "en_title": "Translator Max: AI Translation Across 60+ Languages",
+    "zh_oneliner": "不用注册就能在 60 多种语言之间即时翻译，还附带摩斯电码、ASCII 艺术等一百多个文字转换小工具。",
+    "zh_title": "Translator Max：60 多种语言 AI 翻译"
+  },
   "https://transparentgifmaker.online": {
     "en_oneliner": "Strip the background from an animated GIF frame by frame and get a transparent animation ready to use.",
     "en_title": "TransparentGIFMaker: Remove GIF Backgrounds Frame by Frame",
@@ -21310,6 +21340,12 @@
     "en_title": "vibeaha",
     "zh_oneliner": "一个点子进，多个 AI 模型出：图片与视频一站式 AI 生成。",
     "zh_title": "vibeaha：多模型 AI 图片视频生成器"
+  },
+  "https://vibekids.io/?ref=producthunt": {
+    "en_oneliner": "Kids aged 5 to 12 describe a game and an AI helper builds it with them, teaching ideas like variables and loops along the way.",
+    "en_title": "Vibe Kids: AI Coding Studio for Kids",
+    "zh_oneliner": "5 到 12 岁的孩子说一句话就能让 AI 帮忙做出游戏，还能在做的过程中学变量、循环这些编程概念。",
+    "zh_title": "Vibe Kids：儿童 AI 编程工作室"
   },
   "https://vibesmatrix.com": {
     "en_oneliner": "Turns a tangled life decision into a clear comparison — free, no sign-up, right in the browser.",
@@ -23974,6 +24010,12 @@
     "en_title": "PortalKinetic",
     "zh_oneliner": "把脑子里转个不停的未完成事项倒出来，60 秒快速整理后只留一个下一步：开始做、暂存，还是就此打住。",
     "zh_title": "PortalKinetic：两分钟清空脑子"
+  },
+  "https://www.presenterra.earth": {
+    "en_oneliner": "Build slides on a live map with text, photos and data layers like GPX, and the camera flies to each place as you present.",
+    "en_title": "Presenterra: Map-Based Presentations",
+    "zh_oneliner": "在真实地图上加幻灯片、文字、照片和 GPX 等数据层，演示时镜头直接飞到下一个地点。",
+    "zh_title": "Presenterra：地图演示文稿工具"
   },
   "https://www.printready3d.com": {
     "en_oneliner": "An AI STL generator: text or photo to print-ready STL and 3MF files.",
