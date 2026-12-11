@@ -19685,6 +19685,12 @@
     "zh_oneliner": "输入你住的地方，看看当地股市这些年的回报表现，用地图直观呈现。",
     "zh_title": "Tickerhood：按居住地查看股市回报"
   },
+  "https://tickerstat.com": {
+    "en_oneliner": "Filter stocks by AI-powered value estimates and compare companies' financials side by side, so you can quickly spot candidates worth a closer look.",
+    "en_title": "TickerStat",
+    "zh_oneliner": "按 AI 估值筛选股票，并排对比各家公司的财务数据，快速找到值得深入研究的标的。",
+    "zh_title": "TickerStat：AI 选股与财报对比"
+  },
   "https://tickertown.ai/?ref=smollaunch": {
     "en_oneliner": "A pixel-art stock market simulator — trade for fun, lose nothing.",
     "en_title": "TickerTown: pixel-art stock market simulator",
