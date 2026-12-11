@@ -3555,6 +3555,27 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-11 15:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 41 条中 6 条语义泄漏，browser.open 逐条实测确认，
+    # 离线验过全库 9,069 条，每条仅命中自身，0 误伤：
+    # Nero AI for PC（pcai.nero.com）是 PC 桌面图片/视频放大软件
+    # 售卖页（Buy Now），点开没有浏览器工具，按“不收下载安装类”拦；
+    # DereScan（derescan.com）是 16 题动漫 dere 类型性格测评，
+    # 站方自述“personality quiz made for fun”，不是工具；
+    # Where To Submit（wheretosubmit.org）是 1,885 个外链/发布站点
+    # 目录，按“不收目录页”拦；
+    # VezAPI（vezapi.com）是纯 API 平台（建 key、发请求调模型），
+    # 没有浏览器工具界面，同 SinoGate 口径拦；
+    # Unsettled Questions（sophia.forth.ink）是哲学问题/故事/书单
+    # 阅读内容站，不是工具（forth.ink 其他子域工具不受影响）；
+    # Quoteseason（quoteseason.com）是雇主医保计划续保线索数据订阅
+    # （月费名单 + 电话），同 Motor Carrier Leads 口径按售卖页拦
+    "https://pcai.nero.com",
+    "https://derescan.com",
+    "https://wheretosubmit.org",
+    "https://vezapi.com",
+    "https://sophia.forth.ink",
+    "https://quoteseason.com",
     # 2026-12-11 10:37 CST 轮自查补封（精确链接，不封域名）——
     # SinoGate（sinogate.ai）是中国大模型 API 网关：站方自述“One API,
     # high-speed access”“Call through the OpenAI-compatible API”，站
