@@ -12503,6 +12503,12 @@
     "zh_oneliner": "传一张照片，AI 就把它变成一段 15 秒竖屏说唱视频，还能顺带比较配乐、配音与画面工具。",
     "zh_title": "JME Freestyle AI：一张照片生成说唱短视频"
   },
+  "https://jobbit.uk": {
+    "en_oneliner": "Describe the job in plain language and AI agents build apps, run automations, create documents, and research sources right in your browser, without switching between products.",
+    "en_title": "Jobbit: AI Agent Workspace",
+    "zh_oneliner": "把需求说清楚，AI 智能体就在浏览器里帮你做应用、跑自动化、写文档和做调研，不用在多个产品间来回切换。",
+    "zh_title": "Jobbit：AI 智能体工作台"
+  },
   "https://jobseveryhour.com": {
     "en_oneliner": "A free job search engine that reads open roles every hour straight from employers' own hiring systems — closed jobs disappear at the next read.",
     "en_title": "Jobs Every Hour: job search, refreshed hourly",

@@ -3581,6 +3581,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 05:07 CST 轮自查补封（精确链接，不封域名）——
+    # Redhook's Revenge II（redhook.specr.net）是 1993 年 DOS 海盗
+    # 问答棋盘游戏的官方续作，页面自述为 trivia board game，
+    # 在浏览器里用 DOSBox 直接玩，属纯游戏、不是能直接用的工具，
+    # 按“纯游戏不算工具”口径一律拦；本轮已混入热点榜第 2 位
+    "https://redhook.specr.net",
     # 2026-12-12 03:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 4 条中 3 条语义泄漏，实测确认：
     # HeadStart（headstart.decoupled.cam/announcement）是 Windows/
