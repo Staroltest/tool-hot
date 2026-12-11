@@ -3064,6 +3064,18 @@ BLOCKED_DOMAINS = {
     # 没有点开就能用的工具，按“不是工具网站”拦；离线验过全库 8772 条，
     # 仅命中本条，0 误伤
     "staticbox.co",
+    # 2026-12-11 03:37 CST 轮自查补封：热点榜混入两条纯游戏，browser.open
+    # 实测确认——
+    # Modak Online（modakmmo.com）：浏览器 MMORPG（首页韩文“모닥 온라인”，
+    # “게임을 불러오는 중입니다…”加载游戏、“게임 시작”开始游戏），纯游戏按
+    # 游戏口径一律拦；标题门同步加 mmorpg 规则；离线验过全库 9007 条，
+    # 仅命中本条，0 误伤
+    "modakmmo.com",
+    "www.modakmmo.com",
+    # Lingey Ping（lingey-ping.vercel.app）：浏览器里荡巨型竹秋千的模拟
+    # 玩具（“Hold Space to swing higher”），只能玩、没有完成任务的工具
+    # 功能，纯游戏按游戏口径一律拦
+    "lingey-ping.vercel.app",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -7188,6 +7200,12 @@ _TITLE_BLOCK_RES = [
         # （Wipeout 风格迷你赛车、TEB RUN 街机赛车、Paper Sky Rally），0 误伤；
         # 链接门同步封 paperskyrally.com）
         r"\bracer\b",
+        # “mmorpg”（如“Show HN: Browser MMORPG on Go and SQLite”）：大型
+        # 多人在线角色扮演游戏就是纯游戏，网页工具标题里不会出现
+        # （2026-12-11 03:37 CST 轮：Modak Online 浏览器 MMORPG 混入
+        # 热点榜；离线验过全库 9007 条在库条目，只拦这一条，0 误伤；
+        # 链接门同步封 modakmmo.com）
+        r"\bmmorpg\b",
         # “backgammon”（如“Show HN: A free browser backgammon club,
         # gnubg's net under the hood”）：西洋双陆棋就是棋类游戏，网页工具
         # 标题里不会出现

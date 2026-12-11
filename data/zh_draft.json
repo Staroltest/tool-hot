@@ -19709,6 +19709,12 @@
     "zh_oneliner": "一整套在浏览器里直接用的 DIY 与木工计算器，边输边出带实时示意图的尺寸结果，不用安装、数据不出本地。",
     "zh_title": "TidyUse：浏览器本地的 DIY 与木工计算器"
   },
+  "https://tiktoktranscript.net": {
+    "en_oneliner": "Paste a public TikTok link and get a full timestamped transcript, handy for searching, quoting and archiving.",
+    "en_title": "TikTok Transcript – timestamped transcript of a public TikTok link",
+    "zh_oneliner": "贴一个公开 TikTok 链接，就能拿到带时间戳的完整文字稿，方便查词、引用和存档。",
+    "zh_title": "TikTok Transcript：公开 TikTok 链接一键出带时间戳文稿"
+  },
   "https://tile.runmucom.com": {
     "en_oneliner": "Enter your room measurements and it works out how many tiles and whole boxes you need, with waste allowance and a shopping list you can export.",
     "en_title": "TilePilot",
@@ -20176,6 +20182,12 @@
     "en_title": "Trigger.dev: Agent observability",
     "zh_oneliner": "智能体跑挂了能看到是哪一步出的错，修好后还能重放那次运行。",
     "zh_title": "Trigger.dev：智能体运行可观测"
+  },
+  "https://tripmap.vn/en": {
+    "en_oneliner": "Explore Vietnam's attractions, stays and food on a map and plan your trip as you browse.",
+    "en_title": "Tripmap Vietnam",
+    "zh_oneliner": "在地图上逛越南的景点、住宿和美食，行程边看边规划。",
+    "zh_title": "Tripmap 越南旅行地图"
   },
   "https://tripps.io/?ref=producthunt": {
     "en_oneliner": "Plan a group trip with a single link — itinerary and stays sorted together, no account needed for anyone.",
