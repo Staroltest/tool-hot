@@ -13793,6 +13793,12 @@
     "zh_oneliner": "在浏览器里直接打开并渲染 Markdown 文件，不用装编辑器，读文档、看排版都方便。",
     "zh_title": "Markdown File Viewer：在线看 Markdown 文件"
   },
+  "https://markdowntoolsonline.com/markdown-to-pdf": {
+    "en_oneliner": "Turn Markdown into a PDF with no signup, with manual page breaks, an automatic table of contents and page numbers for clean document exports.",
+    "en_title": "Markdown to PDF with Page Breaks, TOC and Page Numbers",
+    "zh_oneliner": "不用注册就能把 Markdown 转成 PDF，支持手动分页、自动生成目录和页码，适合整理文档直接导出。",
+    "zh_title": "Markdown 转 PDF：带分页、目录与页码"
+  },
   "https://marketstory.com": {
     "en_oneliner": "Know when the story on a stock changes, and why: it reads what 2,000+ investors post on YouTube and X, flags every narrative shift with the quotes that drove it, and gives each stock a bull-and-bear page.",
     "en_title": "MarketStory",
@@ -15322,6 +15328,12 @@
     "en_title": "Show HN: Omnistew – 3D multiplayer RTS written in Rust, playable in a browser",
     "zh_oneliner": "用 Rust 写的 3D 多人即时战略游戏，直接在浏览器里开局对战，不用下载安装。",
     "zh_title": "Omnistew：浏览器里就能玩的 3D 多人即时战略游戏"
+  },
+  "https://omogleai.com": {
+    "en_oneliner": "Upload a front-facing photo and AI scores it PSL-style across six facial measurements, with analysis running locally in your browser so the photo never leaves your device.",
+    "en_title": "Omogle: AI Face Rating",
+    "zh_oneliner": "上传一张正面照，AI 按六项面部测量给出 PSL 风格评分，分析全程在浏览器本地完成，照片不离开设备。",
+    "zh_title": "Omogle：AI 面部评分"
   },
   "https://onedreamvideo.com": {
     "en_oneliner": "Upload a photo or type a prompt and the MAGI-2 model turns it into a 1080p dance video with sound, in 12 trending styles.",
