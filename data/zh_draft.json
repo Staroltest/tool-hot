@@ -113,6 +113,12 @@
     "zh_oneliner": "算调用大模型 API 要花多少钱，覆盖 452 个模型，还附带按日期记录的价格变动历史，方便比价。",
     "zh_title": "LLM API 成本计算器：452 个模型的价格历史"
   },
+  "https://3dconverter.org": {
+    "en_oneliner": "Open and convert STL, OBJ, GLB and other 3D models locally in your browser, preview before downloading, with no uploads or account needed.",
+    "en_title": "3D Converter: convert 3D models in your browser",
+    "zh_oneliner": "在浏览器本地打开并转换 STL、OBJ、GLB 等 3D 模型，先预览再下载，文件不上传、不用注册。",
+    "zh_title": "3D Converter：浏览器里的 3D 模型转换器"
+  },
   "https://3dfile.app": {
     "en_oneliner": "Open and view 3D models right in the browser, and convert between formats — no modelling software needed.",
     "en_title": "3dfile – free online 3D model viewer and converter",
@@ -12083,6 +12089,12 @@
     "zh_oneliner": "一个可视化网站，显示任意地点的时间、精确天气和日照情况。",
     "zh_title": "imahora：看任意地点的时间、天气和日光"
   },
+  "https://img2threejs.org": {
+    "en_oneliner": "Upload a reference image, preview the AI-rebuilt textured 3D model in your browser, and export a Three.js component package ready to drop into a site.",
+    "en_title": "img2threejs: turn an image into a Three.js 3D component",
+    "zh_oneliner": "上传一张参考图，在浏览器里预览 AI 重建的带纹理 3D 模型，再导出可直接放进网站的 Three.js 组件包。",
+    "zh_title": "img2threejs：图片生成 Three.js 3D 组件"
+  },
   "https://img2video.pro": {
     "en_oneliner": "Turn a single photo into a cinematic AI video — pay per clip, no subscription.",
     "en_title": "img2video.pro – turn one photo into a cinematic AI video",
@@ -14681,6 +14693,12 @@
     "zh_oneliner": "在浏览器里用文字描述生成音乐、氛围音景和音效素材，还能调整风格、情绪与长度后直接导出使用。",
     "zh_title": "Muse AI：浏览器里的 AI 音乐创作台"
   },
+  "https://musemate.ai": {
+    "en_oneliner": "Built for independent musicians: upload your own song to generate a music video, plus a Spotify Canvas loop, album cover and press photos.",
+    "en_title": "MuseMate: AI music video generator",
+    "zh_oneliner": "为独立音乐人而做：上传自己的歌曲，自动生成音乐视频，还能一并产出 Spotify Canvas 循环、专辑封面和宣传照。",
+    "zh_title": "MuseMate：AI 音乐视频生成器"
+  },
   "https://music.rorz.io/stretch": {
     "en_oneliner": "Drop in an audio file and stretch it with the PaulStretch algorithm into ethereal soundscapes — tweak a few knobs and export production-ready WAV.",
     "en_title": "Show HN: PaulStretch Editor",
@@ -16066,6 +16084,12 @@
     "en_title": "PendingDelete.net: Pending Delete Domains and Drop Times",
     "zh_oneliner": "每天更新的待删除域名清单，附删除日期、域名年龄、历史记录与外链数据，帮你发现值得抢注的过期域名。",
     "zh_title": "PendingDelete.net：待删除域名与释放时间清单"
+  },
+  "https://penmightier.com": {
+    "en_oneliner": "An online practice tool for fiction writers who write by hand, using disciplined repetition to sharpen their craft.",
+    "en_title": "PenMightier: deliberate practice for fiction writers",
+    "zh_oneliner": "给坚持真人创作的小说作者的在线练习工具，用规律的重复训练打磨虚构写作手感。",
+    "zh_title": "PenMightier：小说写作刻意练习"
   },
   "https://pentestlynx.com": {
     "en_oneliner": "AI-powered penetration testing that attacks your web apps and APIs like a human tester, proving every finding with replayed exploits and fix guidance.",

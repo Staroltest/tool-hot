@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-12 06:37 CST 轮自查补封：标题自述确认——
+    # Cut-the-grass（cut-the-grass.pages.dev）：免费多人增量游戏，
+    # 纯游戏不算工具，按游戏口径拦；已混入本轮热点榜。只封该子域名，
+    # 不影响 pages.dev 上其他工具站
+    "cut-the-grass.pages.dev",
     # 2026-12-12 01:07 CST 轮自查补封：browser.open 实测确认——
     # SearchCon（searchcon.co）：托管 MCP 连接器，把 Search Console/
     # GA4/Bing 数据接进 Claude、ChatGPT 等 AI 应用里问，网站本身
