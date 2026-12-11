@@ -10865,6 +10865,12 @@
     "zh_oneliner": "用 AI 生成 2D 游戏用的像素小人精灵图与动画。",
     "zh_title": "Gridize 像素画生成"
   },
+  "https://gridy.app": {
+    "en_oneliner": "Overlay a calibrated square drawing grid on any reference photo right in your browser, so you can copy proportions cell by cell — plus image splitting, poster tiling, and printable grid paper.",
+    "en_title": "Grid Maker",
+    "zh_oneliner": "给参考照片叠加可校准的方形绘图网格，照片全程只在本地浏览器里处理，帮你一格一格画准比例，还能切图、拼海报、打印网格纸。",
+    "zh_title": "Grid Maker 绘图网格工具"
+  },
   "https://grokvideomaker.com": {
     "en_oneliner": "Turn a one-line idea into a voiced, multi-shot AI video with cinematic 2K quality, right in the browser.",
     "en_title": "Grok Video Maker",
@@ -11422,6 +11428,12 @@
     "en_title": "HomeMathLab: Home Project Calculators",
     "zh_oneliner": "地板、油漆、混凝土、屋顶用量一个个算清楚，公式和损耗都公开在页面上，照着买就不会多跑一趟建材店。",
     "zh_title": "HomeMathLab：装修前先算清材料账"
+  },
+  "https://homeworkhelper.io": {
+    "en_oneliner": "Paste a homework question or a photo of it and get a step-by-step solution with clean formulas, plus guided hints and a checker that audits your own working.",
+    "en_title": "Homework Helper",
+    "zh_oneliner": "贴上作业题或拍张照片，就能得到带公式的分步详解，还能只给提示不给答案，或帮你逐行检查自己的解题步骤哪里出错。",
+    "zh_title": "Homework Helper AI 作业助手"
   },
   "https://hookchecker.com": {
     "en_oneliner": "Upload a vertical short-video draft and it scores the opening second by second, showing where viewers drop off and how to fix the hook.",
@@ -22018,6 +22030,12 @@
     "en_title": "Dawn of the Super Agent",
     "zh_oneliner": "Agno 团队的一篇展望，聊下一代“超级智能体”会是什么样子。",
     "zh_title": "超级智能体时代来了"
+  },
+  "https://www.aibabygenerator.io": {
+    "en_oneliner": "Upload photos of Mom and Dad and let AI blend their features into a portrait of your future baby, previewed as a newborn, at one year, or at three years old.",
+    "en_title": "AI Baby Generator",
+    "zh_oneliner": "上传爸爸妈妈的照片，AI 融合两人的五官生成未来宝宝的写真照，新生儿、一岁、三岁三个阶段都能预览。",
+    "zh_title": "AI Baby Generator 未来宝宝照片生成器"
   },
   "https://www.aichatvault.com": {
     "en_oneliner": "AI support agents for your website that answer questions, look up orders and capture leads.",
