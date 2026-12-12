@@ -3667,6 +3667,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 07:37 CST 轮自查补封（精确链接，不封域名）——
+    # SimAnyCity（lusob.github.io/simanycity/sim.html）标题自述
+    # “SimCity-style game on real OpenStreetMap cities”，是在真实
+    # 城市地图上玩的城市模拟纯游戏，没有工具属性，按游戏口径
+    # 一律拦；本轮新到已混入热点榜第 10 条；只拦这一条链接，
+    # lusob.github.io 其他页不受影响；标题门同步加 “-style game”
+    # 规则（离线验过全库 9483 条，命中 3 条全是纯游戏，0 误伤）
+    "https://lusob.github.io/simanycity/sim.html",
     # 2026-12-13 05:07 CST 轮自查补封（精确链接，不封域名）——
     # Nakama UI（nakama.level09.com）是海盗漫画风 UI 组件套件，
     # 用法是把 nakama.css / nakama.js 复制进自己项目，站上只是
@@ -7817,6 +7825,13 @@ def title_gate(*titles):
         # Revisited（HN 站内帖）、enduser.fun（LLM 猜答案游戏）、
         # Daily Game Online（游戏站），全是纯游戏，0 误伤）
         if re.search(r"\bdaily\s+game\b", low):
+            return False, "game_title"
+        # “-style game”（如“SimCity-style game on real OpenStreetMap
+        # cities”“Wordle-style game”“GTA-style game”）：以某游戏为
+        # 模板的纯游戏自述，按游戏口径一律拦；须在豁免之前拦
+        # （2026-12-13 07:37 CST 轮：SimAnyCity 已进热点榜第 10 条；
+        # 离线验过全库 9483 条，命中 3 条全是纯游戏，0 误伤）
+        if re.search(r"\b\w+-style\s+game\b", low):
             return False, "game_title"
         # "clicker game(s)"（如"Free idle clicker games you can play in
         # your browser"）：放置点击类纯游戏站，按游戏口径一律拦；与
