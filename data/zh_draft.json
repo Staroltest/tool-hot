@@ -15875,6 +15875,12 @@
     "zh_oneliner": "用文字提示或最多三张参考图生成视频，可选模型、时长、分辨率和画幅，在网页里完成整套创作流程。",
     "zh_title": "Omni Video：AI 视频生成器"
   },
+  "https://omni-voice.app": {
+    "en_oneliner": "Paste a script and choose a voice to generate multilingual narration with tone and pacing controls in your browser, ready for video editing.",
+    "en_title": "Omni Voice: Multilingual AI Voiceover and Text-to-Speech",
+    "zh_oneliner": "粘贴文稿、挑选声音，在浏览器里生成带语气和节奏控制的多语言旁白，直接用于视频剪辑。",
+    "zh_title": "Omni Voice：多语言 AI 配音与文字转语音"
+  },
   "https://omnistew.io": {
     "en_oneliner": "A 3D multiplayer real-time strategy game written in Rust that runs right in your browser — no download, just open and play.",
     "en_title": "Show HN: Omnistew – 3D multiplayer RTS written in Rust, playable in a browser",
