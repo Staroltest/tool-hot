@@ -17153,6 +17153,12 @@
     "zh_oneliner": "隐私合规自动化的在线工具，帮产品把隐私文书和合规事项打理得井井有条。",
     "zh_title": "Privacyboard：隐私合规自动搞定"
   },
+  "https://privacycmp.com": {
+    "en_oneliner": "Enter your domains, page count and monthly traffic to compare what Cookiebot, Usercentrics, iubenda and other consent platforms charge by subpage or pageview, free with no signup.",
+    "en_title": "PrivacyCMP: Work Out What a Consent Platform Really Costs by Subpages and Pageviews",
+    "zh_oneliner": "填入域名数、页面数和月流量，对比 Cookiebot、Usercentrics、iubenda 等同意管理平台按子页面或浏览量计价的月成本，免费不用注册。",
+    "zh_title": "PrivacyCMP：按子页面与浏览量算清同意管理平台的真实价格"
+  },
   "https://privyfile.org": {
     "en_oneliner": "Inspect and strip metadata from images, PDFs and documents in your browser, without uploading files.",
     "en_title": "PrivyFile",
@@ -26752,6 +26758,12 @@
     "en_title": "Show HN: JA4 Fingerprinting: Why One Digest Can Cover User-Agents",
     "zh_oneliner": "JA4 指纹用一个摘要概括 TLS 握手特征，文章解释它为什么能把多个 User-Agent 归到同一个指纹之下。",
     "zh_title": "Show HN：JA4 指纹，为什么一个摘要能覆盖多种 User-Agent"
+  },
+  "https://zonbielikesinging.github.io/test-one.github.io/table-cleaner": {
+    "en_oneliner": "Paste a messy CSV, TSV or Markdown table into the browser to trim spaces, normalize dates and amounts, and remove duplicate rows locally, then export clean CSV or Excel with nothing uploaded.",
+    "en_title": "Local Table & CSV Cleaner: A Zero-Upload Table Cleaner That Runs Locally",
+    "zh_oneliner": "把乱糟糟的 CSV、TSV 或 Markdown 表格粘进浏览器，本地去空格、统一日期和金额格式、去重，再导出干净的 CSV 或 Excel 文件，数据不上传。",
+    "zh_title": "Local Table & CSV Cleaner：零上传的本地表格清理器"
   },
   "https://zoneoftools.com/tools/invoice-generator": {
     "en_oneliner": "Create clean, professional invoices online for free — add your business, client, items, pricing, and tax, and download a polished PDF within minutes.",

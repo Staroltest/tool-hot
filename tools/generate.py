@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-12 18:37 CST 轮新到自查补封：Your Healthcare
+    # Directory（yourhealthcaredirectory.co.uk）：英国医疗服务
+    # 目录站，按服务/地点搜索 GP、诊所、药房等机构列表，不是
+    # 能直接用的工具，按“不收目录页”拦
+    "yourhealthcaredirectory.co.uk",
     # 2026-12-12 16:07 CST 轮第二批新到自查补封（重生成时 Ignlab
     # 又涌入一批）：源站摘要与 browser.open 实测确认——
     # FogliFoto（iamaiforge.pages.dev）：离线 Windows 照片目录应用，
