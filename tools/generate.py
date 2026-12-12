@@ -3667,6 +3667,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 23:37 CST 轮自查补封（精确链接，不封域名）——
+    # Kado（kado.so）是面向消费级应用开发者的广告支持型 LLM API
+    # 网关，须拿 key 把 base URL 接入自有应用才能用，首页是产品
+    # 营销页，没有能直接用的浏览器工具，按 API/营销页拦；
+    # ModelBias 的 pelican-on-a-bicycle-test 是 200 个 AI 模型画
+    # SVG 鸟的评测画廊与统计报告，点开是看结果，没有能直接用
+    # 的工具，按评测/内容页拦。两条本轮探查通过已混入热点榜，
+    # 封禁后重新生成清除
+    "https://kado.so",
+    "https://www.kado.so",
+    "https://www.modelbias.ai/pelican-on-a-bicycle-test",
+    "https://modelbias.ai/pelican-on-a-bicycle-test",
     # 2026-12-12 20:37 CST 轮自查补封（精确链接，不封域名）——
     # XQc AI Academy（xqc.academy）是粉丝制作的 AI 智能体课程站，
     # 10 个模块 17 个直播片段讲解 swarming/bosses/tokens/resets，

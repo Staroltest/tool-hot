@@ -791,6 +791,12 @@
     "zh_oneliner": "免费在线工具：HTML 或网址一键转成 PDF 或图片。",
     "zh_title": "AIIPWorld：网页转 PDF 图片"
   },
+  "https://ailabelclean.com": {
+    "en_oneliner": "Drop in a photo to see which hidden metadata triggers platforms' AI labels, then strip it out in one click before sharing.",
+    "en_title": "AI Label Clean: Find and Strip the Hidden Metadata That Gets Photos Labeled as AI",
+    "zh_oneliner": "把照片拖进来就能看到哪些隐藏元数据会触发平台的 AI 标注，并一键把它们剥掉再分享。",
+    "zh_title": "AI Label Clean：查出让照片被标“AI 信息”的隐藏元数据并清除"
+  },
   "https://aimakegif.org": {
     "en_oneliner": "A free browser GIF maker that turns videos and pictures into animated GIFs.",
     "en_title": "Aimakegif",
@@ -22619,6 +22625,12 @@
     "zh_oneliner": "把音频文件拖进浏览器就能用，39 种效果随便叠加——慢速混响、夜核、低音增强、8D 环绕、变调变速，全部本地处理不上传。",
     "zh_title": "WaveTinker：39 个浏览器内音频工具"
   },
+  "https://wealthcone.com": {
+    "en_oneliner": "A finance planning demo that keeps your data in your own browser, letting you model savings, retirement income, and taxes to see whether a long-term plan holds up.",
+    "en_title": "WealthCone: Local-First Personal Finance and Retirement Tax Planner",
+    "zh_oneliner": "数据只存在自己浏览器里的财务规划演示工具，可以推演储蓄、退休收入和税负，看看长期计划是否站得住。",
+    "zh_title": "WealthCone：本地优先的个人理财与退休税务规划器"
+  },
   "https://wearfits.me": {
     "en_oneliner": "Upload a selfie, paste product links from different online shops, and try on the whole outfit online — three free try-ons a month.",
     "en_title": "Show HN: Wearfits.me – Try on outfits mixed from different online shops",
@@ -25468,6 +25480,12 @@
     "en_title": "ResFlows",
     "zh_oneliner": "把简历和招聘启事贴进来，马上得到匹配分、技能缺口和修改建议，免费试一次不用注册。",
     "zh_title": "ResFlows：简历和岗位描述匹配器"
+  },
+  "https://www.resumemakery.com": {
+    "en_oneliner": "An online resume builder for job seekers in India — fill in your experience with ready-made templates to create ATS-friendly resumes and export them without a watermark.",
+    "en_title": "ResumeMakery: Free ATS Resume Builder with 50 Templates, No Watermark",
+    "zh_oneliner": "面向印度求职者的在线简历制作工具，套用模板填写经历即可生成能过 ATS 筛选的简历，导出不带水印。",
+    "zh_title": "ResumeMakery：免费 ATS 简历生成器，50 套模板无水印"
   },
   "https://www.retainiqplatform.com/?ref=producthunt": {
     "en_oneliner": "Shows which customers need attention, why, and what to do next.",
