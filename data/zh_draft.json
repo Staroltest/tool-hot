@@ -21617,6 +21617,12 @@
     "zh_oneliner": "一个点子进，多个 AI 模型出：图片与视频一站式 AI 生成。",
     "zh_title": "vibeaha：多模型 AI 图片视频生成器"
   },
+  "https://vibekids.io": {
+    "en_oneliner": "Kids skip the syntax, start from a ready-made template, and describe each change in plain words while the AI builds it into a playable 2D or 3D browser game and explains the code behind it.",
+    "en_title": "Vibe Kids: Kids Build 3D Games by Describing Them",
+    "zh_oneliner": "孩子不用先学语法，挑一个现成模板，用大白话说想怎么改，AI 就把改动做进能在浏览器里玩的 2D 或 3D 游戏，还顺带讲清背后的代码。",
+    "zh_title": "Vibe Kids：孩子用一句话做 3D 游戏"
+  },
   "https://vibekids.io/?ref=producthunt": {
     "en_oneliner": "Kids aged 5 to 12 describe a game and an AI helper builds it with them, teaching ideas like variables and loops along the way.",
     "en_title": "Vibe Kids: AI Coding Studio for Kids",

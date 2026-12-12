@@ -3586,6 +3586,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 08:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 4 条中 3 条语义泄漏，源站摘要与页面实测确认：
+    # Hunger Games Simulator（hunger-games-simulator.com）是粉丝
+    # 自制的饥饿游戏文字模拟 + 3D 生存游戏，纯游戏，按“纯游戏
+    # 不算工具”拦（本轮已混入热点榜第 1 位）；ZeroTB
+    # （zerotb.ai）是面向 25–250 人公司的合规控制运营服务，
+    # 软件加团队支持、页面只有 Talk to our team 与八周 Pilot
+    # 介绍，点开没有能直接用的工具，按营销/服务页拦；BestTTS
+    # （besttts.org）页面自述为 TTS 模型 directory，浏览对比
+    # 模型目录与评测，不是能直接用的 TTS 工具，按目录页拦。
+    # 三条均只拦精确链接、不封域名；同轮 Vibe Kids 是儿童用
+    # 自然语言做 3D/2D 游戏的创作工具，属带工具属性，保留
+    "https://hunger-games-simulator.com",
+    "https://www.hunger-games-simulator.com",
+    "https://www.zerotb.ai",
+    "https://zerotb.ai",
+    "https://besttts.org",
+    "https://www.besttts.org",
     # 2026-12-12 05:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 6 条中 3 条语义泄漏，标题与 HN 摘要已自述：
     # Trust me bro（trustissues.fun）是与陌生人玩 60 秒真假话的
