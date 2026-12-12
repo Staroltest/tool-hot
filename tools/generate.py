@@ -3667,6 +3667,25 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 04:07 CST 轮自查补封（精确链接，不封域名）——
+    # Procurement Doctors（procurementdoctors.com）是采购咨询/
+    # 顾问服务公司站，首页讲诊断、转型策略与成熟度加速等
+    # 咨询 engagement，没有访客点开能直接用的浏览器工具，
+    # 按服务/营销页拦；Enigma Vault（enigmavault.io）是面向
+    # 企业的数据令牌化与 AI 答案核验平台，核心是 REST API /
+    # OAuth2 M2M 集成与 AWS Marketplace，首页是产品营销页，
+    # 按纯 API 平台/营销页拦；Kennelbench（kennelbench.pet）
+    # 是编码智能体在 18 个版本迭代中 token 成本的基准结果
+    # 排行榜，点开是看排名与统计、没有能直接用的工具，按
+    # 评测/内容页拦（与 ModelBias consensus-bench 同类）。
+    # 三条本轮探查通过已混入热点榜，browser.open 实测确认，
+    # 封禁后重新生成清除
+    "https://www.procurementdoctors.com",
+    "https://procurementdoctors.com",
+    "https://www.enigmavault.io",
+    "https://enigmavault.io",
+    "https://www.kennelbench.pet",
+    "https://kennelbench.pet",
     # 2026-12-13 03:07 CST 轮自查补封（精确链接，不封域名）——
     # Hacker News Power Tools（veeragoni.github.io/hackernews-
     # powertools）是给 Hacker News 加暗色主题、AI 摘要与分屏阅读
