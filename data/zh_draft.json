@@ -1853,6 +1853,12 @@
     "zh_oneliner": "在本机模拟 AWS 服务，不用账号不用部署就能跑 SDK 调用、测 CI 流水线，写代码的 AI 助手也能拿它练手。",
     "zh_title": "AWS Emulator"
   },
+  "https://axiomstory.com": {
+    "en_oneliner": "Write in the browser, keep a character Wiki, then turn a chapter into a trailer or short where the same cast keeps the same faces and looks across shots.",
+    "en_title": "AxiomStory: Turn a Book Chapter into an AI Video with a Consistent Cast",
+    "zh_oneliner": "在网页里写书、维护角色 Wiki，再把一章内容生成预告片或短片，同一批角色跨镜头保持同一张脸和造型。",
+    "zh_title": "AxiomStory：把小说章节拍成角色一致的 AI 视频"
+  },
   "https://ayigora.com": {
     "en_oneliner": "State what you believe and philosopher characters will keep asking why, sharpening your reasoning instead of handing you answers.",
     "en_title": "Show HN: Ayigora – Socratic Questioning, on Demand",
@@ -22006,6 +22012,12 @@
     "en_title": "Show HN: Plinth – Ask your AI for an app, get a link to share",
     "zh_oneliner": "跟 AI 说你想要什么应用，它做好就给你一个链接，点开就能用，也能直接分享给别人。",
     "zh_title": "Plinth：向 AI 要一个应用，拿到就能分享的链接"
+  },
+  "https://useswitchboard.chat": {
+    "en_oneliner": "Connect with a single paste, then message your own agent like a friend in the chat apps you already use — or bring it into a group to work with family and other agents.",
+    "en_title": "Switchboard: Bring Your AI Agents into Telegram and WhatsApp",
+    "zh_oneliner": "一次粘贴完成接入，就能在常用聊天应用里像私聊朋友一样使唤自己的智能体，还能把它拉进群里和家人或别的智能体协作。",
+    "zh_title": "Switchboard：把 AI 智能体接进 Telegram 和 WhatsApp"
   },
   "https://usetwobucket.com/?ref=producthunt": {
     "en_oneliner": "Booking, quoting, scheduling, and payments for mobile car detailers — customers send their car and photos, you quote and get paid in one place.",
