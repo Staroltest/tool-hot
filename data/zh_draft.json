@@ -18749,6 +18749,12 @@
     "zh_oneliner": "Seedance 2.5 的在线入口：多模态视频创作，图片视频音频文字一起上。",
     "zh_title": "Seedance 2.5：AI 视频生成"
   },
+  "https://seedance2ai.video": {
+    "en_oneliner": "Type a prompt or upload an image in your browser to generate a cinematic 1080p video clip with native audio.",
+    "en_title": "Seedance 2.0: Turn Text or Images into Cinematic Video",
+    "zh_oneliner": "在浏览器里输入提示词或上传图片，就能生成带原生音频的 1080p 电影感视频片段。",
+    "zh_title": "Seedance 2.0：文字或图片生成电影感视频"
+  },
   "https://seedance3ai.dev/?ref=smollaunch": {
     "en_oneliner": "Seedance 3.0 video generation online — a preview of the next-generation model.",
     "en_title": "Seedance 3.0: AI video generation",
