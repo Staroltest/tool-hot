@@ -839,6 +839,12 @@
     "zh_oneliner": "全量同步只占不到 1MB 的 iCloud 空间，NewsNinja 靠键值存储把同步做得又轻又快。",
     "zh_title": "NewsNinja 如何用不到 1MB 的 iCloud 同步全部数据"
   },
+  "https://aiocalendar.com": {
+    "en_oneliner": "Generate calendars with holidays for various countries right in your browser, no sign-up needed, in monthly, yearly or weekly layouts, and export them as PDF, Word or Excel files.",
+    "en_title": "Aiocalendar: Generate printable calendars for free",
+    "zh_oneliner": "不用注册就能在浏览器里生成带各国节假日的日历，可选月历、年历和周历版式，并导出 PDF、Word 或 Excel 文件。",
+    "zh_title": "Aiocalendar：免费生成可打印日历"
+  },
   "https://aioutfitchanger.app": {
     "en_oneliner": "Upload your photo plus up to five clothing references or a description, and AI previews the full outfit on you.",
     "en_title": "AI Outfit Changer: Try a Full Outfit on Your Photo",
@@ -12599,6 +12605,12 @@
     "zh_oneliner": "作者分享自己动手搭建无服务器 ClickHouse 的过程，数据仓库不用常驻服务器也能跑起来，适合想省成本的团队参考。",
     "zh_title": "搭建无服务器版 ClickHouse"
   },
+  "https://jordycannon.github.io/flatdues/payment-link-generator.html": {
+    "en_oneliner": "Enter your payment handle and an amount to generate payment links for Venmo, PayPal and Cash App that you can send to anyone for one-tap payment.",
+    "en_title": "Payment Link Generator for Venmo, PayPal and Cash App",
+    "zh_oneliner": "填好收款账号和金额，一次生成 Venmo、PayPal 与 Cash App 的收款链接，发给对方点开就能付款。",
+    "zh_title": "收款链接生成器：Venmo、PayPal 与 Cash App"
+  },
   "https://josh.earth/2026/11/14/writing-is-thinking": {
     "en_oneliner": "The author argues that writing is thinking, so AI ghostwriting hollows out thought itself — while coding is a different matter.",
     "en_title": "Why I'm opposed to AI writing but not AI coding",
@@ -17344,6 +17356,12 @@
     "en_title": "Show HN: Rbit – Self Hosted Git Forge in Rust",
     "zh_oneliner": "自托管 Git 平台 Rbit 用 Rust、Axum、Gitoxide 等打造，主打速度、安全与高效，适合想自己搭代码托管的人。",
     "zh_title": "Show HN：Rbit——用 Rust 写的自托管 Git 锻造平台"
+  },
+  "https://rdui.app": {
+    "en_oneliner": "Play with real-time reaction-diffusion simulations in your browser using WebGPU, switch between rules, stamp solitons into place, and watch waves and patterns evolve.",
+    "en_title": "RDUI: A reaction-diffusion simulation sandbox",
+    "zh_oneliner": "在浏览器里用 WebGPU 实时玩反应扩散模拟，切换不同规则、盖章放置孤子并观察波纹与图案如何演化。",
+    "zh_title": "RDUI：反应扩散模拟沙盒"
   },
   "https://reacloud.app/?ref=producthunt": {
     "en_oneliner": "Open a private workspace in your browser with REA, Ghidra and Android analysis tools ready to use — attach files and trace a behavior to the code behind it.",
