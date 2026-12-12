@@ -11375,6 +11375,12 @@
     "zh_oneliner": "每天花五分钟敲经过测试的 Python 算法题解，在打字中练熟面试常见的数据结构与算法套路。",
     "zh_title": "GymType：五分钟 Python 打字训练"
   },
+  "https://h3-ai.com": {
+    "en_oneliner": "Create AI images and short videos from text or photos in your browser, starting from ready-made templates and prompts you can adapt; generation requires purchased credits.",
+    "en_title": "H3 AI: Multi-Model AI Image and Video Generator",
+    "zh_oneliner": "在浏览器里用文字或图片生成 AI 图片和短视频，可先套用现成模板和提示词再改成自己的版本，生成需购买积分。",
+    "zh_title": "H3 AI：多模型 AI 生图与视频生成工作台"
+  },
   "https://h3image.com": {
     "en_oneliner": "Make 2K and 4K pictures online with MiniMax H3 Image, then turn them into H3 videos.",
     "en_title": "H3 Image",
