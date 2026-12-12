@@ -8495,6 +8495,12 @@
     "zh_oneliner": "随手画简单的示意图并分享，支持用 HTML 导入导出，比 Figma 更轻量。",
     "zh_title": "Draw Blah：随手画简单示意图"
   },
+  "https://drawcad.org": {
+    "en_oneliner": "Describe a part or upload a hand-drawn sketch in your browser to generate a CAD-style drawing with views and dimension lines, in nine styles and up to 4K PNG.",
+    "en_title": "DrawCAD: Turn text or sketches into CAD-style drawings",
+    "zh_oneliner": "在浏览器里描述零件或上传手绘草图，就能生成带视图与尺寸线的 CAD 风格图纸，可选九种样式并导出最高 4K 的 PNG。",
+    "zh_title": "DrawCAD：文字或草图生成 CAD 风格图纸"
+  },
   "https://drawdy.io": {
     "en_oneliner": "A fast, extensible whiteboard in the browser, built for people and AI to draw and collaborate on together.",
     "en_title": "Drawdy",
