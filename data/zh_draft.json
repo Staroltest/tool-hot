@@ -2777,6 +2777,12 @@
     "zh_oneliner": "立方体、圆柱、球体到混凝土、泳池、管道的体积都能算，附公式与分步结果，支持法语等 19 种语言。",
     "zh_title": "Calcul Volume：体积计算器集"
   },
+  "https://calendarlink.com": {
+    "en_oneliner": "Organizers create an event once and share a single Add to Calendar link or button, so attendees can save it to Google, Apple, Outlook, or whichever calendar they use, with RSVPs included.",
+    "en_title": "CalendarLink: One Link for Every Calendar",
+    "zh_oneliner": "活动主办方建一次活动，生成一个“加入日历”链接或按钮，参与者点开就能存进 Google、Apple、Outlook 等自己常用的日历，还能收 RSVP 回复。",
+    "zh_title": "CalendarLink：一个链接加入所有日历"
+  },
   "https://calendarshelf.app": {
     "en_oneliner": "Free printable 2026 and 2027 calendars with US holidays, ready for the wall or the desk.",
     "en_title": "CalendarShelf",
