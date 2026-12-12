@@ -2795,6 +2795,12 @@
     "zh_oneliner": "记录生命中重要的人和事，把有意义的连接一一存下来。",
     "zh_title": "Caimai"
   },
+  "https://caissahub.com/coach": {
+    "en_oneliner": "More than a score for each move, it explains where the move went wrong so you can review your chess games in the browser.",
+    "en_title": "CaissaHub Coach: explains why a chess move was bad",
+    "zh_oneliner": "不只给棋步打分，还会解释这一步差在哪里，帮你在浏览器里复盘国际象棋对局。",
+    "zh_title": "CaissaHub Coach：讲清每步棋为什么走得不好"
+  },
   "https://calclion.com": {
     "en_oneliner": "Everyday calculators for percentages, age, BMI, calories, and more, each showing its step-by-step working and live graphs, no sign-up.",
     "en_title": "CalcLion: Free Calculators with Step-by-Step Working",
@@ -20171,6 +20177,12 @@
     "zh_oneliner": "用照片、留言和名字做一份数字礼物，分享成网页或可打印的二维码卡片。",
     "zh_title": "Surprezo：礼物二维码"
   },
+  "https://surveil.watch": {
+    "en_oneliner": "Browse current Magic: The Gathering meta data in your browser to quickly see the leading decks and how the format is shaping up.",
+    "en_title": "Surveil.watch: a Magic: The Gathering meta viewer",
+    "zh_oneliner": "在浏览器里查看 Magic: The Gathering 的当前环境数据，快速摸清主流卡组与对局形势。",
+    "zh_title": "Surveil.watch：Magic: The Gathering 环境数据查看器"
+  },
   "https://svgdraft.com": {
     "en_oneliner": "Draft a custom SVG badge or icon from a text prompt — vector graphics you can tweak and reuse anywhere.",
     "en_title": "SVGDraft",
@@ -20734,6 +20746,12 @@
     "en_title": "three.dev: see how your AI agent fails",
     "zh_oneliner": "看看你的 AI 智能体都在哪儿翻车：从用户反馈里揪出失败模式。",
     "zh_title": "three.dev：AI 智能体观测"
+  },
+  "https://threedollarqrcode.com/qr-print-lab": {
+    "en_oneliner": "Put your QR code through 112 simulated scenarios in the browser to see whether it still scans after printing, wear, and occlusion.",
+    "en_title": "QR Torture Lab: 112 simulated stress tests for QR codes",
+    "zh_oneliner": "在浏览器里用 112 种模拟场景折腾你的二维码，提前看看打印、磨损和遮挡后还能不能扫出来。",
+    "zh_title": "QR Torture Lab：112 种模拟压力测试检验二维码"
   },
   "https://throngwatch.com": {
     "en_oneliner": "Turns your Discord server into one weekly Standing Brief — a 0–100 Health score, a plain-English verdict, and the 2–3 actions worth taking next, each cited to the exact message.",
