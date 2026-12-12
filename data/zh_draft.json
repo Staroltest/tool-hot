@@ -10655,6 +10655,12 @@
     "zh_oneliner": "搜得到海量动图，点开就能下载分享，找表情包和反应动图很方便。",
     "zh_title": "GIFDB：动图搜索库"
   },
+  "https://gifloom.com/gif-resizer": {
+    "en_oneliner": "Resize, compress, trim and merge GIFs locally in your browser, with no uploads.",
+    "en_title": "GifLoom",
+    "zh_oneliner": "在浏览器本地调整 GIF 尺寸、压缩、裁剪与合并，文件不上传。",
+    "zh_title": "GifLoom：浏览器本地 GIF 调整工具"
+  },
   "https://giftablesong.com": {
     "en_oneliner": "Turn shared memories into a custom song gift — hear two free 60-second previews, then unlock the full version to send.",
     "en_title": "GiftableSong Personalized Song Gift",
@@ -14705,6 +14711,12 @@
     "zh_oneliner": "小团队的免费 AI 客服台：网站在线聊天、邮件、WhatsApp、Instagram 等全渠道消息收进同一个收件箱，AI 先按你的文档回答，答不上来再转人工。",
     "zh_title": "miniDesk"
   },
+  "https://minih3.pro": {
+    "en_oneliner": "Generate 4–15 second 2K MiniMax H3 video clips with native stereo audio online.",
+    "en_title": "MiniMax H3 Studio",
+    "zh_oneliner": "在线生成 4–15 秒 2K 视频片段，自带原生立体声，一次出片。",
+    "zh_title": "MiniMax H3 Studio：在线生成 MiniMax H3 视频"
+  },
   "https://minimax-m4.org": {
     "en_oneliner": "Chat with MiniMax-M4 online with PDFs, images and video, or call the API.",
     "en_title": "MiniMax-M4",
@@ -18173,6 +18185,12 @@
     "zh_oneliner": "把黎曼 zeta 函数的前 1000 个零点谱成音乐，数学之美直接用耳朵听。",
     "zh_title": "Music of the Primes：把黎曼 zeta 函数的零点变成音乐"
   },
+  "https://rimtry.com": {
+    "en_oneliner": "Preview how different wheels look on your own car with AI.",
+    "en_title": "RimTry",
+    "zh_oneliner": "上传自己的汽车照片，用 AI 预览不同轮毂装上车的效果。",
+    "zh_title": "RimTry：AI 轮毂上车效果预览"
+  },
   "https://ringreviewapp.com": {
     "en_oneliner": "For home-service pros: automatically asks customers for Google reviews after each finished job and texts back missed calls within 30 seconds, so no job slips to a competitor.",
     "en_title": "RingReview",
@@ -19708,6 +19726,12 @@
     "en_title": "sqseo.com: Search Query SEO and GEO Research",
     "zh_oneliner": "查搜索词的 SEO 和 AI 搜索（GEO）表现，看看你的内容在搜索引擎和 AI 回答里排第几。",
     "zh_title": "sqseo.com：搜索词 SEO 与 GEO 研究工具"
+  },
+  "https://squarefootagecalculator.co/feet-and-inches-calculator": {
+    "en_oneliner": "Free calculator for room area, feet-and-inches conversions and whole-box flooring quantities.",
+    "en_title": "Square Footage Calculator",
+    "zh_oneliner": "免费计算房间面积、英尺英寸换算与整箱地板用量。",
+    "zh_title": "Square Footage Calculator：英尺英寸面积计算器"
   },
   "https://squidmaps.io": {
     "en_oneliner": "Draw points, routes and areas on a clean basemap, give every place a story, and publish the map as a link anyone can open — no account needed to try it first.",

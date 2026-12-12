@@ -11663,7 +11663,64 @@ def render_archive(site, daily_entries, weekly_entries, monthly_entries, lang="z
             + page_close(site, "archive", prefix="index.html", base="../", lang=lang))
 
 
-def render_topic(site, label, slug, items, lang="zh"):
+# 专题页介绍（枢纽页真实内容，2026-12-12 每日流量改进）：按 slug 小写键，
+# 中英各一份；英文版零中文。新标签无专属稿时用通用句兜底，保证每页都有介绍。
+TOPIC_INTROS = {
+    "ai": ("每天从 Product Hunt、Hacker News 等信源筛出的 AI 工具网站，点开就能在浏览器里用，不用下载安装。只收真正能用的工具，不收文章和发布公告。",
+           "AI tools you can use right in your browser, screened daily from Product Hunt, Hacker News and other launch sources. Every listing is a working website — no downloads, no installs, no announcement posts."),
+    "data": ("在线数据处理与分析工具：格式转换、清洗、可视化、核查，打开网页就能处理自己的文件。",
+             "Online data tools for conversion, cleaning, visualization and verification. Open the page, drop in your file, get the result — nothing to install."),
+    "design": ("浏览器里直接用的设计工具：生图、修图、配色、排版与素材处理。",
+               "Design tools that run in the browser: image generation and editing, color, layout and asset processing, ready to use on open."),
+    "free": ("明确可免费使用的在线工具，免注册或有免费额度的优先收录。",
+             "Free online tools, prioritizing ones that work without signup or with a usable free tier."),
+    "tools": ("综合工具合集，覆盖日常办公与生活里的小需求，全部点开即用。",
+              "A general collection of handy web tools for work and everyday tasks, all usable the moment you open them."),
+    "guide": ("带交互的在线指南型工具，能跟着步骤在网页里直接操作完成。",
+              "Interactive guides you can follow and complete right in the page."),
+    "developer": ("面向开发者的在线工具：调试、转换、生成与查询，免本地环境。",
+                  "Developer tools that run online — debugging, conversion, generation and lookup without a local setup."),
+    "assistant": ("AI 助手类网站，打开就能对话或完成具体任务。",
+                  "AI assistant websites you can talk to or put to work immediately."),
+    "launch": ("新近上线的工具网站，第一时间收录、实测可用后上榜。",
+               "Recently launched tool websites, listed after a live check that they actually work."),
+    "workflow": ("流程自动化与效率工具，帮你把重复步骤交给网页完成。",
+                 "Workflow and automation tools that take repetitive steps off your plate, right in the browser."),
+    "open-source": ("开源项目的在线可用版本，点开即用，不必自己部署。",
+                    "Open-source projects with a hosted version you can use directly, no self-hosting required."),
+    "automation": ("自动化工具与智能体工作台，网页内配置、网页内运行。",
+                   "Automation tools and agent workbenches you configure and run in the browser."),
+    "productivity": ("效率工具：记录、规划、专注与协作，打开就能开始。",
+                     "Productivity tools for notes, planning, focus and collaboration — open and start."),
+    "tutorial": ("教程型交互工具，边学边在网页里练。",
+                 "Tutorial-style interactive tools: learn by doing, in the page."),
+}
+# 相关专题内链（按条目重叠度人工配对，键为规范化 slug）
+TOPIC_RELATED = {
+    "ai": ["assistant", "automation", "launch"],
+    "assistant": ["ai", "productivity", "automation"],
+    "automation": ["workflow", "ai", "productivity"],
+    "workflow": ["automation", "productivity", "tools"],
+    "productivity": ["workflow", "tools", "assistant"],
+    "data": ["tools", "developer", "free"],
+    "design": ["free", "ai", "tools"],
+    "free": ["tools", "design", "data"],
+    "tools": ["free", "data", "productivity"],
+    "developer": ["open-source", "data", "tools"],
+    "open-source": ["developer", "tools", "free"],
+    "guide": ["tutorial", "tools", "free"],
+    "tutorial": ["guide", "developer", "tools"],
+    "launch": ["ai", "tools", "free"],
+}
+
+
+def _topic_key(slug):
+    k = slug.lower()
+    return "developer" if k == "development" else k
+
+
+
+def render_topic(site, label, slug, items, lang="zh", all_topics=None):
     """主题页（B11）：某标签下的条目列表。"""
     site_url = site.get("url", "")
     if lang == "en":
@@ -11687,6 +11744,22 @@ def render_topic(site, label, slug, items, lang="zh"):
                        f"{'、'.join(top_titles)}。" if items
                        else f"「{label}」主题：能直接用的工具，暂未收录。")
     description = shorten(description, 160)
+    _intro = TOPIC_INTROS.get(_topic_key(slug))
+    if _intro:
+        intro_text = _intro[1] if lang == "en" else _intro[0]
+    elif lang == "en":
+        intro_text = f'"{label}" tool websites you can use right in your browser — no downloads, no installs.'
+    else:
+        intro_text = f"「{label}」主题下能直接在浏览器里用的工具网站，不用下载安装。"
+    intro_html = f'<p class="topic-intro">{esc(intro_text)}</p>'
+    _by_key = {_topic_key(sl): (lb, sl) for lb, sl in (all_topics or [])}
+    _rel = [_by_key[k] for k in TOPIC_RELATED.get(_topic_key(slug), []) if k in _by_key]
+    if _rel:
+        _links = " · ".join(f'<a href="{esc(sl)}.html">#{esc(lb)}</a>' for lb, sl in _rel)
+        related_html = (f'<nav class="related-topics"><h2 class="sec">'
+                        f'{_L(lang, "相关专题", "Related topics")}</h2><p>{_links}</p></nav>')
+    else:
+        related_html = ""
     return (page_open(site, "topics", title, description, prefix="index.html", base="../",
                       canonical=site_url + ("/en/topics/" if lang == "en" else "/topics/") + slug + ".html",
                       ld_items=items, lang=lang, rel_path="topics/" + slug + ".html")
@@ -11695,7 +11768,9 @@ def render_topic(site, label, slug, items, lang="zh"):
             + (f'<p class="lede">{len(items)} items · <a href="../topics.html">All topics →</a></p>'
                if lang == "en" else
                f'<p class="lede">共 {len(items)} 条 · <a href="../topics.html">全部主题 →</a></p>')
+            + intro_html
             + items_html
+            + related_html
             + page_close(site, "topics", prefix="index.html", base="../", lang=lang))
 
 
@@ -13173,12 +13248,16 @@ def main():
     tag_counts = []
     topics_dir = os.path.join(root, "topics")
     os.makedirs(topics_dir, exist_ok=True)
+    _topic_entries = []
     for label in sorted(tag_items, key=lambda l: -len(tag_items[l])):
         items = sorted(tag_items[label], key=lambda x: x["_pub"], reverse=True)[:50]
         slug = TAG_SLUGS.get(label, label)
         tag_counts.append((label, slug, len(tag_items[label])))
+        _topic_entries.append((label, slug, items))
+    for label, slug, items in _topic_entries:
         with open(os.path.join(topics_dir, slug + ".html"), "w", encoding="utf-8") as f:
-            f.write(render_topic(site, label, slug, [pub_item(it) for it in items]))
+            f.write(render_topic(site, label, slug, [pub_item(it) for it in items],
+                                 all_topics=[(lb, sl) for lb, sl, _ in tag_counts]))
     # 清理过期主题页：标签集合随映射变化，旧 slug 文件不删会残留，
     # sitemap 只列当前页，geo-audit 会把残留文件判为漏页
     _keep = {s + ".html" for _, s, _ in tag_counts}
@@ -13195,12 +13274,16 @@ def main():
     tag_counts_en = []
     en_topics_dir = os.path.join(en_root, "topics")
     os.makedirs(en_topics_dir, exist_ok=True)
+    _topic_entries_en = []
     for label in sorted(tag_items_en, key=lambda l: -len(tag_items_en[l])):
         items = sorted(tag_items_en[label], key=lambda x: x["_pub"], reverse=True)[:50]
         slug = TAG_SLUGS_EN.get(label, label)
         tag_counts_en.append((label, slug, len(tag_items_en[label])))
+        _topic_entries_en.append((label, slug, items))
+    for label, slug, items in _topic_entries_en:
         with open(os.path.join(en_topics_dir, slug + ".html"), "w", encoding="utf-8") as f:
-            f.write(render_topic(site, label, slug, [pub_item_en(it) for it in items], lang="en"))
+            f.write(render_topic(site, label, slug, [pub_item_en(it) for it in items], lang="en",
+                                 all_topics=[(lb, sl) for lb, sl, _ in tag_counts_en]))
     _keep_en = {s + ".html" for _, s, _ in tag_counts_en}
     for _fn in os.listdir(en_topics_dir):
         if _fn.endswith(".html") and _fn not in _keep_en:
