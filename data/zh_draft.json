@@ -10427,6 +10427,12 @@
     "zh_oneliner": "只有 18 KB 的页面报错反馈挂件，用户截图上报时自动遮住隐私信息，嵌入网站几乎无负担。",
     "zh_title": "BugSnap：18 KB 的隐形报错挂件，自动打码隐私"
   },
+  "https://getchayan.com": {
+    "en_oneliner": "Filter roles read directly from companies’ own career pages by country, field and level with no sign-up, then upload your resume to see which named skills you are missing.",
+    "en_title": "Chayan: Jobs straight from company career pages, with a resume fit check",
+    "zh_oneliner": "按国家、岗位方向和级别筛选直接来自公司官网招聘页的职位，免注册就能搜，还能上传简历对照岗位描述看技能缺口。",
+    "zh_title": "Chayan：直接从公司招聘页抓岗位，还能测简历匹配"
+  },
   "https://getcinnamon.ai": {
     "en_oneliner": "A personal and household AI agent that plans trips, watches prices, triages your inbox and calendar, and always asks before acting — 25 free task credits to start.",
     "en_title": "Show HN: Cinnamon AI – an agent I built for friends and family",
