@@ -3667,6 +3667,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 20:37 CST 轮自查补封（精确链接，不封域名）——
+    # XQc AI Academy（xqc.academy）是粉丝制作的 AI 智能体课程站，
+    # 10 个模块 17 个直播片段讲解 swarming/bosses/tokens/resets，
+    # 点开是看课学概念，没有能直接用的浏览器工具，按课程/内容站
+    # 拦；本轮探查通过已混入热点榜，封禁后重新生成清除
+    "https://xqc.academy",
+    "https://www.xqc.academy",
     # 2026-12-12 17:37 CST 轮自查补封（精确链接，不封域名）——
     # FlyMilkBear MCP 页（flymilkbear.com/mcp）是把 Apify 数据抓取
     # Actor 接入 Claude/Cursor/ChatGPT/n8n 的 MCP/API 集成说明页，

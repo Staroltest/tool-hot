@@ -24773,6 +24773,12 @@
     "zh_oneliner": "把一张扁平图片拆成可编辑的文字和图层，改图不用从头重做。",
     "zh_title": "Pixlayer：图片转可编辑图层"
   },
+  "https://www.plainreplay.com": {
+    "en_oneliner": "Add one line to your site to record real visits, surface rage clicks, errors and abandoned forms, and replay the 20 seconds where things went wrong.",
+    "en_title": "PlainReplay: Session replay that lists what broke on your site",
+    "zh_oneliner": "在网站上加一行代码就能录下真实访问，自动列出愤怒点击、报错和半途放弃的表单，并给出出问题前 20 秒的回放。",
+    "zh_title": "PlainReplay：列出访客卡在哪的会话回放"
+  },
   "https://www.plancaliber.com": {
     "en_oneliner": "Upload a hand sketch or PDF and get an editable 2D floor plan with a 3D walkthrough in seconds, on a true-scale grid with building-code checks; drafting is free in the browser.",
     "en_title": "PlanCaliber",
@@ -26098,6 +26104,12 @@
     "en_title": "Show HN: Vibefield, a zooming user interface for LLMs",
     "zh_oneliner": "把和大模型的对话做成可以无限缩放的画布，话题随手拖放排布，思路一多也不乱。",
     "zh_title": "Vibefield：可缩放的大模型对话界面"
+  },
+  "https://www.visafilecheck.com": {
+    "en_oneliner": "Pick your embassy and upload your visa documents, and the AI checks them against that embassy's requirements to flag anything missing or inconsistent.",
+    "en_title": "VisaFileCheck: Check your visa file against the embassy's own list",
+    "zh_oneliner": "选好使馆、上传签证文件，AI 会对照该使馆的要求清单，指出缺失或互相矛盾的材料。",
+    "zh_title": "VisaFileCheck：按使馆清单核查签证材料"
   },
   "https://www.visionflick.com": {
     "en_oneliner": "Type in your goals and get a personal visualization film — AI scenes, video clips, and spoken affirmations, pay once and keep it.",
