@@ -17915,6 +17915,12 @@
     "zh_oneliner": "上传视频就能框选去掉水印、图标或字幕，支持 MP4、MOV 和 WebM，直接在浏览器里处理。",
     "zh_title": "RemoveWatermarkVideo：在线去掉视频水印"
   },
+  "https://renderlion.com": {
+    "en_oneliner": "Start from an idea, an existing script or a webpage, add photos, pick a voice and music, and build a video with animated text and branding right in the browser, then export it as an MP4.",
+    "en_title": "RenderLion: turn an idea or script into a narrated AI video",
+    "zh_oneliner": "输入想法、现成脚本或网页，加上照片选好配音与音乐，就能在浏览器里生成带动态文字和品牌标识的视频并导出 MP4。",
+    "zh_title": "RenderLion：把想法和脚本做成带旁白的 AI 视频"
+  },
   "https://renewflow.net": {
     "en_oneliner": "Track every license, contract and certificate deadline in one place; it emails the right person for updated paperwork before expiry and follows up automatically.",
     "en_title": "RenewFlow",
