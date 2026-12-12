@@ -15959,6 +15959,12 @@
     "zh_oneliner": "自己设计横线纸、方格纸和传单版式，排好直接打印出来用。",
     "zh_title": "Paperlilt：横线纸与方格纸设计打印"
   },
+  "https://paperanimationlab.com": {
+    "en_oneliner": "Turn photo cutouts, newspaper text close-ups and cutout-letter titles into paper-style animations in your browser, tune the layout and motion, then export an image, GIF or video for a handmade collage feel in your edits.",
+    "en_title": "PaperAnimationLab: A paper-style video animation editor",
+    "zh_oneliner": "在浏览器里把照片抠图、报纸文字特写和剪贴字母标题做成纸艺风动画，调好版式与动效后导出图片、GIF 或视频，给剪辑加一层手工拼贴感。",
+    "zh_title": "PaperAnimationLab：纸艺风格视频动画编辑器"
+  },
   "https://papirhus.com": {
     "en_oneliner": "An online whiteboard for teams working with AI — capture ideas on one shared canvas as you go.",
     "en_title": "Show HN: Papirhus – A whiteboard for teams working with AI",

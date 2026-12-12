@@ -3586,6 +3586,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 12:37 CST 轮自查补封（精确链接，不封域名）——
+    # 日归档翻译缺口扫描发现 6 条旧条目缺中文，逐个 browser.open
+    # 实测：5 条为语义泄漏。Tacit Headphones 是 499 美元无声语音
+    # 耳机硬件预售页；Solar Mini 4.5 是 Upstage 模型介绍页，模型
+    # 只能走 API 或下载权重自托管；Altertable 是数据平台营销页，
+    # 须接数据源后经 SQL/API/MCP 使用；Hronika 须把 TypeScript
+    # SDK 或 REST API 集成进自有智能体；BetterToken 是 API 网关，
+    # 须建 key 后接入本地工具。五者点开都没有能直接用的浏览器
+    # 工具。余下 PaperAnimationLab 为真浏览器动画编辑器，已补
+    # 中英翻译保留。
+    "https://www.tacit.ai/headphones?ref=producthunt",
+    "https://www.upstage.ai/solar-llms?ref=producthunt",
+    "https://altertable.ai/?ref=producthunt",
+    "https://www.hronika.io/?ref=producthunt",
+    "https://bettertoken.ai",
     # 2026-12-12 09:37 CST 轮自查补封（精确链接，不封域名）——
     # Koopman Edge Shield（lab.bangsaenai.com）是跑在 Jetson Nano
     # 上的自托管 DDoS 防御，页面为宣言与状态展示，须 pip install
