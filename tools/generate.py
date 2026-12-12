@@ -3667,6 +3667,20 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 03:07 CST 轮自查补封（精确链接，不封域名）——
+    # Hacker News Power Tools（veeragoni.github.io/hackernews-
+    # powertools）是给 Hacker News 加暗色主题、AI 摘要与分屏阅读
+    # 的用户脚本，HN 帖子自述前置条件是 Tampermonkey，须先装脚本
+    # 管理器扩展才能用，链到的页面只是功能展示与说明，与
+    # greasyfork.org 用户脚本同类处理；formhint（formhint.com）
+    # 是结账表单地址自动补全 API + widget，须注册账号、建 API
+    # key 并把脚本片段嵌进自有结账页才能用，站上没有访客点开能
+    # 直接用的工具，按“纯 API 平台不收”口径拦（与 invora.dev、
+    # modelflare.dev 同类）。两条本轮探查通过已混入热点榜，
+    # browser.open 实测确认，封禁后重新生成清除
+    "https://veeragoni.github.io/hackernews-powertools",
+    "https://formhint.com",
+    "https://www.formhint.com",
     # 2026-12-13 01:07 CST 轮自查补封（精确链接，不封域名）——
     # Bureau 99（bureau-99.vercel.app）是单个 HTML 文件的 1983
     # 办公室 FPS 射击游戏，纯游戏、没有工具属性，按游戏口径一律

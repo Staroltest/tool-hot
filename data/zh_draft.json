@@ -20645,6 +20645,12 @@
     "zh_oneliner": "美国交通部长 Duffy 称全国停飞源于国会拨款不到位。",
     "zh_title": "Duffy 把停飞归咎于国会拨款不足"
   },
+  "https://theinstant.cc/fuel": {
+    "en_oneliner": "Compare gels, drink mixes, chews and bars side by side by carbs, electrolytes and price, without digging through every brand's site.",
+    "en_title": "Endurance Fuel Database: compare gels, drink mixes, chews and bars",
+    "zh_oneliner": "把能量胶、运动饮料、软糖和能量棒的碳水、电解质与价格拉到同一张表里横向比较，挑补给不用再逐个翻官网。",
+    "zh_title": "Endurance Fuel Database：耐力运动补给数据库"
+  },
   "https://theliarsledger.com/play": {
     "en_oneliner": "A solo Werewolf-style deduction game: six suspects at the table, one of them lying — use the clues and your logic to catch them.",
     "en_title": "Show HN: Liar's Ledger – Werewolf deduction for one player, solved by reasoning",
@@ -24778,6 +24784,12 @@
     "en_title": "Show HN: I built an infinite canvas to explore 340k artworks from The Met",
     "zh_oneliner": "一张可以无限缩放的画布，装着大都会博物馆 34 万件藏品，随便拖、随便看。",
     "zh_title": "Open Metropolitan：在无限画布上逛大都会博物馆 34 万件藏品"
+  },
+  "https://www.oracompanion.com": {
+    "en_oneliner": "Talk or type about your skin and routine, and it helps spot what might be triggering repeat breakouts — no sign-up needed to try.",
+    "en_title": "Ora: an AI acne coach you can talk to",
+    "zh_oneliner": "用语音或打字聊聊皮肤和作息，它会帮你找出反复爆痘背后的可能诱因，免注册就能先试。",
+    "zh_title": "Ora：能聊天的 AI 痘痘教练"
   },
   "https://www.orbytelabs.com": {
     "en_oneliner": "Helps teams monetize AI product usage with a purpose-built credit system — set feature prices, sell credits through Stripe, and track usage and margins.",
