@@ -575,6 +575,12 @@
     "zh_oneliner": "上传照片，用一句话说出想改的地方，几秒内得到改好的图，换背景、去杂物、修人像都在浏览器里完成。",
     "zh_title": "Aggiii AI 图片编辑器：用一句话改图"
   },
+  "https://agnce.io": {
+    "en_oneliner": "Recurring invoicing, multi-currency payments, client records and onboarding flows in one web dashboard, built for retainer-based small teams and solo operators.",
+    "en_title": "AGNCE: Invoicing, CRM and Client Onboarding for Agencies",
+    "zh_oneliner": "把周期性开票、多币种收款、客户档案和入驻流程收进一个网页后台，适合按月收 retainer 的小团队和独立接单者。",
+    "zh_title": "AGNCE：给代理机构的开票、CRM 与客户入驻系统"
+  },
   "https://agnost.ai/evals/?ref=producthunt": {
     "en_oneliner": "Continuous evals for your AI agents that keep themselves up to date as your product changes.",
     "en_title": "Evals by Agnost AI",
@@ -22798,6 +22804,12 @@
     "en_title": "Show HN: WebLidar, every website you run, graded",
     "zh_oneliner": "输入公司名，它就找出你名下的网站逐个打分，揪出错别字、死链和坏图并告诉你先修什么，免费查 3 个站，不用注册。",
     "zh_title": "WebLidar：给手里每个网站逐个打分"
+  },
+  "https://webotonic.surge.sh": {
+    "en_oneliner": "A web port of the classic MicroTonic VST drum machine — open the page to tweak tempo, swing and step patterns and program beats right in your browser.",
+    "en_title": "Web-o-Tonic: The MicroTonic Drum Machine, Ported to the Browser",
+    "zh_oneliner": "经典 MicroTonic VST 鼓机的网页移植版，打开页面就能调 tempo、swing 和步进节奏，直接在浏览器里编排节拍。",
+    "zh_title": "Web-o-Tonic：把 MicroTonic 鼓机搬进浏览器"
   },
   "https://websites.umich.edu/~ners311/CourseLibrary/MathNotes.pdf": {
     "en_oneliner": "A 1959 set of mathematics notes for engineers, preserved in a university course library — a download for fans of vintage textbooks.",

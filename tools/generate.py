@@ -3667,6 +3667,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 05:07 CST 轮自查补封（精确链接，不封域名）——
+    # Nakama UI（nakama.level09.com）是海盗漫画风 UI 组件套件，
+    # 用法是把 nakama.css / nakama.js 复制进自己项目，站上只是
+    # 组件演示与 markup 说明，按组件库拦（与 heroui.pro、eased.dev
+    # 同类）；Verba Ratio（verbaratio.com）是每天推一篇 LessWrong
+    # 经典文章的阅读/内容站，点开是读文章、没有能直接用的工具，
+    # 按内容页拦；Fabrica Kraft（fabricakraft.com）是按尺寸定制
+    # 坐垫、窗帘的电商站，选尺寸面料是为了下单买实物，不是工具
+    # 网站，按电商/营销页拦。三条本轮探查通过已混入热点榜，
+    # browser.open 实测确认，封禁后重新生成清除
+    "https://nakama.level09.com",
+    "https://www.verbaratio.com",
+    "https://verbaratio.com",
+    "https://www.fabricakraft.com",
+    "https://fabricakraft.com",
     # 2026-12-13 04:07 CST 轮自查补封（精确链接，不封域名）——
     # Procurement Doctors（procurementdoctors.com）是采购咨询/
     # 顾问服务公司站，首页讲诊断、转型策略与成熟度加速等
