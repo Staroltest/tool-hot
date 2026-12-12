@@ -174,6 +174,69 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-12 16:07 CST 轮第二批新到自查补封（重生成时 Ignlab
+    # 又涌入一批）：源站摘要与 browser.open 实测确认——
+    # FogliFoto（iamaiforge.pages.dev）：离线 Windows 照片目录应用，
+    # 需下载安装（同子域名 riparodesk-mini 亦为 Windows 应用），
+    # 按“不收桌面应用”拦，只封该子域名；JiPuzzle（jipuzzle.com）：
+    # 在线拼图游戏，纯游戏不算工具；RankedAITool（rankedaitool.com）：
+    # 自述 AI tools directory，按“不收目录页”拦，已混入热点榜；
+    # Anime Pixel Legends Guide（animepixellegends.guide）：游戏
+    # 装备/阵容/兑换码攻略站，按“不收游戏攻略”拦，已混入热点榜；
+    # FluidRWA（fluidrwa.com）：Web3/代币化/AI 基础设施供应商查找
+    # 对比目录；CybersecurityFirms.co（cybersecurityfirms.co）：按
+    # 服务/地点对比网络安全公司的目录；KitMCP（kitmcp.com）：MCP
+    # 配置片段与上手指南合集，只能照抄配置去本地跑，按“不收指南/
+    # 目录”拦，已混入热点榜；SecurityVault（securityvault.io）：
+    # 企业安全平台营销页，通篇示意场景、须联系工程师，没有能直接
+    # 用的工具界面，按“不收营销页”拦；Christmas With Friends
+    # （christmaswithfriends.org）：朋友一起装饰 3D 圣诞树、每天拆
+    # 一份密封礼物的娱乐页，不是工具，按纯娱乐/游戏口径拦
+    "iamaiforge.pages.dev",
+    "jipuzzle.com",
+    "rankedaitool.com",
+    "animepixellegends.guide",
+    "fluidrwa.com",
+    "cybersecurityfirms.co",
+    "kitmcp.com",
+    "securityvault.io",
+    "christmaswithfriends.org",
+    # 2026-12-12 16:07 CST 轮自查补封：browser.open 实测确认——
+    # Jev TypeSafe（jevtypesafe.org）：非官方第三方托管的 Jev 决策
+    # API，卖预付费 jv_live_ key 按 token 计费，首页 playground 只是
+    # 卖 API 的演示，按“不收纯 API 平台/仿站售卖页”拦，已混入本轮
+    # 热点榜；CoinPulseHQ（coinpulsehq.com）：加密新闻站（Newsroom、
+    # Press Release、行情榜），按“不收新闻”拦；Web Author HTML
+    # Plus（webplus.org.uk）：Linux 桌面 HTML 编辑器，需下载安装，
+    # 按“不收桌面应用”拦；VolleyballTV（volleyballtv.net）：排球
+    # 赛事中心（联赛、赛程、比分、比赛视频），不是工具，按“不收
+    # 资讯/赛事站”拦；AI Science Tracker（aisciencetracker.org）：
+    # AI 科学发现目录/数据库，只能浏览筛选发现条目，按“不收目录
+    # 页”拦，已混入本轮热点榜；TradingLookup（tradinglookup.com）：
+    # prop firm/经纪商/交易所对比目录（联盟链接变现，计算器只是
+    # 附属），按“不收目录页”拦；World Wide SEO（worldwideseo.co）：
+    # 自称 SEO Agency Directory，按城市浏览机构档案，按“不收目录
+    # 页”拦；Customable.ai（customable.ai）：商业应用与 AI agent
+    # 售卖市场，买源码自托管部署，按“不收市场/自托管”拦；The
+    # Jewish Lookout（thejewishlookout.com）：旅行指南与地点目录
+    # （Place directory），按“不收目录页/指南”拦；M2M Sentinel
+    # （m2msentinel.com）：付费集成修复服务（$299 Fix）加 Base 合约
+    # API，点开没有浏览器工具界面，按“不收服务页/纯 API”拦；
+    # I ❤️ PETs（i-love-pets.github.io）：隐私增强技术实战指南
+    # （field guide），是阅读内容不是工具，按“不收文章/指南”拦，
+    # 只封该子域名，不影响 github.io 上其他工具站。以上均已混入
+    # 本轮当日时间线（Jev、AI Science Tracker 在热点榜）
+    "jevtypesafe.org",
+    "coinpulsehq.com",
+    "webplus.org.uk",
+    "volleyballtv.net",
+    "aisciencetracker.org",
+    "tradinglookup.com",
+    "worldwideseo.co",
+    "customable.ai",
+    "thejewishlookout.com",
+    "m2msentinel.com",
+    "i-love-pets.github.io",
     # 2026-12-12 14:07 CST 轮自查补封：browser.open 实测确认——
     # CleanJobData（cleanjobdata.com）：职位数据 REST API 服务
     # （一个端点查去重后的 ATS 职位，须注册拿 API key 用 Bearer
@@ -3593,6 +3656,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 16:07 CST 轮自查补封（精确链接，不封域名）——
+    # Qino CMS（schwups.ch/qino）：开源 TypeScript CMS，须自行部署
+    # 到自有项目里用，链接指向产品介绍页（演示站在别处），按
+    # “不收自托管工具”拦；schwups.ch 本身是建站机构站，只拦这一条
+    "https://schwups.ch/qino",
     # 2026-12-12 12:37 CST 轮自查补封（精确链接，不封域名）——
     # 日归档翻译缺口扫描发现 6 条旧条目缺中文，逐个 browser.open
     # 实测：5 条为语义泄漏。Tacit Headphones 是 499 美元无声语音
