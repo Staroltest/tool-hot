@@ -14327,6 +14327,12 @@
     "zh_oneliner": "在内存里清除文件元数据与隐私信息，零留存、不上传，处理完即销毁。",
     "zh_title": "MetaClean：内存内元数据与隐私信息清除器"
   },
+  "https://metadatacleaner.org": {
+    "en_oneliner": "Inspect and strip photo EXIF and GPS data plus PDF and Office metadata locally in the browser, with no file uploads.",
+    "en_title": "MetadataCleaner: strip file metadata locally",
+    "zh_oneliner": "在浏览器本地检查并清除照片 EXIF 与 GPS 定位、PDF 和 Office 文档的元数据，文件不用上传。",
+    "zh_title": "MetadataCleaner：本地清除文件元数据"
+  },
   "https://metadataremover.pro": {
     "en_oneliner": "Strip EXIF, GPS and AI provenance from photos right in your browser, with nothing uploaded.",
     "en_title": "Metadata Remover",
@@ -19175,6 +19181,12 @@
     "zh_oneliner": "作者从零实现了一个 Rust 语音识别器，不用任何第三方依赖。",
     "zh_title": "从零用 Rust 写一个语音识别器，零依赖"
   },
+  "https://speechnotes.org": {
+    "en_oneliner": "Turn recordings, audio, video or media links into editable transcripts, captions and searchable notes, all in the browser.",
+    "en_title": "Speech Notes: speech to searchable text notes",
+    "zh_oneliner": "把录音、音视频或媒体链接转成可编辑的转录、字幕和可搜索笔记，全程在浏览器里完成。",
+    "zh_title": "Speech Notes：语音转可检索文字笔记"
+  },
   "https://spellwarden.ai": {
     "en_oneliner": "Check what your AI agents load before they load it — a security scan for skills and MCP servers.",
     "en_title": "Spellwarden: security for agent skills",
@@ -21910,6 +21922,12 @@
     "en_title": "Voice Remover",
     "zh_oneliner": "把采访、播客或旁白里的人声从背景音乐中剥离出来，单独导出 WAV 方便剪辑和配音。",
     "zh_title": "人声分离器"
+  },
+  "https://voiceart.app": {
+    "en_oneliner": "Turn scripts into natural AI narration in the browser, with voice cloning and voice design for videos and podcasts.",
+    "en_title": "Voice Art: AI voice generation and cloning studio",
+    "zh_oneliner": "在浏览器里把文案合成自然的 AI 配音，还能克隆和设计音色，适合给视频和播客做旁白。",
+    "zh_title": "Voice Art：AI 语音生成与克隆工作室"
   },
   "https://voicedot.app/space": {
     "en_oneliner": "Record a voice message for Voyager 1 — it only gets as far as AWS S3, but it takes 24 hours to 'arrive'.",
