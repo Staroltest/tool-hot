@@ -9407,6 +9407,12 @@
     "zh_oneliner": "在线测打字速度和准确率，多种模式可选，还能追踪进步曲线。",
     "zh_title": "FastFingers：在线打字测速"
   },
+  "https://fatepartner.com/en/tools/true-solar-time": {
+    "en_oneliner": "Enter a birth time and place to convert clock time to true solar time and compare each pillar against the naive chart, right in your browser with no login.",
+    "en_title": "Fate Partner True Solar Time BaZi Checker: Four Pillars calibrated by longitude and solar terms",
+    "zh_oneliner": "输入出生时间和地点，就能把钟表时间换算成真太阳时，并逐柱对照朴素排盘与天文校正后的差异，免登录直接在浏览器里算。",
+    "zh_title": "Fate Partner 真太阳时八字校对：按经度与节气算准四柱"
+  },
   "https://favicon.one": {
     "en_oneliner": "Upload an image or type text or an emoji to generate a complete multi-size favicon set, and check whether a site's existing favicon is set up correctly.",
     "en_title": "Show HN: Favicon.one – Free favicon generator, checker and downloader",
@@ -15388,6 +15394,12 @@
     "en_title": "New Year AI Video: one photo into a Goodbye 2026, Welcome 2027 clip",
     "zh_oneliner": "传一张照片，生成 10 秒的跨年祝福视频，告别 2026、迎接 2027 直接发朋友圈。",
     "zh_title": "New Year AI Video：一张照片做告别 2026 迎接 2027 视频"
+  },
+  "https://newyearwishes.org": {
+    "en_oneliner": "Create a New Year mailbox with no sign-up, share the link so friends can fill numbered envelopes with wishes and shared memories, then open one letter a day and the rest on New Year's Eve.",
+    "en_title": "New Year Wishes: 20 envelopes from friends, open one letter a day",
+    "zh_oneliner": "不用注册，建一个新年信箱分享链接，朋友往编号信封里写祝福和共同回忆，你每天挑一封打开，跨年夜再拆剩下的。",
+    "zh_title": "New Year Wishes：给朋友留 20 封新年信，每天拆一封"
   },
   "https://nexapilot.xyz/tools/payment-reminder-generator": {
     "en_oneliner": "Fill in the invoice details, pick how overdue it is, and copy a clear, polite payment reminder — everything stays in your browser, no sign-up.",

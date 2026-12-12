@@ -3667,6 +3667,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 00:07 CST 轮自查补封（精确链接，不封域名）——
+    # SomeReading（somereading.com）是开放网络作家的目录与文章
+    # 策展站，首页按作家罗列其文章与主题清单，点开是浏览、关注
+    # 和收藏阅读内容，没有能直接用的浏览器工具，按目录/内容站
+    # 拦；本轮探查通过已混入热点榜，封禁后重新生成清除
+    "https://somereading.com",
+    "https://www.somereading.com",
     # 2026-12-12 23:37 CST 轮自查补封（精确链接，不封域名）——
     # Kado（kado.so）是面向消费级应用开发者的广告支持型 LLM API
     # 网关，须拿 key 把 base URL 接入自有应用才能用，首页是产品
