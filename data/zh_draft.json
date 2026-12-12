@@ -15125,6 +15125,12 @@
     "zh_oneliner": "独立的 Nano Banana 3 改图工作台，用日常语言描述就能修图，透明 PNG 不额外扣点数。",
     "zh_title": "Nanabanana3：用大白话改图的 Nano Banana 工作台"
   },
+  "https://nano-banana-pro.co": {
+    "en_oneliner": "Generate high-detail images from text or upload a photo and edit it in plain language, with crisp typography kept readable in the results.",
+    "en_title": "Nano Banana Pro: AI image generation and photo editing in the browser",
+    "zh_oneliner": "在浏览器里用文字生成高清图片，或上传照片用一句话改图，图中的排版文字也能保持清晰。",
+    "zh_title": "Nano Banana Pro：浏览器里的 AI 生图与修图工作室"
+  },
   "https://nano-banana3.org": {
     "en_oneliner": "Nano Banana 3 AI image generator and photo editor.",
     "en_title": "NanoBanana3",
