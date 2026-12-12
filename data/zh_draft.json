@@ -389,6 +389,12 @@
     "zh_oneliner": "查 Google AI 概览、ChatGPT 等 AI 引擎如何评价你的产品，按优先级列出修复清单的 AI 搜索可见度工具。",
     "zh_title": "Adviora"
   },
+  "https://advizify.com": {
+    "en_oneliner": "Connect your Google Ads account read-only for 99 checks that estimate wasted spend over the last 30 days and rank the fixes by impact.",
+    "en_title": "Advizify: read-only Google Ads audit for Shopify stores",
+    "zh_oneliner": "用 Google 账号只读接入广告账户，跑 99 项检查，估算近 30 天浪费的预算并按重要程度排好修复清单。",
+    "zh_title": "Advizify：为 Shopify 店铺做只读 Google Ads 审计"
+  },
   "https://adzippy.com": {
     "en_oneliner": "Bulk upload, bulk edit and launch 50 Meta ads in minutes, then find your winners and scale them.",
     "en_title": "AdZippy",
@@ -23764,6 +23770,12 @@
     "en_title": "Cursive Generator",
     "zh_oneliner": "把普通文字一键转成好看的花体字，复制就能用。",
     "zh_title": "Cursive Generator 花体字生成"
+  },
+  "https://www.customchristmassong.com/ai-christmas-song": {
+    "en_oneliner": "Enter names, memories and group-chat jokes to generate a personal Christmas song in about a minute, with a free 30-second chorus preview first.",
+    "en_title": "CustomChristmasSong: turn family names and group jokes into a Christmas song",
+    "zh_oneliner": "填入名字、回忆和群聊里的梗，约一分钟生成一首专属圣诞歌，还能先免费听 30 秒副歌预览。",
+    "zh_title": "CustomChristmasSong：把家人名字和群聊梗唱成圣诞歌"
   },
   "https://www.cyberscorelab.com": {
     "en_oneliner": "Type in a website address and get a free 20-second external security scan with a grade and a score out of 100.",
