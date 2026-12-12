@@ -2267,6 +2267,12 @@
     "zh_oneliner": "用一句话描述你的交易想法，它会自动帮你搭建出来，随时查看交易动态。",
     "zh_title": "Blink：说出交易想法就帮你搭建"
   },
+  "https://blipix.pro": {
+    "en_oneliner": "Type a topic or paste a script in your browser and AI writes the copy, records the voiceover, illustrates each scene and times captions word by word, producing faceless TikTok, Shorts and Reels videos you can tweak scene by scene before exporting.",
+    "en_title": "Blipix: AI Faceless Short-Video Generator",
+    "zh_oneliner": "在浏览器里输入选题或粘贴脚本，AI 就帮你写文案、配音、配图并逐词对齐字幕，生成不用露脸的 TikTok、Shorts 和 Reels 短视频，导出前还能逐场景修改重生成。",
+    "zh_title": "Blipix：AI 无脸短视频生成器"
+  },
   "https://blobbies.souravinsights.com": {
     "en_oneliner": "Type your initials and instantly get a cute little blob avatar that's unmistakably yours.",
     "en_title": "Show HN: Blobbies – Cute little avatars with your initials",
@@ -8890,6 +8896,12 @@
     "en_title": "835 ERA Remittance Viewer",
     "zh_oneliner": "本地打开 X12 835 医保回款文件，对账 EFT 到账金额，文件不出浏览器。",
     "zh_title": "835 ERA Remittance Viewer：医保回款单查看器"
+  },
+  "https://eraofai.org": {
+    "en_oneliner": "A freely explorable interactive timeline stringing together the key milestones of artificial intelligence from 1700 to today, handy for getting the arc of AI history at a glance.",
+    "en_title": "AI Era: An Open Timeline of AI Since 1700",
+    "zh_oneliner": "一条可以自由探索的互动时间线，把人工智能从 1700 年到今天的关键节点串起来，适合快速摸清 AI 发展脉络。",
+    "zh_title": "AI Era：自 1700 年至今的 AI 开放时间线"
   },
   "https://erl-j.github.io/fun-zone/birds.html": {
     "en_oneliner": "A procedural bird generator where each bird is defined by 46 numbers and 17 colors — drag across the map to blend nearby birds, then open the panel to read the code behind them.",
