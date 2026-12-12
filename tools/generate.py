@@ -3667,6 +3667,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 01:07 CST 轮自查补封（精确链接，不封域名）——
+    # Bureau 99（bureau-99.vercel.app）是单个 HTML 文件的 1983
+    # 办公室 FPS 射击游戏，纯游戏、没有工具属性，按游戏口径一律
+    # 拦；标题门不加 FPS 规则（FPS 计数/测试是正经工具标题）；
+    # ModelBias 的 consensus-bench 是 200 个 AI 模型答题重合率的
+    # 实验结果榜，点开是看排名与统计，没有能直接用的工具，按
+    # 评测/内容页拦（同站 pelican-on-a-bicycle-test 已于
+    # 2026-12-12 23:37 CST 轮封禁）。两条本轮探查通过已混入
+    # 热点榜，封禁后重新生成清除
+    "https://bureau-99.vercel.app",
+    "https://www.modelbias.ai/consensus-bench",
+    "https://modelbias.ai/consensus-bench",
     # 2026-12-13 00:07 CST 轮自查补封（精确链接，不封域名）——
     # SomeReading（somereading.com）是开放网络作家的目录与文章
     # 策展站，首页按作家罗列其文章与主题清单，点开是浏览、关注

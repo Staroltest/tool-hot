@@ -2105,6 +2105,12 @@
     "zh_oneliner": "用文字、图片或参考图生成带对白、音效和音乐的 1080p 视频，画面声音一次成型。",
     "zh_title": "Best MAGI-2：带原生配音的 AI 视频生成器"
   },
+  "https://bestsmalltext.online/small-caps": {
+    "en_oneliner": "Convert plain text into Unicode small caps, superscript, and Discord tiny text styles, ready to copy and paste.",
+    "en_title": "Small Text Studio: Unicode small caps and superscript text converter",
+    "zh_oneliner": "把普通文字转成 Unicode 小型大写、上标和 Discord 小字样式，复制即可粘贴到简介与消息里。",
+    "zh_title": "Small Text Studio：Unicode 小字与上标文字转换器"
+  },
   "https://bestugcvideo.com": {
     "en_oneliner": "Paste a product link or upload photos, and AI writes the ad script, pairs it with a virtual presenter or hands-only demo, and renders a ready-to-post short video in minutes.",
     "en_title": "BestUGC",
@@ -2662,6 +2668,12 @@
     "en_title": "Omi Build",
     "zh_oneliner": "一句话说清想要的应用，它就搭出带后端和数据库的完整全栈版本，开箱就能试。",
     "zh_title": "Omi Build：一句话生成能赚钱的网页应用"
+  },
+  "https://buildabucket.site/tracker": {
+    "en_oneliner": "Track NBA 2K player builds, analyze lineups, and simulate outcomes in your browser to plan your build.",
+    "en_title": "Build a Bucket: NBA 2K build tracker and lineup analyzer",
+    "zh_oneliner": "在浏览器里记录 NBA 2K 球员构建、分析阵容搭配并模拟效果，帮你把建号思路算清楚。",
+    "zh_title": "Build a Bucket：NBA 2K 球员构建追踪与阵容分析"
   },
   "https://buildcalckit.com": {
     "en_oneliner": "Free construction calculators for DIY projects — work out materials and measurements before you build.",
@@ -3892,6 +3904,12 @@
     "en_title": "CreteTally: Concrete and Masonry Estimates",
     "zh_oneliner": "给小型工程估算混凝土和砌体用量，备料心里有数不超支。",
     "zh_title": "CreteTally：混凝土与砌体估算"
+  },
+  "https://cribbinsb.github.io/nanocodec": {
+    "en_oneliner": "Encode and decode video locally with WebAssembly and compare quality and bitrate against mainstream codecs side by side, without files leaving your browser.",
+    "en_title": "nanocodec: Compare video codec compression side by side in your browser",
+    "zh_oneliner": "用 WebAssembly 在本地对视频做编码与解码，和主流编码器并排比画质与码率，文件不离开浏览器。",
+    "zh_title": "nanocodec：在浏览器里并排对比视频编码压缩"
   },
   "https://criticalbananas.com/play": {
     "en_oneliner": "A browser runner where the server replays every ranked run in full to verify the score, stopping cheaters with replays instead of trust.",
@@ -12245,6 +12263,12 @@
     "zh_oneliner": "点一下图片里的文字就能改，字体、颜色和背景自动还原成原样，改商品价签、截图文案和海报都不用重做设计。",
     "zh_title": "ImageEditText：图片里的文字直接改"
   },
+  "https://imagefake.com/fake-image-detector": {
+    "en_oneliner": "Upload an image to check in your browser whether it was AI-generated or digitally manipulated, free to use.",
+    "en_title": "Imagefake: Detect AI-generated and manipulated images in your browser",
+    "zh_oneliner": "上传图片即可在浏览器里判断它是否由 AI 生成或被数字篡改，免费直接用。",
+    "zh_title": "Imagefake：在浏览器里检测 AI 生成与修图痕迹"
+  },
   "https://imagepixelconverter.com": {
     "en_oneliner": "Adjust image pixels, resolution, DPI, size, and format in one place, no software to install.",
     "en_title": "ImagePixelConverter",
@@ -19529,6 +19553,12 @@
     "zh_oneliner": "输入一串乱序字母，找出能拼出的西班牙语单词。",
     "zh_title": "西班牙语单词解码器"
   },
+  "https://sparc3d.art": {
+    "en_oneliner": "Upload an image and generate a high-resolution 3D mesh model with AI in your browser, handy for quick asset prototypes.",
+    "en_title": "Sparc3D: Turn images into high-resolution 3D meshes with AI",
+    "zh_oneliner": "上传一张图片，用 AI 在浏览器里生成高分辨率的 3D 网格模型，适合快速做素材原型。",
+    "zh_title": "Sparc3D：把图片生成高分辨率 3D 网格模型"
+  },
   "https://sparkpix.ai": {
     "en_oneliner": "Make AI-generated photos look real, upscale to 4K, fix hands, and unblur images — a full photo editor that runs in the browser.",
     "en_title": "SparkPix: AI Photo Editor",
@@ -22612,6 +22642,12 @@
     "en_title": "Show HN: Painting pictures in Chrome DevTools' network tab",
     "zh_oneliner": "先在网页上画一幅画，保存后刷新，画作就会出现在 Chrome DevTools 网络面板的概览条里。",
     "zh_title": "在 Chrome DevTools 网络面板里作画"
+  },
+  "https://watermarkpilot.com/tile-watermark-photos": {
+    "en_oneliner": "Tile watermarks across photos and PDFs in bulk right in your browser, with no uploads and direct downloads when done.",
+    "en_title": "WatermarkPilot: Batch-watermark photos and PDFs locally",
+    "zh_oneliner": "在浏览器本地批量给照片与 PDF 平铺加水印，文件不上传，处理完直接下载。",
+    "zh_title": "WatermarkPilot：本地批量给照片和 PDF 加水印"
   },
   "https://watermarkremove.video": {
     "en_oneliner": "An AI watermark remover for creators' own videos.",
