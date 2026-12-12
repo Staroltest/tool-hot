@@ -3656,6 +3656,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 17:37 CST 轮自查补封（精确链接，不封域名）——
+    # FlyMilkBear MCP 页（flymilkbear.com/mcp）是把 Apify 数据抓取
+    # Actor 接入 Claude/Cursor/ChatGPT/n8n 的 MCP/API 集成说明页，
+    # 须在外部客户端里配 MCP 才能用，点开没有能直接用的浏览器
+    # 工具，按 API/集成页拦；只拦这一条链接、不封整个域名
+    "https://flymilkbear.com/mcp",
     # 2026-12-12 16:37 CST 轮自查补封（精确链接，不封域名）——
     # PdfMaker（pdfmaker.fr）是 HTML 转印刷级 PDF/X 的自托管
     # Docker 服务器，须部署到自有服务器经 REST API 调用，页面

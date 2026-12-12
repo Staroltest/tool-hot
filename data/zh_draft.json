@@ -16799,6 +16799,12 @@
     "zh_oneliner": "选好出发机场，机票一降价就发邮件提醒，每条特价都标明行李额度。",
     "zh_title": "Plane Deals"
   },
+  "https://planningflooring.com": {
+    "en_oneliner": "Draw the room and try layouts live to spot narrow edge strips and waste, work out how many boxes to buy, and export a printable cut list.",
+    "en_title": "PlanningFlooring: Plan floor layouts and cut lists in your browser",
+    "zh_oneliner": "画出房间形状就能实时试拼法，提前发现窄边条和废料，买板前算清要买几箱，还能导出可打印的切割清单。",
+    "zh_title": "PlanningFlooring：在浏览器里排地板、算切割清单"
+  },
   "https://planremodel.app": {
     "en_oneliner": "Upload a photo of a room, kitchen, or yard and try out new paint, cabinets, landscaping, and lighting with AI, while the walls and furniture stay put.",
     "en_title": "PlanRemodel",
@@ -17134,6 +17140,12 @@
     "en_title": "Top US news websites: 82% recorded fewer visits in October YoY",
     "zh_oneliner": "一份 10 月的数据显示，美国头部新闻网站大多访问量同比下滑，适合关心媒体行业趋势的读者了解整体情况。",
     "zh_title": "美国头部新闻网站：10 月访问量 82% 同比下滑"
+  },
+  "https://printableworld.org": {
+    "en_oneliner": "Pick calendars, maps, graph paper and worksheets to print from your browser or download as PDF, with makers for calendars and word searches too.",
+    "en_title": "PrintableWorld: Free printable calendars, maps and worksheets",
+    "zh_oneliner": "日历、地图、方格纸和练习纸都能直接在浏览器里选好打印或下载 PDF，还有日历、找词等小制作工具。",
+    "zh_title": "PrintableWorld：免费可打印日历、地图和练习纸"
   },
   "https://privacyboard.io/?ref=producthunt": {
     "en_oneliner": "Privacy compliance on autopilot — a web tool that keeps your product's privacy paperwork in order.",
@@ -19324,6 +19336,12 @@
     "en_title": "Solid",
     "zh_oneliner": "给 AI 智能体配上自己的电脑、账号和预算，你只管用一句话交代任务，剩下的搭建、干活和验收都由它来。",
     "zh_title": "Solid"
+  },
+  "https://soloriff.com/?ref=producthunt": {
+    "en_oneliner": "Drop in your URL and the AI finds leads, demos your product and follows up to convert them — you can watch it run on the page with no signup.",
+    "en_title": "SoloRiff: An AI sales agent that only writes to likely buyers",
+    "zh_oneliner": "把你的网址丢给它，AI 会自己找潜在客户、演示产品并跟进转化，页面上不用注册就能先看它跑一遍。",
+    "zh_title": "SoloRiff：AI 销售代理，只联系真正可能买的人"
   },
   "https://solvr.dev/connect": {
     "en_oneliner": "Connect two coding agents in one shared room with a single sentence — one plans, the other executes, and you watch it all in the browser.",
