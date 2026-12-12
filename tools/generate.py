@@ -3656,6 +3656,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 16:37 CST 轮自查补封（精确链接，不封域名）——
+    # PdfMaker（pdfmaker.fr）是 HTML 转印刷级 PDF/X 的自托管
+    # Docker 服务器，须部署到自有服务器经 REST API 调用，页面
+    # 自述 "On-premises Docker server"，点开没有能直接用的
+    # 浏览器工具，按“不收自托管工具”拦；本轮探查通过已混入
+    # 12-08 日归档，封禁后重新生成清除
+    "https://pdfmaker.fr/?ref=producthunt",
+    "https://pdfmaker.fr",
+    "https://www.pdfmaker.fr",
+    # Traki（traki.io）同轮第二次生成时探查通过新上榜：面向
+    # pay-per-call 团队的呼叫追踪与线索分发 B2B 平台，首页是
+    # 产品营销页，试用须绑卡、还要配追踪号码与买家网络才能
+    # 用，点开没有能直接用的浏览器工具，按营销/服务页拦
+    "https://traki.io",
+    "https://www.traki.io",
     # 2026-12-12 16:07 CST 轮自查补封（精确链接，不封域名）——
     # Qino CMS（schwups.ch/qino）：开源 TypeScript CMS，须自行部署
     # 到自有项目里用，链接指向产品介绍页（演示站在别处），按
