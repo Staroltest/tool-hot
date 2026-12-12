@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-12 14:07 CST 轮自查补封：browser.open 实测确认——
+    # CleanJobData（cleanjobdata.com）：职位数据 REST API 服务
+    # （一个端点查去重后的 ATS 职位，须注册拿 API key 用 Bearer
+    # 鉴权调用、按月付费），链接指向 API 营销首页，点开没有能直接
+    # 在浏览器里用的工具界面，按“不收纯 API 平台”拦；已混入本轮
+    # 热点榜
+    "cleanjobdata.com",
     # 2026-12-12 06:37 CST 轮自查补封：标题自述确认——
     # Cut-the-grass（cut-the-grass.pages.dev）：免费多人增量游戏，
     # 纯游戏不算工具，按游戏口径拦；已混入本轮热点榜。只封该子域名，
