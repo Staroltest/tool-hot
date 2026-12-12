@@ -16769,6 +16769,12 @@
     "zh_oneliner": "现在写好消息或文件、发一个链接，对方只能到你定的时间才能打开，适合发布会、考试答案与生日惊喜。",
     "zh_title": "Postdate：写好链接，定时再打开"
   },
+  "https://postjson.com/en": {
+    "en_oneliner": "A ready-to-use developer toolbox on the web for formatting, converting, and generating, with everything running locally so your data never leaves for a server.",
+    "en_title": "PostJson: 65 Free Developer Tools That Run Locally in Your Browser",
+    "zh_oneliner": "一套打开网页就能用的开发工具箱，格式化、转换、生成等常用小活都在本地完成，数据不用上传到服务器。",
+    "zh_title": "PostJson：65 个在浏览器本地运行的免费开发工具"
+  },
   "https://postmasterofpuppets.com/?ref=producthunt": {
     "en_oneliner": "See if anyone can send email as your domain.",
     "en_title": "Postmaster of Puppets: Domain Email Spoofing Check",
