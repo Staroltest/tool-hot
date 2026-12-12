@@ -17399,6 +17399,12 @@
     "zh_oneliner": "检测并提升业务在 ChatGPT、Alice、Gemini 和 Perplexity 回答里的曝光。",
     "zh_title": "Recomma：AI 回答中的品牌可见度"
   },
+  "https://recommendgap.com": {
+    "en_oneliner": "Enter your brand for a free check of whether AI shopping answers mention it when recommending products like yours, a quick GEO visibility audit.",
+    "en_title": "RecommendGap: See if AI shopping answers leave out your brand",
+    "zh_oneliner": "输入你的品牌，免费检查 AI 购物问答在推荐同类产品时会不会把你漏掉，适合做 GEO 可见度自查。",
+    "zh_title": "RecommendGap：查 AI 购物推荐漏了谁"
+  },
   "https://recordful.app": {
     "en_oneliner": "Record your screen in the browser, then turn it into a polished video with smart zooms, camera moves and transitions.",
     "en_title": "Recordful",
@@ -21070,6 +21076,12 @@
     "en_title": "I run multiple Claude Code accounts on one Mac",
     "zh_oneliner": "作者分享在一台 Mac 上同时使用多个 Claude Code 账号的做法，适合有多账号需求的 Claude Code 用户。",
     "zh_title": "我在一台 Mac 上跑多个 Claude Code 账号"
+  },
+  "https://twostrangers.org": {
+    "en_oneliner": "Open the page and start an anonymous chat with a stranger, no account needed, a throwback to the early internet.",
+    "en_title": "Two Strangers: Anonymous random chat",
+    "zh_oneliner": "打开网页就能和一位陌生人匿名开聊，不用注册账号，找回早期互联网随手聊天的感觉。",
+    "zh_title": "Two Strangers：匿名随机聊天站"
   },
   "https://tyndallai.com": {
     "en_oneliner": "Upload one or two photos, pick a trending meme or dance template, and AI turns them into a short video clip of ten to thirty seconds.",
