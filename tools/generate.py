@@ -3586,6 +3586,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-12 09:37 CST 轮自查补封（精确链接，不封域名）——
+    # Koopman Edge Shield（lab.bangsaenai.com）是跑在 Jetson Nano
+    # 上的自托管 DDoS 防御，页面为宣言与状态展示，须 pip install
+    # 到自有硬件，点开没有能直接用的浏览器工具，按自托管/安装
+    # 工具拦；本轮实测探查 403 未上榜，封禁防后续探查通过后泄漏
+    "https://lab.bangsaenai.com",
     # 2026-12-12 08:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 4 条中 3 条语义泄漏，源站摘要与页面实测确认：
     # Hunger Games Simulator（hunger-games-simulator.com）是粉丝
