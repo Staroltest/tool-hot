@@ -7610,8 +7610,12 @@ def title_gate(*titles):
         # 纯游戏，按游戏口径一律拦；“in your browser”豁免不适用——游戏
         # 也在浏览器里跑（2026-12-04 11:07 CST 轮：Middle Word Hub 已进
         # 热点榜；离线验过全库 7107 条，只多拦 Middle Word Hub 与
-        # Mystery Beast（Reddit 站内游戏帖）2 条，0 误伤）
-        if re.search(r"\bguessing\s+game\b", low):
+        # Mystery Beast（Reddit 站内游戏帖）2 条，0 误伤）。2026-12-12
+        # 15:07 CST 轮 Herdict（“crowd-guessing slider game”，guessing
+        # 与 game 之间隔了一个词）漏进热点榜，放宽为中间最多隔两个词；
+        # 离线验过全库 9277 条，命中仍只有 Middle Word Hub、Mystery
+        # Beast、Herdict 3 条纯游戏，0 误伤
+        if re.search(r"\bguessing\b(?:\s+\w+){0,2}\s+game\b", low):
             return False, "game_title"
         # “geography game”（如“a daily geography game where the rarest
         # answer wins”）：每日地理竞猜类纯游戏，按游戏口径一律拦

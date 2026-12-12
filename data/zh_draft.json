@@ -18329,6 +18329,12 @@
     "zh_oneliner": "粘贴一条可疑链接，先看清它最终跳转到哪里再决定点不点，防钓鱼的小帮手。",
     "zh_title": "SecURL：点开链接前，先看它通向哪里"
   },
+  "https://seed-audio.com": {
+    "en_oneliner": "Paste a script to generate natural AI narration, clone your own voice from a short recording, or design a brand-new voice from scratch, then tune emotion and pace before exporting.",
+    "en_title": "Seed Audio: AI narration with voice cloning and voice design",
+    "zh_oneliner": "把文案贴进去就能生成自然的 AI 旁白，还能用一小段录音克隆自己的声音，或从零捏一个专属音色，调好情绪语速后直接导出。",
+    "zh_title": "Seed Audio：可克隆与设计音色的 AI 配音"
+  },
   "https://seedance-3.com/?ref=smollaunch": {
     "en_oneliner": "Generate videos from text or images with native 4K, multi-shot storytelling, and native audio — sign up free and start creating.",
     "en_title": "Seedance 3.0",
