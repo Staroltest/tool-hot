@@ -19595,6 +19595,12 @@
     "zh_oneliner": "上传视频就能让 AI 自动生成字幕，也能导入 SRT/VTT 修改样式，最后导出烧录好字幕的 MP4。",
     "zh_title": "SubSpool：在线给视频加字幕"
   },
+  "https://subtique.com": {
+    "en_oneliner": "Turn audio and video into text and timed subtitles right in your browser with no sign-up, then translate, retime, convert formats such as SRT, and create text-to-speech narration.",
+    "en_title": "subtique: Free Subtitle, Transcription and Voice Tools",
+    "zh_oneliner": "不用注册就能在浏览器里把音视频转成文字和带时间轴的字幕，还能翻译、调时、转换 SRT 等格式，并做文字转语音和配音。",
+    "zh_title": "subtique：免费字幕、转录与配音工具箱"
+  },
   "https://subtitlegenerator.app": {
     "en_oneliner": "Generate subtitles for your videos automatically, saving the line-by-line transcription work, ready to attach to your video.",
     "en_title": "SubtitleGenerator",
