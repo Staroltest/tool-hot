@@ -16271,6 +16271,12 @@
     "zh_oneliner": "帮养生、理疗类工作室管理服务预约，项目、员工与空闲时间一页排开。",
     "zh_title": "Pactora：养生工作室预约管理"
   },
+  "https://padluv.com": {
+    "en_oneliner": "Play desensitization sound sessions for your pet in the browser, with volume and difficulty rising slowly as it stays calm, for thunder, fireworks, doorbells and more.",
+    "en_title": "PadLuv: Gradual Sound Training to Help Pets Fear Everyday Noise Less",
+    "zh_oneliner": "在浏览器里播放为宠物定制的脱敏声音课程，音量和难度随它的平静程度慢慢加，雷声、烟花、门铃都能练。",
+    "zh_title": "PadLuv：用渐进声音训练帮宠物不怕日常噪音"
+  },
   "https://padspan.traks.ca/demo": {
     "en_oneliner": "Room-level Bluetooth tracking that feeds into Home Assistant, so your smart home knows exactly where you are.",
     "en_title": "Show HN: PadSpan – Room-level Bluetooth tracking for Home Assistant",
@@ -20081,6 +20087,12 @@
     "zh_oneliner": "上传视频就能让 AI 自动生成字幕，也能导入 SRT/VTT 修改样式，最后导出烧录好字幕的 MP4。",
     "zh_title": "SubSpool：在线给视频加字幕"
   },
+  "https://substrateco.xyz": {
+    "en_oneliner": "Put team messages, docs and tasks in one web workspace so agents can pick up work in the conversation, split tasks and link back results.",
+    "en_title": "Substrate: A Shared Workspace of Messages, Docs and Tasks for People and AI Agents",
+    "zh_oneliner": "把团队消息、文档和任务放进同一个网页工作区，让智能体直接在对话里接活、拆任务并回链结果。",
+    "zh_title": "Substrate：人和 AI 智能体共用的消息、文档与任务工作区"
+  },
   "https://subtique.com": {
     "en_oneliner": "Turn audio and video into text and timed subtitles right in your browser with no sign-up, then translate, retime, convert formats such as SRT, and create text-to-speech narration.",
     "en_title": "subtique: Free Subtitle, Transcription and Voice Tools",
@@ -21064,6 +21076,12 @@
     "en_title": "ToneLume",
     "zh_oneliner": "调音器、节拍器、练耳和视奏都装在一个网页应用里，练琴时一个页面就够。",
     "zh_title": "ToneLume：吉他调音节拍练耳一体工具"
+  },
+  "https://toolberry.app": {
+    "en_oneliner": "Track and follow up field-service jobs in your browser, even offline, built for small trade teams like plumbers and repair crews.",
+    "en_title": "ToolBerry: Offline Job Tracking for Trade Businesses",
+    "zh_oneliner": "在浏览器里记录和跟进上门服务的工单，离线也能用，适合水电、维修这类小团队管活儿。",
+    "zh_title": "ToolBerry：给技工生意用的离线工单追踪"
   },
   "https://toolglobalhub.com": {
     "en_oneliner": "48 free browser tools for creators and sellers: YouTube earnings, image compression, PDF merging, password generation and more, no sign-up.",

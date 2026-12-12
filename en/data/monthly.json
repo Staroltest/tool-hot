@@ -5,33 +5,9 @@
  "date": "December 13, 2026",
  "date_iso": "2026-12-13",
  "issue": 2,
- "generated_at": "2026-12-12T17:29:24.397597+00:00",
- "summary": "2842 items collected in the past 30 days, 10 picks (AI Tools 6, Design Tools 1, Open Source Tools 2, Productivity Tools 1). Headline: AI Label Clean: Find and Strip the Hidden Metadata That Gets Photos Labeled as AI.",
+ "generated_at": "2026-12-12T22:41:11.802730+00:00",
+ "summary": "2852 items collected in the past 30 days, 10 picks (AI Tools 6, Design Tools 1, Open Source Tools 2, Productivity Tools 1). Headline: Imagefake: Detect AI-generated and manipulated images in your browser.",
  "items": [
-  {
-   "id": "6419cdecbd1a34445ac516429e2d55ff6db1e4c2",
-   "title": "Show HN: See which hidden metadata gets photos labeled \"AI info\", and strip it",
-   "link": "https://ailabelclean.com",
-   "source": "Hacker News Show",
-   "source_id": "hn-show",
-   "published": "2026-12-12T14:40:25+00:00",
-   "en_title": "AI Label Clean: Find and Strip the Hidden Metadata That Gets Photos Labeled as AI",
-   "en_oneliner": "Drop in a photo to see which hidden metadata triggers platforms' AI labels, then strip it out in one click before sharing.",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T2",
-   "tags": [
-    "AI",
-    "Data"
-   ],
-   "score": 85,
-   "reason": "Covers AI and Data · Published within 6 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 82.8,
-   "prev_rank": 3,
-   "prev_hot_score": 82.8
-  },
   {
    "id": "d14fdb83406e504dcf39a12e3972741c9c6be729",
    "title": "Imagefake",
@@ -52,9 +28,9 @@
    "reason": "Covers AI and Free · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.7,
-   "prev_rank": 1,
-   "prev_hot_score": 84.7
+   "hot_score": 80.7,
+   "prev_rank": 2,
+   "prev_hot_score": 80.8
   },
   {
    "id": "c9292d83c3b391b1212fe942c5850f32897a04e9",
@@ -76,9 +52,33 @@
    "reason": "Covers Free and Guide · Published within 6 hours",
    "is_new": true,
    "trend": "same",
+   "hot_score": 80.7,
+   "prev_rank": 3,
+   "prev_hot_score": 80.7
+  },
+  {
+   "id": "43c91fc9255efd161a23a815e06aa2dbcdba71be",
+   "title": "Show HN: After 15 years building FSM software, AI changed our whole strategy",
+   "link": "https://toolberry.app",
+   "source": "Hacker News Show",
+   "source_id": "hn-show",
+   "published": "2026-12-12T22:07:33+00:00",
+   "en_title": "ToolBerry: Offline Job Tracking for Trade Businesses",
+   "en_oneliner": "Track and follow up field-service jobs in your browser, even offline, built for small trade teams like plumbers and repair crews.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "Tools",
+    "AI"
+   ],
+   "score": 85,
+   "reason": "Covers Tools and AI · Published within 6 hours",
+   "is_new": true,
+   "trend": "same",
    "hot_score": 84.6,
-   "prev_rank": 2,
-   "prev_hot_score": 84.7
+   "prev_rank": 1,
+   "prev_hot_score": 84.6
   },
   {
    "id": "daa1517b8d4626bc10234daa0c898425f3724235",
@@ -101,7 +101,7 @@
    "reason": "Covers Tools and AI · Relevant to this topic",
    "is_new": false,
    "trend": "same",
-   "hot_score": 46.6,
+   "hot_score": 44.4,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -125,7 +125,7 @@
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.8,
+   "hot_score": 66.5,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -149,7 +149,7 @@
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 70.6,
+   "hot_score": 67.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -173,7 +173,7 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 71.1,
+   "hot_score": 67.7,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -197,7 +197,7 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 71.6,
+   "hot_score": 68.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -221,7 +221,7 @@
    "reason": "Covers Tools and Data · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 72.0,
+   "hot_score": 68.6,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -245,7 +245,7 @@
    "reason": "Covers AI and Design · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.7,
+   "hot_score": 66.4,
    "prev_rank": null,
    "prev_hot_score": null
   }
