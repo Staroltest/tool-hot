@@ -11467,10 +11467,26 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
             if lang == "en" else
             f'更新于 {esc(generated_at)}（北京时间）<span class="lede-rest"> · 最近 7 天共 {counts["total_7d"]} 条 · '
             f'精选 {counts["selected"]} 条 · 只显示标题与摘要，点击标题查看详情，详情页里有原文链接。</span>')
+    # 首页定位介绍（枢纽页真实内容，2026-12-13 每日流量改进）：中英各一份，
+    # 英文零中文；带专题/日报/热点榜内链，帮搜索引擎与访客理解本站定位。
+    if lang == "en":
+        intro_html = ('<p class="lede">Tool Site HOT discovers newly launched tool websites '
+                      'every day from Product Hunt, Hacker News Show and other launch sources. '
+                      'Every listing is checked live and must work right in your browser — '
+                      'no articles, no news, no downloads or installs. '
+                      'Browse <a href="topics.html">by topic</a>, read '
+                      '<a href="daily.html">today\'s daily digest</a>, or see '
+                      '<a href="hot.html">the hot list</a>.</p>')
+    else:
+        intro_html = ('<p class="lede">工具站 HOT 每天从 Product Hunt、Hacker News Show 等信源'
+                      '发现新上线的工具网站，实测能在浏览器里直接用才收录——不收文章、新闻和'
+                      '需要下载安装的工具。按<a href="topics.html">专题浏览</a>、看'
+                      '<a href="daily.html">今日日报</a>，或直接看<a href="hot.html">热点榜</a>。</p>')
     return (page_open(site, "featured", title, description, ld_items=selected, lang=lang, rel_path="")
             + f'<div class="m-title">{_L(lang, "精选", "Featured")}</div>'
             + f'<h1>{_L(lang, "精选", "Featured")}</h1>'
             + f'<p class="lede">{lede}</p>'
+            + intro_html
             + f'<div class="filter-row"><div class="tabs" role="tablist" aria-label="{_L(lang, "分类筛选", "Filter by category")}">'
             f'<span class="tabs-thumb" id="tabsThumb"></span>'
             f'<button type="button" class="chip on" data-filter="all">{_L(lang, "全部", "All")}</button>{cat_opts}</div>'
