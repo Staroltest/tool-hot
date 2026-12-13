@@ -3667,6 +3667,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 12:37 CST 轮自查补封（精确链接，不封域名）——
+    # Premue My Life（previewmy.live）是人生模拟概念营销页，
+    # 自述个性化 AI 模拟器仍在开发中、当前营销页不收集模拟
+    # 输入，站上只有手作的概念演示与计划中的付费 pass，
+    # 点开没有能直接用的工具，按营销页拦；本轮新到已混入
+    # 热点榜，browser.open 实测确认
+    "https://previewmy.live",
+    "https://www.previewmy.live",
     # 2026-12-13 12:07 CST 轮自查补封（精确链接，不封域名）——
     # Apex Drift Zero（apexdriftzero.com）标题自述“300 km/h
     # browser arcade drift demo (14 tracks, 0 ads)”，是 14 条
