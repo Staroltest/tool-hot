@@ -11657,6 +11657,12 @@
     "zh_oneliner": "输入文字或上传照片就能生成最长 45 秒的 1080p 高清视频，还自带原生音频，免费额度就能先试一把。",
     "zh_title": "HappyWan：AI 视频生成，最长 45 秒带原声"
   },
+  "https://happy-wan4.com": {
+    "en_oneliner": "Generate videos up to 45 seconds in the browser from text, first and last frames or multiple reference images, with dialogue, sound effects and score synced in one pass, billed per second.",
+    "en_title": "HappyWan: pay-as-you-go browser studio for Wan 4.0 video",
+    "zh_oneliner": "在浏览器里用文字、首尾帧或多张参考图生成最长 45 秒的视频，对白、音效和配乐一次同步出好，按秒计费。",
+    "zh_title": "HappyWan：按量付费的 Wan 4.0 浏览器视频工作室"
+  },
   "https://happyonevideo.com": {
     "en_oneliner": "Generate 5, 10 or 15 second clips with dialogue and sound effects built in, no dubbing or sound design afterwards.",
     "en_title": "HappyOne Video: AI short videos with native dialogue and sound",
@@ -15791,6 +15797,12 @@
     "zh_oneliner": "巴西的在线司法外通知服务，用邮件、短信和 WhatsApp 发通知，附数字回执、时间戳和法律效力的鉴定报告。",
     "zh_title": "Notificamos：在线发司法外通知"
   },
+  "https://nousviz.com": {
+    "en_oneliner": "Connect your databases and business tools, then build dashboards, reports and alerts in the browser while AI agents watch for changes in your data.",
+    "en_title": "NousViz: open-source BI analytics for the agentic era",
+    "zh_oneliner": "把数据库和常用业务工具接进来，在浏览器里搭仪表盘、报表和告警，还能让 AI 智能体帮忙盯数据变化。",
+    "zh_title": "NousViz：开源的智能体时代 BI 分析工具"
+  },
   "https://novaagents.com": {
     "en_oneliner": "When Claude Code, ChatGPT or Cursor hits a usage limit, Nova hands the session to an open-weight model you choose so the work keeps going — check progress from your phone.",
     "en_title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
@@ -16168,6 +16180,12 @@
     "en_title": "OpenPencil",
     "zh_oneliner": "开源设计编辑器，能直接打开 Figma 文件编辑，云端版不用安装、分享链接就能多人协作。",
     "zh_title": "OpenPencil"
+  },
+  "https://openportal.org": {
+    "en_oneliner": "An independent search engine with its own index instead of a big-tech one — free, no account needed, and your data is not used for ads.",
+    "en_title": "Open Portal: a free internet search engine built from scratch",
+    "zh_oneliner": "不靠大厂索引、自己抓取建库的独立搜索引擎，免费免注册，还不拿你的数据投广告。",
+    "zh_title": "Open Portal：从零自建的免费互联网搜索引擎"
   },
   "https://openprofit.dev": {
     "en_oneliner": "Read revenue and costs from provider APIs and see profit by product.",

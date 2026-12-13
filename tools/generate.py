@@ -3667,6 +3667,25 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 22:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮 8 条新到逐条 browser.open 实测后拦下 5 条语义泄漏：
+    # play.agentflit.com 是让 AI 智能体经 MCP/API 抢模拟银行的
+    # 纯游戏（排行榜赛季制），浏览器里没有能直接用的工具；
+    # Emuly（emuly.xyz）须把提示词贴进编码智能体、在自己的
+    # GitHub Codespace 里部署 Android 模拟器（也可 Docker
+    # 自托管），不是点开就能用；SimAnyCity
+    # （lusob.github.io/simanycity）是用真实 OSM 数据玩
+    # SimCity 的纯游戏，只拦这一条链接、不封 github.io；
+    # WikiMusic（wikimusic.jointhefreeworld.org）是吉他谱、
+    # 和弦、歌词的音乐百科内容站；FRACTRAN Records
+    # （siraben.github.io/fractran-records）是 code golf
+    # 世界纪录的程序画廊页；5 条本轮新到均已混入热点榜
+    "https://play.agentflit.com",
+    "https://emuly.xyz",
+    "https://www.emuly.xyz",
+    "https://lusob.github.io/simanycity",
+    "https://wikimusic.jointhefreeworld.org",
+    "https://siraben.github.io/fractran-records",
     # 2026-12-13 21:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮 4 条新到逐条 browser.open 实测后拦下 2 条：Asciiverse
     # （asciiverse.sh）是终端游戏目录，自述游戏“installed with
