@@ -677,6 +677,12 @@
     "zh_oneliner": "传一张照片，AI 就把它变成一段生日小视频，香槟、蛋糕、烛光齐上阵，祝福直接动起来。",
     "zh_title": "AI Birthday Video Generator：照片变生日视频"
   },
+  "https://aicheck.co": {
+    "en_oneliner": "Paste text or upload a PDF, DOCX, TXT or image to check for AI writing for free and get an explained estimate, no account needed.",
+    "en_title": "AI Check: free AI checker for text and documents",
+    "zh_oneliner": "粘贴文本或上传 PDF、DOCX、TXT 与图片，免费检测 AI 写作痕迹并给出带解释的估计，无需注册。",
+    "zh_title": "AI Check：免费 AI 文本与文档检测"
+  },
   "https://aichristmas.io": {
     "en_oneliner": "Turn one photo per person or pet into a Christmas portrait, previewed before you pay.",
     "en_title": "AI Christmas: Christmas Portrait Generator",
@@ -15365,6 +15371,12 @@
     "zh_oneliner": "把真实地理数据变成可打印的 3D 地图模型：选个地点、加文字和图形，就能导出打印，或给工作室搭一个自己的定制器。",
     "zh_title": "NeuronForm：把任意地点变成可 3D 打印的地图"
   },
+  "https://new-page.me": {
+    "en_oneliner": "Put your links, notes, clock and weather on a background you choose — free, no account, and everything stays in your browser.",
+    "en_title": "New Page: a start page you make your own",
+    "zh_oneliner": "把常用链接、笔记、时钟和天气放到自选背景上，免费免注册，数据只存在浏览器里。",
+    "zh_title": "New Page：自己定制的浏览器起始页"
+  },
   "https://newroofcalc.com": {
     "en_oneliner": "A free calculator that estimates U.S. roof replacement costs by area, material, pitch and ZIP code, with an itemized breakdown and no sign-up.",
     "en_title": "New Roof Calc: Roof Replacement Cost Calculator",
@@ -22738,6 +22750,12 @@
     "en_title": "wanai.dev",
     "zh_oneliner": "免费在线 AI 视频生成：文字或图片转专业级视频与配音，多模态 AI 平台。",
     "zh_title": "wanai.dev：免费 AI 视频生成"
+  },
+  "https://wanmint.com": {
+    "en_oneliner": "Plan multi-shot AI video prompts and reference assets for clips up to 45 seconds, and compare per-second generation costs across APIs.",
+    "en_title": "WanMint: 45-second AI video storyboard and cost planner",
+    "zh_oneliner": "规划最长 45 秒的多镜头 AI 视频提示词与参考素材，并对比不同 API 的每秒生成成本。",
+    "zh_title": "WanMint：45 秒 AI 视频分镜与成本测算"
   },
   "https://want40.com": {
     "en_oneliner": "An independent Wan 4.0 workspace that shows the exact credit total before you launch and exports clean MP4s cleared for commercial use.",
