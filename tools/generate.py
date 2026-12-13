@@ -3667,6 +3667,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 17:07 CST 轮自查补封（精确链接，不封域名）——
+    # AstraviX（astravix.xyz）标题自述“Our new landing page is
+    # live”，browser.open 实测只是公司落地页：介绍理念与旗舰
+    # 产品 AstraviX Studio，工具本体在 studio 子域名，链接本身
+    # 点开没有能直接用的工具，按营销落地页拦；本轮新到已混入
+    # 热点榜
+    "https://astravix.xyz",
+    "https://www.astravix.xyz",
     # 2026-12-13 16:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮实测探查新通过一批积压条目，browser.open 逐条实测后
     # 拦下 9 条语义泄漏：Joynubi（joynubi.com/account/）是给

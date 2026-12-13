@@ -2087,6 +2087,12 @@
     "zh_oneliner": "电视上打开主持画面，每人手机分到一两个音符，跟着歌单摇手机就能合奏一曲，全家人都能上手的手铃玩法。",
     "zh_title": "Bells with Friends：手机摇一摇，和朋友合奏手铃"
   },
+  "https://bemyvalentine.day": {
+    "en_oneliner": "Enter their name, pick a card design and get a Valentine link where the No button keeps running away — then check back to see if they said yes.",
+    "en_title": "BeMyValentine.day: Make a Valentine Page with a Runaway No Button",
+    "zh_oneliner": "填上对方名字、挑个卡片样式就生成表白链接，「No」按钮会到处躲，你还能回来查看对方答没答应。",
+    "zh_title": "BeMyValentine.day：做一张会躲的情人节表白页"
+  },
   "https://benchline.fabwaseem.com": {
     "en_oneliner": "61 free dev tools that run right in your browser — JSON, PDF, images, crypto, network debugging and more, no install or sign-up needed.",
     "en_title": "Benchline: 61 Free Dev Tools That Run in Your Browser",
@@ -3982,6 +3988,12 @@
     "en_title": "Flight Test Stand – Check in the Browser Whether Your Aircraft Will Fly",
     "zh_oneliner": "描述一架飞机或上传它的图片，试验台会在浏览器里算出它能不能飞、结构吃不吃得消，并给出报告。",
     "zh_title": "飞行试验台：输入飞机参数，在浏览器里验算能不能飞"
+  },
+  "https://cross-stitch-pattern-maker.org": {
+    "en_oneliner": "Upload a photo to generate a cross-stitch pattern with DMC and Anchor thread colours, then export a PDF chart to stitch from.",
+    "en_title": "Cross Stitch Pattern Maker: Turn Photos into Cross-Stitch Charts",
+    "zh_oneliner": "上传照片就能生成十字绣图纸，附 DMC 与 Anchor 色号对照，导出 PDF 照着绣即可。",
+    "zh_title": "Cross Stitch Pattern Maker：照片转十字绣图纸"
   },
   "https://crx8.com": {
     "en_oneliner": "Unpacks a Chrome extension's CRX file into a clean ZIP online, and scans its manifest permissions to flag risky tracking behavior.",
@@ -14951,6 +14963,12 @@
     "zh_oneliner": "每天几道关于钱的猜谜：富豪身家、市值、票房，比一比谁更大。",
     "zh_title": "Moneyle：金钱猜谜"
   },
+  "https://monitortest.cc/burn-in-test": {
+    "en_oneliner": "Fill the screen with full-screen solid colours and check each one by eye for ghosting and burn-in — no verdict, just clean colour fields for you to judge.",
+    "en_title": "Burn-in Test: Full-Screen Colour Fields for Checking Screen Burn-In",
+    "zh_oneliner": "把屏幕铺满全屏纯色，靠肉眼逐色检查残影与烧屏痕迹，不给结论、只给干净的色场让你自己判断。",
+    "zh_title": "Burn-in Test：全屏纯色场查屏幕烧屏"
+  },
   "https://monstro-x.com/industries/martial-arts": {
     "en_oneliner": "Manage martial arts school memberships with gamification, rewards and retention tools, right in your browser.",
     "en_title": "Monstro X",
@@ -21568,6 +21586,12 @@
     "en_title": "Tiny Desk AI",
     "zh_oneliner": "上传一到五张照片，AI 就把你们放进一场 15 秒的竖屏迷你办公桌演出里，不用写提示词。",
     "zh_title": "Tiny Desk AI：用照片生成迷你办公桌乐队视频"
+  },
+  "https://trytree.house/?ref=producthunt": {
+    "en_oneliner": "One shared folder of plain files — your team works in the browser, your AI agents work in the folder, and any file can be shared with a link.",
+    "en_title": "Treehouse: A Shared Folder for Your Team and AI Agents",
+    "zh_oneliner": "一个纯文件共享文件夹，团队在浏览器里用、AI 智能体直接在文件夹里干活，任何文件都能生成链接分享。",
+    "zh_title": "Treehouse：团队与 AI 智能体共用的共享文件夹"
   },
   "https://tryvitri.com": {
     "en_oneliner": "Create AI product photography, virtual try-on and studio shots.",
