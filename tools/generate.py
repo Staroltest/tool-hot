@@ -3667,6 +3667,32 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 16:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮实测探查新通过一批积压条目，browser.open 逐条实测后
+    # 拦下 9 条语义泄漏：Joynubi（joynubi.com/account/）是给
+    # Windows 的 macOS 风 Dock 桌面应用、链接还是账号页；
+    # Yalqen（yalqen.com）是须下载安装的 Chromium 浏览器；
+    # Termphin（termphin.dev）是电脑/平板/手机全平台 SSH
+    # 客户端应用、须下载；ArtifactKit（artifactkit.dev）靠
+    # MCP 接入智能体或自托管套件发布页面，浏览器里没有能
+    # 直接用的工具；DocsAlot Support Widget 是把客服挂件
+    # 装到自己网站上的集成产品；LittlePost（littlepost.app/
+    # make）是下单印刷邮寄实体明信片的服务（同 Wantmade
+    # 定制服装电商先例）；The Linked System
+    # （aioceanblue.com/agentproof/linked-system）是一篇
+    # 13 页 PDF 论文的介绍页；Haikou Bay（haikou.leiping.dev）
+    # 是 WebGL2 三维城市实景展示、没有工具功能；Vibe Alloy
+    # （vibealloy.app）是给编码智能体用的密钥保险库，须装
+    # CLI/SDK 才能用
+    "https://joynubi.com/account/?ref=producthunt",
+    "https://yalqen.com/?ref=producthunt",
+    "https://termphin.dev/?ref=producthunt",
+    "https://artifactkit.dev/?ref=producthunt",
+    "https://docsalot.dev/ai-support-widget?ref=producthunt",
+    "https://littlepost.app/make?ref=producthunt",
+    "https://aioceanblue.com/agentproof/linked-system",
+    "https://haikou.leiping.dev",
+    "https://vibealloy.app",
     # 2026-12-13 13:07 CST 轮自查补封（精确链接，不封域名）——
     # ADayFrom（adayfrom.com）是日记交换社交站：写下自己的一天、
     # 换回一位陌生人的一天，只有社交交换、没有工具功能，按

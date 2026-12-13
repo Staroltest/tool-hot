@@ -11387,6 +11387,12 @@
     "zh_oneliner": "数据是资产还是负债，这个问题没有标准答案，作者试着从几个角度算一算数据的价值，帮你换个思路看自己手里的数据。",
     "zh_title": "数据到底值多少钱？"
   },
+  "https://growasengineers.com/system-design/topic/high-level-design": {
+    "en_oneliner": "Pick a system-design problem like a URL shortener or a news feed, sketch the architecture on a canvas, then run simulated traffic through it to see how it holds up at scale and under failure.",
+    "en_title": "GrowAsEngineers: Draw a System Design, Then Run Simulated Traffic Through It",
+    "zh_oneliner": "挑一道短链接、消息流之类的系统设计题，在画布上搭出架构，再放模拟流量进去看它在规模与故障下撑不撑得住。",
+    "zh_title": "GrowAsEngineers：画系统设计图并跑模拟流量"
+  },
   "https://growdesk.io/?ref=producthunt": {
     "en_oneliner": "See what ChatGPT says about your business, then fix it.",
     "en_title": "GrowDesk",
@@ -16445,6 +16451,12 @@
     "zh_oneliner": "免费检查域名的 SPF、DKIM 和 DMARC 记录，指出哪里错了、该怎么修，还能接管 DMARC 报告监控冒充者。",
     "zh_title": "Patchkit：免费 SPF/DKIM/DMARC 检查与报告监控"
   },
+  "https://patchshelf.com/?ref=producthunt": {
+    "en_oneliner": "Turn the knobs and flip the switches on a drawn replica of your synth's panel in the browser to save a patch, then recall it later by eye or send it back over Web MIDI or SysEx.",
+    "en_title": "PATCH SHELF: Save Synth Patches as Panel Pictures",
+    "zh_oneliner": "在网页上照着真实合成器面板拧旋钮、拨开关保存音色，日后照图复原，还能通过 Web MIDI 或 SysEx 把参数发回琴里。",
+    "zh_title": "PATCH SHELF：把合成器音色参数存成面板图"
+  },
   "https://pausecrew.com": {
     "en_oneliner": "A set of free tools for everyday decisions, from what to eat to household routines.",
     "en_title": "PauseCrew: Everyday Decision Tools",
@@ -18760,6 +18772,12 @@
     "en_title": "ScribVoice",
     "zh_oneliner": "把录音几分钟内转成文字，支持 38 种语言，自动区分说话人、打时间戳，还能导出字幕文件。",
     "zh_title": "ScribVoice：录音转文字"
+  },
+  "https://scrubimail.com/?ref=producthunt": {
+    "en_oneliner": "Verify addresses one by one or in bulk by uploading a CSV in the web dashboard — real, risky, or disposable — then send from your own domain under the same account so hard bounces never hurt your sender reputation.",
+    "en_title": "ScrubiMail: Check Email Addresses Before You Send",
+    "zh_oneliner": "在网页后台逐个或批量上传 CSV 核查邮箱是否真实、是否一次性地址，再用同一账号从自有域名发信，免得硬退信拖累发信声誉。",
+    "zh_title": "ScrubiMail：发送前先验一遍邮箱地址真假"
   },
   "https://seaalbum.com/en": {
     "en_oneliner": "Browse 2,896 marine species with paper-cut illustrations, sorted by colour, type, and habitat — handy for inspiration or learning.",
@@ -21575,6 +21593,12 @@
     "zh_oneliner": "在网站里直接收用户反馈，不用再靠邮件、表格和截图来回沟通。",
     "zh_title": "Tuix：网站内嵌的用户反馈小部件"
   },
+  "https://tulo.in/tools/file-drop": {
+    "en_oneliner": "Enter the same 6-digit code or scan a QR code on both devices and files stream peer-to-peer over encrypted WebRTC, with no cloud storage and an integrity check at the end.",
+    "en_title": "File Drop: Encrypted Browser-to-Browser File Transfer with a 6-Digit Code",
+    "zh_oneliner": "两台设备输同一个 6 位码或扫二维码，文件就经 WebRTC 点对点加密直传，不经云端存储，传完还能校验完整性。",
+    "zh_title": "File Drop：用 6 位码在浏览器间加密直传文件"
+  },
   "https://tulvo.io/?ref=producthunt": {
     "en_oneliner": "Describe how your team works in plain language and its AI builds the boards, docs, and reports to match — CRM, inventory, and scheduling in one workspace.",
     "en_title": "Tulvo",
@@ -22631,6 +22655,12 @@
     "zh_oneliner": "探讨多人在线世界模型中如何让所有玩家看到一致的状态，联机体验不穿帮。",
     "zh_title": "让多人世界模型里的玩家状态保持一致"
   },
+  "https://vorpit.com/?ref=producthunt": {
+    "en_oneliner": "Pick a file and send it directly to a friend, with no cloud-drive upload to wait on first — just open the page and start sending.",
+    "en_title": "VORP: Send Files Straight to Friends",
+    "zh_oneliner": "选好文件就能直接发给朋友，不用先上传到云盘再等它转一圈，打开页面即可开始发送。",
+    "zh_title": "VORP：把文件直接发给朋友"
+  },
   "https://votefolio.app": {
     "en_oneliner": "Enter your home address to see every election you're eligible to vote in, from local races to national ones, all in one list.",
     "en_title": "Votefolio: Every Election You Can Vote In, from Your Address",
@@ -23290,6 +23320,12 @@
     "en_title": "WORKIQ.XYZ",
     "zh_oneliner": "78 个免费小工具合集，PDF、图片、文本、计算器都有，打开就能用，不用注册。",
     "zh_title": "WorkIQ 免费在线工具箱"
+  },
+  "https://worktada.com/?ref=producthunt": {
+    "en_oneliner": "Add your repos, posts, and videos to build one shareable portfolio page that stays current everywhere, with page-view analytics and optional job matches.",
+    "en_title": "WorkTada: Gather Your Work Links into One Portfolio Page",
+    "zh_oneliner": "把仓库、文章、视频等作品链接加进来生成一个可分享的作品集页面，更新一次处处同步，还能看访问数据并选开职位匹配。",
+    "zh_title": "WorkTada：把散落的作品链接汇成一页作品集"
   },
   "https://world.cyntro.at": {
     "en_oneliner": "Every train in Austria and Switzerland drawn on a 3D map, running live on its real timetable — tap any train to ride along.",
@@ -24184,6 +24220,12 @@
     "en_title": "Framework Heroes: A Job Board Where Every Advert Names Its Framework",
     "zh_oneliner": "每个招聘帖都写明用的框架，按 React、Vue 这些技术栈筛，直接找到对口的岗位。",
     "zh_title": "Framework Heroes：按技术栈找工作的招聘板"
+  },
+  "https://www.freeaimastering.com/?ref=producthunt": {
+    "en_oneliner": "Drop in a mix and master it for loudness and tone entirely in your browser — no upload, no payment, and a checkable report of every decision it made.",
+    "en_title": "Free AI Mastering: Master Your Mix Free in the Browser",
+    "zh_oneliner": "把混音文件拖进来就在本机浏览器里完成响度与音色母带处理，不上传、不收费，每一步调整还会给出可核查的报告。",
+    "zh_title": "Free AI Mastering：在浏览器里免费做母带处理"
   },
   "https://www.frevana.com/?ref=producthunt": {
     "en_oneliner": "AI that grows your business alongside your team — a multiplayer AI workspace.",
@@ -26020,6 +26062,12 @@
     "en_title": "The SaaSpocalypse was more like a RenaiSaaS",
     "zh_oneliner": "所谓 SaaS 末日并没有到来，文章认为这场震荡更像一次文艺复兴：旧模式退场，新玩法正在接管。",
     "zh_title": "SaaS 末日更像一场 SaaS 文艺复兴"
+  },
+  "https://www.sumkittool.com": {
+    "en_oneliner": "Mortgage, salary and tax, BMI, unit conversion, QR codes and more — over three hundred calculators and generators that run right in your browser, no sign-up or download, each with its formula and a worked example.",
+    "en_title": "SumKitTool: 332 Free Calculators and Handy Tools in One Place",
+    "zh_oneliner": "房贷、工资税、BMI、单位换算、二维码等三百多个计算器和生成器都在浏览器里直接用，免注册、免下载，每个还附公式与算例。",
+    "zh_title": "SumKitTool：332 个免费计算器与小工具合集"
   },
   "https://www.suncly.com/?ref=producthunt": {
     "en_oneliner": "Simulate real users calling your MCP servers to see how they behave in actual use.",
