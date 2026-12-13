@@ -143,6 +143,12 @@
     "zh_oneliner": "免费在线转换图片、音视频与数据，另有 100 多个开发者与测试工程师的日常小工具，打开页面就能用，不用安装。",
     "zh_title": "4Dev：图片音视频与数据在线转换器"
   },
+  "https://5um-4n.github.io/shader-garden": {
+    "en_oneliner": "A zero-dependency generative art playground in the browser",
+    "en_title": "Shader-Garden: Canvas 2D and WebGPU generative art",
+    "zh_oneliner": "零依赖的浏览器生成艺术游乐场，调参数看图案生长",
+    "zh_title": "Shader-Garden：Canvas 与 WebGPU 生成艺术花园"
+  },
   "https://6rsh.com": {
     "en_oneliner": "A WhatsApp and Instagram business messaging platform for the GCC — one shared inbox with AI auto-replies, approved bulk campaigns, in-chat flows and a built-in CRM, Arabic-first with full RTL support.",
     "en_title": "6RSH: WhatsApp and Instagram Messaging for Business",
@@ -676,6 +682,12 @@
     "en_title": "AI Birthday Video Generator",
     "zh_oneliner": "传一张照片，AI 就把它变成一段生日小视频，香槟、蛋糕、烛光齐上阵，祝福直接动起来。",
     "zh_title": "AI Birthday Video Generator：照片变生日视频"
+  },
+  "https://aicharacterswap.org": {
+    "en_oneliner": "Swap a person in a photo into a chosen character look, online",
+    "en_title": "AI Character Swap",
+    "zh_oneliner": "上传照片把人物换成指定角色形象的在线生成工具",
+    "zh_title": "AI Character Swap：AI 角色换脸换装"
   },
   "https://aicheck.co": {
     "en_oneliner": "Paste text or upload a PDF, DOCX, TXT or image to check for AI writing for free and get an explained estimate, no account needed.",
@@ -19193,6 +19205,12 @@
     "zh_oneliner": "传一两张肖像，生成一段 10 秒的 Sheru Bhai 风格短视频。",
     "zh_title": "Sheru Bhai AI 视频生成器"
   },
+  "https://shi-yan.github.io/yingzaofashi": {
+    "en_oneliner": "A 900-year-old architecture manual turned into a 3D parametric builder",
+    "en_title": "Yingzaofashi 3D parametric builder",
+    "zh_oneliner": "把九百年前的营造法式变成可调参数的 3D 建筑搭建工具",
+    "zh_title": "营造法式 3D 参数化营造器"
+  },
   "https://shiftlog.it": {
     "en_oneliner": "Type a plain description of your work and it builds a day-by-day work log for the whole month, with dates, hours and clear professional task descriptions, plus an MCP server for Claude and Claude Code.",
     "en_title": "ShiftLog.it",
@@ -26278,6 +26296,12 @@
     "en_title": "Thales Launches Sentinel Envelope Plus to Protect from AI-Assisted Hacking",
     "zh_oneliner": "Thales 发布 Sentinel Envelope Plus，用来保护软件免受借助 AI 发起的攻击，瞄准的是越来越自动化的软件破解手段。",
     "zh_title": "Thales 推出 Sentinel Envelope Plus，抵御 AI 辅助黑客攻击"
+  },
+  "https://www.the5pct.com/simulator": {
+    "en_oneliner": "Backtest strategies against prop firm intra-candle drawdown rules",
+    "en_title": "The5pct backtester for prop firm drawdown rules",
+    "zh_oneliner": "按 prop firm 的 K 线内回撤规则回测交易策略",
+    "zh_title": "The5pct 回测器：自营交易回撤规则模拟"
   },
   "https://www.the7virtuestest.com": {
     "en_oneliner": "Answer 28 everyday scenarios in about 2 minutes to score Humility, Charity, Diligence and the other classical virtues, and get a radar chart plus a shareable result card — all in your browser.",

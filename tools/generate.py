@@ -3760,6 +3760,10 @@ BLOCKED_URLS = {
     # 该轮被执行风险检查中断未发布，主聊复核后封禁
     "https://virtuzone.com",
     "https://www.virtuzone.com",
+    # Half-Life 2 ARM64 移植页（dedicatedtosoftware.com/ports/
+    # half-life-2）是游戏移植项目页，需下载运行、且是纯游戏，
+    # 按精确链接拦；2026-12-14 00:37 CST 主聊补封，同上
+    "https://dedicatedtosoftware.com/ports/half-life-2",
     # 2026-12-13 12:07 CST 轮自查补封（精确链接，不封域名）——
     # Apex Drift Zero（apexdriftzero.com）标题自述“300 km/h
     # browser arcade drift demo (14 tracks, 0 ads)”，是 14 条
