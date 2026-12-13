@@ -14579,6 +14579,12 @@
     "zh_oneliner": "把散落的 PDF、文档、笔记变成互相链接的个人 AI 知识库，聊天回答都带出处，自带密钥就能免费玩。",
     "zh_title": "Memrai：文档转带引用的 AI 知识维基"
   },
+  "https://menuhatch.com": {
+    "en_oneliner": "Enter dishes once, let AI translate them into guests' languages with allergen and dietary labels, then put a QR code on the table for phone browsing.",
+    "en_title": "MenuHatch: multilingual QR menus for restaurants",
+    "zh_oneliner": "餐厅录入一次菜品即可用 AI 译成客人的语言，并标注过敏原与饮食偏好，生成二维码贴在桌上扫码看菜单。",
+    "zh_title": "MenuHatch：给餐厅做多语言二维码菜单"
+  },
   "https://menuticker.com": {
     "en_oneliner": "Real fast-food prices, sampled store by store.",
     "en_title": "MenuTicker",
