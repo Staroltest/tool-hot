@@ -3701,6 +3701,12 @@
     "zh_oneliner": "在浏览器里写一段脚本、点运行，就能生成纸面折叠般的建筑模型，还能点选面、边、角逐个检查。",
     "zh_title": "Kernel：基于纸面建模的建筑建模内核在线试验台"
   },
+  "https://compound-interest-calculator.co": {
+    "en_oneliner": "Model compound growth, savings goals and regular withdrawals in real time in your browser — adjust principal, rate and years to see where the money ends up, no sign-up needed.",
+    "en_title": "Compound Interest Calculator: Model Growth, Goals and Withdrawals",
+    "zh_oneliner": "在浏览器里实时测算存款复利增长、攒钱目标和定期提款三种情形，调本金、利率和年限就能看清钱会滚到多少，免注册。",
+    "zh_title": "Compound Interest Calculator：复利增长、目标与提款测算"
+  },
   "https://compress100.com": {
     "en_oneliner": "Compress JPG, PNG, WebP or GIF to 100KB or another size right in the browser — processing stays on your device, no account needed.",
     "en_title": "Compress100 – compress images to 100KB in the browser",
@@ -12269,6 +12275,12 @@
     "zh_oneliner": "压缩、转换、裁剪等图片处理都在浏览器本地完成，文件从不上传到服务器，隐私更放心。",
     "zh_title": "ihateimg.cv：图片全程本地处理，文件不上传"
   },
+  "https://ilmhunt.com": {
+    "en_oneliner": "Salary, mortgage and BMI calculators, PNG-to-SVG conversion, unit converters and word tools that run right in your browser — no sign-up, no download, with plain-language explanations.",
+    "en_title": "IlmHunt: Free Online Calculators and Converter Tools",
+    "zh_oneliner": "工资、房贷、BMI、PNG 转 SVG、单位换算和文字小工具都在浏览器里直接用，免注册、免下载，还附通俗的结果说明。",
+    "zh_title": "IlmHunt：免费在线计算器与转换工具合集"
+  },
   "https://ilovepdf2.com": {
     "en_oneliner": "100% free online PDF tools — merge, split, and compress PDFs in just a few clicks, fast and accurate.",
     "en_title": "ILovePDF2",
@@ -19078,6 +19090,12 @@
     "en_title": "Shake It Off AI: Trio Dance Video Generator",
     "zh_oneliner": "上传三张照片生成 13 秒地铁三人舞 AI 视频，竖屏成片直接发短视频平台。",
     "zh_title": "Shake It Off AI：三人舞蹈视频生成"
+  },
+  "https://sharednight.com": {
+    "en_oneliner": "Press play for pink, brown and other sleep noises synthesized live in your browser instead of looping a recording — made for winding down before bed.",
+    "en_title": "Shared Night: A Sleep-Sound Player with Live-Generated Noise",
+    "zh_oneliner": "打开就能听实时生成的粉红、棕色等助眠噪声，声音在浏览器里现场合成、不循环播放录音，适合睡前放松。",
+    "zh_title": "Shared Night：实时生成的助眠噪声播放器"
   },
   "https://sharek.app": {
     "en_oneliner": "Tell the AI agent Samy what you want to say and it brainstorms ideas, writes captions, creates images and video, and schedules your posts — a week of content in one sitting.",
