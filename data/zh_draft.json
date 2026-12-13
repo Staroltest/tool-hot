@@ -2825,6 +2825,12 @@
     "zh_oneliner": "C3 语言发布 0.8.6 版，这次更新重点是库的获取方式，写 C3 的开发者可以看看新版本带来了什么变化。",
     "zh_title": "C3 0.8.6：来拿这些库"
   },
+  "https://cadarn.com": {
+    "en_oneliner": "Build communities, run events, and manage members in the browser, with organizer tools included and free participation for members.",
+    "en_title": "Cadarn: A Modern Alternative to Meetup",
+    "zh_oneliner": "在浏览器里建社群、办活动、管成员的平台，组织者工具齐全，普通成员参与免费。",
+    "zh_title": "Cadarn：Meetup 的现代替代品"
+  },
   "https://cadcraft.io": {
     "en_oneliner": "Free open-source 2D CAD in your browser — draw precise designs, open DXF and DWG files, no install needed.",
     "en_title": "CADCraft: Free Open-Source 2D CAD in Your Browser",
@@ -19144,6 +19150,12 @@
     "en_title": "Mapping climate-resilient connectivity across the San Francisco Bay Area",
     "zh_oneliner": "一张展示旧金山湾区气候韧性连接情况的地图项目，把基础设施与气候风险叠在一起看，适合关心城市规划与气候适应的读者。",
     "zh_title": "绘制旧金山湾区气候韧性连接地图"
+  },
+  "https://sf1906.us.shiptiffin.app": {
+    "en_oneliner": "Walk the streets of San Francisco before the 1906 earthquake with keyboard or touch, hear the cable cars, browse shops, and talk to locals.",
+    "en_title": "San Francisco in 1906: An Immersive Walk Before the Earthquake",
+    "zh_oneliner": "用键盘或触屏在 1906 年地震前的旧金山街头漫步，听缆车铃声、逛店铺、和当地人聊聊。",
+    "zh_title": "1906 年的旧金山：地震前的沉浸式漫游"
   },
   "https://shaberuai.com": {
     "en_oneliner": "Practice spoken English with an AI conversation partner in your browser.",

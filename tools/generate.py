@@ -3689,6 +3689,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 06:07 CST 日报轮自查补封（精确链接，不封域名）——
+    # Website is running on a phone cluster
+    # （mobilecaprover.com:8080）实测页面只有一行纯文本
+    # “No uri specified”，没有标题、按钮、链接或任何能直接用
+    # 的工具；本轮新到已混入热点榜
+    "http://mobilecaprover.com:8080",
+    "https://mobilecaprover.com:8080",
+    "http://www.mobilecaprover.com:8080",
+    "https://www.mobilecaprover.com:8080",
     # 2026-12-14 03:07 CST 轮自查补封（精确链接，不封域名）——
     # Understanding Agile（no-bullshit-agile.com/understanding-agile）
     # 标题自述“a scrolling explainer”，browser.open 实测是纯滚动
