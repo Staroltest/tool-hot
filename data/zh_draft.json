@@ -16661,6 +16661,12 @@
     "zh_oneliner": "把你的故事写成一首专属歌曲，把对方的名字唱进副歌里，当作礼物送出去。",
     "zh_title": "Personalized Song Gift：定制歌曲礼物"
   },
+  "https://perspectask.com": {
+    "en_oneliner": "Hang each task under the goals it serves, see priorities in Eisenhower and sunburst views, and keep everything encrypted with keys only you hold.",
+    "en_title": "PerspecTask: end-to-end encrypted goal planner",
+    "zh_oneliner": "把任务挂到它服务的多个目标之下，用艾森豪威尔矩阵和旭日图看清轻重缓急，数据加密存储、只有你持有密钥。",
+    "zh_title": "PerspecTask：端到端加密的目标规划工具"
+  },
   "https://petalweb.vercel.app/?ref=producthunt": {
     "en_oneliner": "Save and manage your AI prompts so you never lose a good one again.",
     "en_title": "PeTal Memory",
@@ -17512,6 +17518,12 @@
     "en_title": "Publishedt – Open Web Syndication and Web Mentions",
     "zh_oneliner": "先在自家网站发文，它再把新文章同步到 Mastodon、Bluesky、Discord 等平台，别人留下的回复和点赞还能收回网站上展示。",
     "zh_title": "Publishedt：网站内容同步与互动回收"
+  },
+  "https://publishq.com": {
+    "en_oneliner": "Write once and schedule to X, Instagram, TikTok and more, previewing how each post will look on every platform before it goes out.",
+    "en_title": "PublishQ: schedule every social platform from one dashboard",
+    "zh_oneliner": "内容写一次就能排期发到 X、Instagram、TikTok 等多个平台，发布前还能逐个预览在各平台的呈现效果。",
+    "zh_title": "PublishQ：一个面板排期所有社交平台"
   },
   "https://pufferparty.org": {
     "en_oneliner": "A free multiplayer word game where each player must give an unused answer before the puffer passes on.",
