@@ -1703,6 +1703,12 @@
     "zh_oneliner": "从以物易物到纸币信用，一部按证据分级的货币简史，每个条目都附出处，还能在地图和时间轴上对照着看。",
     "zh_title": "Atlas of Money：有据可查的货币历史地图集"
   },
+  "https://atlaswhiz.app": {
+    "en_oneliner": "Bite-sized lessons on country locations, flags and capitals, with spaced repetition scheduling reviews and tracking your progress right in the browser.",
+    "en_title": "AtlasWhiz: Learn World Geography with Spaced Repetition",
+    "zh_oneliner": "把各国位置、国旗和首都拆成小课，用间隔重复安排复习并追踪进度，在浏览器里就能每天练一会儿。",
+    "zh_title": "AtlasWhiz：用间隔重复学世界地理"
+  },
   "https://attempts.ai/openai-fine-tuning-migration": {
     "en_oneliner": "Convert your OpenAI fine-tuning JSONL in the browser before the December 15 cutoff — it adds the group key, strips weight keys, flags anything that will not carry over, and checks the result.",
     "en_title": "Convert Your OpenAI Fine-Tuning File Before the Dec 15 Cutoff",
