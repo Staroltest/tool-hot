@@ -19907,6 +19907,12 @@
     "zh_oneliner": "用 AI 一键生成游戏精灵图，做 2D 游戏不用再逐帧手绘。",
     "zh_title": "Sprite Flow"
   },
+  "https://spritemo.com": {
+    "en_oneliner": "Upload one character image or write a short prompt to generate a foot-baseline-locked transparent sprite strip in your browser, preview the frame rate live, and export atlases for Unity, Godot and Phaser.",
+    "en_title": "Spritemo: AI sprite sheets for 2D game characters",
+    "zh_oneliner": "上传一张角色图或写一句描述，在浏览器里生成脚底对齐的透明精灵图条，实时预览帧率，还能导出 Unity、Godot、Phaser 的图集文件。",
+    "zh_title": "Spritemo：AI 生成 2D 游戏精灵图"
+  },
   "https://spritevfx.com": {
     "en_oneliner": "Generate pixel-style visual effects for your game — ready-to-use sprite effects in a few clicks.",
     "en_title": "SpriteVFX",
@@ -24754,6 +24760,12 @@
     "en_title": "Logym: Ultra-Fast Workout Tracker",
     "zh_oneliner": "一屏搞定的极速健身记录工具，没有多余功能，打开就记，练完就走。",
     "zh_title": "Logym：极简健身记录"
+  },
+  "https://www.lunaar.online": {
+    "en_oneliner": "Describe the app you want in plain words and it builds it right in your browser, ready to connect to Supabase and push to your own GitHub repo, with free tokens to start.",
+    "en_title": "Lunaar: describe an app, launch it today",
+    "zh_oneliner": "用大白话描述想要的应用，它直接在浏览器里把应用搭出来，可接 Supabase 数据库、推送到自己的 GitHub 仓库，新账号有免费额度可先试。",
+    "zh_title": "Lunaar：一句话描述生成应用"
   },
   "https://www.magicpatterns.com/magicos?ref=producthunt": {
     "en_oneliner": "Describe an app in words and it builds a working one, with design tweaks and new features a few clicks away in the browser.",

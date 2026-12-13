@@ -3667,6 +3667,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 21:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮 4 条新到逐条 browser.open 实测后拦下 2 条：Asciiverse
+    # （asciiverse.sh）是终端游戏目录，自述游戏“installed with
+    # one command”须在终端安装，纯游戏且不能在浏览器里直接用；
+    # atkachenko.com/tools/directories 是 3,419 个创业目录的清单
+    # 页，主体是目录列表加数据集下载与智能体提示词，按目录页拦，
+    # 只拦这一条链接、不封 atkachenko.com 整个域名；两条本轮新到
+    # 均已混入热点榜
+    "https://asciiverse.sh",
+    "https://www.asciiverse.sh",
+    "https://atkachenko.com/tools/directories",
+    "https://www.atkachenko.com/tools/directories",
     # 2026-12-13 17:07 CST 轮自查补封（精确链接，不封域名）——
     # AstraviX（astravix.xyz）标题自述“Our new landing page is
     # live”，browser.open 实测只是公司落地页：介绍理念与旗舰
