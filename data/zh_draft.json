@@ -22469,6 +22469,12 @@
     "zh_oneliner": "上传一段短视频，用一句话告诉 AI 想改什么，比如换背景、改光线或换天气，免费额度就能先试一次。",
     "zh_title": "VideoEditor AI 视频编辑器"
   },
+  "https://videoeffect.org": {
+    "en_oneliner": "Upload a photo, pick a scene template, and the people in it come to life in a music, dance or holiday-themed short video.",
+    "en_title": "VideoEffect: Turn Photos into AI Music, Dance and Holiday Videos",
+    "zh_oneliner": "上传一张照片，选好场景模板，就能让照片里的人动起来，生成音乐表演、舞蹈或节日主题的短视频。",
+    "zh_title": "VideoEffect：把照片变成 AI 音乐、舞蹈和节日视频"
+  },
   "https://videomememaker.com": {
     "en_oneliner": "Turn a photo into an AI video meme with viral dance templates, exported as a watermark-free vertical MP4 with original audio.",
     "en_title": "Video Meme Maker",
@@ -23140,6 +23146,12 @@
     "en_title": "Show HN: Who Owns America – Largest US landholders from public tax rolls",
     "zh_oneliner": "用公开税务记录画出的美国大地主交互地图，放大看看你家周围的土地到底归谁所有。",
     "zh_title": "Who Owns America：美国最大地主一图看清"
+  },
+  "https://whounfollowed.co": {
+    "en_oneliner": "No account login needed: feed it your official Instagram data export and it works out who no longer follows you.",
+    "en_title": "Instagram Unfollower Checker Using Your Official Data Export",
+    "zh_oneliner": "不用登录账号，把 Instagram 官方导出的数据包交给它，就能比对出哪些人已经不再关注你。",
+    "zh_title": "Instagram 取关检查：用官方导出数据查谁取关了你"
   },
   "https://whywontai.com": {
     "en_oneliner": "See what AI crawlers get from your site, then fix it.",
