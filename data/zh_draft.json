@@ -16301,6 +16301,12 @@
     "zh_oneliner": "浏览器里的逻辑谜题合集，数织、桥、数独、四方、数连全都有，每日谜题免费无广告免注册，还有教程和提示。",
     "zh_title": "Orbitlet：浏览器逻辑谜题合集"
   },
+  "https://orbitnight.com/airport": {
+    "en_oneliner": "A live miniature model of New York's JFK airport, where the planes on screen match real flights taking off and landing.",
+    "en_title": "A live miniature of JFK airport with real planes",
+    "zh_oneliner": "把纽约 JFK 机场做成一座实时运转的微缩模型，页面上的飞机对应真实航班的起降，打开就能盯着跑道看。",
+    "zh_title": "JFK 机场实时微缩图：飞机都是真实航班"
+  },
   "https://orbitsim.fr/pages/travel-lab": {
     "en_oneliner": "Estimate trip data use, compare roaming with eSIM costs, and check whether your phone supports eSIM, in French.",
     "en_title": "OrbitSIM Travel Lab: Trip Data Planner",
