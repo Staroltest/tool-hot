@@ -3667,6 +3667,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 12:07 CST 轮自查补封（精确链接，不封域名）——
+    # Apex Drift Zero（apexdriftzero.com）标题自述“300 km/h
+    # browser arcade drift demo (14 tracks, 0 ads)”，是 14 条
+    # 赛道的浏览器街机漂移纯游戏，没有工具属性，按游戏口径
+    # 一律拦；本轮新到已混入热点榜；标题门同步加“arcade
+    # drift”规则（离线验过全库 9493 条，只拦这一条，0 误伤；
+    # 裸 drift 不拦，配置漂移类工具标题里常见）
+    "https://apexdriftzero.com",
+    "https://www.apexdriftzero.com",
     # 2026-12-13 11:37 CST 轮自查补封（精确链接，不封域名）——
     # kanko（afonsopaiva.github.io/kanko）是 Rust 写的本地 Git
     # hook，装进自己仓库在提交前拦密钥泄漏与高风险 diff，页面
@@ -7571,6 +7580,12 @@ _TITLE_BLOCK_RES = [
         # racing game 只拦已封域名的 outpostracer 一条、arcade game 0 条，
         # 0 误伤）
         r"\barcade racer\b",
+        # “arcade drift”（如“300 km/h browser arcade drift demo”）：
+        # 街机漂移是赛车游戏类型自述，网页工具标题里不会出现；裸
+        # drift 不拦（配置漂移类工具常见）（2026-12-13 12:07 CST
+        # 轮：Apex Drift Zero 混入热点榜；离线验过全库 9493 条，
+        # 只拦这一条，0 误伤；链接门同步封 apexdriftzero.com）
+        r"\barcade drift\b",
         r"\barcade game\b",
         r"\bracing game\b",
         # “artillery game”（如“Show HN: Summit Smash a turn based

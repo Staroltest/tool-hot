@@ -11171,6 +11171,12 @@
     "zh_oneliner": "AI 帮你写 Google 商家主页贴文，定时发布全自动。",
     "zh_title": "GMBPoster：AI 写商家动态贴文"
   },
+  "https://gmnz.xyz/motorlab": {
+    "en_oneliner": "Rotate and cut away a 3D engine in your browser, exploring it part by part across combustion, cooling, electrical and other systems to see how it works.",
+    "en_title": "MotorLab: a rotatable, cutaway 3D car-engine explorer",
+    "zh_oneliner": "在浏览器里拖动旋转、剖切一台 3D 发动机，按燃烧、冷却、电气等系统逐个零件看懂它怎么工作。",
+    "zh_title": "MotorLab：可旋转剖切的 3D 汽车发动机探索实验室"
+  },
   "https://goaler.net/?src=hn": {
     "en_oneliner": "A daily football guessing grid you can play and send to a friend to see who solves it faster.",
     "en_title": "Show HN: Goaler – a daily football grid you can send to a friend",
