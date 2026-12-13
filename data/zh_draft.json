@@ -8891,6 +8891,12 @@
     "zh_oneliner": "把 2D 平面图变成可施工的 3D 建筑模型，还能查看装配细节，设计师改图更直观。",
     "zh_title": "ElixiCAD：2D 平面图转可施工 3D 建筑"
   },
+  "https://elsewhere.atsushi1551.workers.dev": {
+    "en_oneliner": "A virtual Auckland where founders can bump into each other, grab a coffee, and get work done together.",
+    "en_title": "Elsewhere: An Online City for Founders",
+    "zh_oneliner": "一座虚拟的奥克兰，创业者可以在里面偶然碰面、约杯咖啡，再顺手一起把事情做下去。",
+    "zh_title": "Elsewhere：给创业者偶遇交流的线上城市"
+  },
   "https://elyro.ai": {
     "en_oneliner": "Drop your AI agent into a simulated company with months of history and grade what it got right, missed, or made up.",
     "en_title": "Elyro: Test Your AI Agents Inside a Simulated Company",
