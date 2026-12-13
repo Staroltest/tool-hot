@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-13 23:37 CST 轮新到自查补封：Bylaw（bylaw.cloud）
+    # 是写 Azure Policy 的 PowerShell 模块，须从 PowerShell
+    # Gallery 安装到本地 PowerShell 7.2+ 才能用，官网只是
+    # 介绍与代码示例页，浏览器里没有能直接用的工具，按
+    # “不收需下载安装的工具”拦；本轮新到已混入热点榜
+    "bylaw.cloud",
     # 2026-12-12 19:37 CST 轮新到自查补封：Wantmade
     # （wantmade.ai）：输入一句话描述、预览设计后下单定制
     # T 恤/卫衣/外套的服装电商，作者自述是“颠倒电商”；设计

@@ -12617,6 +12617,12 @@
     "zh_oneliner": "GTA 6 粉丝做的 Leonida 互动地图，在浏览器里平移缩放，查看 20 个赌场、赛车场和销赃点的标注与说明，不用下载也不用注册。",
     "zh_title": "GTA 6 互动地图：赌场、赛道与销赃点"
   },
+  "https://internetaesthetics.com": {
+    "en_oneliner": "Drop in an image to see which internet aesthetic styles it matches, then browse each style's palette, type and references for design inspiration.",
+    "en_title": "Internet Aesthetics: identify which internet style an image matches",
+    "zh_oneliner": "把图片丢进去就能看它贴近哪些网络美学风格，还能翻每种风格的配色、字体与参考图，做设计找灵感时很顺手。",
+    "zh_title": "Internet Aesthetics：认出图片属于哪种网络美学风格"
+  },
   "https://intervalplaylist.com": {
     "en_oneliner": "Build a Tabata or HIIT workout with timed music clips; set work and recovery intervals, run the timer, and share the playlist with every cue intact.",
     "en_title": "Interval (FM) Playlist – Tabata and HIIT Playlist Creator",
@@ -20710,6 +20716,12 @@
     "en_title": "The tech products we enthusiastically recommend this holiday season",
     "zh_oneliner": "TechCrunch 编辑部一年测评下来最喜欢的几款产品合集，正好赶上黑五，给节日购物做个参考。",
     "zh_title": "这个假日季我们真心推荐的科技产品"
+  },
+  "https://technomachina.surge.sh": {
+    "en_oneliner": "Open the page and it generates techno beats live; tweak the BPM to change the tempo and play with an electronic groove on the spot.",
+    "en_title": "Technomachina: a techno music generator in your browser",
+    "zh_oneliner": "打开页面就能让它现场生成 Techno 节拍，调一调 BPM 就能换个速度，适合随手玩一段电子律动。",
+    "zh_title": "Technomachina：在浏览器里跑的 Techno 音乐生成器"
   },
   "https://techverio.com": {
     "en_oneliner": "Enter your CPU and GPU to find out in seconds which part bottlenecks your games and by how much, with comparison guides for 110+ parts.",
