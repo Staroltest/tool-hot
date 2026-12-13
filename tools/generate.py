@@ -3673,6 +3673,29 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 01:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮 2 条新到逐条 browser.open 实测后均拦下：LeadReplies
+    # （leadreplies.com）跳转到 coming-soon 页，自述“Coming
+    # soon. Very soon.”、还在收尾支付、尚未开放，点开没有能
+    # 直接用的工具；2027 Astrology 的链接是
+    # /sample-report 付费 30 页 PDF 报告的样品售卖页（$9.99/
+    # $19.99 一次性付费、下载 PDF），该链接本身不是能直接用
+    # 的工具，只拦这一条链接、不封整个域名；两条本轮新到均已
+    # 混入热点榜
+    "https://leadreplies.com",
+    "https://www.leadreplies.com",
+    "https://www.2027astrology.com/sample-report",
+    "https://2027astrology.com/sample-report",
+    # 同轮第二次生成时新到的 2 条 HN 条目亦实测拦下：
+    # prisonerpuzzles.com/switch 是经典 100 囚犯与灯泡谜题的
+    # 可玩版（多人模式、排行榜、用 Python 编辑器解谜），纯
+    # 谜题游戏、不是工具；driesverb.github.io/nokia 是把一年
+    # Nokia Yahoo Finance 帖子编成希腊悲剧的内容可视化作品
+    # （点星图看角色关系），是内容浏览、不是能直接用的工具，
+    # 只拦这一条链接、不封 github.io；两条均已混入热点榜
+    "https://prisonerpuzzles.com/switch",
+    "https://www.prisonerpuzzles.com/switch",
+    "https://driesverb.github.io/nokia",
     # 2026-12-13 22:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮 8 条新到逐条 browser.open 实测后拦下 5 条语义泄漏：
     # play.agentflit.com 是让 AI 智能体经 MCP/API 抢模拟银行的
