@@ -3194,6 +3194,13 @@ BLOCKED_DOMAINS = {
     # 玩具（“Hold Space to swing higher”），只能玩、没有完成任务的工具
     # 功能，纯游戏按游戏口径一律拦
     "lingey-ping.vercel.app",
+    # 2026-12-14 02:07 CST 轮自查补封（browser.open 实测确认）：Suave Art
+    #（suave-art.com/live）是观看自主 AI 画家实时作画的直播/画廊站
+    #（"Watch an AI artist choose a subject, mix pigments and revise a
+    # painting live"），访客只能观看与逛画廊、没有能输入并得到结果的
+    # 工具功能，是娱乐内容站不是工具网站；已混入本轮热点榜第 4 名；
+    # 离线验过全库 9583 条，仅命中本条，0 误伤
+    "suave-art.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -7247,6 +7254,13 @@ BLOCKED_URLS = {
     # 展示用的复古系统皮肤，不是能直接用的工具；已混入本轮热点榜；
     # 只拦这一条链接，不封域名
     "https://johnnywon.github.io/palmOS.css/duo",
+    # 2026-12-14 02:07 CST 轮自查补封（标题自述确认）：Node Spin
+    #（haktandilber.github.io/nodespin）标题自写 "a slot game of Node
+    # anagrams and their GitHub stars"，是老虎机式纯游戏、不是能直接
+    # 用的工具，按游戏口径一律拦；已混入本轮热点榜第 13 名；只拦这一
+    # 条链接，haktandilber.github.io 其他页不受影响；标题门同步加
+    # "slot game" 规则；离线验过全库 9583 条，仅命中本条，0 误伤
+    "https://haktandilber.github.io/nodespin",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -7802,6 +7816,13 @@ _TITLE_BLOCK_RES = [
         # 离线验过全库 6031 条在库条目，只拦这一条，0 误伤；
         # 域名门同步封 euchreonlinecardgame.com）
         r"\bcard game\b",
+        # “slot game”（如“Show HN: Node Spin – a slot game of Node
+        # anagrams and their GitHub stars”）：老虎机游戏的明确说法，
+        # 网页工具标题里不会出现
+        # （2026-12-14 02:07 CST 轮：Node Spin 纯游戏混入热点榜；离线
+        # 验过全库 9583 条在库条目，只拦这一条，0 误伤；链接门同步封
+        # haktandilber.github.io/nodespin）
+        r"\bslot game\b",
         # “bingo”（如“2027 Bingo”）：宾果就是宾果游戏，宾果卡制作器
         # 做的也是游戏卡，网页工具标题里不会出现
         # （2026-12-08 15:37 CST 轮：2027 Bingo 混入当日时间线；离线

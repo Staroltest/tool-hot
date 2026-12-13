@@ -19931,6 +19931,12 @@
     "zh_oneliner": "在浏览器里跑 20 项免费检查，专找电子表格里可能让你赔钱的公式和数据错误。",
     "zh_title": "Spotcheck Desk：20 项免费检查揪出表格里的贵错误"
   },
+  "https://spotruntime.com": {
+    "en_oneliner": "For Vast.ai spot GPU instances, machine learning estimates how likely each machine is to run uninterrupted for as long as your job needs, so you can pick a safer instance first.",
+    "en_title": "Spot runtime: predict interruption odds for spot instances",
+    "zh_oneliner": "目前针对 Vast.ai 的竞价 GPU 实例，用机器学习估算每台机器能不间断跑完你任务时长的概率，挑实例前先看一眼更稳妥。",
+    "zh_title": "Spot runtime：预测竞价实例被中断的概率"
+  },
   "https://spreadsheettoapp.ai": {
     "en_oneliner": "Use your spreadsheet as the database and turn it into a working app without writing a backend.",
     "en_title": "Show HN: Your Spreadsheet Is Your Database",
