@@ -3667,6 +3667,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 13:07 CST 轮自查补封（精确链接，不封域名）——
+    # ADayFrom（adayfrom.com）是日记交换社交站：写下自己的一天、
+    # 换回一位陌生人的一天，只有社交交换、没有工具功能，按
+    # 非工具拦；本轮新到已混入热点榜第 7 条，标题与 HN 摘要
+    # 自述确认
+    "https://adayfrom.com",
+    "https://www.adayfrom.com",
     # 2026-12-13 12:37 CST 轮自查补封（精确链接，不封域名）——
     # Premue My Life（previewmy.live）是人生模拟概念营销页，
     # 自述个性化 AI 模拟器仍在开发中、当前营销页不收集模拟

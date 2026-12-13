@@ -1793,6 +1793,12 @@
     "zh_oneliner": "上传一张肖像，在浏览器工作室里预览并规划一段五秒黑白 flex 短视频。",
     "zh_title": "AuraFlexTrend AI 视频生成器"
   },
+  "https://ausbit.dev": {
+    "en_oneliner": "Turns live blockchain blocks into a continuously evolving synthwave stream you can play right in the browser.",
+    "en_title": "Hive Synthwave: generative music from live blockchain blocks",
+    "zh_oneliner": "把区块链上不断产生的实时区块当作音符来源，在浏览器里生成一段持续演变的 synthwave 音乐，打开就能听。",
+    "zh_title": "Hive Synthwave：把实时区块链区块变成生成音乐"
+  },
   "https://auteo.ai": {
     "en_oneliner": "Type one prompt and get video, images, voiceovers and music in a single browser studio, with your choice of models from first frame to final mix.",
     "en_title": "Auteo: AI Creative Suite That Turns One Prompt into Video, Images, Audio and Music",
@@ -13828,6 +13834,12 @@
     "en_title": "LogFormatter",
     "zh_oneliner": "免费在线日志分析与查看器：粘贴或上传日志，自动识别格式，解析、过滤并格式化 JSON、syslog 与访问日志，全程在浏览器本地完成。",
     "zh_title": "LogFormatter：免费在线日志分析器"
+  },
+  "https://logicdrawer.app": {
+    "en_oneliner": "Build digital circuits in the browser with logic gates, muxes, adders and flip-flops, and generate truth tables and Karnaugh maps straight from your circuit.",
+    "en_title": "LogicDrawer: a digital logic simulator in the browser",
+    "zh_oneliner": "在浏览器里用逻辑门、多路复用器、加法器和触发器搭数字电路，还能直接从电路生成真值表和卡诺图。",
+    "zh_title": "LogicDrawer：浏览器里的数字逻辑电路模拟器"
   },
   "https://logo.im": {
     "en_oneliner": "Type text and instantly get logo designs — the typing itself becomes the design process, so ideas come fast.",
