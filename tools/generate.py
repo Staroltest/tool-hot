@@ -3680,6 +3680,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 03:07 CST 轮自查补封（精确链接，不封域名）——
+    # Understanding Agile（no-bullshit-agile.com/understanding-agile）
+    # 标题自述“a scrolling explainer”，browser.open 实测是纯滚动
+    # 讲解阅读页：围绕 Work & Feedback 循环分章节讲敏捷、每节挂
+    # Read 长文链接，没有能直接用的工具，按文章/讲解页拦；标题门
+    # 同步加 "scrolling explainer" 规则（离线验过全库 9587 条，
+    # 仅命中本条，0 误伤）；本轮新到已混入热点榜第 2 名
+    "https://no-bullshit-agile.com/understanding-agile",
+    "https://www.no-bullshit-agile.com/understanding-agile",
     # 2026-12-14 01:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮 2 条新到逐条 browser.open 实测后均拦下：LeadReplies
     # （leadreplies.com）跳转到 coming-soon 页，自述“Coming
@@ -8045,6 +8054,14 @@ def title_gate(*titles):
         # 0 误伤）
         if re.search(r"\bgit\s+hooks?\b", low):
             return False, "installable_title"
+        # “scrolling explainer”（如“Understanding Agile – a scrolling
+        # explainer built around one loop”）：滚动讲解阅读页，主体是
+        # 分章节讲概念的长文、没有能直接用的工具，按文章页拦；须在
+        # 豁免之前拦（2026-12-14 03:07 CST 轮：Understanding Agile
+        # 已进热点榜第 2 条；离线验过全库 9587 条，仅命中本条，
+        # 0 误伤；“interactive explainer”类可交互工具不在此列）
+        if re.search(r"\bscrolling\s+explainer\b", low):
+            return False, "article_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；

@@ -13451,6 +13451,12 @@
     "zh_oneliner": "传一张自家花园或后院的照片，AI 先给出改造后的样子，动手花钱之前先看方向对不对。",
     "zh_title": "LandscapePreview：先用 AI 预览你家院子改造效果"
   },
+  "https://lang.foundation/events/port-night": {
+    "en_oneliner": "Run the original notes program in the terminal on the left, edit the Foundation code on the right, and run it to compare output — with hints, a reference solution, and ten automatic checks, no install needed.",
+    "en_title": "Port Night: Port a Notes CLI to the Foundation Language in Your Browser",
+    "zh_oneliner": "左边终端跑原版笔记程序，右边直接改 Foundation 代码并一键运行对照输出，带提示、参考解法和十项自动检查，练移植不用装任何东西。",
+    "zh_title": "Port Night：在浏览器里把笔记 CLI 移植到 Foundation 语言"
+  },
   "https://laskins.fi": {
     "en_oneliner": "A free Finnish online calculator that runs in the browser: standard mode for everyday math, scientific mode with trig, logarithms and powers, plus around 140 themed mini-calculators.",
     "en_title": "Laskins",
