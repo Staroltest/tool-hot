@@ -13919,6 +13919,12 @@
     "zh_oneliner": "独立零售商用的利润计算器，对比供应商报价，先算清哪些价格最该调。",
     "zh_title": "Lotmargin"
   },
+  "https://lotterytax.app": {
+    "en_oneliner": "Enter the prize amount, state, and filing status to compare lump-sum versus annuity payouts and estimate what you actually keep after federal and state taxes.",
+    "en_title": "LotteryTax: See How Much of a U.S. Lottery Prize You Keep After Tax",
+    "zh_oneliner": "输入奖金金额、所在州与报税身份，对比一次性领取和年金分期，估算扣掉联邦与州税后真正到手的钱。",
+    "zh_title": "LotteryTax：算美国彩票奖金税后能拿多少"
+  },
   "https://lovideo.ai": {
     "en_oneliner": "Turn an idea into a narrated explainer video — pick a style, confirm the storyboard, export an MP4 or a CapCut project.",
     "en_title": "lovideo",

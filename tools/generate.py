@@ -3667,6 +3667,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-13 11:37 CST 轮自查补封（精确链接，不封域名）——
+    # kanko（afonsopaiva.github.io/kanko）是 Rust 写的本地 Git
+    # hook，装进自己仓库在提交前拦密钥泄漏与高风险 diff，页面
+    # 只有功能说明与 Releases 下载，点开没有能直接用的浏览器
+    # 工具，按需下载安装的本地工具拦；本轮探查通过已混入热点
+    # 榜第 3 条，browser.open 实测确认；只拦这一条链接，
+    # afonsopaiva.github.io 其他页不受影响；标题门同步加
+    # “git hook”规则（离线验过全库 9490 条，命中 2 条全是本地
+    # Git hook，0 误伤）
+    "https://afonsopaiva.github.io/kanko",
     # 2026-12-13 07:37 CST 轮自查补封（精确链接，不封域名）——
     # SimAnyCity（lusob.github.io/simanycity/sim.html）标题自述
     # “SimCity-style game on real OpenStreetMap cities”，是在真实
@@ -7871,6 +7881,14 @@ def title_gate(*titles):
         # 过全库 8723 条，只多拦这一条，0 误伤）
         if re.search(r"\bblind\s+test\b", low):
             return False, "survey_title"
+        # “git hook”（如“Local Git hook for active code review”）：
+        # 装进本地仓库运行的提交钩子，须下载安装、不是点开就能用
+        # 的浏览器工具，按需安装的本地工具拦；须在豁免之前拦
+        # （2026-12-13 11:37 CST 轮：kanko 已进热点榜第 3 条；
+        # 离线验过全库 9490 条，命中 2 条全是本地 Git hook，
+        # 0 误伤）
+        if re.search(r"\bgit\s+hooks?\b", low):
+            return False, "installable_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；
