@@ -16379,6 +16379,12 @@
     "zh_oneliner": "把发票、扫描件和长 PDF 里的内容提取出来，转成 JSON 或 Excel 表格。",
     "zh_title": "Parser：把发票和 PDF 转成表格"
   },
+  "https://passivebacklinks.com": {
+    "en_oneliner": "Enter your domain and it finds suitable backlink pages, contacts and pitch drafts for your approval before sending, then checks back later to confirm the links are still live.",
+    "en_title": "PassiveBacklinks: an outreach agent that finds backlink opportunities for your site",
+    "zh_oneliner": "输入域名后自动寻找适合的外链页面、联系人和推荐话术，发送前先经你批准，之后还会定期复查链接是否还在。",
+    "zh_title": "PassiveBacklinks：自动帮网站找外链机会的外联智能体"
+  },
   "https://passwordtango.com": {
     "en_oneliner": "Generate strong passwords, check breach records and spot scam links — password safety checks in one place.",
     "en_title": "Password Tango",
@@ -17746,6 +17752,12 @@
     "en_title": "RapidToolSet: essential tools in one place",
     "zh_oneliner": "常用小工具的大合集：一个网页里全齐了。",
     "zh_title": "RapidToolSet：常用工具合集"
+  },
+  "https://rapkit.app": {
+    "en_oneliner": "Type one idea and write lyrics, build beats and vocals, and generate karaoke captions and a beat-synced music video right in the browser, with no DAW to install.",
+    "en_title": "RapKit: AI rap studio in your browser, from one idea to song and music video",
+    "zh_oneliner": "输入一句想法就能在网页里写歌词、做节拍和人声，还能生成卡拉 OK 字幕与卡点音乐视频，不用安装 DAW。",
+    "zh_title": "RapKit：浏览器里的 AI 说唱工作室，一句想法做成歌和 MV"
   },
   "https://raptake.com": {
     "en_oneliner": "Turn photos into solo or duet rap videos and make the people in them start rapping.",
