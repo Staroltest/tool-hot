@@ -2921,6 +2921,12 @@
     "zh_oneliner": "免费打印 2026 和 2027 年的日历，带美国节假日，贴墙上或放桌上都好看。",
     "zh_title": "CalendarShelf：免费打印年历"
   },
+  "https://californiareliefmaps.com": {
+    "en_oneliner": "Browse old maps of California in your browser and compare them against the terrain as raised 3D relief.",
+    "en_title": "California Relief Maps: historic California maps as 3D terrain relief",
+    "zh_oneliner": "在浏览器里翻看加州的老地图，并以立体浮雕的方式对照山地与海岸的地形起伏。",
+    "zh_title": "California Relief Maps：把加州历史地图做成 3D 地形浮雕"
+  },
   "https://callechoes.com/?ref=producthunt": {
     "en_oneliner": "Call anyone in their language, in a voice that sounds like yours.",
     "en_title": "Echoes",
@@ -3418,6 +3424,12 @@
     "en_title": "What Picasso taught me about building AI Agents",
     "zh_oneliner": "作者从毕加索的创作方法里借来几条经验，聊聊做 AI 智能体时怎么取舍、迭代和保持风格。",
     "zh_title": "毕加索教我的 AI 智能体开发课"
+  },
+  "https://claude.ai/artifact/4JmXSm8Cbwfmy4X5rr6H3B": {
+    "en_oneliner": "Spin a 3D globe and follow the routes by which crops originating in the Americas gradually spread across the world.",
+    "en_title": "Seedfarer: trace how crops from the Americas spread on a 3D globe",
+    "zh_oneliner": "转动这颗 3D 地球仪，就能顺着路线看源自美洲的作物一步步扩散到全球各地。",
+    "zh_title": "Seedfarer：在 3D 地球仪上追踪美洲作物如何传遍世界"
   },
   "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7": {
     "en_oneliner": "An interactive map for science-fiction writers to explore subgenres and story ideas, right in the browser.",
