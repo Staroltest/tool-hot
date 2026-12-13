@@ -174,6 +174,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 04:37 CST 轮新到自查补封（browser.open 实测确认）：
+    # Games Kingdom（gameskingdom.web.app）是在线免费游戏门户，
+    # 自述可搜索 3.8 万多款游戏，纯游戏目录、不是工具，按游戏
+    # 口径拦，只封该子域名；IndiePvP（indiepvp.com）自述是独立
+    # 创业项目的 directory and voting arena，只能浏览、投票和
+    # 提交项目进榜单，没有能直接用的工具，按“不收目录页”拦。
+    # 两条本轮新到均已混入热点榜
+    "gameskingdom.web.app",
+    "indiepvp.com",
     # 2026-12-13 23:37 CST 轮新到自查补封：Bylaw（bylaw.cloud）
     # 是写 Azure Policy 的 PowerShell 模块，须从 PowerShell
     # Gallery 安装到本地 PowerShell 7.2+ 才能用，官网只是
