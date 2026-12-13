@@ -15683,6 +15683,12 @@
     "zh_oneliner": "在网页里渲染和编辑吉他谱的小工具，可以直接嵌进自己的网站，弹奏显示和指法编辑都在浏览器里完成。",
     "zh_title": "TabUI：可嵌入的吉他谱渲染与编辑器"
   },
+  "https://nikolays.github.io/PGSimCity-NightShift/?pg19": {
+    "en_oneliner": "Run a simulated city in your browser and pick up Postgres 19's new features as you play, with nothing to install.",
+    "en_title": "PGSimCity Night Shift: Learn What's New in Postgres 19 by Playing a City Sim",
+    "zh_oneliner": "在浏览器里经营一座模拟城市，边玩边摸清 Postgres 19 的新功能，数据库爱好者不用装任何东西就能上手体验。",
+    "zh_title": "PGSimCity Night Shift：玩城市模拟学 Postgres 19 新特性"
+  },
   "https://nimbra.brainer.one": {
     "en_oneliner": "Helps small B2B sales teams turn existing prospect lists into focused shortlists — import a CSV, filter by industry, role, location and company size, then export the selected records, with the workspace currently free to use.",
     "en_title": "Nimbra: Shortlist B2B Prospects",
