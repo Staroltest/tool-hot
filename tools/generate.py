@@ -3753,6 +3753,13 @@ BLOCKED_URLS = {
     # 热点榜，browser.open 实测确认
     "https://previewmy.live",
     "https://www.previewmy.live",
+    # 2026-12-14 00:37 CST 主聊补封（精确链接，不封域名）——
+    # Virtuzone（virtuzone.com）是迪拜/阿联酋公司注册代办服务，
+    # 信源简介自述 business setup，站上没有能直接用的工具，
+    # 按服务/营销页拦；00:07 轮新到混入热点榜第 5 位，
+    # 该轮被执行风险检查中断未发布，主聊复核后封禁
+    "https://virtuzone.com",
+    "https://www.virtuzone.com",
     # 2026-12-13 12:07 CST 轮自查补封（精确链接，不封域名）——
     # Apex Drift Zero（apexdriftzero.com）标题自述“300 km/h
     # browser arcade drift demo (14 tracks, 0 ads)”，是 14 条
@@ -8420,8 +8427,10 @@ def run_verify_phase(history, kept_sources, cache, now, data_dir):
         except ValueError:
             fdt = None
         if ent is None:
-            # 新条目才验：上线前入库的老条目不追溯；超出 7 天补验窗口的不补
-            if fdt is None or fdt < started_dt or (now - fdt) > window:
+            # 新条目才验：上线前入库的老条目不追溯。无记录条目不再设
+            # 补验窗口过期：上榜门对这类条目 fail-closed（见下），若窗口
+            # 过期又永不补验，条目会被永久挡在榜外
+            if fdt is None or fdt < started_dt:
                 continue
             cands[link] = fdt
             continue
@@ -8441,7 +8450,9 @@ def run_verify_phase(history, kept_sources, cache, now, data_dir):
         elif st == "fail":
             if last is None or (now - last) >= timedelta(days=PROBE_FAIL_RETRY_DAYS):
                 cands[link] = fdt or now
-    ordered = sorted(cands.items(), key=lambda kv: kv[1], reverse=True)
+    # 最旧优先：批量涌入超额时先验积压的旧条目，防止最新优先下超额
+    # 条目轮轮被新条目挤掉、饿死在候选队列里
+    ordered = sorted(cands.items(), key=lambda kv: kv[1])
     ordered = ordered[:PROBE_MAX_PER_ROUND]
     stats = {"probed": 0, "pass": 0, "fail": 0, "unknown": 0, "fails": []}
     if not ordered:
@@ -13101,6 +13112,13 @@ def main():
               file=sys.stderr)
         verify_stats = {"probed": 0, "pass": 0, "fail": 0, "unknown": 0, "fails": []}
 
+    try:
+        verify_started_dt = datetime.fromisoformat(verify_cache.get("started_at", ""))
+        if verify_started_dt.tzinfo is None:
+            verify_started_dt = verify_started_dt.replace(tzinfo=timezone.utc)
+    except ValueError:
+        verify_started_dt = None
+
     # 分类与打分（在内存里算，不写回历史文件，保持历史干净）
     gate_stats = {}
     live = []
@@ -13137,7 +13155,10 @@ def main():
             gate_stats[why] = gate_stats.get(why, 0) + 1
             continue
         # 实测关（方案 B）：缓存里 fail / unknown（未验出）的本轮不上榜；
-        # 无缓存记录的老条目（功能上线前入库）不受影响，照常上榜
+        # 无缓存记录但实测上线后入库的条目（探查超额未轮到、或探查阶段
+        # 异常）同样先不上榜，等探查补上——2026-12-10 Aubric/ViralMaker
+        # 未验先上榜就是旧逻辑对无记录一律放行所致。只有功能上线前
+        # 入库的老条目维持豁免，照常上榜
         vent = verify_cache["items"].get(norm_link(item["link"]))
         if vent is not None:
             if vent.get("status") == "fail":
@@ -13145,6 +13166,17 @@ def main():
                 continue
             if vent.get("status") == "unknown":
                 gate_stats["verify_unknown"] = gate_stats.get("verify_unknown", 0) + 1
+                continue
+        elif verify_started_dt is not None:
+            _fa = it.get("fetched_at", "")
+            try:
+                _fdt = datetime.fromisoformat(_fa) if _fa else None
+                if _fdt is not None and _fdt.tzinfo is None:
+                    _fdt = _fdt.replace(tzinfo=timezone.utc)
+            except ValueError:
+                _fdt = None
+            if _fdt is not None and _fdt >= verify_started_dt:
+                gate_stats["verify_pending"] = gate_stats.get("verify_pending", 0) + 1
                 continue
         gate_stats["pass"] = gate_stats.get("pass", 0) + 1
         item["_pub"] = pub
