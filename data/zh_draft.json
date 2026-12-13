@@ -14963,6 +14963,12 @@
     "zh_oneliner": "把每一个论断追溯到原始来源的研究助手，查证有据可依。",
     "zh_title": "Mole：溯源研究助手"
   },
+  "https://molemarketer.com": {
+    "en_oneliner": "An AI workflow for marketing agencies serving real-world businesses, stringing the work from outreach to delivery into one pipeline.",
+    "en_title": "Mole Marketer: an AI marketing pipeline for agencies",
+    "zh_oneliner": "给服务实体生意的营销代理用的 AI 工作流，把从获客到交付的营销活儿串成一条流水线。",
+    "zh_title": "Mole Marketer：面向代理机构的 AI 营销流水线"
+  },
   "https://molyin.com": {
     "en_oneliner": "An all-in-one AI creation studio for generating cinematic video, images and original music in one place.",
     "en_title": "Molyin",
@@ -16649,6 +16655,12 @@
     "zh_oneliner": "70 多个免费计算器覆盖成绩、工资和定价，每个都亮出公式和推导过程，答案怎么来的全看得见。",
     "zh_title": "PercentPoint：免费计算器，每一步都给你算明白"
   },
+  "https://periodicium.com/en": {
+    "en_oneliner": "A free, ad-free interactive periodic table packed with element data, every fact traceable to its source — handy for study and lesson prep.",
+    "en_title": "Periodicium: an interactive periodic table with verifiable sources",
+    "zh_oneliner": "免费无广告的交互式周期表，元素数据丰富且每条都能查到出处，适合学习和备课时随手查。",
+    "zh_title": "Periodicium：数据可溯源的交互式元素周期表"
+  },
   "https://permitcore.dev/blog/sell-game-outside-steam": {
     "en_oneliner": "Indie games don't have to live on Steam — this guide covers selling through keys, direct downloads, and your own store.",
     "en_title": "Sell Your Game Outside Steam: Keys, Downloads and Direct Sales",
@@ -17080,6 +17092,12 @@
     "en_title": "ArchLang – Floor Plans as Code, Compiled to SVG/DXF/PDF",
     "zh_oneliner": "在浏览器里写 ArchLang 代码，直接编译出带尺寸标注的户型图，还能做 lint 和几何分析。",
     "zh_title": "ArchLang：用代码画户型图，编译成 SVG/DXF/PDF"
+  },
+  "https://playground.fredrivett.com/library": {
+    "en_oneliner": "Wikipedia articles arranged as a visual shelf to wander, a different way to stumble on entries you'd never search for.",
+    "en_title": "The Library: a visual way to browse Wikipedia",
+    "zh_oneliner": "把 Wikipedia 文章做成可视化书架来逛，换个方式发现平时搜不到的有趣条目。",
+    "zh_title": "The Library：可视化逛 Wikipedia 的小工具"
   },
   "https://playrisca.com/en": {
     "en_oneliner": "Draw a single straight cut to split a shape into the exact target percentages — a steady-hand puzzle game where precision scores.",
@@ -19265,6 +19283,12 @@
     "zh_oneliner": "查 IP、测网速、生成密码和静态二维码，一站搞定还不用注册。",
     "zh_title": "Show Me My IP：测速、密码与二维码合集"
   },
+  "https://shumok.app": {
+    "en_oneliner": "A fast LingQ alternative for reading in a foreign language: tap words for meanings, track what you know, and build vocabulary through reading.",
+    "en_title": "Shumok: a distraction-free language reader",
+    "zh_oneliner": "LingQ 的轻快替代品，读外语文本时点词查义、标记生词状态，靠阅读积累词汇。",
+    "zh_title": "Shumok：无干扰的语言阅读学习工具"
+  },
   "https://shutte.rs": {
     "en_oneliner": "The author's mom, a photographer and artist, didn't enjoy the existing options for storing, sharing and organizing her work — so he built her Shutters.",
     "en_title": "Show HN: Shutters – Photos and More",
@@ -20842,6 +20866,12 @@
     "en_title": "A Satellite-Network Tracker Built from CelesTrak Snapshots",
     "zh_oneliner": "基于 CelesTrak 快照做的卫星网络追踪页，在轨卫星的分布与归属一目了然，航天爱好者可以直接打开浏览。",
     "zh_title": "卫星网络追踪器：用 CelesTrak 数据看在轨卫星网络"
+  },
+  "https://thepromptbuilder.ai/try": {
+    "en_oneliner": "142 pages of AI vendors' prompting docs distilled into per-model rules, so you can write prompts the way each model expects.",
+    "en_title": "Prompt Builder: per-model prompting rules, distilled",
+    "zh_oneliner": "把各家 AI 厂商 142 页提示词文档提炼成逐模型的规则，写提示词时照着对应模型的要求来。",
+    "zh_title": "Prompt Builder：按模型整理提示词规则的构建器"
   },
   "https://therefor.us": {
     "en_oneliner": "Keep their voice and memories, then come back and talk with the one you miss, right in the browser.",
