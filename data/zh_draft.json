@@ -18293,6 +18293,12 @@
     "zh_oneliner": "机器人基础模型、数据集和硬件放在一张表里横向对比，选型之前先来这里对对参数。",
     "zh_title": "RoboFYI：机器人模型、数据集与硬件横向对比"
   },
+  "https://robomarketer.com": {
+    "en_oneliner": "Helps founders use an AI team to find local clients, send personalized pitches, and run their social media, ads, and SEO, billed monthly.",
+    "en_title": "RoboMarketer: A fully automated AI marketing agency platform",
+    "zh_oneliner": "帮创业者用 AI 团队找本地客户、发个性化推介，并代跑社媒、广告与 SEO，按月向客户收费。",
+    "zh_title": "RoboMarketer：全自动 AI 营销代理平台"
+  },
   "https://robonito.com": {
     "en_oneliner": "An AI agent for QA: give it a requirement or plain-English description and it plans test cases, runs them across web, mobile, API and desktop, pinpoints the root cause of failures, and heals tests when your UI changes.",
     "en_title": "Robonito",
