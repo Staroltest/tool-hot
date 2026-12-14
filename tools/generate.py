@@ -3783,6 +3783,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 02:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 5 条逐条 browser.open 实测后拦下 2 条：Cat Home
+    # Simulator（dthree.github.io/cat-home-simulator）是浏览器里
+    # 养猫的模拟玩具，纯游戏，按“纯游戏不算工具”拦（只拦这一条
+    # 链接，不封 github.io）；History in Podcasts
+    # （history.allr.cat）是按年代排的历史播客内容目录加电台，
+    # 本身不提供能直接用的工具，按目录页拦，标题门同步把
+    # “a directory of”放宽为“directory of”（离线验过全库
+    # 9823 条，命中 6 条全是目录站，0 误伤）。同轮
+    # eigenEnterprise 标题写“on your VPS”，实测是站方托管的
+    # 在线工作台（前两人免费、注册即用），保留
+    "https://dthree.github.io/cat-home-simulator",
+    "https://history.allr.cat",
     # 2026-12-15 01:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮清 20 条缺翻译归档条目，逐条 browser.open 实测后拦下 3 条：
     # TANHURAM（tanhuram-newspaper.com）是马拉地语数字报纸，读新闻
@@ -8325,14 +8338,15 @@ def title_gate(*titles):
         # 7998 条，只多拦 GameMog 这一条，0 误伤）
         if re.search(r"\bopen-world\s+game\b", low):
             return False, "game_title"
-        # “a directory of …”（如“TechGenerous – A directory of 68
-        # genuinely free AI tool alternatives”）：标题自称目录站，只链向
-        # 别的工具、本身不提供任何能直接用的工具，按“不收目录页”拦；
-        # 须在豁免之前拦（2026-12-10 02:07 CST 轮：TechGenerous 已进
-        # 热点榜；离线验过全库 8723 条，只多拦 Darkroomfinder、
-        # Jiayu Atlas（已精确链接封禁）、TechGenerous 3 条，全是目录站，
-        # 0 误伤）
-        if re.search(r"\ba\s+directory\s+of\b", low):
+        # “directory of …”（如“TechGenerous – A directory of 68
+        # genuinely free AI tool alternatives”、“A chronological
+        # directory of history podcasts”）：标题自称目录站，只链向
+        # 别的工具/内容、本身不提供任何能直接用的工具，按“不收目录
+        # 页”拦；须在豁免之前拦（2026-12-10 02:07 CST 轮先加
+        # “a directory of”，2026-12-15 02:37 CST 轮放宽为
+        # “directory of”：离线验过全库 9823 条，命中 6 条全是目录
+        # 站，0 误伤）
+        if re.search(r"\bdirectory\s+of\b", low):
             return False, "directory_title"
         # “launch directory”（如“LaunchMori – a product launch
         # directory you can query over MCP”）：产品发布目录站，只
