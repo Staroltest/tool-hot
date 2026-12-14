@@ -174,6 +174,22 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 09:07 CST 轮新到自查补封（实测首页确认，
+    # ListBulb 周日批量混入热点榜）：Floxolab（floxolab.com）
+    # 自述 Technical SEO & Automation Agency，是代运营机构
+    # 服务页，没有能直接用的工具；AppFinder（appfinder.tech）
+    # 是按功能找/比软件的目录站；Stackboo（stackboo.com）是
+    # 产品投票排行榜/目录；PureMail（puremail.ai）卖 Google
+    # Workspace 与 Microsoft 365 冷邮件邮箱与群发服务，是
+    # 售卖服务页，点开没有浏览器工具界面。均按“不收目录页/
+    # 营销服务页”拦。同轮探查新放行的旧条目 Ftify
+    # （ftify.com）自述 Free SaaS & Startup Directory，
+    # 投票排名的产品目录，同样拦
+    "floxolab.com",
+    "appfinder.tech",
+    "stackboo.com",
+    "puremail.ai",
+    "ftify.com",
     # 2026-12-14 08:07 CST 轮新到自查补封：Eidon Argus
     # （eidonlabsinc.com）标题自述是与 Defender 并行的 Windows
     # 杀毒软件，须下载安装到本机才能用，不是点开就能用的浏览器

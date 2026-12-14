@@ -929,6 +929,12 @@
     "zh_oneliner": "免费 AI 工具、提示词和视频教程合集，用罗马乌尔都语写成，新手也能照着学。",
     "zh_title": "AI Potli"
   },
+  "https://aippt.org": {
+    "en_oneliner": "Merge and compress PPTX files locally with no uploads, or turn a PDF — or a single sentence — into an editable deck.",
+    "en_title": "AIPPT.org: free PowerPoint tools in your browser",
+    "zh_oneliner": "合并、压缩 PPTX 都在本地浏览器完成不上传，还能把 PDF 或一句话变成一份可编辑的演示文稿。",
+    "zh_title": "AIPPT.org：浏览器里的免费 PPT 工具箱"
+  },
   "https://airankingpro.com": {
     "en_oneliner": "Track the questions your buyers ask AI every day: open a dated answer, see which pages it cites, and compare the evidence after you change your site.",
     "en_title": "AI Ranking Pro",
@@ -2975,6 +2981,12 @@
     "zh_oneliner": "用大白话讲买车、ADHD 友好周计划和不规律收入理财的指南站，附免费计算器和可打印的多巴胺菜单。",
     "zh_title": "Calm Plan Studio"
   },
+  "https://calzivo.com": {
+    "en_oneliner": "Everyday math and unit conversions — EMI, BMI, percentages, volume and more — with clear results and nothing to install.",
+    "en_title": "Calzivo: free online calculators and converters",
+    "zh_oneliner": "EMI、BMI、百分比、体积等日常计算和单位换算一站搞定，结果清楚不用装软件。",
+    "zh_title": "Calzivo：免费在线计算器与换算工具"
+  },
   "https://camelai.com/run?ref=producthunt": {
     "en_oneliner": "Spin up reliable AI agents fast, with any model — and pay nothing while idle.",
     "en_title": "camelRun by camelAI",
@@ -3238,6 +3250,12 @@
     "en_title": "Show HN: PG Import Check – Analyze PostgreSQL schemas before importing data",
     "zh_oneliner": "导入数据之前先粘贴 SQL 查一遍，表结构哪里会出问题一目了然，全程在浏览器里完成。",
     "zh_title": "PG Import Check：导数据前先查 PostgreSQL 结构"
+  },
+  "https://checker.brandson.digital": {
+    "en_oneliner": "It reads your site, asks a few questions, and tells you what to fix first and what can wait — no signup needed.",
+    "en_title": "Brand Checker: a free two-minute brand checkup",
+    "zh_oneliner": "读一遍你的网站再问几个问题，直接告诉你品牌上先修什么、后修什么，不用注册。",
+    "zh_title": "Brand Checker：两分钟免费品牌体检"
   },
   "https://checkin.coffee": {
     "en_oneliner": "Booking software for accommodation hosts — a room planner with availability publishing, direct bookings, front-desk arrival views and housekeeping status after check-out.",
@@ -13829,6 +13847,12 @@
     "zh_oneliner": "用 WebGPU 在浏览器里复刻 iOS 27 的液态玻璃界面，点开就能把玩，不用装任何东西。",
     "zh_title": "iOS 27 网页版：浏览器里跑的液态玻璃演示"
   },
+  "https://liquidation.lol": {
+    "en_oneliner": "Watch liquidations stream in from Binance, OKX, Bybit and Bitget, with whale boards, a Fear & Greed gauge and a liquidation calculator.",
+    "en_title": "liquidation.lol: live crypto liquidation feed",
+    "zh_oneliner": "实时盯 Binance、OKX、Bybit、Bitget 的爆仓流水，附巨鲸榜、恐慌贪婪指数和爆仓计算器。",
+    "zh_title": "liquidation.lol：加密合约爆仓实时看板"
+  },
   "https://listingphotoediting.com": {
     "en_oneliner": "AI real estate photo editor: HDR enhancement, declutter, sky swap, twilight and virtual staging in about 30 seconds, with 1 free preview a day.",
     "en_title": "Listing Photo Editing",
@@ -17500,6 +17524,12 @@
     "en_title": "ProbPing: Polymarket vs. Kalshi Fee-Adjusted Spreads",
     "zh_oneliner": "把 Polymarket 和 Kalshi 两边的预测市场价差按手续费调整后摆在一起比，还能看到各自的结算规则。",
     "zh_title": "ProbPing：Polymarket 与 Kalshi 费率调整后价差对比"
+  },
+  "https://process.st": {
+    "en_oneliner": "Move team process docs, approvals and compliance checks online, and let AI agents and automations take over the repetitive manual work.",
+    "en_title": "Process Street: compliance operations platform for teams",
+    "zh_oneliner": "把团队的流程文档、审批和合规检查搬到线上，用 AI 智能体和自动化把重复手工活接管过去。",
+    "zh_title": "Process Street：团队流程与合规运营平台"
   },
   "https://product-story-testsuite.wasmer.app": {
     "en_oneliner": "A coding agent builds an API through 18 releases of changing product requirements, graded by hidden tests, comparing languages, models and harnesses.",
@@ -21370,6 +21400,12 @@
     "en_title": "ToolBerry: Offline Job Tracking for Trade Businesses",
     "zh_oneliner": "在浏览器里记录和跟进上门服务的工单，离线也能用，适合水电、维修这类小团队管活儿。",
     "zh_title": "ToolBerry：给技工生意用的离线工单追踪"
+  },
+  "https://toolexo.net": {
+    "en_oneliner": "Percentage, ROI and other calculators that run in your browser with transparent methods, so your data stays with you.",
+    "en_title": "ToolExo: clear, privacy-first online tools",
+    "zh_oneliner": "百分比、ROI 等计算器都在浏览器本地处理，方法透明，不用把数据交出去。",
+    "zh_title": "ToolExo：隐私优先的在线小工具"
   },
   "https://toolglobalhub.com": {
     "en_oneliner": "48 free browser tools for creators and sellers: YouTube earnings, image compression, PDF merging, password generation and more, no sign-up.",
