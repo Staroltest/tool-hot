@@ -3783,6 +3783,20 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 00:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮 6 条缺翻译条目逐条 browser.open 实测后拦下 2 条：
+    # Laws of AI Agents（lawsofagents.ai）是 50 条 AI 智能体经验
+    # 法则的阅读/参考站，逐条点开看文章，没有能直接用的工具；
+    # Paperstage（paperstage.tech）是 npm 库的演示页，用
+    # Markdown 写分层演示须 import renderPage 在自己项目里跑，
+    # 网页本身没有可直接创作的编辑器。另 FlashPrompt 简介自述
+    # “A browser extension and prompt library”，是浏览器扩展，
+    # 由简介门新规则拦下（见 _SUMMARY_BLOCK_RES）。两条均已
+    # 混入热点榜
+    "https://lawsofagents.ai",
+    "https://www.lawsofagents.ai",
+    "https://paperstage.tech",
+    "https://www.paperstage.tech",
     # 2026-12-14 23:37 CST 轮自查补封（精确链接，不封域名）——
     # DevBeacon（mjanssen.nl/devbeacon）browser.open 实测是 macOS
     # 桌面应用的售卖页：下载 ZIP 拖进 Applications 安装、iOS 版
@@ -8420,6 +8434,11 @@ _SUMMARY_BLOCK_RES = [
         r"\bis\s+an?\s+(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
         r"\b(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])\s+(for|that|which)\b",
         r"\binstall(ing)?\s+(a\s+)?(the\s+)?(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
+        # “A browser extension and prompt library”写法（2026-12-15
+        # 00:37 CST 轮：FlashPrompt 简介如此自述，产品本身是扩展、
+        # 输出显示在扩展面板里，上面三条规则都够不着，进了热点
+        # 榜）；离线验过全库 9791 条，只命中本条，0 误伤
+        r"\b(chrome|firefox|edge|safari|browser|vscode)\s+extensions?\s+and\b",
         # Claude Code 插件味简介（2026-12-14 08:37 CST 轮：Compiled
         # 简介全文写“It's a plugin that you can add in Claude Code”，
         # 标题不露痕迹、实测信号 plugin_install 只认 install 在前

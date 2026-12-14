@@ -149,6 +149,12 @@
     "zh_oneliner": "免费在线转换图片、音视频与数据，另有 100 多个开发者与测试工程师的日常小工具，打开页面就能用，不用安装。",
     "zh_title": "4Dev：图片音视频与数据在线转换器"
   },
+  "https://5um-4n.github.io/agent-cost-radar": {
+    "en_oneliner": "Simulate multi-turn token burn, prompt caching, context compaction and subagent fan-out before a real run, so you can see roughly what a task will cost.",
+    "en_title": "Agent-cost-radar: simulate an AI agent's token bill before you run it",
+    "zh_oneliner": "在真正运行前模拟多轮对话的 token 消耗、提示缓存、上下文压缩和子智能体分叉，先看清一次任务大概要花多少钱。",
+    "zh_title": "Agent-cost-radar：先模拟 AI 智能体的 token 账单再真跑"
+  },
   "https://5um-4n.github.io/shader-garden": {
     "en_oneliner": "A zero-dependency generative art playground in the browser",
     "en_title": "Shader-Garden: Canvas 2D and WebGPU generative art",
@@ -796,6 +802,12 @@
     "en_title": "AI GIF Studio",
     "zh_oneliner": "在浏览器里把文字、照片和表情包做成循环 GIF 动图，免费模板直接导出，AI 生成场景也可以试一试。",
     "zh_title": "AI GIF Studio：文字、照片一键做成 GIF 动图"
+  },
+  "https://aihomecanvas.com": {
+    "en_oneliner": "Upload a phone photo of a kitchen, bedroom, bathroom or backyard and get a restyled remodel preview that keeps walls, windows and plumbing in place, with cost estimates included.",
+    "en_title": "AI Home Canvas: AI remodel previews that keep your walls and windows put",
+    "zh_oneliner": "上传一张手机拍的厨房、卧室、浴室或后院照片，AI 在不挪墙、不动门窗和管线的前提下换风格出改造效果图，还带装修造价估算。",
+    "zh_title": "AI Home Canvas：锁住墙窗位置的 AI 家装改造预览"
   },
   "https://aihotellobbyvideo.app": {
     "en_oneliner": "Turn two photos into a vertical AI Hotel Lobby performance video — pick a model and sound, generate in one click.",
@@ -2752,6 +2764,12 @@
     "en_title": "Brodlin PDF",
     "zh_oneliner": "免费在线 PDF 工具箱，编辑、签名、转换、压缩都能在浏览器里直接完成，不用注册、没有水印。",
     "zh_title": "Brodlin PDF：免费在线 PDF 工具箱"
+  },
+  "https://browsercode.io/github": {
+    "en_oneliner": "Paste any public GitHub link and the repo clones into this tab, installs dependencies and starts a preview beside an editor, with nothing installed on your machine.",
+    "en_title": "BrowserCode: clone a GitHub repo and run it in your browser",
+    "zh_oneliner": "粘贴任意公开 GitHub 链接，仓库就在当前标签页里克隆、装依赖并启动预览，旁边还有编辑器可改代码，不用往本机装任何东西。",
+    "zh_title": "BrowserCode：把 GitHub 仓库克隆到浏览器里直接跑"
   },
   "https://bruceroettgers.eu/blog/protomaps": {
     "en_oneliner": "Self-hosting map tiles is no longer heavy lifting — Protomaps makes it cheap and easy for anyone wanting independence from map services.",
