@@ -2411,6 +2411,12 @@
     "zh_oneliner": "接外接显示器工作时，这个小应用能把 MacBook 屏幕真正关掉，而不是只把亮度调到零。",
     "zh_title": "Show HN：一个能彻底关掉 MacBook 屏幕的小应用（免费授权）"
   },
+  "https://blankcalendar.app": {
+    "en_oneliner": "Set the month, week start and paper size in your browser, then export a print-ready PDF, PNG or SVG with no account.",
+    "en_title": "Blank Calendar: make printable blank monthly calendars, no signup",
+    "zh_oneliner": "在浏览器里排好月份、周起始日和纸张尺寸，直接导出 PDF、PNG 或 SVG 打印，不用注册账号。",
+    "zh_title": "Blank Calendar：免注册做可打印的空白月历"
+  },
   "https://blckalpaca.at/en/agentic-check": {
     "en_oneliner": "A free AI readiness check — how well do AI agents cope with your website?",
     "en_title": "Is-Agentic? for EU: AI readiness check",
@@ -2584,6 +2590,12 @@
     "en_title": "737 Boarding Simulator – Design the Perfect Boarding Algorithm",
     "zh_oneliner": "在 737 登机模拟器里用 JavaScript 写登机算法，跑 1000 个场景做基准测试，找出让所有乘客最快入座的方案。",
     "zh_title": "737 登机模拟器：设计最优登机算法"
+  },
+  "https://bobdip.com": {
+    "en_oneliner": "Upload a front-facing photo and AI changes only your hair, not your face — preview twelve cuts and several colors, then take the comparison to your stylist.",
+    "en_title": "BobDip: try hairstyles and hair color on your own photo first",
+    "zh_oneliner": "上传一张正面照，AI 只换头发不换脸，十二种发型和多种发色都能先预览，再拿对比图去找理发师。",
+    "zh_title": "BobDip：先在自己照片上试发型和发色"
   },
   "https://bocalito.com": {
     "en_oneliner": "Plans your meals for the week ahead, so meal prep stops being improvised.",
