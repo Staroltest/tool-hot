@@ -12713,6 +12713,12 @@
     "zh_oneliner": "上传图片框住一段文字就能改写，新字自动贴合原来的字号、颜色和角度，不用 Photoshop 也不用源文件。",
     "zh_title": "Image Text Editor：直接改图片里的文字"
   },
+  "https://imagetextedit.com": {
+    "en_oneliner": "Upload a photo, screenshot or poster, box the words to replace and type new ones; the AI redraws that patch to match the original font, colour and background.",
+    "en_title": "ImageTextEdit: swap words in an image, keeping the original look",
+    "zh_oneliner": "上传照片、截图或海报，框住要换的词打上新字，AI 会按原来的字体、颜色和背景重绘那一块。",
+    "zh_title": "ImageTextEdit：改图里的文字，字体尽量照原样"
+  },
   "https://imagetexteditor.dev": {
     "en_oneliner": "Edit text inside images with AI — replace or remove a text block on posters, screenshots, menus and ads.",
     "en_title": "Image Text Editor",
