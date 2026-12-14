@@ -3697,6 +3697,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 08:37 CST 轮自查补封（精确链接，不封域名）——
+    # Compiled（sukipark.com/compiled）browser.open 实测是 Claude
+    # Code 插件的落地页：须在 Claude Code 里执行 /plugin
+    # marketplace add 与 /plugin install 才能用，插件读本地日志
+    # 生成年度回顾卡片，网页本身没有能直接用的工具；简介门与
+    # 实测信号同步补插件安装写法（离线验过全库 9601 条，简介
+    # 规则只命中本条与 3 条本已被拦的 Claude Code 插件条目，
+    # 0 误伤在榜条目）；本轮新到已混入热点榜
+    "https://sukipark.com/compiled",
+    "https://www.sukipark.com/compiled",
     # 2026-12-14 06:07 CST 日报轮自查补封（精确链接，不封域名）——
     # Website is running on a phone cluster
     # （mobilecaprover.com:8080）实测页面只有一行纯文本
@@ -8180,6 +8190,15 @@ _SUMMARY_BLOCK_RES = [
         r"\bis\s+an?\s+(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
         r"\b(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])\s+(for|that|which)\b",
         r"\binstall(ing)?\s+(a\s+)?(the\s+)?(free\s+)?(google\s+)?(chrome|firefox|edge|safari|browser|vscode)\s+extensions?(?![\w'])",
+        # Claude Code 插件味简介（2026-12-14 08:37 CST 轮：Compiled
+        # 简介全文写“It's a plugin that you can add in Claude Code”，
+        # 标题不露痕迹、实测信号 plugin_install 只认 install 在前
+        # 的写法，进了热点榜）。只认“plugin … add/install”与
+        # “/plugin marketplace add|install”命令写法；离线验过全库
+        # 9601 条，只命中本条与 3 条本已被拦的 Claude Code 插件
+        # 条目，0 误伤在榜条目
+        r"\bplugin\b[^.]{0,40}\b(add|install)\b",
+        r"/plugin\s+(marketplace\s+add|install)\b",
     )
 ]
 
@@ -8322,6 +8341,11 @@ PROBE_SIGNALS = [
     ("iso_download", r"download\b[^\n]{0,80}\.iso\b"),
     ("apk_download", r"download\b[^\n]{0,60}\.apk\b"),
     ("plugin_install", r"\binstall\b[^\n]{0,80}\bplugin\b"),
+    # 2026-12-14 08:37 CST 轮补：Compiled 落地页写 Claude Code
+    # 命令“/plugin marketplace add …”“/plugin install …”，plugin
+    # 在 install 之前，旧 plugin_install 够不着，探查误判 pass；
+    # 补命令式写法，与 plugin_install 同类硬信号
+    ("claude_plugin_cmd", r"/plugin\s+(marketplace\s+add|install)\b"),
     ("cli_install", r"\binstall\b[^\n]{0,40}\bcli\b"),
     # 2026-11-17 补：AWS Emulator 漏网——页上写 "Install AWS Emulator
     # and start it on your laptop" 与 "runs as a native binary"，本地
