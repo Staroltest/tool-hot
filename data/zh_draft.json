@@ -15179,6 +15179,12 @@
     "zh_oneliner": "上传一张照片，就能把自己换进正在流行的 AI 表情包视频里当主角。",
     "zh_title": "MemeStunt：一张照片让你演上热门 AI 表情包视频"
   },
+  "https://memevideogenerator.org": {
+    "en_oneliner": "Pick a trending solo or duo template and upload one or two clear photos; the AI keeps the original moves and camera rhythm while swapping you in as the star, with no prompt or editing app needed.",
+    "en_title": "Video Meme Generator: Swap one selfie into a trending TikTok meme video",
+    "zh_oneliner": "选一个单人或双人热门模板，上传一两张清晰照片，AI 会保留原片动作与镜头节奏，把主角换成你，不用写提示词或装剪辑软件。",
+    "zh_title": "Video Meme Generator：一张自拍，换进热门 TikTok 梗视频"
+  },
   "https://memorablecontact.com": {
     "en_oneliner": "Log people you meet with your voice, a photo, or a sentence, then find them later by name, place, or what you talked about.",
     "en_title": "Memorable Contact",
@@ -23434,6 +23440,12 @@
     "en_title": "Video Meme Maker",
     "zh_oneliner": "上传一张照片，套用热门舞蹈模板生成竖屏 AI 视频梗，带原声导出无水印 MP4。",
     "zh_title": "Video Meme Maker：照片一键生成 AI 视频梗"
+  },
+  "https://videomemetemplates.com": {
+    "en_oneliner": "Browse trending meme video templates by solo, duo, dance and comedy formats, preview the original clip with sound, then upload a photo to render a vertical HD short.",
+    "en_title": "Video Meme Templates: Pick a trending meme template and put yourself in it",
+    "zh_oneliner": "按单人、双人、舞蹈和搞笑等类型浏览正在流行的梗视频模板，先带声音预览原片，再上传照片生成竖版高清短片。",
+    "zh_title": "Video Meme Templates：挑热门梗视频模板，上传照片把自己塞进去"
   },
   "https://videoscriptextractor.com": {
     "en_oneliner": "Paste a public Instagram video link and get a timestamped transcript you can export as TXT, SRT or VTT subtitles.",
