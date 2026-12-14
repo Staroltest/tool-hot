@@ -12011,6 +12011,12 @@
     "zh_oneliner": "把一张照片做成头部晃动的动画，导出无水印的 GIF 或 MP4 直接发。",
     "zh_title": "Headbob：一张照片变点头动画"
   },
+  "https://headbopai.org": {
+    "en_oneliner": "Upload an authorized portrait, pick a scene and style, and generate a 15-second vertical video with music and moves timed to the beat.",
+    "en_title": "Headbop AI: Turn One Photo into a Beat-Synced Headbop Video",
+    "zh_oneliner": "上传一张经授权的人像照，选好场景和风格，就能生成 15 秒带音乐、动作踩着节拍的竖版短视频。",
+    "zh_title": "Headbop AI：一张照片生成卡点点头短视频"
+  },
   "https://headron.tech": {
     "en_oneliner": "An open-source verification layer for AI coding agents, with checks and machine-readable receipts for every change.",
     "en_title": "Headron",
