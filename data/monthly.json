@@ -5,8 +5,8 @@
  "date": "2026年12月15日",
  "date_iso": "2026-12-15",
  "issue": 2,
- "generated_at": "2026-12-14T17:29:10.161670+00:00",
- "summary": "过去 30 天共收录 3021 条动态，精选 10 条（AI 工具 7 条、设计工具 2 条、数据工具 1 条）。头条：Kitline：自由职业者的 21 个买断小工具。",
+ "generated_at": "2026-12-14T22:42:39.518140+00:00",
+ "summary": "过去 30 天共收录 3025 条动态，精选 10 条（AI 工具 6 条、设计工具 3 条、数据工具 1 条）。头条：Kitline：自由职业者的 21 个买断小工具。",
  "items": [
   {
    "id": "80510af59ac7978b413e47f0742e51d17a39fdb8",
@@ -29,9 +29,34 @@
    "reason": "涉及工具与AI · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 82.5,
-   "prev_rank": 2,
-   "prev_hot_score": 82.5
+   "hot_score": 78.6,
+   "prev_rank": 3,
+   "prev_hot_score": 78.6
+  },
+  {
+   "id": "502c54c1eff19ffc99904fd69ee809cca5dc9592",
+   "title": "Show HN: EigenEnterprise – Your whole company on your VPS",
+   "link": "https://eigenenterprise.app/en",
+   "source": "Hacker News Show",
+   "source_id": "hn-show",
+   "published": "2026-12-14T18:00:08+00:00",
+   "zh_title": "eigenEnterprise：邮箱、聊天、文件装进一个欧洲托管工作台",
+   "zh_oneliner": "网站、邮箱、团队聊天、通话和文件共用一个登录，数据放在德国服务器，前两人免费，注册后由站方搭好就能在浏览器里用。",
+   "category": "ai",
+   "category_label": "AI 工具",
+   "tier": "T2",
+   "tags": [
+    "工具",
+    "AI",
+    "数据"
+   ],
+   "score": 90,
+   "reason": "涉及工具与AI · 6 小时内发布",
+   "is_new": true,
+   "trend": "same",
+   "hot_score": 86.1,
+   "prev_rank": 1,
+   "prev_hot_score": 86.2
   },
   {
    "id": "2d7f9e56e9d0f78111973f8691ff355b0d5ba579",
@@ -54,33 +79,33 @@
    "reason": "涉及工具与AI · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 77.8,
-   "prev_rank": 12,
-   "prev_hot_score": 77.8
+   "hot_score": 74.1,
+   "prev_rank": 14,
+   "prev_hot_score": 74.1
   },
   {
-   "id": "19d9ac5565e11c62435b7cff6ba49ffa286e3e0e",
-   "title": "Show HN: Gripto, open-source crypto prices with no ads or accounts",
-   "link": "https://gripto.io",
+   "id": "e6883b74a6617549f37b591836b91fd114a73d90",
+   "title": "Show HN: LedaChat – Open-source ManyChat alt with MCP",
+   "link": "https://www.ledachat.com",
    "source": "Hacker News Show",
    "source_id": "hn-show",
-   "published": "2026-12-14T14:56:11+00:00",
-   "zh_title": "Gripto：无广告免账号的加密货币价格榜",
-   "zh_oneliner": "打开就是一排干净的币价、市值和 24 小时涨跌，没有广告也不用注册，适合随手瞄一眼行情。",
-   "category": "ai",
-   "category_label": "AI 工具",
+   "published": "2026-12-14T20:53:16+00:00",
+   "zh_title": "LedaChat：把 Instagram 评论自动变成私信，还能让 AI 经 MCP 搭建",
+   "zh_oneliner": "连上 Instagram 账号设好关键词，有人评论就自动公开回复并私信发链接，自动化还能让 AI 智能体经 MCP 帮你搭。",
+   "category": "design",
+   "category_label": "设计工具",
    "tier": "T2",
    "tags": [
-    "AI",
-    "数据"
+    "指南",
+    "automation"
    ],
    "score": 85,
-   "reason": "涉及AI与数据 · 6 小时内发布",
-   "is_new": false,
+   "reason": "涉及指南与automation · 6 小时内发布",
+   "is_new": true,
    "trend": "same",
-   "hot_score": 83.0,
-   "prev_rank": 1,
-   "prev_hot_score": 83.0
+   "hot_score": 83.6,
+   "prev_rank": 2,
+   "prev_hot_score": 83.6
   },
   {
    "id": "108cd114a8f6e95633450ad7c5bc273e88511570",
@@ -102,7 +127,7 @@
    "reason": "官方来源 · 涉及AI与free",
    "is_new": false,
    "trend": "same",
-   "hot_score": 46.4,
+   "hot_score": 44.2,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -127,7 +152,7 @@
    "reason": "涉及工具与AI · 与本主题相关",
    "is_new": false,
    "trend": "same",
-   "hot_score": 62.0,
+   "hot_score": 59.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -151,7 +176,7 @@
    "reason": "涉及工具与指南 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 73.6,
+   "hot_score": 70.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -175,7 +200,7 @@
    "reason": "涉及free与数据 · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 72.8,
+   "hot_score": 69.3,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -199,7 +224,7 @@
    "reason": "涉及工具与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 72.2,
+   "hot_score": 68.8,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -223,30 +248,7 @@
    "reason": "涉及AI与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 71.5,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "e3f2f2bc5aa6b794b2b3830949873f9c723f1330",
-   "title": "Zoetria",
-   "link": "https://zoetria.com/en",
-   "source": "MakerHunt",
-   "source_id": "makerhunt",
-   "published": "2026-12-14T12:06:08.869000+00:00",
-   "zh_title": "Zoetria：挑个运镜模板，让照片动成短视频",
-   "zh_oneliner": "先看模板样片确认构图、节奏和镜头运动，再放进自己的照片生成短视频，生成前会先报清要花多少积分。",
-   "category": "ai",
-   "category_label": "AI 工具",
-   "tier": "T2",
-   "tags": [
-    "AI"
-   ],
-   "score": 80,
-   "reason": "涉及AI · 6 小时内发布",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 76.1,
+   "hot_score": 68.1,
    "prev_rank": null,
    "prev_hot_score": null
   }

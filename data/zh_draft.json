@@ -13121,6 +13121,12 @@
     "zh_oneliner": "免费检索尼泊尔 7 万多个已公开商标，还能在线提交商标、专利与外观设计申请并跟踪进度。",
     "zh_title": "IP Sewa 尼泊尔商标查询"
   },
+  "https://ipv4.dev.sarl": {
+    "en_oneliner": "Draws the entire IPv4 address space as a zoomable map you can pan and zoom to explore how every address block is laid out.",
+    "en_title": "IPv4 Explorer: Every IPv4 address on one zoomable map",
+    "zh_oneliner": "把整个 IPv4 地址空间画成一张能放大缩小的地图，拖动缩放就能逛遍每一段地址的分布。",
+    "zh_title": "IPv4 Explorer：把全部 IPv4 地址铺成一张可缩放地图"
+  },
   "https://irmaacalc.xyz": {
     "en_oneliner": "A free in-browser calculator for 2027 Medicare IRMAA Part B and Part D surcharges.",
     "en_title": "IRMAA Calc 2027: Medicare Surcharge Calculator",
@@ -17326,6 +17332,12 @@
     "en_title": "Sell Your Game Outside Steam: Keys, Downloads and Direct Sales",
     "zh_oneliner": "独立游戏不一定非要上 Steam，这篇讲了怎么通过密钥、直接下载和自家商店把游戏卖出去。",
     "zh_title": "不在 Steam 上卖游戏：密钥、下载与直销"
+  },
+  "https://perpmeter.com": {
+    "en_oneliner": "Aggregates the perpetual positions of profitable Hyperliquid traders, so you can see at a glance whether they are long or short and which coins they are betting on.",
+    "en_title": "PerpMeter: See what profitable Hyperliquid traders are positioned in",
+    "zh_oneliner": "汇总 Hyperliquid 上盈利交易员的永续合约持仓，打开页面就能看他们在做多还是做空、押注哪些币种。",
+    "zh_title": "PerpMeter：看 Hyperliquid 盈利交易员在押什么仓位"
   },
   "https://personalized-song-gift.com": {
     "en_oneliner": "Turn your story into a personalized song with their name in the chorus — a gift they'll remember.",
@@ -27010,6 +27022,12 @@
     "en_title": "ShortsMonkey",
     "zh_oneliner": "帮 YouTube 创作者发现小频道里的爆款视频，对比播放量与订阅数找出值得跟进的选题方向。",
     "zh_title": "ShortsMonkey"
+  },
+  "https://www.sibyl.vc": {
+    "en_oneliner": "Enter your startup's website and it analyses what you build, then ranks roughly nineteen thousand global investors by stage, sector, and geography to surface the best fits.",
+    "en_title": "Sibyl: Match with active investors by stage, sector, and geography",
+    "zh_oneliner": "输入创业公司网址，它就分析业务并从约一万九千名全球投资人里按阶段、赛道和地区排出最匹配的名单，省去逐个翻目录猜谁会投的功夫。",
+    "zh_title": "Sibyl：按阶段、赛道和地区匹配活跃投资人"
   },
   "https://www.similartube.co": {
     "en_oneliner": "Paste a YouTube channel link or @handle you already love, and AI finds similar channels by content, niche, and audience — no keyword guessing needed.",
