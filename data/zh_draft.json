@@ -1355,6 +1355,12 @@
     "zh_oneliner": "把 YouTube 和社媒视频转成带出处链接的文字稿，边读边核对来源，适合做内容研究的学生和创作者。",
     "zh_title": "AnyScript：视频转文字稿与溯源研究"
   },
+  "https://anyvideodownloaders.com/?ref=smollaunch": {
+    "en_oneliner": "Paste a public YouTube, Vimeo or similar video link to fetch and save its thumbnail in several sizes, free with no sign-in.",
+    "en_title": "Thumbnail Downloader: get a video's thumbnail from its link",
+    "zh_oneliner": "粘贴 YouTube、Vimeo 等公开视频链接，就能取回不同尺寸的封面缩略图保存，免费免登录。",
+    "zh_title": "Thumbnail Downloader：粘贴链接取视频封面图"
+  },
   "https://aperocky.com/projects/hydrosim": {
     "en_oneliner": "Tweak terrain size and rainfall in your browser and watch rivers, lakes and biomes form in real time — a god-mode sandbox for hydrology.",
     "en_title": "Show HN: Hydrology and Biome Simulator",
@@ -1595,6 +1601,12 @@
     "zh_oneliner": "输入网址，测一测你的网站与浏览器握手时是否已经用上抗量子密钥交换。",
     "zh_title": "Are We Post-Quantum?：查网站是否支持后量子密钥交换"
   },
+  "https://argyx.secureit360.ai?ref=smollaunch": {
+    "en_oneliner": "AI triages alerts from identity, endpoint, cloud and code in one place, and every fix is recorded as evidence for ISO 27001, SOC 2 and other audits.",
+    "en_title": "Argyx: AI security operations and continuous compliance",
+    "zh_oneliner": "把身份、终端、云和代码的告警汇到一处由 AI 分诊，修复过程自动留作 ISO 27001、SOC 2 等审计证据。",
+    "zh_title": "Argyx：AI 安全运营与持续合规"
+  },
   "https://arkanumdata.com/research/house-trades": {
     "en_oneliner": "Do U.S. House members' stock trades beat the market? A test of 8,900 trades puts the question to the data.",
     "en_title": "Do House members' stock trades beat the market? A test of 8,900 trades",
@@ -1624,6 +1636,12 @@
     "en_title": "Faces: AI Portraits for Every Country",
     "zh_oneliner": "点开任意一个国家，就能看到 AI 为它画的一张人物肖像，像在翻一本世界人像图鉴。",
     "zh_title": "Faces：AI 给每个国家画一幅肖像"
+  },
+  "https://arrowalgo.com/?ref=smollaunch": {
+    "en_oneliner": "Assemble trading strategies with visual blocks or a plain-language description, backtest them on historical data, then decide whether to automate.",
+    "en_title": "Arrow Algo: build trading strategies without code",
+    "zh_oneliner": "用可视化积木或一句话描述搭出交易策略，先拿历史数据回测，再决定要不要自动执行。",
+    "zh_title": "Arrow Algo：不用写代码搭交易策略"
   },
   "https://arstechnica.com/space/2026/11/vulcan-rocket-fails-during-launch-dealing-major-blow-to-spacex-competitors": {
     "en_oneliner": "Coverage of the Vulcan rocket's launch failure and what the setback means for ULA and the commercial launch race.",
@@ -3898,6 +3916,12 @@
     "en_title": "compressgif",
     "zh_oneliner": "把 GIF 动图在线压小，体积下来了画质尽量留住，发群聊、贴论坛都不用再担心文件太大。",
     "zh_title": "compressgif：在线压缩 GIF"
+  },
+  "https://compressimagehub.com": {
+    "en_oneliner": "Pick the target size first, then drop in your images; everything compresses in the browser with no uploads, and batches download as a ZIP.",
+    "en_title": "Compress Image Hub: compress images to an exact KB target",
+    "zh_oneliner": "先定好目标大小再拖进图片，全程在浏览器里压缩、不上传，批量处理还能打包成 ZIP 下载。",
+    "zh_title": "Compress Image Hub：把图片压到指定的 KB 数"
   },
   "https://compressvideo.to": {
     "en_oneliner": "Compress large video files online — simple, free, and no install needed.",
@@ -12005,6 +12029,12 @@
     "zh_oneliner": "文字、图片或多参考素材一键生成带同步音效的 1080p 电影级 AI 短片，全程在浏览器里完成。",
     "zh_title": "HappyWan：浏览器里的 AI 电影视频工作室"
   },
+  "https://happywanai.pro?ref=smollaunch": {
+    "en_oneliner": "Generate AI videos up to 45 seconds with picture and sound together using Alibaba's Happy Wan and sibling models in the browser, with free credits to start.",
+    "en_title": "HappyWanAI: AI video generation with sound",
+    "zh_oneliner": "用阿里 Happy Wan 等模型在浏览器里生成最长 45 秒、画面和声音一起出的 AI 视频，新账号有免费额度。",
+    "zh_title": "HappyWanAI：带声音的 AI 视频生成"
+  },
   "https://happywanapp.org": {
     "en_oneliner": "Turn a written idea or a still image into a short video of up to about 45 seconds with native audio, right in your browser with no desktop software to install.",
     "en_title": "HappyWan: Online AI Video Generator",
@@ -12508,6 +12538,12 @@
     "en_title": "HypeMigo: Turn Photos into AI Meme Videos",
     "zh_oneliner": "选个场景模板、上传照片，就能生成 AI 梗图和潮流短视频，跳舞、搞笑、双人合演和宠物视频都能做。",
     "zh_title": "HypeMigo：用照片生成 AI 梗图视频"
+  },
+  "https://hyper3d.ai/?ref=smollaunch": {
+    "en_oneliner": "Enter a prompt or upload a reference image to generate editable 3D assets in the browser, shape them with bounding-box or voxel controls, then export.",
+    "en_title": "Hyper3D Rodin: generate 3D models from text or images",
+    "zh_oneliner": "输入提示词或上传参考图就能在网页里生成可编辑的 3D 资产，还能用包围盒、体素等方式控制形状再导出。",
+    "zh_title": "Hyper3D Rodin：用文字或图片生成 3D 模型"
   },
   "https://hyperboiled.com": {
     "en_oneliner": "Check host health, review SSH keys, and manage team access in one workspace — connect your existing Linux servers with the Hyperboiled Agent.",
@@ -13973,6 +14009,12 @@
     "zh_oneliner": "Daniel Lemire 的博客实测 Python 读取 JSON 达到 277 GB/s，拆解背后的加速思路。",
     "zh_title": "用 Python 以 277 GB/s 的速度读取 JSON"
   },
+  "https://lemmate.com?ref=smollaunch": {
+    "en_oneliner": "Generate AI videos with synchronized sound from prompts or image and audio references, with finished clips kept in your own media library.",
+    "en_title": "Lemmate: AI video generation with synchronized audio",
+    "zh_oneliner": "用提示词或参考图、参考音频生成声音与画面同步的 AI 视频，成片和素材都存在自己的媒体库里。",
+    "zh_title": "Lemmate：音画同步的 AI 视频生成"
+  },
   "https://lens.circle4.us": {
     "en_oneliner": "Discover famous photographers' work with sources, built for people just starting photography.",
     "en_title": "Show HN: Lens, a photographer discovery app for people just starting photography",
@@ -15341,6 +15383,12 @@
     "zh_oneliner": "一款离线会议记录工具，全程用本地大模型转写与整理，会议内容不出本机，适合在意隐私的团队。",
     "zh_title": "Minute：用本地大模型做的离线会议记录工具"
   },
+  "https://mipha.ai/?ref=smollaunch": {
+    "en_oneliner": "Study English videos sentence by sentence: tap subtitles to replay, slow down and look up words, with saved words scheduled for review.",
+    "en_title": "Mipha: learn English from videos you want to watch",
+    "zh_oneliner": "挑感兴趣的英文视频逐句精听，点字幕就能重听、慢放和查词，收藏的词还会按遗忘曲线安排复习。",
+    "zh_title": "Mipha：看英文视频学英语"
+  },
   "https://mira.pro/?ref=producthunt": {
     "en_oneliner": "An agent workspace for builders who never stop shipping, carrying ideas all the way to launch.",
     "en_title": "Mira",
@@ -15814,6 +15862,12 @@
     "en_title": "Nano Banana 3",
     "zh_oneliner": "免费在线 AI 绘图，站内就能改图，还能导出 1K 透明底 PNG。",
     "zh_title": "Nano Banana 3：免费 AI 文生图工具"
+  },
+  "https://nanobanana.social?ref=smollaunch": {
+    "en_oneliner": "Generate and edit images with Nano Banana 3 in a web studio: change one chosen object while the rest stays put, with transparent PNG output.",
+    "en_title": "Nano Banana 3: AI image generation and editing up to 8K",
+    "zh_oneliner": "在网页工作室里用 Nano Banana 3 生图改图，只改指定的一个物体、其余保持原样，还能出透明背景 PNG。",
+    "zh_title": "Nano Banana 3：最高 8K 的 AI 生图与改图"
   },
   "https://nanobanana.video": {
     "en_oneliner": "Generate a still frame you are happy with first, then animate it into video, keeping control at each step.",
@@ -16564,6 +16618,12 @@
     "en_title": "Omogle: AI Face Rating",
     "zh_oneliner": "上传一张正面照，AI 按六项面部测量给出 PSL 风格评分，分析全程在浏览器本地完成，照片不离开设备。",
     "zh_title": "Omogle：AI 面部评分"
+  },
+  "https://omogleai.com?ref=smollaunch": {
+    "en_oneliner": "Pick a front-facing photo and six facial measurements are computed locally in the browser with no upload; two values are free to view.",
+    "en_title": "Omogle: facial geometry scoring in your browser",
+    "zh_oneliner": "选一张正脸照，六项面部测量全在本地浏览器算完、照片不上传，免费先看两项数值。",
+    "zh_title": "Omogle：浏览器里测面部几何评分"
   },
   "https://onedreamvideo.com": {
     "en_oneliner": "Upload a photo or type a prompt and the MAGI-2 model turns it into a 1080p dance video with sound, in 12 trending styles.",
@@ -18569,6 +18629,12 @@
     "zh_oneliner": "把任意网页一键转成 ePub 电子书，还能把多个网站合订成一本随身携带。",
     "zh_title": "ReadPlace：把任意网站转成 ePub 电子书"
   },
+  "https://readyourpetlab.com?ref=smollaunch": {
+    "en_oneliner": "Upload your cat's or dog's blood test or X-ray and get a plain-language walkthrough of every value, plus questions to ask your vet.",
+    "en_title": "Read Your Pet's Lab: AI explanations of pet bloodwork and X-rays",
+    "zh_oneliner": "上传猫狗的验血报告或 X 光片，AI 用大白话逐项解释数值，并列出下次见兽医该问的问题。",
+    "zh_title": "Read Your Pet's Lab：AI 解读宠物化验单与 X 光"
+  },
   "https://realscaner.com": {
     "en_oneliner": "Photograph a page with your phone and fix perspective, crop and brightness right in the browser, then export a clean multi-page PDF or image, signature included.",
     "en_title": "RealScaner",
@@ -18682,6 +18748,12 @@
     "en_title": "RemakeViral",
     "zh_oneliner": "上传一张照片或给出一个想法，套用热门模板一键生成 TikTok、Reels 和 Shorts 短视频，不用自己写提示词",
     "zh_title": "RemakeViral"
+  },
+  "https://remipop.com/?ref=smollaunch": {
+    "en_oneliner": "Pick a trending video template, swap in your own photos and ideas, and make AI short videos ready for social platforms.",
+    "en_title": "Remipop: AI short videos from trending templates",
+    "zh_oneliner": "挑热门视频模板换上自己的照片和想法，几下就能做出适合社交平台发布的 AI 短视频。",
+    "zh_title": "Remipop：套模板做 AI 短视频"
   },
   "https://remix.one/?ref=producthunt": {
     "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
@@ -19583,6 +19655,12 @@
     "zh_oneliner": "用 Seedance 3.0 模型把文字或图片变成 4K 电影感视频，多镜头叙事、角色一致，还自带原生音频。",
     "zh_title": "Seedance 3.0：4K AI 视频生成"
   },
+  "https://seedance3ai.video/?ref=smollaunch": {
+    "en_oneliner": "Turn text or images into 4K videos with native audio, keeping characters' faces and outfits consistent across shots.",
+    "en_title": "Seedance 3.0: 4K AI video generation",
+    "zh_oneliner": "用文字或图片生成带原生音频的 4K 视频，多镜头之间还能保持角色长相和服装一致。",
+    "zh_title": "Seedance 3.0：4K AI 视频生成"
+  },
   "https://seedream55.app": {
     "en_oneliner": "Turn a spark of imagination into polished images with Seedream 5.5, from first idea to final detail.",
     "en_title": "Seedream 5.5 AI Image Generator",
@@ -20236,6 +20314,12 @@
     "en_title": "CleanCut",
     "zh_oneliner": "用 AI 把长视频剪成短片，免费且没有水印，适合直接发社交平台。",
     "zh_title": "CleanCut：无水印 AI 短视频剪辑"
+  },
+  "https://snipmemo.com": {
+    "en_oneliner": "Paste a public TikTok link to get a clean transcript with clickable timestamps and TXT, SRT or VTT subtitle exports, no login needed.",
+    "en_title": "Snipmemo: TikTok links into timestamped transcripts",
+    "zh_oneliner": "粘贴公开 TikTok 链接就能得到干净文字稿和可点时间戳，还能导出 TXT、SRT、VTT 字幕，免登录。",
+    "zh_title": "Snipmemo：TikTok 链接转带时间戳的文字稿"
   },
   "https://snipmill.com": {
     "en_oneliner": "Compress, trim and convert video and audio in the browser, and turn speech into text, all in one place for everyday media files.",
@@ -21563,6 +21647,12 @@
     "zh_oneliner": "把能量胶、运动饮料、软糖和能量棒的碳水、电解质与价格拉到同一张表里横向比较，挑补给不用再逐个翻官网。",
     "zh_title": "Endurance Fuel Database：耐力运动补给数据库"
   },
+  "https://theinstant.cc/resupply": {
+    "en_oneliner": "Grab-and-go foods from gas stations, convenience stores and supermarkets, organized by region with carbs, calories, sodium, price and melt risk, plus a stop planner.",
+    "en_title": "Ultra Cycling Resupply Planner: a resupply food database for long rides",
+    "zh_oneliner": "按地区整理加油站、便利店和超市里随手能买的补给食物，碳水、热量、钠含量、价格和会不会化都标好了，还能排停靠补给计划。",
+    "zh_title": "Ultra Cycling Resupply Planner：长途骑行补给食物库"
+  },
   "https://theliarsledger.com/play": {
     "en_oneliner": "A solo Werewolf-style deduction game: six suspects at the table, one of them lying — use the clues and your logic to catch them.",
     "en_title": "Show HN: Liar's Ledger – Werewolf deduction for one player, solved by reasoning",
@@ -22354,6 +22444,12 @@
     "en_title": "InboxAI",
     "zh_oneliner": "用 AI 给邮件分流，回复还会经过人工复核，收件箱不再被淹没。",
     "zh_title": "InboxAI：AI 邮件分流与人工复核回复"
+  },
+  "https://tryknowmad.com?ref=smollaunch": {
+    "en_oneliner": "Browse a topic map like Wikipedia, but every page is written for your interests and level, and any page can become a two-host podcast.",
+    "en_title": "Knowmad: a wiki written just for you",
+    "zh_oneliner": "像维基百科一样逛主题地图，但每页都按你的兴趣和理解程度现写，还能把任意一页变成双人播客来听。",
+    "zh_title": "Knowmad：为你一个人写的百科"
   },
   "https://trylanes.com": {
     "en_oneliner": "Run a team of AI outreach agents in your browser: they find people, verify emails, write in your voice, and send from your Gmail — then follow up and answer replies.",
@@ -25679,6 +25775,12 @@
     "zh_oneliner": "一台位于阿肯色州南部的路由器出了问题，竟导致全美航班大面积停飞，讲清这起基础设施事故的来龙去脉。",
     "zh_title": "阿肯色州南部的一台路由器，让全美航空停摆"
   },
+  "https://www.musiclab.vip/?ref=smollaunch": {
+    "en_oneliner": "Start from an idea or lyrics to generate an original song, then build a matching AI music video around the track.",
+    "en_title": "MusicLab: AI songs with matching music videos",
+    "zh_oneliner": "从一个想法或一段歌词出发先生成原创歌曲，再顺着这首歌做出配套的 AI 音乐视频。",
+    "zh_title": "MusicLab：AI 作歌并配上音乐视频"
+  },
   "https://www.musicraft.ai": {
     "en_oneliner": "All-in-one music and audio tools with a professional AI agent.",
     "en_title": "MusiCraft AI: music and audio tools",
@@ -26050,6 +26152,12 @@
     "en_title": "Presenterra: Map-Based Presentations",
     "zh_oneliner": "在真实地图上加幻灯片、文字、照片和 GPX 等数据层，演示时镜头直接飞到下一个地点。",
     "zh_title": "Presenterra：地图演示文稿工具"
+  },
+  "https://www.prezumi.com?ref=smollaunch": {
+    "en_oneliner": "Build one profile to get a resume, a portfolio website and job-tailored cover letters, plus free tools like an ATS readability check.",
+    "en_title": "Prezumi: AI resume, portfolio and cover letters in one place",
+    "zh_oneliner": "填一份个人资料就能生成简历、作品集网站和针对岗位的求职信，还有 ATS 可读性检查等免费小工具。",
+    "zh_title": "Prezumi：AI 简历、作品集与求职信一站式"
   },
   "https://www.printready3d.com": {
     "en_oneliner": "An AI STL generator: text or photo to print-ready STL and 3MF files.",

@@ -3783,6 +3783,29 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 01:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮清 20 条缺翻译归档条目，逐条 browser.open 实测后拦下 3 条：
+    # TANHURAM（tanhuram-newspaper.com）是马拉地语数字报纸，读新闻
+    # 不是工具；AI Agents Marketplace（trillionagent.com）自述是
+    # AI 智能体目录/市场站，按分类浏览搜索，没有能直接用的工具；
+    # NonnaMail（nonnamail.app）首页只有产品介绍与 "Join the
+    # waitlist"，点开用不了工具本身。离线验过全库 9821 条，
+    # 三个域名各仅命中本条，0 误伤
+    "https://tanhuram-newspaper.com",
+    "https://www.tanhuram-newspaper.com",
+    "https://tanhuram-newspaper.com?ref=smollaunch",
+    "https://trillionagent.com",
+    "https://www.trillionagent.com",
+    "https://trillionagent.com?ref=smollaunch",
+    "https://nonnamail.app",
+    "https://www.nonnamail.app",
+    "https://nonnamail.app/?ref=smollaunch",
+    # 同轮新到 Ashvya Services（ashvyaservices.com）browser.open
+    # 实测是印度创业/MSME 融资与合规咨询服务站（政府补贴、注册、
+    # 税务合规代办，留资料等专家回电），不是点开能用的工具；
+    # 离线验过全库 9823 条，仅命中本条，0 误伤
+    "https://ashvyaservices.com",
+    "https://www.ashvyaservices.com",
     # 2026-12-15 00:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮 6 条缺翻译条目逐条 browser.open 实测后拦下 2 条：
     # Laws of AI Agents（lawsofagents.ai）是 50 条 AI 智能体经验
