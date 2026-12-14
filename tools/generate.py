@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 10:37 CST 轮新到自查补封（browser.open 实测确认）：
+    # SuggestAPI（suggestapi.com）是给电商搜索加意图理解的 API
+    # 层产品营销页，须接入自家搜索栈才能用，浏览器里没有能直接
+    # 用的工具界面，按“不收营销页/API 集成产品”拦；全库仅命中
+    # 本条，0 误伤
+    "suggestapi.com",
     # 2026-12-14 09:37 CST 轮自查补封（browser.open 实测确认）：
     # Deeni（joindeeni.com）是 iPhone/iPad 应用的下载落地页
     # （标题自述 "for iPhone"、主推 Download on the App Store、

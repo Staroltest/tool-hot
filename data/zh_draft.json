@@ -4337,6 +4337,12 @@
     "zh_oneliner": "在经典八皇后问题上加了车、象、马的变体棋谜，每天生成新谜题，八皇后本体和另外几道固定谜题也能玩。",
     "zh_title": "Show HN：Anarchy Chess，无政府国际象棋"
   },
+  "https://dawnofthe.dad/metro": {
+    "en_oneliner": "Re-layout a transit network drawn from real geographic coordinates into a standard octilinear map of horizontal, vertical, and diagonal lines, with the constraint solver running right in your browser.",
+    "en_title": "Metro: Octilinear Transit Map Layout Solver",
+    "zh_oneliner": "在浏览器里把按真实地理坐标画的地铁线路重排成横、竖、斜八个方向的标准线路图，带约束求解过程，不用安装任何东西。",
+    "zh_title": "Metro：八方向地铁线路图布局求解器"
+  },
   "https://daymoon.ch/?ref=producthunt": {
     "en_oneliner": "Find out whether ChatGPT can read your docs — and fix what it cannot.",
     "en_title": "Daymoon",
@@ -8494,6 +8500,12 @@
     "en_title": "Twofold: Compare Files, Folders and Text",
     "zh_oneliner": "在浏览器里对比文件、文件夹和文本差异，改动了哪里一眼看清。",
     "zh_title": "Twofold：文件与文本对比"
+  },
+  "https://diff.qufengyu.com": {
+    "en_oneliner": "Paste two blocks of text, JSON, or code to see line-by-line and word-by-word differences side by side, with JSON auto-formatted and keys sorted, nothing uploaded, and share links carrying only a hash.",
+    "en_title": "DiffSnap: Zero-Upload Side-by-Side JSON and Code Diff",
+    "zh_oneliner": "把两段文本、JSON 或代码贴进来就能并排看逐行逐词的差异，JSON 还能自动格式化并排序键名，内容不上传服务器，分享链接只带哈希。",
+    "zh_title": "DiffSnap：零上传的 JSON 与代码并排对比工具"
   },
   "https://diffdojo.com": {
     "en_oneliner": "Practice code review LeetCode-style by finding planted bugs in realistic AI-written pull requests.",
