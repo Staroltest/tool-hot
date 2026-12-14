@@ -9041,6 +9041,12 @@
     "zh_oneliner": "把一张扁平图片拆成可编辑的图层或示意图。",
     "zh_title": "EditableImage 图片分层工具"
   },
+  "https://editor.pcbjam.com/matejcsok-2/projects/incubator-thermostat-test/incubator-thermostat-test.kicad_sch?theme=light": {
+    "en_oneliner": "Open the thermostat schematic right in your browser and simulate it with Ngspice, no KiCad install needed.",
+    "en_title": "PCBJam: Run an Ngspice Thermostat Simulation in Your Browser",
+    "zh_oneliner": "直接在浏览器打开恒温器电路图，用 Ngspice 仿真看它怎么工作，不用装 KiCad。",
+    "zh_title": "PCBJam：浏览器里跑 Ngspice 温控电路仿真"
+  },
   "https://editphototext.app": {
     "en_oneliner": "Edit the text inside photos, and rewrite or translate memes.",
     "en_title": "EditPhotoText",
@@ -10798,6 +10804,12 @@
     "en_title": "Get Everything GPT",
     "zh_oneliner": "在浏览器里免费去掉 Gemini 图片和 Veo 视频上的可见水印，全程本地处理、文件不上传，还附带提示词优化、文本去 AI 味等小工具。",
     "zh_title": "Get Everything GPT：免费去除 Gemini 图片与视频水印"
+  },
+  "https://getfilingbell.com/feed": {
+    "en_oneliner": "Each business day it sorts the previous day's 8-K, Form 4 and other filings by events like mergers and insider buying, each linked back to EDGAR.",
+    "en_title": "FilingBell: SEC Filings Sorted into a Daily Event List",
+    "zh_oneliner": "每个工作日把前一天的 8-K、Form 4 等申报按合并、增持等事件排好，每条都链回 EDGAR 原文。",
+    "zh_title": "FilingBell：SEC 申报按事件整理成每日清单"
   },
   "https://getfintrack.online": {
     "en_oneliner": "Track expenses, plan budgets, and import bank statements — tell the AI assistant what you spent in plain words and ask about your money anytime.",
@@ -12904,6 +12916,12 @@
     "en_title": "Internet Aesthetics: identify which internet style an image matches",
     "zh_oneliner": "把图片丢进去就能看它贴近哪些网络美学风格，还能翻每种风格的配色、字体与参考图，做设计找灵感时很顺手。",
     "zh_title": "Internet Aesthetics：认出图片属于哪种网络美学风格"
+  },
+  "https://interq.link": {
+    "en_oneliner": "Throw any link into the queue and pick it up on your phone, browser, Kindle or Kobo, with tagged channels that also export as RSS.",
+    "en_title": "InterQ: Collect Links to Read Later in One Queue",
+    "zh_oneliner": "把任意链接扔进队列，在手机、浏览器或 Kindle、Kobo 上接着读，还能按标签分频道导出 RSS。",
+    "zh_title": "InterQ：把待读链接收进一个阅读队列"
   },
   "https://intervalplaylist.com": {
     "en_oneliner": "Build a Tabata or HIIT workout with timed music clips; set work and recovery intervals, run the timer, and share the playlist with every cue intact.",
@@ -19540,6 +19558,12 @@
     "en_title": "Sensaro: A GA4 Alternative Built Out of Frustration",
     "zh_oneliner": "对 GA4 忍无可忍后做出来的轻量网站分析，连上 Stripe 就能看到哪些页面和渠道真正带来了收入。",
     "zh_title": "Sensaro：嫌 GA4 难用，我自己做了个替代品"
+  },
+  "https://sensitivityconverter.me": {
+    "en_oneliner": "Pick your current game, sensitivity and DPI to convert to CS2, VALORANT and other shooters, with cm/360 and eDPI shown alongside.",
+    "en_title": "Sensitivity Converter: Convert FPS Mouse Sensitivity Across Games",
+    "zh_oneliner": "选好原游戏、灵敏度和 DPI，就能换算到 CS2、VALORANT 等射击游戏，还给出 cm/360 与 eDPI 对照。",
+    "zh_title": "Sensitivity Converter：FPS 鼠标灵敏度跨游戏换算"
   },
   "https://seoapp.sustentaweb.cl": {
     "en_oneliner": "An SEO audit platform built for the AI-search era: check technical SEO, test llms.txt and AI crawler access, and crawl a whole site for 404s and redirect chains.",

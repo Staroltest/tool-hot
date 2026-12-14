@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 21:37 CST 轮新到自查补封（browser.open 实测
+    # 确认）：Wall of Decks（wallofdecks.com）是 pre-seed/seed
+    # 融资 pitch deck 内容库（265 份 deck 拆成幻灯片按章节浏览，
+    # 附 pitch deck 指南文章），本身不提供能直接用的工具，
+    # 按“不收目录页/内容库”拦；本轮已混入热点榜，离线验过
+    # 全库 9765 条，仅命中本条，0 误伤
+    "wallofdecks.com",
     # 2026-12-14 21:07 CST 轮新到自查补封（browser.open 实测
     # 确认）：Kinference（kinference.ai）是 Kubernetes + vLLM
     # 推理控制面，官网自述为 standard Kubernetes deployment、
