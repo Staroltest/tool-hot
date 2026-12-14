@@ -10067,6 +10067,12 @@
     "zh_oneliner": "一个把 AI 智能体放进 MicroVM 沙箱里跑的工具，虚拟机 18 毫秒就能启动，适合想给智能体加隔离又怕拖慢速度的开发者。",
     "zh_title": "FlashVMM：把 AI 智能体关进 18 毫秒启动的 MicroVM"
   },
+  "https://fleetapt.com": {
+    "en_oneliner": "Web accounting for Indian lorry and container transport firms: record one trip to auto-generate the GST invoice and see profit per trip",
+    "en_title": "FleetApt",
+    "zh_oneliner": "为印度货车与集装箱运输企业打造的网页记账工具，录一趟运输即可自动生成 GST 发票并算清每趟利润",
+    "zh_title": "FleetApt"
+  },
   "https://fleetdesk-repair-handoff.dewy-raven-2651.chatgpt.site": {
     "en_oneliner": "Turn an open fleet repair into a clear shift handoff note.",
     "en_title": "FleetDesk Repair Handoff",

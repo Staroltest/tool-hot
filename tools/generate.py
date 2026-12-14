@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 23:07 CST 轮新到自查补封（browser.open 实测
+    # 确认）：LiteDAW（litedaw.com）官网明写“Free for iPhone,
+    # iPad & Android”“The real studio. On your phone”，是手机
+    # 录音应用，网页只是落地页、没有能在浏览器里直接用的工具，
+    # 按“不收桌面/手机应用”拦；本轮已混入热点榜，探查误放行
+    "litedaw.com",
     # 2026-12-14 21:37 CST 轮新到自查补封（browser.open 实测
     # 确认）：Wall of Decks（wallofdecks.com）是 pre-seed/seed
     # 融资 pitch deck 内容库（265 份 deck 拆成幻灯片按章节浏览，
