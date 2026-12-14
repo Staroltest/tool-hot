@@ -9293,6 +9293,12 @@
     "zh_oneliner": "每次访问都实时生成一个独一无二的网页，看完即走，下次再来又是全新的一页。",
     "zh_title": "Ephemera：每次打开都是新网页"
   },
+  "https://ephraim71.github.io/empires": {
+    "en_oneliner": "An interactive map tracing how empires rose and fell from 3400 BC to today — drag through time and watch borders change.",
+    "en_title": "Empires: Interactive Map of Empires Rising and Falling Since 3400 BC",
+    "zh_oneliner": "一张交互地图，追踪公元前 3400 年至今各帝国的兴起与衰落，拖动时间就能看版图变化。",
+    "zh_title": "Empires：公元前 3400 年以来帝国兴衰交互地图"
+  },
   "https://epoxyplanner.com": {
     "en_oneliner": "An online epoxy resin calculator: enter dimensions to estimate pour volume, kit size and cost, with separate planners for river tables, floors, coatings and more.",
     "en_title": "Epoxy Planner: Epoxy Resin Calculator",
@@ -9520,6 +9526,12 @@
     "en_title": "Extract Stems Audio Stem Splitter",
     "zh_oneliner": "上传一首歌，把人声、鼓点、贝斯等音轨拆开导出，练乐器、做混音和卡拉 OK 都能用。",
     "zh_title": "Extract Stems 音轨分离器"
+  },
+  "https://ezfloorplanner.com": {
+    "en_oneliner": "Describe the rooms you need or upload a sketch and get a labelled 2D or 3D floor plan image, downloadable as PNG or PDF — no install needed.",
+    "en_title": "EZ Floor Planner: AI Floor Plan Maker in Your Browser",
+    "zh_oneliner": "描述需要的房间或上传草图，就能生成带标注的 2D/3D 户型图，可下载 PNG 或 PDF，无需安装。",
+    "zh_title": "EZ Floor Planner：在浏览器里用 AI 生成户型图"
   },
   "https://ezimg.app": {
     "en_oneliner": "A lightweight online image editor for quick edits on an endless canvas.",

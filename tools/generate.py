@@ -11936,10 +11936,25 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
             if lang == "en" else
             f'更新于 {esc(generated_at)}（北京时间）<span class="lede-rest"> · 最近 30 天共 {len(pool)} 条 · '
             f'只显示标题与摘要，点击标题查看详情，详情页里有原文链接。</span>')
+    # 全部动态页介绍（2026-12-14 每日流量改进，同主题索引）：说明 30 天全量
+    # 口径与收录标准，内链主题/热点榜；英文零中文。
+    if lang == "en":
+        intro_html = ('<p class="lede">This is the full 30-day stream of newly discovered '
+                      'tool websites, newest first. Every entry was checked live and works '
+                      'right in your browser — no articles, no news, nothing to download '
+                      'or install. Filter by category above, browse '
+                      '<a href="topics.html">by topic</a>, or jump to '
+                      '<a href="hot.html">the hot list</a>.</p>')
+    else:
+        intro_html = ('<p class="lede">这里是最近 30 天发现的全部新工具网站，按时间倒序；'
+                      '每条都实测过能在浏览器里直接用，不收文章、新闻和需要下载安装的工具。'
+                      '可用上方分类筛选，也可以按<a href="topics.html">主题浏览</a>，或直接看'
+                      '<a href="hot.html">热点榜</a>。</p>')
     return (page_open(site, "all", title, description, lang=lang, rel_path="all.html")
             + f'<div class="m-title">{_L(lang, "全部动态", "All Items")}</div>'
             + f'<h1>{_L(lang, "全部动态", "All Items")}</h1>'
             + f'<p class="lede">{lede}</p>'
+            + intro_html
             + f'<div class="filter-row"><div class="tabs" role="tablist" aria-label="{_L(lang, "分类筛选", "Filter by category")}">'
             f'<span class="tabs-thumb" id="tabsThumb"></span>'
             f'<button type="button" class="chip on" data-filter="all">{_L(lang, "全部", "All")}</button>{cat_opts}</div>'
@@ -12365,12 +12380,29 @@ def render_topics_index(site, tag_counts, lang="zh"):
     title = (f'{site.get("title_en") or site["title"]} · Topics' if lang == "en"
              else f'{site["title"]} · 主题')
     description = _page_desc(site, lang, "topics")
+    # 主题索引介绍（枢纽页真实内容，2026-12-14 每日流量改进）：此前本页只有
+    # 标签列表、正文不足 700 字；补中英介绍段说明收录口径并内链热点榜/日报，
+    # 英文零中文。
+    if lang == "en":
+        intro_html = ('<p class="lede">Every topic below collects tool websites from the '
+                      'past 30 days that you can open and use right in your browser — '
+                      'AI tools, developer utilities, design, productivity, data and '
+                      'open-source tools, each checked live before listing. No articles, '
+                      'no downloads. Not sure where to start? See '
+                      '<a href="hot.html">the hot list</a> or '
+                      '<a href="daily.html">today\'s daily digest</a>.</p>')
+    else:
+        intro_html = ('<p class="lede">下面每个主题收录最近 30 天里能打开就用的工具网站'
+                      '——AI、开发、设计、效率、数据、开源等方向，进榜前都实测过能在浏览器'
+                      '里直接用，不收文章和需要下载安装的工具。不知道从哪看起，先看'
+                      '<a href="hot.html">热点榜</a>或<a href="daily.html">今日日报</a>。</p>')
     return (page_open(site, "topics", title, description, prefix="index.html",
                       canonical=site_url + ("/en/topics.html" if lang == "en" else "/topics.html"),
                       lang=lang, rel_path="topics.html")
             + f'<div class="m-title">{_L(lang, "主题", "Topics")}</div>'
             + f'<h1>{_L(lang, "主题", "Topics")}</h1>'
             + f'<p class="lede">{_L(lang, "按标签浏览：点一个标签，看它下面最近 30 天的动态。", "Browse by tag: pick one to see its items from the past 30 days.")}</p>'
+            + intro_html
             + (f'<section class="more-sec">{rows}</section>' if rows else _L(lang, "<p>暂无标签。</p>", "<p>No topics yet.</p>"))
             + page_close(site, "topics", prefix="index.html", lang=lang))
 
