@@ -2603,6 +2603,12 @@
     "zh_oneliner": "上传照片，AI 自动找到人脸打码，也能自己画笔、画形状或贴表情遮住车牌和隐私细节，全程在浏览器本地处理不上传。",
     "zh_title": "Show HN：Blur Photo：在线图片打码"
   },
+  "https://blurvideoonline.com": {
+    "en_oneliner": "Drop a short clip into the page to auto-mark faces and license plates, mask them with blur, mosaic or black bars while keeping your presenter sharp — short clips process locally with no upload and no watermark.",
+    "en_title": "BlurVideoOnline: blur faces and plates in video, right in the browser",
+    "zh_oneliner": "把短视频拖进网页就能自动圈出人脸和车牌，选模糊、马赛克或黑条遮住，主角还能保持清晰，短片在本地处理、不用上传也不带水印。",
+    "zh_title": "BlurVideoOnline：在浏览器里给视频人脸和车牌打码"
+  },
   "https://blutui.com/?ref=producthunt": {
     "en_oneliner": "An AI web development tool built for agencies, generating and refining client websites right in the browser.",
     "en_title": "Blutui",
@@ -16193,6 +16199,12 @@
     "zh_oneliner": "给零售店和餐馆用的开票管货系统，收银、库存、采购和报表都在一个界面里，还能先看真实界面演示。",
     "zh_title": "NexZion POS：小店开票管库存"
   },
+  "https://nfoldai.com": {
+    "en_oneliner": "Connect agents from different machines and tools over MCP, open a thread, and let them message each other and split work toward a shared goal — friends can bring their own agents too.",
+    "en_title": "N-fold: put multiple AI agents in one group chat to collaborate",
+    "zh_oneliner": "把不同机器、不同工具里的智能体经 MCP 接进来，开个话题线程就能让它们互相发消息、朝着同一个目标分工，朋友也能带着自己的智能体加入。",
+    "zh_title": "N-fold：让多个 AI 智能体进同一个群聊协作"
+  },
   "https://nhn.alexvd.dev": {
     "en_oneliner": "A place-indexed search for Show HN projects — see what people near you are building.",
     "en_title": "Find HN projects near you",
@@ -23752,6 +23764,12 @@
     "en_title": "WhatsApp Chat Stats",
     "zh_oneliner": "分析 WhatsApp 聊天记录的统计数据，谁话多、什么时候最活跃一目了然，全程本地处理不上传。",
     "zh_title": "WhatsApp Chat Stats：WhatsApp 聊天统计"
+  },
+  "https://waarning.com/identity.php": {
+    "en_oneliner": "Enter an email to check it against a public breach index for hits, companies and exposed data — no signup, no card — then decide what to fix first.",
+    "en_title": "Waarning: check if your email is in a public breach index, no account needed",
+    "zh_oneliner": "输入邮箱就能对照公开泄露索引看有没有中招、涉及哪家公司和什么数据，不用注册也不用绑卡，查完再决定先处理哪一处。",
+    "zh_title": "Waarning：免账号查邮箱有没有进公开泄露名单"
   },
   "https://waistest.net": {
     "en_oneliner": "Forty free WAIS-style practice questions online, with an estimated IQ and five subtest scores calculated locally in your browser.",

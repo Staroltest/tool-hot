@@ -3789,6 +3789,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 07:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 4 条逐条核查后拦下 1 条：Renference 链到 Radicle
+    # 代码仓库页（radicle.dpc.pw/nodes/.../rad:...），讲的是在
+    # 本地 R9700 显卡上跑 Qwen4-35B 推理，须在自己硬件上运行，
+    # 不是点开就能在浏览器里用的工具，按仓库页/需本地运行拦；
+    # browser.open 对该页无可读文本，按链接形态与信源摘要判定。
+    # 离线验过全库 9849 条，radicle 链接仅此 1 条，0 误伤。
+    # 同轮 BlurVideoOnline（浏览器本地给视频人脸/车牌打码）、
+    # N-fold（托管的 MCP 智能体群聊）、Waarning（免账号邮箱
+    # 泄露查询）实测均为可直接用的工具，保留
+    "https://radicle.dpc.pw/nodes/radicle.dpc.pw/rad:z2L45WkPes8KgaUZxLP1x27buvydm",
     # 2026-12-15 05:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 3 条逐条实测后拦下 2 条：TwoStrangers
     # （twostrangers.live）是匿名陌生人文字聊天站，带破冰小游戏，
