@@ -1823,6 +1823,12 @@
     "zh_oneliner": "凭 2026 年度 Wrapped 卡片找到和你听歌口味最像的人，双方确认后才能交换联系方式，不用登录 Spotify。",
     "zh_title": "Spotify 音频双胞胎配对"
   },
+  "https://audit.croct.com/?ref=producthunt": {
+    "en_oneliner": "Enter your URL and AI trained on real A/B tests ranks what to fix first and roughly what each fix is worth, with nothing to install.",
+    "en_title": "Croct conversion audit: find where your site leaks money in five minutes",
+    "zh_oneliner": "填上网址，AI 按真实 A/B 测试打法逐项指出先改什么、改完大概值多少钱，不用装任何东西。",
+    "zh_title": "Croct 转化审计：五分钟找出网站漏钱的地方"
+  },
   "https://aulopolis.com/?ref=producthunt": {
     "en_oneliner": "Describe your idea and AI writes the script, designs every slide, and paints the images — a presentation in minutes.",
     "en_title": "Aulopolis 2.0",
@@ -2176,6 +2182,12 @@
     "en_title": "BenchPoll – Set Weights for AI Benchmarks",
     "zh_oneliner": "自己定权重、重新算分，看看换个评判标准后各家 AI 模型的排名会怎么变。",
     "zh_title": "BenchPoll：给 AI 基准测试定权重"
+  },
+  "https://benefitpredict.org": {
+    "en_oneliner": "Estimate what each health plan really costs over a year using insurers’ published negotiated rates, so you can do the math before picking one.",
+    "en_title": "Benefitpredict: health plan costs from negotiated rates",
+    "zh_oneliner": "用保险公司公开的谈判费率估算各健康计划一年的真实花费，选计划前先把账算清楚。",
+    "zh_title": "Benefitpredict：按保险公司谈判价估健康计划花费"
   },
   "https://berryde.com/projects/satellites": {
     "en_oneliner": "An interactive visualisation of every satellite launched since 1957, built from the GCAT database.",
@@ -8549,6 +8561,12 @@
     "zh_oneliner": "450 多个开发和日常小工具都在浏览器里直接跑，免注册，搜一下就能用。",
     "zh_title": "Devpack：450 个免费浏览器工具，开发与日常都免注册即用"
   },
+  "https://dfirst.ai/?ref=producthunt": {
+    "en_oneliner": "Feed it your brand, then let the agent draft copy, key visuals and films on a shared board — nothing ships until a human approves it.",
+    "en_title": "DFIRST: a shared AI agent workspace for marketing teams",
+    "zh_oneliner": "把品牌资料喂给它，团队在同一块画板上让智能体做文案、主视觉和短片，发布前每一步都由人点头。",
+    "zh_title": "DFIRST：营销团队共用的 AI 智能体工作台"
+  },
   "https://dhiraj-niural.github.io/few-distance-lab": {
     "en_oneliner": "Place points on a grid stretched by √2 so the distances between them repeat as much as possible; every board's optimum has been proven by exhaustive search, and you learn Erdős problem #659 by playing.",
     "en_title": "Show HN: A geometry puzzle from an Erdős problem, with every optimum proven",
@@ -8680,6 +8698,12 @@
     "en_title": "DMARC Pulse",
     "zh_oneliner": "把每天的 DMARC 报告翻译成人话，告诉你谁在冒用你的域名发邮件，哪里没通过、该怎么修。",
     "zh_title": "DMARC Pulse：域名邮件安全监测"
+  },
+  "https://doc2doodle.com/?ref=producthunt": {
+    "en_oneliner": "Drop in a PDF, doc or script and AI storyboards and narrates it into a whiteboard or motion-graphics explainer video ready to export.",
+    "en_title": "Doc2Doodle: turn documents into narrated explainer videos",
+    "zh_oneliner": "丢进 PDF、文档或脚本，AI 自动分镜、配旁白，做成白板或动效风格的讲解视频直接导出。",
+    "zh_title": "Doc2Doodle：把文档变成带旁白的讲解视频"
   },
   "https://docsworks.com": {
     "en_oneliner": "Open and edit documents, spreadsheets and slides right in the browser, no LibreOffice install needed.",
@@ -12035,6 +12059,12 @@
     "zh_oneliner": "把 Claude Code 做的网站一键发布上线，还附带一个聊天式 CMS，客户不用懂技术也能自己改文字和内容，第一个网站免费。",
     "zh_title": "HeyWeb：部署 Claude Code 网站，客户自己就能改内容"
   },
+  "https://hibrandy.com/?ref=producthunt": {
+    "en_oneliner": "It checks daily whether ChatGPT, Gemini and other answer engines name and cite your brand, and shows which pages to earn citations on.",
+    "en_title": "Brandy: track whether AI answers recommend you",
+    "zh_oneliner": "每天查 ChatGPT、Gemini 等回答有没有提到和引用你的品牌，并指出该去哪些页面争取被引用。",
+    "zh_title": "Brandy：盯着 AI 回答里有没有推荐你"
+  },
   "https://hideandseek.bot": {
     "en_oneliner": "Check how visible your brand or site is in AI answers and find out why it isn't being recommended.",
     "en_title": "Hide and Seek – Find Out Why AI Isn't Recommending You",
@@ -12575,6 +12605,12 @@
     "zh_oneliner": "改图片像素、分辨率、DPI、尺寸和格式都在这一个站里搞定，不用装软件。",
     "zh_title": "ImagePixelConverter：图片像素与格式转换"
   },
+  "https://images2layers.com": {
+    "en_oneliner": "Upload an image and AI splits subject, background and other elements into editable PSD layers you can keep working on in Photoshop.",
+    "en_title": "Images2Layers: turn images into editable PSD layers",
+    "zh_oneliner": "上传一张图，AI 把主体、背景等元素拆成一层层可编辑的 PSD，拿到 Photoshop 里接着改。",
+    "zh_title": "Images2Layers：把图片拆成可编辑的 PSD 图层"
+  },
   "https://imagetextchanger.com": {
     "en_oneliner": "Upload a photo, box the text you want to change, and the new words match the original size, color, and angle — no Photoshop or source file needed.",
     "en_title": "Image Text Editor: Change Text in Any Photo",
@@ -12592,6 +12628,12 @@
     "en_title": "ImageTextTools",
     "zh_oneliner": "不用 Photoshop 也能改照片上的文字，上传图片、点中要改的词、重新输入，工具会按原图的角度和光影把文字重绘回去。",
     "zh_title": "ImageTextTools：直接改照片里的文字"
+  },
+  "https://imageto3dmodels.com": {
+    "en_oneliner": "Upload a single image and get a GLB 3D model ready to drop into a game or scene, no modelling software to learn first.",
+    "en_title": "Image to 3D Models: one image into a game-ready GLB",
+    "zh_oneliner": "上传一张图片就生成能直接进游戏或场景的 GLB 三维模型，不用先学建模软件。",
+    "zh_title": "Image to 3D Models：一张图生成可用的 GLB 模型"
   },
   "https://imagetoexcel.io": {
     "en_oneliner": "Converts images, screenshots and PDFs into editable XLSX spreadsheets, with recognized tables you can review right in the interface — sign-in required, with limited welcome credits.",
@@ -13067,6 +13109,12 @@
     "zh_oneliner": "输入 GitHub 用户名，仓库就变成一座 3D 小镇，每栋楼都是一个仓库，用 WASD 在里面走走逛逛。",
     "zh_title": "GitHub Town：把你的 GitHub 仓库变成一座能逛的 3D 小镇"
   },
+  "https://jiviq.com": {
+    "en_oneliner": "Feed it your product docs and it answers customer questions from that content only, sparing your team the same support questions on repeat.",
+    "en_title": "Jiviq: AI support that answers from your own docs",
+    "zh_oneliner": "把产品文档喂给它，客户提问时它只按文档内容作答，省得团队反复回同样的支持问题。",
+    "zh_title": "Jiviq：拿自家文档答客户问题的 AI 客服"
+  },
   "https://jmeukrap.com": {
     "en_oneliner": "Turn a single photo into a 15-second vertical rap video, and compare tools for songs, voices and music visuals along the way.",
     "en_title": "JME Freestyle AI – AI rap video generator from one photo",
@@ -13210,6 +13258,12 @@
     "en_title": "Makerstall: Type a GitHub Name, Get That Maker's Stall",
     "zh_oneliner": "输入任意 GitHub 用户名，一键生成这个创作者的作品展示小摊，方便把自己的项目合集分享出去。",
     "zh_title": "Makerstall：输入 GitHub 用户名，生成创作者作品小摊"
+  },
+  "https://jvlangai.com/alive": {
+    "en_oneliner": "It tracks hundreds of AI API relays daily for site reachability and price updates — search a relay before paying to see how many straight days it has stayed up.",
+    "en_title": "Jvlang relay monitor: check an AI API relay before you top up",
+    "zh_oneliner": "每天监测数百家 AI API 中转站的官网可达与报价更新，充值前搜一下站名，看它连续正常了多少天。",
+    "zh_title": "巨浪 AI 中转站存活榜：充值前先查防跑路"
   },
   "https://jvns.ca/blog/2017/11/20/groups": {
     "en_oneliner": "A classic 2017 explainer from Julia Evans on how Linux groups actually work — still worth reading for newcomers.",
@@ -13462,6 +13516,12 @@
     "en_title": "KitLedger",
     "zh_oneliner": "11 个免费浏览器小工具合集，不用注册、不追踪、不上传文件。",
     "zh_title": "KitLedger"
+  },
+  "https://kitline.zombieitservices.com": {
+    "en_oneliner": "Quotes, day rates, invoice text and 18 more small tools that run right on the site — buy one outright or unlock the whole set, no subscription.",
+    "en_title": "Kitline: 21 buy-once tools for freelancers",
+    "zh_oneliner": "报价单、日薪、发票文本等 21 个小工具都在站内直接用，单个买断或整包解锁，不用订阅。",
+    "zh_title": "Kitline：自由职业者的 21 个买断小工具"
   },
   "https://kitloom.app": {
     "en_oneliner": "Create content with a style of your own — product shots, model photos, portraits, and stickers you keep and reuse across ideas.",
@@ -14278,6 +14338,12 @@
     "en_title": "Lumen Tide Order Reconciliation: match payments to orders by ID",
     "zh_oneliner": "把付款 CSV 和订单 CSV 按订单号匹配，列出少付、多付和缺失的每一笔。",
     "zh_title": "Lumen Tide 订单对账：付款与订单 CSV 按单号对齐"
+  },
+  "https://lumier.ai/?ref=producthunt": {
+    "en_oneliner": "Describe the shot by typing or speaking and it generates a finished video with voice, music and captions across several models, with a timeline for fine edits.",
+    "en_title": "Lumier: the AI studio that finishes videos by chat",
+    "zh_oneliner": "用打字或说话描述想要的画面，它调用多家视频模型生成带配音、音乐和字幕的成片，还能进时间轴细调。",
+    "zh_title": "Lumier：聊着天就把视频做完的 AI 工作室"
   },
   "https://lumiumai.github.io/svelto": {
     "en_oneliner": "Write Svelte components in the browser using any scripting language — even Lua runs live against the real DOM — and see the result instantly.",
@@ -16169,6 +16235,12 @@
     "zh_oneliner": "直接在浏览器里做动效设计，不用装软件，打开就能调时间轴、做动画。",
     "zh_title": "Nuko：浏览器里的动效设计工具"
   },
+  "https://nullfar.com/?ref=producthunt": {
+    "en_oneliner": "Open the page, send your link, and you're in a one-to-one video call — encrypted and peer-to-peer, with no sign-up and nothing to install.",
+    "en_title": "nullfar: encrypted browser video calls, no sign-up",
+    "zh_oneliner": "打开页面把链接发给对方就能一对一视频，画面点对点直连加密传输，不用注册也不用装任何东西。",
+    "zh_title": "nullfar：免注册的浏览器加密视频通话"
+  },
   "https://numradar.app": {
     "en_oneliner": "Check whether phone numbers are registered on WhatsApp and more.",
     "en_title": "NumRadar: phone number checker",
@@ -16672,6 +16744,12 @@
     "en_title": "Show HN: I made a PS1 style racing game",
     "zh_oneliner": "打开浏览器就能玩的 PS1 画风街机赛车，短程冲刺和环形赛道两种玩法，对手全是电脑车手。",
     "zh_title": "Outpost Racer：PS1 画风的浏览器街机赛车"
+  },
+  "https://own.page/?ref=producthunt": {
+    "en_oneliner": "Drop in a social profile or old homepage link and AI assembles a personal site with your work, services and contact options, ready to tweak by dragging.",
+    "en_title": "own.page: paste a link, AI builds your personal page",
+    "zh_oneliner": "把社交账号或旧主页链接贴进去，AI 就拼出一页带作品、服务和联系方式的个人站，拖拽就能改。",
+    "zh_title": "own.page：贴个链接，AI 帮你搭个人主页"
   },
   "https://ox212.com/?ref=producthunt": {
     "en_oneliner": "Reads a trader's own behavior patterns, warns before the trading plan breaks, and auto-pauses and locks the account when needed to protect discipline.",
@@ -19829,6 +19907,12 @@
     "zh_oneliner": "免费的浏览器横幅和 Logo 制作器，不用注册、没有水印，做好直接下载。",
     "zh_title": "SiteToolsBox 横幅与 Logo 制作器"
   },
+  "https://sitevorn.co.uk": {
+    "en_oneliner": "Photos from site are sorted and tagged against your checklist; check, sign off and export a PDF, with weekly safety packs and snag lists handled too.",
+    "en_title": "Sitevorn: site photos sorted into QA reports",
+    "zh_oneliner": "现场拍的照片按检查清单自动归类打标，核对签字后导出 PDF，周安全包和整改清单也一并搞定。",
+    "zh_title": "Sitevorn：工地照片自动整理成 QA 报告"
+  },
   "https://sixcolors.com/post/2026/11/ipad-mini-review-a-modern-multitasker": {
     "en_oneliner": "The OLED iPad mini is more than a screen upgrade — this review finds it a capable little multitasking machine.",
     "en_title": "OLED iPad mini review: A modern multitasker",
@@ -20752,6 +20836,12 @@
     "en_title": "Designing nextest's install scripts",
     "zh_oneliner": "Rust 测试工具 nextest 的作者聊安装脚本的设计取舍，怎么让不同平台的用户装得顺手又不出错。",
     "zh_title": "给 nextest 设计安装脚本"
+  },
+  "https://sunzu.com/?ref=producthunt": {
+    "en_oneliner": "Let AI synthetic users try your ideas, designs and copy first, and get usability findings in minutes instead of waiting on a round of human research.",
+    "en_title": "Sunzu: product feedback from synthetic users in minutes",
+    "zh_oneliner": "让 AI 合成用户先替真人试你的想法、设计和文案，几分钟拿到可用性结论，不必等一轮真人调研。",
+    "zh_title": "Sunzu：用合成用户几分钟测出产品反馈"
   },
   "https://supergorilla.ai": {
     "en_oneliner": "Every time you open a PR, an AI tester runs your app like a real user and posts back a recording, screenshots, and steps to reproduce any bug it finds.",
@@ -23914,6 +24004,12 @@
     "en_title": "Show HN: WorldFoundry – AI agents need experience, not just training data",
     "zh_oneliner": "在模拟的生产事故里指挥 AI 智能体处理故障，看看它能不能真正把问题解决，而不只是嘴上说搞定。",
     "zh_title": "WorldFoundry：让 AI 智能体在模拟事故里证明自己"
+  },
+  "https://worldinwatts.com": {
+    "en_oneliner": "Click any grid on the map to see its current demand and generation mix, with trends across 147 grids on one screen.",
+    "en_title": "World in Watts: a live map of the world's power grids",
+    "zh_oneliner": "在地图上点开任意电网，看它此刻的用电量和发电构成，147 个电网的趋势一屏对比。",
+    "zh_title": "World in Watts：全球电网实时地图"
   },
   "https://worldspace.crankyfuse.io": {
     "en_oneliner": "A live spinning globe where every game developer's GitHub push lights up a point, showing the last hour of activity at a glance.",
@@ -27430,6 +27526,12 @@
     "en_title": "The limiting factor isn't investment. It's founder ability",
     "zh_oneliner": "Paul Graham 认为制约创业公司的不是钱，而是创始人的能力。",
     "zh_title": "限制因素不是投资，而是创始人的能力"
+  },
+  "https://x.heedeo.com": {
+    "en_oneliner": "Enter any public X username and in about a minute get your year in numbers, your post of the year, a roast and three predictions for next year.",
+    "en_title": "X Wrapped: type a username, get your 2026 back",
+    "zh_oneliner": "输入任意公开 X 用户名，约一分钟生成年度数字、最佳帖子和毒舌点评，还附三条明年预测。",
+    "zh_title": "X 年度回顾：输入用户名生成你的 2026"
   },
   "https://xbeast.io": {
     "en_oneliner": "An AI agent that writes, schedules and publishes high-engagement posts on X in your own voice.",

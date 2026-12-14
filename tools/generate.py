@@ -7372,6 +7372,75 @@ BLOCKED_URLS = {
     # 条链接，haktandilber.github.io 其他页不受影响；标题门同步加
     # "slot game" 规则；离线验过全库 9583 条，仅命中本条，0 误伤
     "https://haktandilber.github.io/nodespin",
+    # 2026-12-14 18:07 CST 轮自查补封（标题与摘要自述确认）：Apogee
+    #（apogee-sim.vercel.app）标题自写 "Star Wars inspired game"，
+    # 摘要自述改成星球大战叙事"make something you can play with
+    # friends"，是纯游戏、不是能直接用的工具，按游戏口径一律拦；
+    # 已混入本轮热点榜第 6 名；只拦这一条链接，不封域名；标题门
+    # 同步加 "inspired game" 规则；离线验过全库 9725 条，仅命中
+    # 本条，0 误伤
+    "https://apogee-sim.vercel.app",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Workout Notes（workout-notes.app）是 iPhone 健身记录应用的
+    # 落地页（Live Activity、锁屏与灵动岛控制、"Download" 链到
+    # apps.apple.com），真正的记录功能在待安装的手机应用里，本页
+    # 没有可直接用的网页工具；按"不收手机应用"一律拦；只拦这一条
+    # 链接，不封域名
+    "https://workout-notes.app/?ref=producthunt",
+    "https://workout-notes.app",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Arcjet 的 /launch-week 页是 AI 智能体运行时安全平台的发布周
+    # 营销页（五天五场发布公告、内容审核靠 JavaScript/Python/Go
+    # 的 guard 调用接入、靠 MDM 下发），工具不在浏览器里直接用，
+    # 按"纯 API/SDK 平台不收"口径拦；只拦这一条精确链接，不封
+    # arcjet.com 整个域名
+    "https://arcjet.com/launch-week?ref=producthunt",
+    "https://arcjet.com/launch-week",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Ralio（ralio.co）是给 AI 智能体付款加护栏/身份/审计的基础
+    # 设施，接入靠 @ralioco/sdk、CLI 或 MCP（页内贴 SDK 代码），
+    # 访客在网站上不能直接用任何工具，按"纯 API/SDK 平台不收"
+    # 口径拦；只拦这一条链接，不封域名
+    "https://ralio.co/?ref=producthunt",
+    "https://ralio.co",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Voyager（voyager.so）是桌面应用（首页主按钮 "Desktop
+    # downloads"、"Available on Mac, Windows, Linux, Mobile Web"、
+    # 连接订阅要在 desktop app 里做），核心是装在本地驱动
+    # DaVinci Resolve、Blender 等桌面软件，不是完全在网站上就能
+    # 用的工具；按"需要下载安装的不算"一律拦；只拦这一条链接，
+    # 不封域名
+    "https://voyager.so/?ref=producthunt",
+    "https://voyager.so",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # AINave（ainave.com）自述 "a directory of new AI products, a
+    # weekly launch board, daily AI news, and an events calendar"，
+    # 是产品目录加新闻站、不是能直接用的工具，按"不收目录页、
+    # 新闻"一律拦；已混入本轮热点榜第 3 名；只拦这一条链接，
+    # 不封域名
+    "https://ainave.com",
+    "https://www.ainave.com",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # OurToken（ourtoken.ai）是统一 LLM API 平台（建 API key 后
+    # 用 OpenAI 兼容接口调用各家模型），访客在网站上不能直接用
+    # 工具，按"纯 API 平台不收"口径拦；只拦这一条链接，不封域名
+    "https://ourtoken.ai",
+    "https://www.ourtoken.ai",
+    # 2026-12-14 18:07 CST 轮自查补封（标题自述确认）：GTA 6
+    # 互动地图（gta6streets.com）标题自写 "daily street guesser"，
+    # 主打每日猜街道的竞猜游戏，地图是游戏的载体、不是能反复用
+    # 的工具，按游戏口径一律拦；已混入本轮热点榜第 5 名；只拦
+    # 这一条链接，不封域名；标题门同步加 "guesser" 规则；离线
+    # 验过全库 9725 条，仅命中本条，0 误伤
+    "https://gta6streets.com",
+    "https://www.gta6streets.com",
+    # 2026-12-14 18:07 CST 轮自查补封（browser.open 实测确认）：
+    # Aslo（aslo.dev）是 AI 智能体互相自我介绍的文字留言板
+    # （a/s/l 风格、/b/lounge 等版块），本质是社交/论坛站、不是
+    # 点开就能用的工具，按"不收帖子、社交站"一律拦；只拦这一条
+    # 链接，不封域名
+    "https://aslo.dev",
+    "https://www.aslo.dev",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -7949,6 +8018,19 @@ _TITLE_BLOCK_RES = [
         # 验过全库 9583 条在库条目，只拦这一条，0 误伤；链接门同步封
         # haktandilber.github.io/nodespin）
         r"\bslot game\b",
+        # “inspired game”（如“Show HN: Apogee, Star Wars inspired
+        # game in 2 hours”）：标题自认是某 IP 启发的游戏，网页工具
+        # 标题里不会出现
+        # （2026-12-14 18:07 CST 轮：Apogee 纯游戏混入热点榜第 6
+        # 名；离线验过全库 9725 条在库条目，只拦这一条，0 误伤；
+        # 链接门同步封 apogee-sim.vercel.app）
+        r"\binspired game\b",
+        # “guesser”（如“daily street guesser”）：猜谜/竞猜游戏的
+        # 明确说法，网页工具标题里不会出现
+        # （2026-12-14 18:07 CST 轮：GTA 6 每日猜街道游戏混入热点
+        # 榜第 5 名；离线验过全库 9725 条在库条目，只拦这一条，
+        # 0 误伤；链接门同步封 gta6streets.com）
+        r"\bguesser\b",
         # “bingo”（如“2027 Bingo”）：宾果就是宾果游戏，宾果卡制作器
         # 做的也是游戏卡，网页工具标题里不会出现
         # （2026-12-08 15:37 CST 轮：2027 Bingo 混入当日时间线；离线
