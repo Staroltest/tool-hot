@@ -7441,6 +7441,17 @@ BLOCKED_URLS = {
     # 链接，不封域名
     "https://aslo.dev",
     "https://www.aslo.dev",
+    # 2026-12-14 20:07 CST 轮自查补封（标题与摘要自述确认）：
+    # Stormcrown（stormcrown.in）标题自写 "a base-building RTS"，
+    # 摘要自述是受 Red Alert 3 与 Age of Empires 启发的浏览器 RTS
+    # 游戏，纯游戏、不是能直接用的工具，按游戏口径一律拦；此前
+    # 实测 unknown 未上榜，本轮实测 pass 后混入热点榜第 4 名；
+    # 只拦这一条链接，不封域名；标题门同步加 "RTS" 规则（须在
+    # 豁免之前拦，游戏也在浏览器里跑）；离线验过全库 9739 条，
+    # 标题含 RTS 共 3 条全是纯游戏（Omnistew、Command 2120、
+    # Stormcrown），0 误伤
+    "https://stormcrown.in",
+    "https://www.stormcrown.in",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
@@ -8261,6 +8272,13 @@ def title_gate(*titles):
         # 0 误伤；“interactive explainer”类可交互工具不在此列）
         if re.search(r"\bscrolling\s+explainer\b", low):
             return False, "article_title"
+        # "RTS"（如 "a base-building RTS in plain JavaScript"）：
+        # 即时战略游戏的类型自述，网页工具标题里不会出现；须在
+        # 豁免之前拦（2026-12-14 20:07 CST 轮：Stormcrown 纯游戏
+        # 混入热点榜第 4 名；离线验过全库 9739 条，标题含 RTS 共
+        # 3 条全是纯游戏，0 误伤；链接门同步封 stormcrown.in）
+        if re.search(r"\brts\b", low):
+            return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；

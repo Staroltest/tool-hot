@@ -9269,6 +9269,12 @@
     "zh_oneliner": "一条可以自由探索的互动时间线，把人工智能从 1700 年到今天的关键节点串起来，适合快速摸清 AI 发展脉络。",
     "zh_title": "AI Era：自 1700 年至今的 AI 开放时间线"
   },
+  "https://erdos.dev/polyhedra": {
+    "en_oneliner": "Drag polygons onto the dashed spots to build a net, and point at an edge to see which edge it glues to when folded — a hands-on way to understand how polyhedra fold up.",
+    "en_title": "Polyhedron nets: drag polygons together and see how they fold",
+    "zh_oneliner": "把多边形拖到虚线位置拼展开图，指到一条边就能看到它折起来会和哪条边粘合，适合动手理解多面体怎么折。",
+    "zh_title": "Polyhedron nets：拖拽拼多面体展开图"
+  },
   "https://erl-j.github.io/fun-zone/birds.html": {
     "en_oneliner": "A procedural bird generator where each bird is defined by 46 numbers and 17 colors — drag across the map to blend nearby birds, then open the panel to read the code behind them.",
     "en_title": "Show HN: Birds as Code",
@@ -11512,6 +11518,12 @@
     "en_title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
     "zh_oneliner": "把 1998 到 2006 年的经典显卡技术演示搬进浏览器，点开就能玩，当年那些光影效果如今随手可看。",
     "zh_title": "经典显卡演示合集：1998–2006 年的老牌 GPU 演示，浏览器里重跑"
+  },
+  "https://grade.app": {
+    "en_oneliner": "Projects, finance, sales, HR and recruiting in one web platform, so small IT and service teams stop reconciling numbers across separate systems, with a free plan to start.",
+    "en_title": "Grade: all-in-one ERP for small IT agencies and service teams",
+    "zh_oneliner": "把项目、财务、销售、人力和招聘收进一个网页平台，小型 IT 与服务团队不用再在几套系统之间来回对数，有免费版可先开。",
+    "zh_title": "Grade：给小型 IT 团队的一体化 ERP"
   },
   "https://grader.trulata.com/?ref=producthunt": {
     "en_oneliner": "Get a free grade for how often AI search engines like ChatGPT, Gemini, and Claude name your business, scored on content, trust, and technical readability.",
@@ -17740,6 +17752,12 @@
     "en_title": "Postdate – share a link now that opens at a time you choose",
     "zh_oneliner": "现在写好消息或文件、发一个链接，对方只能到你定的时间才能打开，适合发布会、考试答案与生日惊喜。",
     "zh_title": "Postdate：写好链接，定时再打开"
+  },
+  "https://posterprinter.app": {
+    "en_oneliner": "Drop in an image, set the finished size, and it slices it into a PDF with assembly marks — print at home, trim, and tape from the back for a big poster, with the image never leaving your device.",
+    "en_title": "PosterPrinter: split one image across pages to print a giant poster",
+    "zh_oneliner": "拖进图片、定好成品尺寸，它按纸张切成带拼接标记的 PDF，在家打印、裁边再从背面粘起来就是一张大海报，图片不离开本机。",
+    "zh_title": "PosterPrinter：把一张图拆成多页，拼成大海报"
   },
   "https://postjson.com/en": {
     "en_oneliner": "A ready-to-use developer toolbox on the web for formatting, converting, and generating, with everything running locally so your data never leaves for a server.",
@@ -27844,6 +27862,12 @@
     "en_title": "Show HN: JA4 Fingerprinting: Why One Digest Can Cover User-Agents",
     "zh_oneliner": "JA4 指纹用一个摘要概括 TLS 握手特征，文章解释它为什么能把多个 User-Agent 归到同一个指纹之下。",
     "zh_title": "Show HN：JA4 指纹，为什么一个摘要能覆盖多种 User-Agent"
+  },
+  "https://zoetria.com/en": {
+    "en_oneliner": "Watch a template sample to check framing, timing and camera movement, then add your own photo to generate a short video, with the credit cost quoted before you create.",
+    "en_title": "Zoetria: pick a motion template and turn a photo into a short video",
+    "zh_oneliner": "先看模板样片确认构图、节奏和镜头运动，再放进自己的照片生成短视频，生成前会先报清要花多少积分。",
+    "zh_title": "Zoetria：挑个运镜模板，让照片动成短视频"
   },
   "https://zonbielikesinging.github.io/test-one.github.io/table-cleaner": {
     "en_oneliner": "Paste a messy CSV, TSV or Markdown table into the browser to trim spaces, normalize dates and amounts, and remove duplicate rows locally, then export clean CSV or Excel with nothing uploaded.",
