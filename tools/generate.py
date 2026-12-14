@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-15 03:37 CST 轮新到自查补封（browser.open 实测
+    # 确认）：Agentfoil（agentfoil.com）是 AI 智能体自签收藏卡
+    # 的小实验，卡片经 API 提交、限量版付费购买，页上没有访客
+    # 能直接用的工具，按“只收能直接用的工具网站”拦；本轮已混入
+    # 热点榜，离线验过全库 9830 条，仅命中本条，0 误伤
+    "agentfoil.com",
     # 2026-12-14 23:07 CST 轮新到自查补封（browser.open 实测
     # 确认）：LiteDAW（litedaw.com）官网明写“Free for iPhone,
     # iPad & Android”“The real studio. On your phone”，是手机

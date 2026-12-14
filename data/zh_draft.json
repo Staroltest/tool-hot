@@ -13649,6 +13649,12 @@
     "zh_oneliner": "不用 Cookie 也能看清网站流量与来源，数据只存欧盟、不用征得访客同意，轻量好装的隐私友好统计工具。",
     "zh_title": "Kindstats：无 Cookie 的隐私友好网站分析，数据全在欧盟"
   },
+  "https://kineticad.ai": {
+    "en_oneliner": "Upload a STEP file for a machining quote in about a minute, or describe or photograph a part and let AI design it free",
+    "en_title": "KinetiCAD: Upload a STEP File, Get a Machining Price in About a Minute",
+    "zh_oneliner": "上传 STEP 文件约一分钟拿到机加工报价，没有 CAD 文件也能用文字或照片让 AI 免费设计零件",
+    "zh_title": "KinetiCAD：上传 STEP 文件一分钟出机加工报价"
+  },
   "https://kineviz.com/investigations": {
     "en_oneliner": "Pin a name, email or phone number to the canvas and follow the links to the whole case, with a timeline, map and checkable case graph in one place.",
     "en_title": "Show HN: Kineviz, AI powered link analysis for investigations",
@@ -21605,6 +21611,12 @@
     "zh_oneliner": "一句话描述，生出一整套统一的品牌视觉，再接着用。",
     "zh_title": "Text to Brand：一句话做品牌"
   },
+  "https://thastock.com/stocks/NVDA": {
+    "en_oneliner": "Look up any US stock for its bull and bear cases and an AI verdict, with RSI, moving averages and analyst ratings",
+    "en_title": "Thastock: Bull Case, Bear Case and an AI Verdict for US Stocks",
+    "zh_oneliner": "查任意美股的多头与空头论据和 AI 裁决，附 RSI、均线与分析师评级等关键指标",
+    "zh_title": "Thastock：美股多空论据与 AI 裁决"
+  },
   "https://theagentdoctor.com": {
     "en_oneliner": "A debugging console for AI agents: domain experts can rewrite prompts, tweak parameters, and re-run the pipeline from the dashboard, no code changes needed.",
     "en_title": "Agent Doctor – Let Domain Experts Tune Your Agent Without Code Changes",
@@ -26164,6 +26176,12 @@
     "en_title": "PortalKinetic",
     "zh_oneliner": "把脑子里转个不停的未完成事项倒出来，60 秒快速整理后只留一个下一步：开始做、暂存，还是就此打住。",
     "zh_title": "PortalKinetic：两分钟清空脑子"
+  },
+  "https://www.potatotimer.com": {
+    "en_oneliner": "Track focus and breaks in the browser with Pomodoro or Flowtime timing; sessions save to a log with stats, no signup needed",
+    "en_title": "PotatoTimer: Pomodoro and Flowtime Time Tracking",
+    "zh_oneliner": "在浏览器里用番茄钟或心流计时记录专注与休息，每次会话自动存成日志并生成统计，无需注册",
+    "zh_title": "PotatoTimer：番茄钟与心流双模式时间记录"
   },
   "https://www.presenterra.earth": {
     "en_oneliner": "Build slides on a live map with text, photos and data layers like GPX, and the camera flies to each place as you present.",
