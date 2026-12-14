@@ -3777,6 +3777,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 22:37 CST 轮自查补封（精确链接，不封域名）——
+    # LaunchMori（launchmori.com）browser.open 实测为产品发布
+    # 目录站（1327 个产品、按分类浏览投票），本身不提供能直接
+    # 用的工具，标题门同步加 "launch directory" 规则（离线验
+    # 全库 9773 条仅命中本条）；UVP（uvp.diaporia.com）实测
+    # 只有示例报告走读，真正扫描须本地 npm ci 后 node
+    # review.mjs 运行、从 GitHub 取独立预览，网页本身没有能
+    # 直接用的工具；两条本轮新到均已混入热点榜
+    "https://launchmori.com",
+    "https://www.launchmori.com",
+    "https://uvp.diaporia.com",
     # 2026-12-14 08:37 CST 轮自查补封（精确链接，不封域名）——
     # Compiled（sukipark.com/compiled）browser.open 实测是 Claude
     # Code 插件的落地页：须在 Claude Code 里执行 /plugin
@@ -8262,6 +8273,14 @@ def title_gate(*titles):
         # Jiayu Atlas（已精确链接封禁）、TechGenerous 3 条，全是目录站，
         # 0 误伤）
         if re.search(r"\ba\s+directory\s+of\b", low):
+            return False, "directory_title"
+        # “launch directory”（如“LaunchMori – a product launch
+        # directory you can query over MCP”）：产品发布目录站，只
+        # 链向别的产品、本身不提供能直接用的工具，按“不收目录
+        # 页”拦；须在豁免之前拦（2026-12-14 22:37 CST 轮：
+        # LaunchMori 已进热点榜，browser.open 实测为 1327 个产品
+        # 的目录；离线验过全库 9773 条，仅命中本条，0 误伤）
+        if re.search(r"\blaunch\s+directory\b", low):
             return False, "directory_title"
         # “blind test”（如“Blind test of 12 AI image models, ranked
         # with MaxDiff”）：盲测问卷/投票调查，收集用户偏好投票的研究页，

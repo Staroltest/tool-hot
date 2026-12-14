@@ -3401,6 +3401,12 @@
     "zh_oneliner": "提一个问题，六个顶尖 AI 各自作答再互相盲评，还按你的实际用法算出各自的真实花费，帮你挑到最划算的模型。",
     "zh_title": "CheyX：六个 AI 模型同题作答、互相盲评打分"
   },
+  "https://chiedimico.it": {
+    "en_oneliner": "Chat about what you need and it finds mobile plans in Italy that you can actually activate.",
+    "en_title": "Mico: AI chat for Italian mobile plans",
+    "zh_oneliner": "用对话告诉它需求，帮你在意大利找出能真正开通的手机套餐。",
+    "zh_title": "Mico：意大利手机套餐 AI 助手"
+  },
   "https://chimpseo.com": {
     "en_oneliner": "An AI SEO writer that plugs into Search Console, mines keyword gaps, drafts long-form articles and publishes them to WordPress on schedule.",
     "en_title": "ChimpSEO",
@@ -14297,6 +14303,12 @@
     "zh_oneliner": "选姿势、挑服装、定模特，一键生成风格统一的 AI 时尚画册和虚拟试穿图，全程在浏览器里完成。",
     "zh_title": "LookPose AI：AI 时尚姿势与虚拟试穿工作室"
   },
+  "https://loom-timeline.specy.app/titles/avengers-doomsday-2026": {
+    "en_oneliner": "An interactive timeline and dependency graph that shows what to watch before each Marvel title.",
+    "en_title": "Loom Timeline: Marvel watch-order tracker",
+    "zh_oneliner": "用交互时间线和依赖图理清漫威作品的先后关系，标出看某部之前该补哪些。",
+    "zh_title": "Loom Timeline：漫威观影顺序追踪"
+  },
   "https://loomis-drawing.com": {
     "en_oneliner": "Turn a portrait photo into a nine-step Loomis-method drawing lesson, from the head's construction ball to finished shading, with a printable practice sheet.",
     "en_title": "Loomis Drawing",
@@ -16240,6 +16252,12 @@
     "en_title": "NousViz: open-source BI analytics for the agentic era",
     "zh_oneliner": "把数据库和常用业务工具接进来，在浏览器里搭仪表盘、报表和告警，还能让 AI 智能体帮忙盯数据变化。",
     "zh_title": "NousViz：开源的智能体时代 BI 分析工具"
+  },
+  "https://nova.storage": {
+    "en_oneliner": "A Pixeldrain-based European cloud storage service for uploading, keeping and sharing files on the web.",
+    "en_title": "Nova.storage: affordable European cloud storage",
+    "zh_oneliner": "基于 Pixeldrain 的欧洲云存储服务，在网页里上传、保管和分享文件。",
+    "zh_title": "Nova.storage：欧洲云存储"
   },
   "https://novaagents.com": {
     "en_oneliner": "When Claude Code, ChatGPT or Cursor hits a usage limit, Nova hands the session to an open-weight model you choose so the work keeps going — check progress from your phone.",
@@ -21011,6 +21029,12 @@
     "zh_oneliner": "免费对比两人的完整星盘，逐项分析相位与宫位，给出 0 到 100 的配对分数。",
     "zh_title": "SynastryScore：免费合盘配对打分"
   },
+  "https://syntax.energy/gridfall": {
+    "en_oneliner": "Run a country's power grid in your browser, balancing supply and demand within line limits to avoid cascading blackouts.",
+    "en_title": "Gridfall: national power grid simulator",
+    "zh_oneliner": "在浏览器里接管一国电网，平衡供需、守住线路限额，避免连锁停电。",
+    "zh_title": "Gridfall：国家电网调度模拟器"
+  },
   "https://syntax.energy/quantum": {
     "en_oneliner": "Play with real experiment data from IBM quantum chips and interactive models of ideal, noise-free chips, all in your browser.",
     "en_title": "Show HN: Quantum Lab – real experiments on IBM quantum chips, in your browser",
@@ -21298,6 +21322,12 @@
     "en_title": "Tempboxy",
     "zh_oneliner": "随开随用的临时邮箱，验证码自动抓出来，注册不想留真实邮箱时最省事。",
     "zh_title": "Tempboxy：免费临时邮箱，自动提取验证码"
+  },
+  "https://tempmailboxes.com": {
+    "en_oneliner": "Create receive-only temporary mailboxes without signing up to catch signup mail and verification codes without exposing your address.",
+    "en_title": "TempMailboxes: temporary email",
+    "zh_oneliner": "免注册开只收不发的临时邮箱，接注册邮件和验证码，不暴露私人地址。",
+    "zh_title": "TempMailboxes：临时邮箱"
   },
   "https://tend.gg/?ref=producthunt": {
     "en_oneliner": "Set your rate, share a link, and let anyone book a paid meeting with you — they pay when they book.",
@@ -23266,6 +23296,12 @@
     "en_title": "Show HN: VisualCI – Visual regression and snapshot testing for AI agents",
     "zh_oneliner": "给 AI 智能体做的视觉回归和快照测试，截图或 PDF 变了不让构建失败，智能体在网页上看差异图、批了再合并。",
     "zh_title": "VisualCI：给 AI 智能体的视觉回归与快照测试"
+  },
+  "https://vivaverba.buildmira.dev": {
+    "en_oneliner": "People speaking different languages talk in one room and each hears their own language, with no app to install.",
+    "en_title": "Viva: live speech translation",
+    "zh_oneliner": "不同语言的人进同一房间直接说话，各自在耳机里听到自己的语言，无需装应用。",
+    "zh_title": "Viva：多人实时语音翻译"
   },
   "https://viz.openrai.org/netloom.html": {
     "en_oneliner": "A live visualisation of the Nano cryptocurrency's block lattice, showing transactions and account activity across the network as they happen.",
@@ -27370,6 +27406,12 @@
     "en_title": "Work Hours Calculator",
     "zh_oneliner": "免费工时计算器，算班次、休息、加班和薪水，打开就能用，不用注册。",
     "zh_title": "Work Hours Calculator"
+  },
+  "https://www.writereplay.com": {
+    "en_oneliner": "Share a link and replies are typed live in its editor, with a typing replay and an AI-likelihood score.",
+    "en_title": "WriteReplay: replies with typing replay and AI score",
+    "zh_oneliner": "分享链接让对方在编辑器里现场打字回复，附打字回放和 AI 参与可能性评分。",
+    "zh_title": "WriteReplay：带打字回放的真人回复链接"
   },
   "https://www.wsj.com/arts-culture/food-cooking/crisp-apple-varieties-test-c12940ba": {
     "en_oneliner": "The author tastes and compares apples across America in search of the crispest variety, a light and entertaining food review.",
