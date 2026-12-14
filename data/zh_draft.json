@@ -1343,6 +1343,12 @@
     "zh_oneliner": "免费的模拟 REST API，十个可直接调用的示例接口，附带浏览器内演练场、JSON 工作台和假数据、图片生成器，前端开发不用搭后端就能联调。",
     "zh_title": "SonoJS API"
   },
+  "https://apimodels.app": {
+    "en_oneliner": "Call 150+ image, video, LLM, and audio models through a single API key instead of juggling separate accounts and billing dashboards for every provider.",
+    "en_title": "APIMODELS: One Key for 150+ AI Models",
+    "zh_oneliner": "用同一个 API 密钥调用 150 多个图像、视频、大模型和音频模型，不用再为每家厂商单独开账号、对账单。",
+    "zh_title": "APIMODELS：一把密钥接入 150+ AI 模型"
+  },
   "https://apnews.com/article/ao3-fandom-archive-transformative-9e752c2cf91409434fcde7188140d066": {
     "en_oneliner": "AO3, the world's largest fanfiction archive, is back online after a 17-day outage, and fandom can finally breathe again.",
     "en_title": "Archive Of Our Own (AO3) back online after 17 days",
