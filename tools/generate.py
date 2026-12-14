@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 09:37 CST 轮自查补封（browser.open 实测确认）：
+    # Deeni（joindeeni.com）是 iPhone/iPad 应用的下载落地页
+    # （标题自述 "for iPhone"、主推 Download on the App Store、
+    # "free to download"），核心功能在手机应用里、网页本身不是
+    # 能直接用的工具，按“不收手机应用”拦；本轮第二次生成时
+    # 探查新放行这条 12-07 旧条目，离线验过全库 9619 条，
+    # 仅命中本条，0 误伤
+    "joindeeni.com",
     # 2026-12-14 09:07 CST 轮新到自查补封（实测首页确认，
     # ListBulb 周日批量混入热点榜）：Floxolab（floxolab.com）
     # 自述 Technical SEO & Automation Agency，是代运营机构

@@ -15779,6 +15779,12 @@
     "zh_oneliner": "上传音频去掉背景噪音，人声更干净，录播客、整理会议录音都能用。",
     "zh_title": "Noise Cleaner：音频降噪"
   },
+  "https://noisehuntlab.com/lab/market-town": {
+    "en_oneliner": "A free stock market simulator where made-up companies trade on an order book, adding market makers, crowds, leverage and regulators level by level to show bubbles and margin calls.",
+    "en_title": "Market Town: watch how stock prices form in your browser",
+    "zh_oneliner": "免费的股市模拟器，虚构公司在订单簿上交易，逐级加入做市商、跟风人群、杠杆与监管，看泡沫和爆仓如何发生。",
+    "zh_title": "Market Town：在浏览器里看股市价格如何形成"
+  },
   "https://nokku.payanai.com/interview-prep/dsa/dynamic-programming": {
     "en_oneliner": "An interactive page for practicing algorithms: rebuild a dynamic programming solution from a picture, a different way to prep for interviews.",
     "en_title": "Rebuild it from the picture Dynamic Programming",
@@ -21154,6 +21160,12 @@
     "en_title": "Tickrivo",
     "zh_oneliner": "回测交易策略、记交易日志，还能模拟自营交易公司的考核挑战，下单之前先在模拟盘里练手。",
     "zh_title": "Tickrivo：交易回测与挑战模拟器"
+  },
+  "https://tickscope.pages.dev": {
+    "en_oneliner": "Replay tick trades and L2 order books in the browser with Rust and WebGPU to debug backtests and execution, with nothing to install.",
+    "en_title": "TickScope: in-browser high-frequency order book backtest debugger",
+    "zh_oneliner": "用 Rust 与 WebGPU 在网页里回放逐笔成交和 L2 订单簿，调试回测与执行细节，无需安装。",
+    "zh_title": "TickScope：浏览器里的高频订单簿回测调试器"
   },
   "https://tidyuse.com": {
     "en_oneliner": "A set of DIY and carpentry calculators that run entirely in the browser, with live SVG diagrams that update as you work — no install, your data never leaves your device.",
