@@ -13925,6 +13925,12 @@
     "zh_oneliner": "查查你的网站有没有暴露在 PHP2Shell 这类严重漏洞之下。",
     "zh_title": "LASTGAP：网站漏洞速查"
   },
+  "https://latextablegenerator.com": {
+    "en_oneliner": "Pick rows and columns, fill in your cells in the browser, and generate LaTeX table code ready to paste into your paper.",
+    "en_title": "LaTeX Table Generator",
+    "zh_oneliner": "在浏览器里点选行列、填好内容，一键生成可直接粘进论文的 LaTeX 表格代码。",
+    "zh_title": "LaTeX 表格生成器"
+  },
   "https://launchroulette.io": {
     "en_oneliner": "Randomly pairs same-day product launches head-to-head for community voting, giving every new launch equal exposure.",
     "en_title": "Show HN: Launch Roulette – Head-to-head product launches, paired randomly",
