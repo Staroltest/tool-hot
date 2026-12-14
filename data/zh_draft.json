@@ -10295,6 +10295,12 @@
     "zh_oneliner": "把你的链接页交给 AI 助手整理：按品牌排版、写多语言版本，一句话就能发布。",
     "zh_title": "frwrd.to 链接页生成"
   },
+  "https://fsome.com": {
+    "en_oneliner": "Filter business contacts in the web app and track funding, M&A, and leadership-change signals to help sales teams reach out at the right moment.",
+    "en_title": "FSOME: B2B Contacts and Buying Signals for Sales Teams",
+    "zh_oneliner": "在网页里按条件筛选企业联系人，并追踪融资、并购和高管变动等信号，帮销售团队找准联系时机。",
+    "zh_title": "FSOME：B2B 客户联系人与购买信号工具"
+  },
   "https://fucked.natey.sh": {
     "en_oneliner": "Polls major certificate revocation lists every 10 minutes and raises the alarm at the first sign of a practical RSA-2048 break.",
     "en_title": "Show HN: An early-warning system for when RSA kicks the bucket",
@@ -17110,6 +17116,12 @@
     "en_title": "Plane Deals",
     "zh_oneliner": "选好出发机场，机票一降价就发邮件提醒，每条特价都标明行李额度。",
     "zh_title": "Plane Deals"
+  },
+  "https://planmytriphere.com": {
+    "en_oneliner": "Search flights and hotels in one place, see the full price including taxes and fees, and organize transport, stays, and daily plans into a complete itinerary.",
+    "en_title": "PlanMyTrip: Flight and Hotel Comparison with Trip Planning",
+    "zh_oneliner": "在一个页面里查机票和酒店、看清含税费的总价，再把交通、住宿和每日安排整理成完整行程。",
+    "zh_title": "PlanMyTrip：机票酒店比价与行程规划"
   },
   "https://planningflooring.com": {
     "en_oneliner": "Draw the room and try layouts live to spot narrow edge strips and waste, work out how many boxes to buy, and export a printable cut list.",

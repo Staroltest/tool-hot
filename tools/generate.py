@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 08:07 CST 轮新到自查补封：Eidon Argus
+    # （eidonlabsinc.com）标题自述是与 Defender 并行的 Windows
+    # 杀毒软件，须下载安装到本机才能用，不是点开就能用的浏览器
+    # 工具，按“不收桌面应用”拦；本轮新到已混入热点榜。title_gate
+    # 同步补“平台 + antivirus”规则（离线验过全库 9596 条，标题
+    # 含 antivirus 仅本条，0 误伤；在线病毒扫描类网页工具标题
+    # 不带平台名，不受影响）
+    "eidonlabsinc.com",
     # 2026-12-14 04:37 CST 轮新到自查补封（browser.open 实测确认）：
     # Games Kingdom（gameskingdom.web.app）是在线免费游戏门户，
     # 自述可搜索 3.8 万多款游戏，纯游戏目录、不是工具，按游戏
@@ -7519,6 +7527,13 @@ _TITLE_BLOCK_RES = [
         # 全库 7014 条，第二条只多拦 DepthField 这一条，0 误伤）
         r"\b(mac|macos|windows|ios|android|linux)\s+"
         r"(app|assistant|client|software|version|edition|dictation|editor|utilities|utility)\b",
+        # “平台 + antivirus”（如“lean Windows antivirus beside
+        # Defender”）：平台名后跟 antivirus 只会指该平台的原生杀毒
+        # 软件，须下载安装；在线病毒扫描类网页工具标题不带平台名
+        # （2026-12-14 08:07 CST 轮：Eidon Argus 已进热点榜；离线
+        # 验过全库 9596 条，标题含 antivirus 仅本条，0 误伤；
+        # 域名门同步封 eidonlabsinc.com）
+        r"\b(mac|macos|windows|ios|android|linux)\s+anti-?virus\b",
         # “平台 + 一词 + editor/utilities”（如“Show HN: DepthField Photo – a
         # Mac photo editor that knows what you clicked”、“Offline,
         # one-time-purchase Windows privacy utilities”）：平台名后隔一词
