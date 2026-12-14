@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 21:07 CST 轮新到自查补封（browser.open 实测
+    # 确认）：Kinference（kinference.ai）是 Kubernetes + vLLM
+    # 推理控制面，官网自述为 standard Kubernetes deployment、
+    # 随附 Helm charts，须部署到自家集群才能用，页上没有能
+    # 直接在浏览器里用的工具界面；按“不收自托管工具”口径拦。
+    # 本轮已混入热点榜第 8 位
+    "kinference.ai",
     # 2026-12-14 14:37 CST 轮第二批新到自查补封（重生成时探查
     # 又放行一批，源站摘要与 browser.open 实测确认）：IRON NEST
     # Run Guide（ironnest.quest）是游戏攻略与 mod 笔记站；

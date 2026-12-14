@@ -25217,6 +25217,12 @@
     "zh_oneliner": "只给你看维基百科的信息框，猜猜这是哪篇文章，考知识面和眼力的猜谜小游戏。",
     "zh_title": "Infoboxing：只看信息框猜维基百科条目"
   },
+  "https://www.infocaptor.com/calculators/take-home-pay-by-state": {
+    "en_oneliner": "Enter a salary and see 2026 take-home pay ranked state by state after federal and state taxes — handy before a move or a remote-job offer.",
+    "en_title": "InfoCaptor Take-Home Pay Calculator: Same Salary Across All 50 States",
+    "zh_oneliner": "输入年薪，按 2026 年联邦与各州税则算出每个州的到手工资并排序，搬家或谈远程 offer 前先对一对。",
+    "zh_title": "InfoCaptor 到手工资计算器：同薪水在 50 个州差多少"
+  },
   "https://www.intellamove.com/moving-estimate-software": {
     "en_oneliner": "Estimate a local move from crew and truck rates, hours, travel time and packing materials before asking for quotes.",
     "en_title": "IntellaMove: estimate a local moving quote",
