@@ -1601,6 +1601,12 @@
     "zh_oneliner": "把无人机、老爷车发动机等真实机器按零件拆解建模，每个零件讲清作用与原理，每句话都标明出处或估算依据。",
     "zh_title": "Armature：把真实机器一件件拆开看"
   },
+  "https://armyoftools.com": {
+    "en_oneliner": "A row of PDF and image tools that run locally in the browser, so files are edited and downloaded without leaving your computer.",
+    "en_title": "Army of Tools: PDF and image tools that never upload your file",
+    "zh_oneliner": "一排 PDF 和图片处理工具全在浏览器本地跑，文件不离开电脑就能改完下载。",
+    "zh_title": "Army of Tools：文件不上传的 PDF 与图片工具箱"
+  },
   "https://arnov.github.io/faces/index.html": {
     "en_oneliner": "Pick any country and see an AI-generated portrait made for it — like flipping through a world atlas of faces.",
     "en_title": "Faces: AI Portraits for Every Country",
@@ -12263,6 +12269,12 @@
     "zh_oneliner": "拖一拖就能做 2x2 象限图，改标题、换轴线都顺手，做好直接在浏览器里导出高清 PNG 或 MP4 动图，不用注册。",
     "zh_title": "HotTakeChart：拖拽式 2x2 象限图，浏览器里导出 MP4"
   },
+  "https://houselightapp.online": {
+    "en_oneliner": "Morning routines, medicine tracking and meal planning live in one shared family organiser, with AI that files emails, photos and voice notes.",
+    "en_title": "Houselight: a family organiser that lightens parenting admin",
+    "zh_oneliner": "晨间流程、用药提醒和餐食计划收进一处共享家庭管家，AI 能读邮件照片语音帮着归类。",
+    "zh_title": "Houselight：给父母减负的家庭事务管家"
+  },
   "https://houseprecheck.com": {
     "en_oneliner": "Enter any Toronto home address and get its official records, permits and history gathered on a single page before you buy.",
     "en_title": "Toronto House Records on One Page",
@@ -15004,6 +15016,12 @@
     "en_title": "Memrai – turn documents into a linked AI knowledge wiki",
     "zh_oneliner": "把散落的 PDF、文档、笔记变成互相链接的个人 AI 知识库，聊天回答都带出处，自带密钥就能免费玩。",
     "zh_title": "Memrai：文档转带引用的 AI 知识维基"
+  },
+  "https://menooapp.it/en": {
+    "en_oneliner": "Photograph a paper menu or upload a PDF and AI builds a QR menu with allergen labels, so price and dish changes need no reprinting.",
+    "en_title": "Menoo: turn a paper menu photo into a QR digital menu",
+    "zh_oneliner": "把纸质菜单拍照或传 PDF，AI 整理成带过敏原标注的二维码菜单，改价改菜不用重印。",
+    "zh_title": "Menoo：拍张纸菜单生成二维码数字菜单"
   },
   "https://menuhatch.com": {
     "en_oneliner": "Enter dishes once, let AI translate them into guests' languages with allergen and dietary labels, then put a QR code on the table for phone browsing.",
@@ -21550,6 +21568,12 @@
     "en_title": "Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs",
     "zh_oneliner": "一整套在浏览器里直接用的 DIY 与木工计算器，边输边出带实时示意图的尺寸结果，不用安装、数据不出本地。",
     "zh_title": "TidyUse：浏览器本地的 DIY 与木工计算器"
+  },
+  "https://tikbanners.com": {
+    "en_oneliner": "Make a TikTok profile banner in the browser, then split one image into a three-post grid ready to publish.",
+    "en_title": "TikBanners: TikTok banner maker and 3-post splitter",
+    "zh_oneliner": "在浏览器里做 TikTok 个人页横幅，再把一张图切成三帖拼图发出去。",
+    "zh_title": "TikBanners：TikTok 横幅制作与三帖切分"
   },
   "https://tiktoktranscript.net": {
     "en_oneliner": "Paste a public TikTok link and get a full timestamped transcript, handy for searching, quoting and archiving.",
