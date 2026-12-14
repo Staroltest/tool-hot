@@ -174,6 +174,42 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-14 14:37 CST 轮第二批新到自查补封（重生成时探查
+    # 又放行一批，源站摘要与 browser.open 实测确认）：IRON NEST
+    # Run Guide（ironnest.quest）是游戏攻略与 mod 笔记站；
+    # Silver Palace Interactive Map
+    # （silverpalaceinteractivemap.space）是游戏战利品路线互动
+    # 地图与清单，按“不收游戏攻略/地图”拦；Boost My Business AI
+    # （boostmylocalbusiness.ai）自述是迪拜数字营销机构，卖
+    # AI SEO/获客代运营服务，没有能直接用的工具；ByteSun.cloud
+    # （bytesun.cloud）是云主机/VPS/独立服务器售卖页；
+    # AskCrawl（askcrawl.com）自述是 AI 回答数据 API，只能经
+    # API/MCP 调用、按回答付费，页上没有浏览器工具界面，按
+    # “不收纯 API 平台”拦。以上均已混入当日时间线
+    "ironnest.quest",
+    "silverpalaceinteractivemap.space",
+    "boostmylocalbusiness.ai",
+    "bytesun.cloud",
+    "askcrawl.com",
+    # 2026-12-14 14:37 CST 轮新到自查补封（browser.open/搜索实测
+    # 确认）：Kitline（kitline.apps.grok.bot）是 21 个付费小工具的
+    # 目录/售卖页，须注册后每个 $9 购买才能用，落地页本身不是能
+    # 直接用的工具，只封该子域名；FitPlan Pro 链到 Whop
+    # （whop.com）市场商品页、PDF Supplier Price List Extractor
+    # 链到 Apify（apify.com）Actor 市场页，都是市场售卖/目录页，
+    # 与已封的 gumroad.com、appsumo.com 同类；OS X Stats Nano
+    # （hefeicoder.github.io）是 macOS 菜单栏系统监控，须下载 DMG
+    # 或 Homebrew 安装，title_gate 同步补 menu bar 规则（离线验过
+    # 全库 9693 条，标题含 menu bar 共 21 条，全是桌面应用，
+    # 0 误伤），只封该子域名；Chargerless Ray
+    # （getchargerless.com）是太阳能健康追踪手环硬件预售页
+    # （$219 起、2027 年 1 月发货），不是网页工具。Kitline 本轮
+    # 已混入热点榜第 1 位，其余在热点榜/当日时间线
+    "kitline.apps.grok.bot",
+    "whop.com",
+    "apify.com",
+    "hefeicoder.github.io",
+    "getchargerless.com",
     # 2026-12-14 10:37 CST 轮新到自查补封（browser.open 实测确认）：
     # SuggestAPI（suggestapi.com）是给电商搜索加意图理解的 API
     # 层产品营销页，须接入自家搜索栈才能用，浏览器里没有能直接
@@ -7649,6 +7685,14 @@ _TITLE_BLOCK_RES = [
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
         r"\btaskbar\b",
+        # “menu bar”（如“macOS menu bar system monitor”）：菜单栏是
+        # macOS 桌面专属概念，标题带 menu bar 的都是须下载安装的桌面
+        # 应用，网页工具标题里不会出现（2026-12-14 14:37 CST 轮：
+        # OS X Stats Nano 已进当日时间线，搜索实测确认须下载 DMG 或
+        # Homebrew 安装；离线验过全库 9693 条，标题含 menu bar 共
+        # 21 条，全是桌面应用，0 误伤；域名门同步封
+        # hefeicoder.github.io）
+        r"\bmenu\s*bar\b",
         r"\b\w+\s+desktop\b",
         r"\bapp\s+store\b",
         r"\bgoogle\s+play\b",
