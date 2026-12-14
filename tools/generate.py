@@ -3789,6 +3789,27 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 05:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 3 条逐条实测后拦下 2 条：TwoStrangers
+    # （twostrangers.live）是匿名陌生人文字聊天站，带破冰小游戏，
+    # 属社交聊天不是工具；SVG that boots Linux
+    # （svglinux.pages.dev）是猎奇演示页，点开要往浏览器里下载
+    # 114 MB 的 SVG 才能启动极慢的 Linux 虚拟机，作者自述
+    # pointless，不是能直接用的工具
+    "https://twostrangers.live",
+    "https://svglinux.pages.dev",
+    # 2026-12-15 04:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到条目逐条实测后拦下 2 条：Māheśvara-7
+    # （huggingface.co/spaces/akulasairohit/sanskrit-nlp-leaderboard）
+    # 是静态排行榜/基准评测页，展示分词器评测结果、复现须本地跑
+    # python 脚本，网页本身没有能直接用的分词工具，本轮已混入
+    # 热点榜，只拦这一条链接、不封 huggingface.co（能直接玩的
+    # Spaces 仍可收）；Innocito（innocito.com）重生成时新到，
+    # 实测是企业数字工程服务公司站（产品工程、云与 DevOps、
+    # 质量工程等服务，约电话咨询），不是点开能用的工具
+    "https://huggingface.co/spaces/akulasairohit/sanskrit-nlp-leaderboard",
+    "https://innocito.com",
+    "https://www.innocito.com",
     # 2026-12-15 02:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 5 条逐条 browser.open 实测后拦下 2 条：Cat Home
     # Simulator（dthree.github.io/cat-home-simulator）是浏览器里

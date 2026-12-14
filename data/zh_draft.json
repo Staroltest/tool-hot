@@ -16979,6 +16979,12 @@
     "zh_oneliner": "把社交账号或旧主页链接贴进去，AI 就拼出一页带作品、服务和联系方式的个人站，拖拽就能改。",
     "zh_title": "own.page：贴个链接，AI 帮你搭个人主页"
   },
+  "https://ownbarcode.com": {
+    "en_oneliner": "Type a product code, pick a label size, and generate EAN-13, Code 128 or QR labels to download as PNG or SVG, with check digits added for you and nothing leaving your browser.",
+    "en_title": "OwnBarcode: Make Barcode Labels in Your Browser for Thermal Rolls or A4",
+    "zh_oneliner": "输入商品编码选好标签尺寸，就能生成 EAN-13、Code 128 或二维码标签并下载 PNG、SVG，校验位自动补，数据不出浏览器。",
+    "zh_title": "OwnBarcode：浏览器里做条码标签，热敏与 A4 都能排"
+  },
   "https://ox212.com/?ref=producthunt": {
     "en_oneliner": "Reads a trader's own behavior patterns, warns before the trading plan breaks, and auto-pauses and locks the account when needed to protect discipline.",
     "en_title": "OX212",
@@ -24347,6 +24353,12 @@
     "zh_oneliner": "一个实时旋转的地球仪，游戏开发者每推一次代码就亮一个点，过去一小时的动态一目了然。",
     "zh_title": "Worldspace：实时看全球游戏开发者的 GitHub 推送"
   },
+  "https://wormhole.airisk.fyi": {
+    "en_oneliner": "Create a private room, share the room number and three-word code, and two browsers connect to exchange files directly.",
+    "en_title": "Wormhole Transfer: Send Files Peer-to-Peer With a Room Number and Three Words",
+    "zh_oneliner": "建一个私人房间，把房间号和三个词的暗号发给对方，两边浏览器连上后就能直接互传文件。",
+    "zh_title": "Wormhole Transfer：用房间号加三词暗号点对点传文件"
+  },
   "https://wots.io": {
     "en_oneliner": "Name a few places you love and it finds people who share your taste, then shows their other favourites on your map in every city.",
     "en_title": "Wots: Restaurant Picks from People with Your Taste",
@@ -25606,6 +25618,12 @@
     "en_title": "Laurence",
     "zh_oneliner": "给电商品牌的广告操作系统：把广告当成数学问题来解，按利润、获客成本和市场规模自动投放，还能优化 Listing、管库存、盯竞品。",
     "zh_title": "Laurence：电商广告的操作系统"
+  },
+  "https://www.ledachat.com": {
+    "en_oneliner": "Connect your Instagram account and set a keyword: when someone comments it, the hosted tool replies and sends them a DM with your link, and you can build the automation by asking an AI agent over MCP.",
+    "en_title": "LedaChat: Turn Instagram Comments Into DMs, Set Up by AI Over MCP",
+    "zh_oneliner": "连上 Instagram 账号设好关键词，有人评论就自动公开回复并私信发链接，自动化还能让 AI 智能体经 MCP 帮你搭。",
+    "zh_title": "LedaChat：把 Instagram 评论自动变成私信，还能让 AI 经 MCP 搭建"
   },
   "https://www.ledgerformat.com": {
     "en_oneliner": "Turn a bank or credit card CSV into a QBO file in your browser: map the columns, preview every transaction, no sign-up.",
