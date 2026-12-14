@@ -3783,6 +3783,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-14 23:37 CST 轮自查补封（精确链接，不封域名）——
+    # DevBeacon（mjanssen.nl/devbeacon）browser.open 实测是 macOS
+    # 桌面应用的售卖页：下载 ZIP 拖进 Applications 安装、iOS 版
+    # 走 TestFlight，网页本身没有能直接用的工具；标题门同步加
+    # mac/macbook notch 规则（离线验过全库 9781 条，标题含
+    # mac/macbook notch 共 4 条，全是 Mac 刘海桌面应用，0 误伤，
+    # 音频 notch 工具不受影响）；本轮新到已混入热点榜
+    "https://www.mjanssen.nl/devbeacon",
+    "https://mjanssen.nl/devbeacon",
     # 2026-12-14 22:37 CST 轮自查补封（精确链接，不封域名）——
     # LaunchMori（launchmori.com）browser.open 实测为产品发布
     # 目录站（1327 个产品、按分类浏览投票），本身不提供能直接
@@ -7804,6 +7813,14 @@ _TITLE_BLOCK_RES = [
         # 21 条，全是桌面应用，0 误伤；域名门同步封
         # hefeicoder.github.io）
         r"\bmenu\s*bar\b",
+        # “Mac notch / MacBook notch”（如“from the Mac notch”）：
+        # 刘海区是 MacBook 桌面专属概念，标题带 mac/macbook notch
+        # 的都是须下载安装的桌面应用，网页工具标题里不会出现
+        # （2026-12-14 23:37 CST 轮：DevBeacon 已进热点榜，
+        # browser.open 实测为下载 ZIP 安装的 macOS 应用；离线验过
+        # 全库 9781 条，标题含 mac/macbook notch 共 4 条，全是
+        # Mac 刘海桌面应用，0 误伤，音频 notch 工具不受影响）
+        r"\b(mac|macbook)\s+notch\b",
         r"\b\w+\s+desktop\b",
         r"\bapp\s+store\b",
         r"\bgoogle\s+play\b",

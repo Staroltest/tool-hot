@@ -1751,6 +1751,12 @@
     "zh_oneliner": "在浏览器里打开的 3D 创意工作室，用 AI 生成图案、给潮牌服装做 3D 试穿效果，再导出成逼真的 campaign 大片，不用开 Photoshop。",
     "zh_title": "Atelier：为街头潮牌做的 AI 3D 创意工作室"
   },
+  "https://athanortools.com": {
+    "en_oneliner": "A bench of bioinformatics tools, from structure prediction to protein design, runnable in the browser when you are away from your own machine.",
+    "en_title": "Athanor Bio Tools: protein design and drug discovery tools online",
+    "zh_oneliner": "把结构预测、蛋白设计等一排生物信息工具搬到网页上，离开自己的电脑也能直接提交序列跑分析。",
+    "zh_title": "Athanor Bio Tools：在线跑蛋白质设计与药物发现工具"
+  },
   "https://athenaos.net": {
     "en_oneliner": "A listening AI assistant that remembers what you tell it and brings you a short morning briefing on what deserves attention today, what can wait, and what you almost forgot.",
     "en_title": "Athena Axyloris",
@@ -11657,6 +11663,12 @@
     "zh_oneliner": "给参考照片叠加可校准的方形绘图网格，照片全程只在本地浏览器里处理，帮你一格一格画准比例，还能切图、拼海报、打印网格纸。",
     "zh_title": "Grid Maker 绘图网格工具"
   },
+  "https://gripto.io": {
+    "en_oneliner": "A clean board of coin prices, market caps and 24-hour moves with no ads and no sign-up, made for a quick spot check.",
+    "en_title": "Gripto: crypto prices with no ads or accounts",
+    "zh_oneliner": "打开就是一排干净的币价、市值和 24 小时涨跌，没有广告也不用注册，适合随手瞄一眼行情。",
+    "zh_title": "Gripto：无广告免账号的加密货币价格榜"
+  },
   "https://grokvideomaker.com": {
     "en_oneliner": "Turn a one-line idea into a voiced, multi-shot AI video with cinematic 2K quality, right in the browser.",
     "en_title": "Grok Video Maker",
@@ -13456,6 +13468,12 @@
     "en_title": "Show HN: Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool)",
     "zh_oneliner": "把风险、控制措施和证据收进一个网页工作台，帮你把信息安全管理体系理清楚，还能免费开 30 天演示实例先试用。",
     "zh_title": "Keen：开源信息安全管理与合规证据引擎"
+  },
+  "https://keepmydomain.com": {
+    "en_oneliner": "Keep expiry dates, registrar, DNS, hosting and SSL for every domain in one portfolio, with staged email warnings before anything lapses.",
+    "en_title": "KeepMyDomain: watch domain expiry, DNS and SSL in one place",
+    "zh_oneliner": "把名下域名的到期日、注册商、DNS、托管和 SSL 证书放进一个清单里，快过期前分级发邮件提醒。",
+    "zh_title": "KeepMyDomain：域名到期、DNS 与 SSL 一处盯住"
   },
   "https://kerox.ai": {
     "en_oneliner": "Call Seedance, Seedream, Wan and more to generate images and videos right in your browser — no install, available on the web or via API.",
@@ -15773,6 +15791,12 @@
     "zh_oneliner": "文字生成图片，附带 50 多种免费 AI 照片滤镜，从发型试戴到像素风都能在浏览器里玩。",
     "zh_title": "Nano Banana 2：AI 图片生成与滤镜"
   },
+  "https://nanobanana3generator.com": {
+    "en_oneliner": "Generate AI images up to 8K in a web studio, with native transparent PNG cutouts and editable layers instead of post-hoc background removal.",
+    "en_title": "Nano Banana 3: 8K AI images with native transparent PNGs",
+    "zh_oneliner": "在网页工作室里生成最高 8K 的 AI 图片，直接出带透明通道的 PNG 和可编辑图层，不用再二次抠图。",
+    "zh_title": "Nano Banana 3：8K AI 生图与原生透明 PNG"
+  },
   "https://nanobanana3image.org": {
     "en_oneliner": "Turn a written prompt into a 1K image with Nano Banana 3, in square, portrait or wide format, and download it when you like the preview.",
     "en_title": "Nano Banana 3 AI Image Generator",
@@ -16865,6 +16889,12 @@
     "zh_oneliner": "一个虚拟咖啡馆，点对点语音加文字聊天，坐下来就能和附近的人聊起来。",
     "zh_title": "P2P Café 点对点语音聊天室"
   },
+  "https://p3dk.com": {
+    "en_oneliner": "Drop an STL or other mesh into the browser to repair it, run booleans and lattices, add supports and slice to G-code without installing anything.",
+    "en_title": "P3dK: a 3D-printing workbench that runs in the browser",
+    "zh_oneliner": "把 STL 等模型拖进浏览器就能修网格、做布尔和晶格、加支撑并切片出 G-code，全程不用装软件。",
+    "zh_title": "P3dK：浏览器里的 3D 打印工作台"
+  },
   "https://p7mapri.zinobits.com": {
     "en_oneliner": "Open signed .p7m files in your browser, free.",
     "en_title": "P7mapri: Open .p7m Files Online",
@@ -17668,6 +17698,12 @@
     "en_title": "Ploid",
     "zh_oneliner": "覆盖 20 亿人的实时人物索引，给 AI 智能体用的检索与补全数据层，描述一下要找谁就能拿到一份有据可查的人物清单。",
     "zh_title": "Ploid：20 亿人的实时人物索引"
+  },
+  "https://plrs.sh/inbox": {
+    "en_oneliner": "Every question your coding agents throw back lands in one inbox with its context, so you can answer them in place instead of hunting across sessions.",
+    "en_title": "Polaris Inbox: a decisions inbox for coding agents",
+    "zh_oneliner": "多个编码智能体抛回来的问题都汇到一个收件箱里，带着上下文逐条答复，不用在各个会话间来回找。",
+    "zh_title": "Polaris Inbox：编码智能体的待决事项收件箱"
   },
   "https://pluckett.com": {
     "en_oneliner": "A one-minute check shows what your child can already handle, then one real-life challenge a week helps them take on a little more responsibility.",
@@ -20794,6 +20830,12 @@
     "en_title": "strategoga: Unofficial Stratego Guide",
     "zh_oneliner": "独立的 Stratego 非官方攻略站，带本地段位遭遇模拟器，帮你研究打法，声明与官方无关。",
     "zh_title": "strategoga：Stratego 非官方攻略站"
+  },
+  "https://stream-squad.com/movie-night": {
+    "en_oneliner": "Send the link to your group and everyone swipes through the same shortlist; the title you all want is tonight's pick, no account or app needed.",
+    "en_title": "Stream Squad: swipe with friends to pick tonight's movie",
+    "zh_oneliner": "把链接发给同伴，各自在同一批片单上左右滑，都点想看的那部就是今晚的片，免注册免装应用。",
+    "zh_title": "Stream Squad：和朋友一起滑选今晚看的电影"
   },
   "https://stripo.email/stripo-email-widgets/?ref=producthunt": {
     "en_oneliner": "A gallery of ready-made interactive email blocks for the Stripo editor — drag one in, describe changes in plain words, no coding needed.",
