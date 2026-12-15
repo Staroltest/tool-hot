@@ -3852,6 +3852,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 15:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 28 条逐条核查后拦下 2 条：Talemiro（talemiro.com）
+    # 是土耳其小商家 WhatsApp 助手，任务/报价/预约都在 WhatsApp
+    # 对话里完成，网页只是介绍与开通入口，点开没有能在浏览器里
+    # 直接用的工具；Naizi（naizi.online）是俄语学生语音 AI 家教，
+    # 首页只有介绍与“获取邀请”，点开用不了工具本身。离线验过
+    # 全库，两域名各仅命中本条，0 误伤。同轮 TalePie（免费生成
+    # 个性化故事书封面）、FruClip（AI 短视频生成器）、EcomPilot
+    # （可试用的在线店铺自动化服务）保留
+    "https://talemiro.com",
+    "https://www.talemiro.com",
+    "https://naizi.online",
+    "https://www.naizi.online",
     # 2026-12-15 09:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 3 条逐条核查后拦下 1 条：Jopa
     # （vovala14.github.io/Jopa）自述是 ComfyUI 的前端，页面
