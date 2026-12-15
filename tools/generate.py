@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 02:07 CST 轮新到自查补封（探查实测确认）：
+    # Forever Vent（forevervent.com，MakerHunt 新到）是凤凰城
+    # 本地风管/烘干机排气管清洁服务落地页，只有预约与报价，
+    # 没有点开就能用的浏览器工具，本轮混入热点榜第 2 位。
+    # 同轮另一新到 Desi Machines 为工程机械比价/参数对比
+    # 工具，保留并补翻译
+    "forevervent.com",
     # 2026-12-15 每日流量轮新到自查补封（curl 实测确认）：
     # Infotronicx（infotronicx.com，MakerHunt 新到）是印度
     # 企业软件公司官网，卖 RFID/IoT/ERP/CMMS 等企业系统、
