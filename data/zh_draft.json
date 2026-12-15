@@ -9527,6 +9527,12 @@
     "zh_oneliner": "免费生成隐形文字和空白字符，复制了就能用。",
     "zh_title": "隐形空白字符生成器"
   },
+  "https://estockes.com/rules/scoreboard": {
+    "en_oneliner": "49 popular trading rules backtested across 30 US stocks and ETFs over ten years after costs, ranked against simply holding — and you can run your own test for free.",
+    "en_title": "estockes: 49 trading rules backtested over 10 years",
+    "zh_oneliner": "把 49 条热门交易规则放到 30 只美股与 ETF 上回测十年并计入成本，逐条看它跑赢还是跑输简单持有，还能免费自己跑一轮测试。",
+    "zh_title": "estockes：49 条交易规则跑满 10 年的记分牌"
+  },
   "https://esxpress.org": {
     "en_oneliner": "Convert PDF or XML estimates into Xactimate-ready ESX files, no manual retyping needed.",
     "en_title": "ESXPress",
@@ -17477,6 +17483,12 @@
     "zh_oneliner": "粘贴 YouTube、TikTok 或 Instagram 视频链接，几秒钟拿到干净的文字稿，还能一键复制或下载 TXT、SRT，基础功能免费免注册。",
     "zh_title": "PasteQuill：视频转文字稿"
   },
+  "https://pastlas.com": {
+    "en_oneliner": "Drag through the years to watch borders, rulers and wars change, with six regions side by side on one timeline — free, no account, and CC BY 4.0 vector maps to export.",
+    "en_title": "Pastlas: Interactive world history atlas from 3000 BCE to today",
+    "zh_oneliner": "拖动年份就能看全球疆界、统治者与战争如何变迁，六大区域共用一条时间轴并排对照，免费免账号，还能导出 CC BY 4.0 的矢量地图。",
+    "zh_title": "Pastlas：公元前 3000 年至今的世界历史地图"
+  },
   "https://patchkit.app": {
     "en_oneliner": "Free checks for your domain's SPF, DKIM and DMARC records, explaining what's wrong and how to fix it, plus DMARC report monitoring to catch impersonators.",
     "en_title": "Show HN: Patchkit – Free DMARC/SPF/DKIM tools and report monitoring",
@@ -24490,6 +24502,12 @@
     "en_title": "RouterOS – Wayback Machine",
     "zh_oneliner": "有人把自家路由器管理页面 192.168.1.1 的存档快照发上了 Hacker News，页面内容正是 RouterOS 的界面。",
     "zh_title": "RouterOS，来自 Wayback Machine 的存档快照"
+  },
+  "https://web8.io": {
+    "en_oneliner": "Build a one-page site visually right in the browser — the free version needs no signup and keeps data locally, then exports the HTML, CSS and JS to host anywhere without platform lock-in.",
+    "en_title": "Web8: No-code website builder with code export, no account needed",
+    "zh_oneliner": "打开就能可视化搭单页网站，免费版不用注册、数据存在浏览器本地，搭好可把 HTML、CSS 和 JS 一并导出，拿去任意主机托管，不被平台绑住。",
+    "zh_title": "Web8：免账号无代码建站，成品可导出代码"
   },
   "https://webhosting.today/market-insights": {
     "en_oneliner": "A live leaderboard mapping 438 million domains to their hosting providers, filterable by country to see rankings and migrations.",

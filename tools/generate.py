@@ -3874,6 +3874,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 23:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 6 条逐条实测后拦下 3 条：Mango
+    # （mango.keivalya.com）是开源机器人设计智能体框架，须在本地
+    # 配 Claude Code/Codex 等编码 CLI 运行，网页只有产品图与
+    # 一句口号，点开没有能在浏览器里直接用的工具；Sacredline
+    # （lucaritivoi.github.io/sacredline）须在本地仓库里跑
+    # npx sacredline 才生成 Git 历史时间线，网页本身只是演示
+    # 空壳；Stampd（stampdhq.com）是 Slack 审批机器人，须点
+    # Add to Slack 安装到工作区才能用，网页只是介绍页。离线验
+    # 过全库 9772 条，三域名各仅命中本条，0 误伤。同轮 Web8
+    # （免账号无代码建站并导出代码）、Pastlas（公元前 3000 年
+    # 至今的交互历史地图）、estockes 交易规则记分牌（可自跑
+    # 回测）实测为可直接用的网页工具，保留并补翻译
+    "https://mango.keivalya.com",
+    "https://www.mango.keivalya.com",
+    "https://lucaritivoi.github.io/sacredline",
+    "https://www.stampdhq.com",
+    "https://stampdhq.com",
     # 2026-12-15 22:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 6 条逐条实测后拦下 4 条：Epotli（epotli.com）是
     # 3–8 岁儿童教育游戏合集、Lasso（lasso.earth）是每日地图
