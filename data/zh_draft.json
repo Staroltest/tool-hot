@@ -1769,6 +1769,12 @@
     "zh_oneliner": "传一个 Gym 环境就能在 GPU 上训练 PPO、DQN 或 SAC 智能体，训完直接拿到可调用的 API。",
     "zh_title": "Vibe：上传 Gym 环境，在 GPU 上训练强化学习智能体"
   },
+  "https://astraeyelabs.io": {
+    "en_oneliner": "Pick a U.S. stock to see its 0-100 score and likely price range for the next few weeks, with every input, weight and data source shown; the first research report is free with no card required.",
+    "en_title": "AstraEye Labs: a traceable score for U.S. stocks, ETFs and crypto",
+    "zh_oneliner": "选一支美股就能看 0 到 100 的综合评分和未来几周价格区间，每项输入、权重与数据来源都摊开写明，首份研究报告免费且不用绑卡。",
+    "zh_title": "AstraEye Labs：给美股、ETF 和加密币打一个能查来历的分数"
+  },
   "https://astrodaivika.com": {
     "en_oneliner": "Explore your birth chart with classical Indian Jyotish astrology, laid out planet by planet.",
     "en_title": "AstroDaivika.com",

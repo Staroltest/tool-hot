@@ -174,6 +174,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-15 08:37 CST 轮新到自查补封（browser.open 实测
+    # 确认，本轮探查新放行 3 条，逐条核查后拦下 2 条）：
+    # AccountPVA（accountpva.com）是售卖 TikTok、Gmail 等
+    # 手机验证账号的商店，页上只有下单买账号、没有能直接用
+    # 的工具，本轮已混入热点榜第 10 位；Better Launch
+    # （betterlaunch.co）是产品发布目录站，首页罗列各家产品
+    # 供提交曝光，按“不收目录页”拦。离线验过全库 9935 条，
+    # 两域名各仅命中本条，0 误伤
+    "accountpva.com",
+    "betterlaunch.co",
     # 2026-12-15 08:07 CST 轮新到自查补封（首页实测确认，本轮
     # 探查新放行 19 条 12-08 DevHunt 旧条目 + 5 条新到，逐条核查
     # 后拦下 10 条）：Best Launch Directories
