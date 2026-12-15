@@ -3888,6 +3888,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 03:37 CST 主聊补封（精确链接，不封域名）——
+    # 本轮又被执行风险检查拦下，主聊手动生成后核查新到 4 条全拦：
+    # PlotterPal 链接落到个人项目列表页；Shaker 是声学游乐场玩具；
+    # PokeWatch 是宝可梦卡牌资讯页；lazybuild/human 是五题
+    # 人类分数测评（问卷类）
+    "https://www.grahamwahlberg.com/projects/PlotterPal/index.html",
+    "https://douglastarr.com/shaker",
+    "https://pokewatch-silk.vercel.app",
+    "https://lazybuild.xyz/human",
     # 2026-12-16 02:37 CST 主聊补封（精确链接，不封域名）——
     # 本轮被执行风险检查拦下，主聊手动生成后核查新到 4 条全拦：
     # BetterHacker 是 Hacker News 阅读器（新闻阅读不是工具）；
