@@ -3874,6 +3874,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 22:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 6 条逐条实测后拦下 4 条：Epotli（epotli.com）是
+    # 3–8 岁儿童教育游戏合集、Lasso（lasso.earth）是每日地图
+    # 套圈游戏、Guesseo（guesseo.com）是猜经典作家名言的文学
+    # 问答游戏，三条均为纯游戏；Oaza（oaza.one）是 Linux/Mac/
+    # Windows 原生桌面应用，网页提供下载试用与购买授权，点开
+    # 没有能在浏览器里直接用的工具。离线验过全库 9850 条，
+    # 四域名各仅命中本条，0 误伤。同轮 CheckedPDF（PDF/扫描件
+    # 转 Excel/Word 并逐格核验）与 Steam 积压时长计算器实测为
+    # 可直接用的网页工具，保留并补翻译
+    "https://epotli.com",
+    "https://www.epotli.com",
+    "https://lasso.earth",
+    "https://www.lasso.earth",
+    "https://guesseo.com",
+    "https://www.guesseo.com",
+    "https://oaza.one",
+    "https://www.oaza.one",
     # 2026-12-15 21:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 3 条逐条实测后全部拦下：Nonprofits by Cause
     # （data.charitysense.com/causes）是按类别浏览 223 万非营利

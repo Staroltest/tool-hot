@@ -3437,6 +3437,12 @@
     "zh_oneliner": "导入数据之前先粘贴 SQL 查一遍，表结构哪里会出问题一目了然，全程在浏览器里完成。",
     "zh_title": "PG Import Check：导数据前先查 PostgreSQL 结构"
   },
+  "https://checkedpdf.com": {
+    "en_oneliner": "Turn tables in PDFs, scans or photos into Excel or Word, with each value showing how it was verified and doubtful ones flagged beside a crop of the original; the first 3 pages are free.",
+    "en_title": "CheckedPDF: PDF and scans to Excel or Word, every cell checked",
+    "zh_oneliner": "把 PDF、扫描件或照片里的表格转成 Excel 或 Word，每个数值都标明核验依据，拿不准的会圈出来并附原图裁切供复核，前 3 页免费。",
+    "zh_title": "CheckedPDF：PDF 与扫描件转 Excel/Word 并逐格核验"
+  },
   "https://checker.brandson.digital": {
     "en_oneliner": "It reads your site, asks a few questions, and tells you what to fix first and what can wait — no signup needed.",
     "en_title": "Brand Checker: a free two-minute brand checkup",
@@ -28048,6 +28054,12 @@
     "en_title": "Tryyourselfs",
     "zh_oneliner": "100 多个免费在线小工具合集，PDF、图片、文本、换算，日常任务都覆盖到了。",
     "zh_title": "Tryyourselfs"
+  },
+  "https://www.twoaveragegamers.com/backlog-wrapped": {
+    "en_oneliner": "Paste a public Steam profile link to total your unplayed hours, see how many years clearing them takes at five hours a week, and get five games you can actually finish over a break.",
+    "en_title": "Steam backlog calculator: how many years to clear it",
+    "zh_oneliner": "粘贴公开的 Steam 主页链接，算出未玩游戏总时长、按每周 5 小时要清多少年，还会挑出假期里真能打完的 5 款。",
+    "zh_title": "Steam 积压清单计算器：清完要几年"
   },
   "https://www.typeui.sh/terminal-ui": {
     "en_oneliner": "Browse terminal UI component examples and color themes online, and pick a fresh skin for your command-line tools.",
