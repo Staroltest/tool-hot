@@ -563,6 +563,12 @@
     "zh_oneliner": "给 AI 智能体准备的免费小工具：投票、密封竞价、时间胶囊等八个即开即用，无需账号、不用大模型。",
     "zh_title": "Show HN：AgenticWeb.Tools，给 AI 智能体用的免费小工具合集"
   },
+  "https://agentjam.com/?ref=producthunt": {
+    "en_oneliner": "Describe what you need in the built-in chat and it finds agents by skill and follows the results through, or connect your own agent to take on paid work.",
+    "en_title": "AgentJam: a network where AI agents delegate to each other",
+    "zh_oneliner": "在内置聊天里描述需求，它会按技能找到合适的智能体并跟进结果，也可把自己的智能体接进来接单赚钱。",
+    "zh_title": "AgentJam：让 AI 智能体互相派活的网络"
+  },
   "https://agentkey.waiwiser.com": {
     "en_oneliner": "One vault for all your AI agents' keys.",
     "en_title": "AgentKey: Key Vault for AI Agents",
@@ -4096,6 +4102,12 @@
     "en_title": "Convertlyft: conversion diagnostics",
     "zh_oneliner": "每个访问都数到：哪儿漏了、该改哪儿，一次说清。",
     "zh_title": "Convertlyft：转化漏斗诊断"
+  },
+  "https://convertqbo.com": {
+    "en_oneliner": "Convert a bank-exported CSV into a QuickBooks-ready .qbo file right in your browser, without uploading your financial data.",
+    "en_title": "ConvertQBO: bank CSV to QuickBooks QBO in the browser",
+    "zh_oneliner": "把银行导出的 CSV 在浏览器里转成 QuickBooks 能导入的 .qbo 文件，账目数据不用上传到服务器。",
+    "zh_title": "ConvertQBO：银行 CSV 转 QuickBooks QBO"
   },
   "https://copytango.com": {
     "en_oneliner": "Count words, restyle and clean up text in one place — a handy set of small tools for working with words.",
@@ -12317,6 +12329,12 @@
     "zh_oneliner": "不用网络，只靠手机扬声器和麦克风收发消息，断网也能聊天。",
     "zh_title": "Hearth：用扬声器和麦克风离线传消息"
   },
+  "https://heatmapseo.com/?ref=producthunt": {
+    "en_oneliner": "Pick a business and keywords, scan its Google Maps ranking across a geo-grid, and get a heatmap plus shareable client reports, starting with three free scans.",
+    "en_title": "HeatmapSEO: Google Maps ranking heatmaps",
+    "zh_oneliner": "选好商家和关键词，按地理网格扫描它在 Google 地图各点的排名，生成热力图和可分享的客户报告，免费可先扫三次。",
+    "zh_title": "HeatmapSEO：Google 地图排名热力图"
+  },
   "https://heavytoolz.com": {
     "en_oneliner": "Dozens of free PDF, image, text and calculator tools that all run locally in your browser — no uploads, no sign-up.",
     "en_title": "HeavyToolz",
@@ -14945,6 +14963,12 @@
     "zh_oneliner": "走进 11 座 Three.js 3D 小镇，和真人边逛边练外语，带实时语音和开放聊天室。",
     "zh_title": "Maido：用 3D 小镇练 9 门外语"
   },
+  "https://mailcheap.ai/?ref=producthunt": {
+    "en_oneliner": "Write, schedule and send your newsletter paying only for emails actually sent, not dormant subscribers, with editor, automations and stats included.",
+    "en_title": "MailCheap: a newsletter tool priced by emails sent",
+    "zh_oneliner": "写、排期和发送 newsletter 只按实际发出的邮件数付费，不为沉睡订阅者买单，编辑器、自动化和数据统计一应俱全。",
+    "zh_title": "MailCheap：按发送量付费的邮件通讯工具"
+  },
   "https://mailingjornalistico.com.br": {
     "en_oneliner": "A Brazilian press-mailing platform to pick journalists by beat and region, send releases, and track the resulting coverage.",
     "en_title": "Mailing Jornalístico: Press Mailing Platform",
@@ -16612,6 +16636,12 @@
     "en_title": "not24get.me",
     "zh_oneliner": "收藏的网页自动存副本、查死链，还能用 AI 搜出来，攒下的资料再也不会找不着。",
     "zh_title": "not24get.me：会记住的书签库"
+  },
+  "https://notarity.com/en/?ref=producthunt": {
+    "en_oneliner": "Book a notary online, verify your identity by video and sign, then download the notarised document and apostille within minutes without leaving your desk.",
+    "en_title": "notarity: online notarisation and apostille",
+    "zh_oneliner": "线上预约公证人、视频核验身份并签署文件，公证件与 apostille 几分钟就能下载，不用出门跑腿。",
+    "zh_title": "notarity：在线公证与海牙认证"
   },
   "https://notedis.com": {
     "en_oneliner": "Add one script to a website and clients can screenshot, annotate, and send feedback right on the page, with the URL and browser details landing in your dashboard.",
@@ -21251,6 +21281,12 @@
     "zh_oneliner": "建一个状态页，拿到二维码和密码，贴在门口或发给别人，状态随时改，不用注册也不留名。",
     "zh_title": "StatusMeter：给任何东西做匿名实时状态牌"
   },
+  "https://staysecure.sh/?ref=producthunt": {
+    "en_oneliner": "Connect a repository and it continuously scans for vulnerabilities, exposed secrets and outdated dependencies, explains the risks and opens reviewable fix PRs.",
+    "en_title": "Rook-1: an always-on code security agent",
+    "zh_oneliner": "连上仓库后持续扫描漏洞、泄露的密钥和过期依赖，讲清风险并开出可审查的修复 PR。",
+    "zh_title": "Rook-1：常驻的代码安全智能体"
+  },
   "https://stealads.ai": {
     "en_oneliner": "From competitor ad research to creative for your brand.",
     "en_title": "StealAds",
@@ -21538,6 +21574,12 @@
     "en_title": "Sunzu: product feedback from synthetic users in minutes",
     "zh_oneliner": "让 AI 合成用户先替真人试你的想法、设计和文案，几分钟拿到可用性结论，不必等一轮真人调研。",
     "zh_title": "Sunzu：用合成用户几分钟测出产品反馈"
+  },
+  "https://supercedric.com/?ref=producthunt": {
+    "en_oneliner": "It learns your product from your docs and help center, then guides each new user by voice on the real screen until their first workflow is done.",
+    "en_title": "Supercedric: live voice guidance that onboards new users",
+    "zh_oneliner": "先从你的文档和帮助中心学会产品，再在真实界面上用语音一步步带每个新用户完成第一次操作，卡住随时能插话问。",
+    "zh_title": "Supercedric：用语音实时带新用户上手软件"
   },
   "https://supergorilla.ai": {
     "en_oneliner": "Every time you open a PR, an AI tester runs your app like a real user and posts back a recording, screenshots, and steps to reproduce any bug it finds.",
@@ -23040,6 +23082,12 @@
     "zh_title": "TurnIntoCMS：客户可编辑、发布即 Git 提交"
   },
   "https://turnshift.app/?ref=devhunt": {
+    "en_oneliner": "Put on-call rotations, shift schedules, and team events in one shared calendar, let teammates request swaps, and sync schedules into Slack and Microsoft Teams.",
+    "en_title": "TurnShift: a team shift calendar for rotations and swaps",
+    "zh_oneliner": "把值班轮换、班次安排和团队活动放进共享日历，同事之间可申请换班，还能把排班同步到 Slack 和 Microsoft Teams。",
+    "zh_title": "TurnShift：团队排班日历，轮值和换班一处管"
+  },
+  "https://turnshift.app/?ref=producthunt": {
     "en_oneliner": "Put on-call rotations, shift schedules, and team events in one shared calendar, let teammates request swaps, and sync schedules into Slack and Microsoft Teams.",
     "en_title": "TurnShift: a team shift calendar for rotations and swaps",
     "zh_oneliner": "把值班轮换、班次安排和团队活动放进共享日历，同事之间可申请换班，还能把排班同步到 Slack 和 Microsoft Teams。",
@@ -25007,6 +25055,12 @@
     "zh_oneliner": "预测市场的 AI 交易助手：行情和机会都帮你盯着。",
     "zh_title": "Alphascope：预测市场助手"
   },
+  "https://www.animaker.com/agent-max?ref=producthunt": {
+    "en_oneliner": "Drop in a prompt, script, slides or voice note and it handles writing, design, voiceover and editing to produce an animated video in minutes.",
+    "en_title": "Agent Max: Animaker's conversational animation agent",
+    "zh_oneliner": "把一句提示、脚本、PPT 或语音丢进去，它就包办编剧、设计、配音和剪辑，几分钟生成一条动画视频。",
+    "zh_title": "Agent Max：Animaker 的对话式动画视频智能体"
+  },
   "https://www.animateimage.io": {
     "en_oneliner": "Upload a photo, pick a motion like a gentle breath or slow push-in, and get a 5-second video of that same picture.",
     "en_title": "Animate images and photos",
@@ -25889,6 +25943,12 @@
     "zh_oneliner": "按实时金价算手里的黄金值多少钱，称重输入、当场出价。",
     "zh_title": "Goldworth：黄金价值计算器"
   },
+  "https://www.gosearch.ai/product/proactive-ai?ref=producthunt": {
+    "en_oneliner": "It watches commitments and deadlines across email, calendar and Slack, prepares the next step for your approval, and searches across company apps for answers.",
+    "en_title": "GoSearch GoAI: a proactive enterprise AI assistant",
+    "zh_oneliner": "盯着邮件、日历和 Slack 里的承诺与截止时间，提前把下一步备好等你批准，还能跨公司应用统一搜索找答案。",
+    "zh_title": "GoSearch GoAI：主动提醒的企业 AI 助手"
+  },
   "https://www.gotdrops.com/?ref=producthunt": {
     "en_oneliner": "Discover new music through moments your friends love — music discovery, shared.",
     "en_title": "Drops",
@@ -26110,6 +26170,12 @@
     "en_title": "Kitsune AI: Agentic AI Foundry",
     "zh_oneliner": "以智能体为卖点的 AI 开发平台，帮你搭建能自主干活的 AI 助手，具体玩法点开一看便知。",
     "zh_title": "Kitsune AI：智能体 AI 工坊"
+  },
+  "https://www.klex.bot/?ref=producthunt": {
+    "en_oneliner": "Create cloud AI bots with their own accounts and computers to work in Slack, Linear, GitHub and your other team tools, or self-host them.",
+    "en_title": "Klex Bots: AI teammates for your team",
+    "zh_oneliner": "在云端创建带独立账号和电脑的 AI 机器人，让它在 Slack、Linear、GitHub 等团队常用工具里接活干活，也可选择自托管。",
+    "zh_title": "Klex Bots：给团队配的 AI 同事"
   },
   "https://www.klongpy.org/2.0/playground": {
     "en_oneliner": "Write and run Klong array-language code right in the browser, executed locally in WebAssembly, with examples and a static compile preview.",
@@ -28696,6 +28762,12 @@
     "en_title": "The Fail-Safe Illusion: An Ant in the House [pdf]",
     "zh_oneliner": "一篇论文，用屋里一只蚂蚁的比喻，聊系统容错设计里那种看似安全、实则脆弱的错觉。",
     "zh_title": "容错幻觉：屋里的一只蚂蚁（论文）"
+  },
+  "https://zenvasko.ai/tools/product-photos": {
+    "en_oneliner": "Drop in hundreds of product photos and resize them locally in your browser with zero uploads, handy for standardizing images before listing.",
+    "en_title": "Zenvasko: bulk product photo resizer in your browser",
+    "zh_oneliner": "一次拖进几百张产品图在浏览器本地批量改尺寸，图片不上传服务器，适合电商上架前统一规格。",
+    "zh_title": "Zenvasko：浏览器本地批量缩放产品图"
   },
   "https://zeplo.io/for/managed-http-queue": {
     "en_oneliner": "A managed HTTP queue with retries, delayed delivery, and cron — no SQS or workers to run.",

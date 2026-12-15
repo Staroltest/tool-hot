@@ -174,6 +174,28 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-15 16:07 CST 轮新到自查补封（browser.open 实测
+    # 确认，本轮探查新放行 8 条 Product Hunt 条目，逐条核查后
+    # 拦下 2 条）：Karpo Land（karpo.land）是 AI 智能体的社交
+    # 协作网络，页面明示 API only、no browser，人点开没有能
+    # 直接用的浏览器工具；SciSpace API（platform.scispace.com）
+    # 是纯 API 平台，靠 API key 调用检索与生成报告，页上没有
+    # 浏览器工具界面（只封 platform 子域，不封 scispace.com
+    # 主站）。离线验过全库 9986 条，两域名各仅命中本条，
+    # 0 误伤。同轮其余 6 条（Klex Bots 云端 AI 同事、
+    # TurnShift 团队排班、Agent Max 动画生成、notarity 在线
+    # 公证、Rook-1 代码安全扫描、AgentJam 智能体内置聊天派活）
+    # 均为可直接用的网页工具，保留并补翻译
+    "karpo.land",
+    "platform.scispace.com",
+    # 同轮第二次生成探查又放行 5 条，逐条核查后另拦 1 条：
+    # Aglit AI（aglit.ai）自述在 Mac 和 Windows 上用 CLI 跑
+    # AI 智能体，须在本地设备安装运行，不是点开就能用的
+    # 浏览器工具。离线验过全库，该域名仅命中本条，0 误伤。
+    # 同轮其余 4 条（Supercedric 语音引导上手、MailCheap
+    # 邮件通讯、HeatmapSEO 地图排名热力图、GoSearch 企业
+    # 搜索助手）均为可直接用的网页工具，保留并补翻译
+    "aglit.ai",
     # 2026-12-15 08:37 CST 轮新到自查补封（browser.open 实测
     # 确认，本轮探查新放行 3 条，逐条核查后拦下 2 条）：
     # AccountPVA（accountpva.com）是售卖 TikTok、Gmail 等
