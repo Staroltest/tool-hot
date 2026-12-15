@@ -15545,6 +15545,12 @@
     "zh_oneliner": "在 3D 里定制金属车库，边改边看英国市场的参考报价。",
     "zh_title": "Garage Studio UK：金属车库 3D 配置器"
   },
+  "https://metaout.com": {
+    "en_oneliner": "Drop photos, videos or PDFs into your browser to losslessly strip EXIF, GPS, C2PA and AI-prompt metadata — nothing is uploaded and nothing gets re-compressed.",
+    "en_title": "MetaOut: zero-upload, lossless metadata stripper",
+    "zh_oneliner": "把照片、视频或 PDF 拖进浏览器，就能无损抹掉 EXIF、GPS、C2PA 与 AI 提示词等元数据，文件不上传、画质不重压。",
+    "zh_title": "MetaOut：零上传无损清除文件元数据"
+  },
   "https://metarinseai.com": {
     "en_oneliner": "Strip EXIF, GPS, C2PA and AI tags from your photos for free, right in your browser — everything runs locally and files are never uploaded.",
     "en_title": "MetaRinse AI",
