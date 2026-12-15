@@ -3852,6 +3852,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 15:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 11 条逐条核查后拦下 1 条：RituStudio（rituart.com）
+    # 是凤凰城画家的工作室与画廊站，展示、售卖抽象画作并介绍
+    # 书籍播客，点开没有能在浏览器里直接用的工具，按画廊/商店
+    # 拦，已混入本轮热点榜。离线口径：该域名仅本条，0 误伤。
+    # 同轮其余 10 条（NEET 录取预测、球场预订、预约管理、CMA
+    # 刷题、孟加拉历、在线计数器、爱情故事动画生成、字体搭配、
+    # 追踪 ID 反查、Shopify 毛利检查）均为可直接用的网页工具，
+    # 保留并补翻译
+    "https://rituart.com",
+    "https://www.rituart.com",
     # 2026-12-15 15:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 28 条逐条核查后拦下 2 条：Talemiro（talemiro.com）
     # 是土耳其小商家 WhatsApp 助手，任务/报价/预约都在 WhatsApp
