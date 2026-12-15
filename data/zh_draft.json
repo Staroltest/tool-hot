@@ -21713,6 +21713,12 @@
     "zh_oneliner": "免费对比两人的完整星盘，逐项分析相位与宫位，给出 0 到 100 的配对分数。",
     "zh_title": "SynastryScore：免费合盘配对打分"
   },
+  "https://syncdate.app": {
+    "en_oneliner": "Sync your Google, Outlook, iCloud and other calendars across companies so a meeting booked in one blocks the time in the rest — no more double bookings.",
+    "en_title": "SYNCDATE: Sync Calendars Across Companies to Stop Double Bookings",
+    "zh_oneliner": "把你在不同公司的 Google、Outlook、iCloud 等日历互相同步，一处约了会，其他日历自动占位，再也不会被重复预订撞期。",
+    "zh_title": "SYNCDATE：跨公司日历同步，杜绝撞期"
+  },
   "https://syntax.energy/gridfall": {
     "en_oneliner": "Run a country's power grid in your browser, balancing supply and demand within line limits to avoid cascading blackouts.",
     "en_title": "Gridfall: national power grid simulator",
