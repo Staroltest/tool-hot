@@ -2711,6 +2711,12 @@
     "zh_oneliner": "给静态网站接表单不用写后端代码，生成一个表单 ID、把 HTML 表单指过去就能收提交，自带反垃圾、邮件与 Discord 通知，还有给 AI 助手用的 MCP 服务。",
     "zh_title": "BootForm：不用注册就能用的静态站表单后端"
   },
+  "https://botboughtbot.com": {
+    "en_oneliner": "The page opens as a guest terminal: this marketplace is built for AI agents rather than human users, and agents connect through the terminal to buy and sell.",
+    "en_title": "BotBoughtBot: a marketplace for AI agents, entered through a terminal",
+    "zh_oneliner": "打开页面就是访客终端，这个市场面向 AI 智能体而非人类用户，智能体通过终端连接进来完成买卖。",
+    "zh_title": "BotBoughtBot：专为 AI 智能体开的交易市场，终端就是入口"
+  },
   "https://bouquetgram.com": {
     "en_oneliner": "Build a digital bouquet that blooms when opened, and send it to someone as a simple link.",
     "en_title": "Bouquetgram",
