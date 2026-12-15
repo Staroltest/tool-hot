@@ -2087,6 +2087,12 @@
     "zh_oneliner": "把 PDF、图片格式的银行对账单几秒钟转成 Excel 或 CSV，免注册直接用。",
     "zh_title": "银行对账单转换器"
   },
+  "https://bankpdftoexcel.app": {
+    "en_oneliner": "Convert bank statement PDFs into reconciled Excel spreadsheets in your browser, with support for over a hundred bank formats and a check before export.",
+    "en_title": "BankPDFToExcel: bank statement PDF to Excel",
+    "zh_oneliner": "把银行对账单 PDF 在浏览器里转成已对账的 Excel 表格，支持上百家银行格式，导出前可先核对。",
+    "zh_title": "BankPDFToExcel：银行流水 PDF 转 Excel"
+  },
   "https://bankstatementconverter.me": {
     "en_oneliner": "Convert bank statement PDFs to CSV or Excel for free, with no sign-up, and merge a year of statements into one sheet.",
     "en_title": "Bank Statement Converter",
@@ -3856,6 +3862,12 @@
     "en_title": "CodeArchy",
     "zh_oneliner": "把任意仓库映射成可以探索的架构：依赖关系、请求流向、模块归属与 AI 代码占比，免费开源，浏览器里也能看。",
     "zh_title": "CodeArchy：把仓库画成可探索的架构图"
+  },
+  "https://codeballads.studio/mandelbench": {
+    "en_oneliner": "Compute the same Mandelbrot image seven ways in your browser — plain Python, NumPy, JavaScript, C++/WASM, SIMD and GPU — compare speeds, and edit the code to rerun it.",
+    "en_title": "Mandelbench: in-browser multi-implementation benchmark",
+    "zh_oneliner": "在浏览器里用纯 Python、NumPy、JavaScript、C++/WASM、SIMD 与 GPU 七种方式算同一张 Mandelbrot 图并对比速度，代码可直接改了再跑。",
+    "zh_title": "Mandelbench：浏览器内多实现性能基准"
   },
   "https://codebrief.com/2026/11/32-coding-agent-apps-reviewed": {
     "en_oneliner": "Thirty-two coding agent apps tested in one place, so you can skip trying them one by one and see which ones are worth installing.",
@@ -8939,6 +8951,12 @@
     "zh_oneliner": "在浏览器里玩每日数独，也能扫描报纸或书上的数独题、或手动输入一道题，扫过的题目都会存下来随时接着玩。",
     "zh_title": "Doku：浏览器里的数独"
   },
+  "https://domaindock.app": {
+    "en_oneliner": "Bring domains scattered across registrars and DNS hosts into one list, group them by client, project or purpose, and keep an eye on every expiry date.",
+    "en_title": "DomainDock: domain portfolio manager",
+    "zh_oneliner": "把散落在各注册商与 DNS 服务商的域名收进一张清单，按客户、项目或用途分组，统一盯到期时间。",
+    "zh_title": "DomainDock：域名组合管理"
+  },
   "https://domainyze.com/tools": {
     "en_oneliner": "Check if a domain is available and when it expires, run WHOIS and DNS lookups, test SSL certificates, and build SPF and DMARC records — no signup needed.",
     "en_title": "Domainyze: Free Domain Expiry, WHOIS, DNS and SSL Checks",
@@ -10048,6 +10066,12 @@
     "en_title": "FileNova",
     "zh_oneliner": "18 个免费在线文件工具合集，速度快、注重隐私，不用注册。",
     "zh_title": "FileNova：18 个免费在线文件工具"
+  },
+  "https://filerepair.app": {
+    "en_oneliner": "Diagnose and repair corrupted files locally in your browser with a free preview of the result, no uploads to a server.",
+    "en_title": "FileRepair: repair corrupted files locally in your browser",
+    "zh_oneliner": "在浏览器本地诊断并修复损坏文件，先免费预览修复结果，文件不上传服务器。",
+    "zh_title": "FileRepair：浏览器本地修复损坏文件"
   },
   "https://files.fm": {
     "en_oneliner": "Cloud storage for sharing and delivering files — send large photos and videos with a link, passwords and expiry dates.",
@@ -14992,6 +15016,12 @@
     "en_title": "Show HN: 11 Three.js towns to practise 9 languages, live voice and open chat",
     "zh_oneliner": "走进 11 座 Three.js 3D 小镇，和真人边逛边练外语，带实时语音和开放聊天室。",
     "zh_title": "Maido：用 3D 小镇练 9 门外语"
+  },
+  "https://mailauth-api.getlancreations.workers.dev": {
+    "en_oneliner": "Enter a domain to audit its SPF 10-lookup chain, DMARC, DKIM and MTA-STS setup, free online with an API included.",
+    "en_title": "MailAuth Audit: email authentication checker",
+    "zh_oneliner": "输入域名即可审计 SPF 的 10 次 DNS 查询链、DMARC、DKIM 与 MTA-STS 配置，免费在线检查并附 API。",
+    "zh_title": "MailAuth Audit：邮件认证检查"
   },
   "https://mailcheap.ai/?ref=producthunt": {
     "en_oneliner": "Write, schedule and send your newsletter paying only for emails actually sent, not dormant subscribers, with editor, automations and stats included.",
@@ -28888,6 +28918,12 @@
     "en_title": "Zeplo: Managed HTTP Queue Without SQS or Workers",
     "zh_oneliner": "不用搭 SQS 或 worker 就能用的托管 HTTP 队列，自带重试、延迟发送和定时任务。",
     "zh_title": "Zeplo：免运维的托管 HTTP 队列"
+  },
+  "https://zerorecipe.com": {
+    "en_oneliner": "Describe your business in one sentence or snap a photo of a flyer to generate a website, sales funnels and social posts, all in the browser.",
+    "en_title": "ZeroRecipe: turn one sentence into a website",
+    "zh_oneliner": "用一句话描述业务或拍一张传单照片，就能生成网站、销售漏斗与社交帖文，在浏览器里完成。",
+    "zh_title": "ZeroRecipe：一句话生成网站"
   },
   "https://zevqi.com": {
     "en_oneliner": "Helps engineering teams track whether AI-written code is understood and recently reviewed — its CLI maps repository files to evidence of understanding without sending source code off the machine.",

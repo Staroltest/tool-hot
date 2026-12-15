@@ -7816,6 +7816,15 @@ BLOCKED_URLS = {
     # 才是工具，只拦这一条报告页链接，不封整个域名
     "https://sharednight.com/labs/sleep-sound-measurements",
     "https://www.sharednight.com/labs/sleep-sound-measurements",
+    # 2026-12-16 01:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 8 条逐条实测后拦下 2 条：Antar 注解聆听
+    # （tamersalama.github.io/annotated-listening/antar）是与乐谱
+    # 同步的古典音乐聆听导赏内容页，不是能直接用的工具；
+    # Neurigami（vgnsh.xyz/neurigami）是输入句子点亮 AI 神经元
+    # 并收集占有的游戏化玩具，属纯游戏。离线验过全库，两条
+    # 链接各仅命中本条，0 误伤
+    "https://tamersalama.github.io/annotated-listening/antar",
+    "https://vgnsh.xyz/neurigami",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
