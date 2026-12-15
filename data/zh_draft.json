@@ -8765,6 +8765,12 @@
     "zh_oneliner": "一句话描述系统或敲一行文字，就能画出手绘风架构图、流程图和速查表，浏览器里免费就能用。",
     "zh_title": "Diagramly 2.0：免费手绘风图表制作器"
   },
+  "https://dialectio.org/en": {
+    "en_oneliner": "Pick a word on the map and compare how languages and dialects say it in different places — a slow, curious browse for language lovers.",
+    "en_title": "Dialectio: See How the Same Word Changes Across Languages and Dialects",
+    "zh_oneliner": "在地图上点选词语，对照各地语言和方言的说法，适合对语言差异好奇的人慢慢逛。",
+    "zh_title": "Dialectio：看同一个词在不同语言与方言里怎么变"
+  },
   "https://dialectlayer.com/?ref=producthunt": {
     "en_oneliner": "Describe what a camera should observe and get a live API your software and agents can use — nothing to train.",
     "en_title": "Dialect",
@@ -20069,6 +20075,12 @@
     "zh_oneliner": "按春夏秋冬 12 种季节色型整理好的配色方案，每个颜色都给 HEX 值，点一下就能复制走。",
     "zh_title": "Seasonal Color Palette：12 类季节色型的可复制色卡"
   },
+  "https://seatingchartplan.com": {
+    "en_oneliner": "Import a guest-list CSV to arrange tables and export a high-resolution vector seating chart, skipping manual drag-and-drop layout during wedding planning.",
+    "en_title": "SeatingChartPlan: 300-DPI Vector Wedding Seating Charts from CSV",
+    "zh_oneliner": "导入宾客名单 CSV 就能排桌位并导出高清矢量座位图，婚礼筹备时省去手工拖拽排版。",
+    "zh_title": "SeatingChartPlan：用 CSV 生成 300 DPI 矢量婚礼座位图"
+  },
   "https://seatlayer.io/?ref=smollaunch": {
     "en_oneliner": "3D seating-chart software with reserved-seat ticketing — buyers preview the view before they book.",
     "en_title": "SeatLayer: 3D seating charts",
@@ -20308,6 +20320,12 @@
     "en_title": "San Francisco in 1906: An Immersive Walk Before the Earthquake",
     "zh_oneliner": "用键盘或触屏在 1906 年地震前的旧金山街头漫步，听缆车铃声、逛店铺、和当地人聊聊。",
     "zh_title": "1906 年的旧金山：地震前的沉浸式漫游"
+  },
+  "https://sfo.airports3d.com": {
+    "en_oneliner": "Look over the whole of SFO in your browser, follow real flights as they taxi and take off, and watch BART, Caltrain and the AirTrain moving too.",
+    "en_title": "A Live 3D Model of SFO with Real Planes and Trains",
+    "zh_oneliner": "在浏览器里俯瞰 SFO 全貌，跟着真实航班滑行起飞，还能看到 BART、Caltrain 与机场捷运的动态。",
+    "zh_title": "旧金山机场实时 3D 模型：真飞机与列车同场运行"
   },
   "https://shaberuai.com": {
     "en_oneliner": "Practice spoken English with an AI conversation partner in your browser.",
@@ -24952,6 +24970,12 @@
     "en_title": "Show HN: A live globe of the gamedev GitHub pushes",
     "zh_oneliner": "一个实时旋转的地球仪，游戏开发者每推一次代码就亮一个点，过去一小时的动态一目了然。",
     "zh_title": "Worldspace：实时看全球游戏开发者的 GitHub 推送"
+  },
+  "https://worldstatslive.com": {
+    "en_oneliner": "Global data gathered from official sources, ready to browse by country with population and other indicators ticking in real time.",
+    "en_title": "WorldStats Live: A Live Statistics Dashboard for 217 Countries",
+    "zh_oneliner": "汇集官方来源的全球数据，打开就能按国家查看实时跳动的人口与各类指标。",
+    "zh_title": "WorldStats Live：217 个国家的实时统计看板"
   },
   "https://wormhole.airisk.fyi": {
     "en_oneliner": "Create a private room, share the room number and three-word code, and two browsers connect to exchange files directly.",
