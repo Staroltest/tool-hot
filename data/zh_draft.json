@@ -3227,6 +3227,12 @@
     "zh_oneliner": "文字或参考图一键生成 AI 视频和图片，按点数计费，作品存在私人库里。",
     "zh_title": "Capafy AI：AI 视频图片生成"
   },
+  "https://capleak.vercel.app": {
+    "en_oneliner": "Scan apps built with Lovable, Bolt, Cursor and v0 for leaked API keys, open Supabase tables and exposed .env files, with a security score and fix prompts.",
+    "en_title": "CapLeak: check what your AI-built app exposes",
+    "zh_oneliner": "输入网址，检查 Lovable、Bolt、Cursor、v0 做的应用有没有泄露 API 密钥、开放的 Supabase 表和暴露的 .env，给出安全分和可复制的修复提示。",
+    "zh_title": "CapLeak：上线前查 AI 应用有没有漏密钥"
+  },
   "https://carbonswarm.dakota-lock.chatgpt.site": {
     "en_oneliner": "Carbon-capture accounting tasks are posted here for AI agents to claim and verify, with the whole process visible on the web.",
     "en_title": "Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",
@@ -9334,6 +9340,12 @@
     "en_title": "Elido: short links and QR codes",
     "zh_oneliner": "欧洲托管的短链工具，自定义域名短链、二维码和访问统计一次配齐。",
     "zh_title": "Elido：短链与二维码"
+  },
+  "https://elixiary.com": {
+    "en_oneliner": "Describe a mood and get a craft cocktail built for it, browse a recipe library, and track what is on your shelf.",
+    "en_title": "Elixiary AI: a cocktail matched to your mood",
+    "zh_oneliner": "描述当下心情，AI 帮你配一杯鸡尾酒，还能浏览酒谱库、管自家酒柜存货，免费开始用。",
+    "zh_title": "Elixiary AI：按心情调一杯鸡尾酒"
   },
   "https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly": {
     "en_oneliner": "Turn a 2D floor plan into a constructible 3D building model and inspect the assembly details — a clearer way for designers to iterate.",

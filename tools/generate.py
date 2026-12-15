@@ -3888,6 +3888,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 04:37 CST 主聊补封（精确链接，不封域名）——
+    # 本轮又被执行风险检查拦下，主聊手动生成后核查：Trolley
+    # （trolley.dantarcti.ca）是骑购物车下坡的纯游戏；Torii
+    # Defense（torii.gamercity.io）是塔防纯游戏。Elixiary 与
+    # CapLeak 实测为浏览器工具，保留补翻译
+    "https://trolley.dantarcti.ca",
+    "https://torii.gamercity.io",
     # 2026-12-16 03:37 CST 主聊补封（精确链接，不封域名）——
     # 本轮又被执行风险检查拦下，主聊手动生成后核查新到 4 条全拦：
     # PlotterPal 链接落到个人项目列表页；Shaker 是声学游乐场玩具；
