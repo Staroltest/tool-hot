@@ -4229,6 +4229,12 @@
     "zh_oneliner": "上传照片就能生成十字绣图纸，附 DMC 与 Anchor 色号对照，导出 PDF 照着绣即可。",
     "zh_title": "Cross Stitch Pattern Maker：照片转十字绣图纸"
   },
+  "https://cruiseterminalguide.com/cruise-parking-calculator": {
+    "en_oneliner": "Pick your departure port, cruise nights and party size to compare official garage parking, an off-site lot with shuttle, and round-trip rides side by side, with taxes, extra passengers and tips included.",
+    "en_title": "Cruise Terminal Guide: Official Garage or Shuttle Lot — Which Parking Actually Costs Less",
+    "zh_oneliner": "选好出发港、航行晚数和同行人数，把官方车库、外围停车场加接驳、往返打车三笔账放一起算，税费、额外乘客和小费都算进去再决定停哪。",
+    "zh_title": "Cruise Terminal Guide：邮轮停车到底停官方车库还是坐接驳车划算"
+  },
   "https://crx8.com": {
     "en_oneliner": "Unpacks a Chrome extension's CRX file into a clean ZIP online, and scans its manifest permissions to flag risky tracking behavior.",
     "en_title": "Show HN: CRX8 – Check Manifest Permissions, Unpack CRX to Zip",
