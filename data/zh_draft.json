@@ -12455,6 +12455,12 @@
     "zh_oneliner": "一分钟做一张急救卡：血型、过敏、常用药和紧急联系人全写进二维码里，扫码就能看，信息不上传到网上。",
     "zh_title": "HelpCard：免费急救二维码卡"
   },
+  "https://herculean.chat": {
+    "en_oneliner": "A task management app that uses AI for personal planning and follow-through, ready to use in the browser.",
+    "en_title": "Herculean: AI Personal Planning and Execution",
+    "zh_oneliner": "用 AI 帮你做个人规划并盯执行进度的任务管理应用，在浏览器里打开就能用。",
+    "zh_title": "Herculean：AI 个人规划与执行"
+  },
   "https://hexby.ai": {
     "en_oneliner": "Design and refine the UI of your real, coded product — connect the codebase and iterate visually with your AI coding agents.",
     "en_title": "Hexby: visual design workspace for your codebase",
@@ -16384,6 +16390,12 @@
     "en_title": "NeuronForm – Turn any place on Earth into a 3D-printable map",
     "zh_oneliner": "把真实地理数据变成可打印的 3D 地图模型：选个地点、加文字和图形，就能导出打印，或给工作室搭一个自己的定制器。",
     "zh_title": "NeuronForm：把任意地点变成可 3D 打印的地图"
+  },
+  "https://nevika.dev/demo": {
+    "en_oneliner": "Make a Spotify Wrapped-style year-in-review for your own product, laid out and previewed in the online editor.",
+    "en_title": "Nevika: Build a Spotify Wrapped for Your Product",
+    "zh_oneliner": "像 Spotify Wrapped 那样给自家产品做年度回顾，在线编辑器里直接动手排版预览。",
+    "zh_title": "Nevika：给产品做年度回顾页"
   },
   "https://new-page.me": {
     "en_oneliner": "Put your links, notes, clock and weather on a background you choose — free, no account, and everything stays in your browser.",
@@ -21340,6 +21352,12 @@
     "en_title": "SREbox: service monitoring and status pages",
     "zh_oneliner": "网站、API、服务器的监控、指标和日志收在一个工作台：看板、降噪告警、值班和对外状态页全有。",
     "zh_title": "SREbox：服务监控与状态页"
+  },
+  "https://ssh.vaultless.dev": {
+    "en_oneliner": "Connect to SSH servers right in a browser tab — a WebAssembly client with a relay that only forwards ciphertext and never holds your key.",
+    "en_title": "SSH Client in a Browser Tab",
+    "zh_oneliner": "在浏览器标签页里直接连 SSH 服务器，WebAssembly 客户端加中继转发，中继只传密文、不碰密钥。",
+    "zh_title": "浏览器标签页里的 SSH 客户端"
   },
   "https://sslboard.com/chrome-p256-check": {
     "en_oneliner": "Enter a domain and check at once whether any of its hosts will be blocked by Chrome's P-256 certificate change in March 2027.",

@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 07:07 CST 轮新到自查补封（实测确认）：
+    # Polydag（polydag.com，HN Show 新到）只有 AI 工作流
+    # 编译器营销落地页、无应用入口，点开没有能直接用的
+    # 浏览器工具；Genaul（genaul.com，HN Show 新到）是
+    # 欧洲科技职位目录站，核心是职位列表而非工具。
+    # 离线验过全库 9014 条，两域名各仅命中本条，0 误伤
+    "polydag.com",
+    "genaul.com",
     # 2026-12-16 05:07 CST 轮新到自查补封（实测确认）：
     # PromotEdge（promotedge.com，MakerHunt 新到）是印度
     # 数字营销代理公司服务站，只有营销服务介绍与咨询，
