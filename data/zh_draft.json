@@ -10907,6 +10907,12 @@
     "zh_oneliner": "免费的社媒数据分析，还能把 Instagram 评论自动转成私信互动。",
     "zh_title": "Gedi：免费社媒分析与评论转私信"
   },
+  "https://geminiwatermark-remover.org": {
+    "en_oneliner": "Drop in Gemini images and restore the real pixels under the watermark with reverse alpha blending, entirely in your browser — no uploads, no AI repainting, batches of up to 20, and sign-in only to export lossless PNGs.",
+    "en_title": "Gemini Watermark Remover: Remove Gemini watermarks locally in your browser",
+    "zh_oneliner": "把 Gemini 图片拖进来，在浏览器本地用逆向 alpha 混合还原水印下的真实像素，不上传、不靠 AI 重绘，可批量处理 20 张，导出无损 PNG 时才需登录。",
+    "zh_title": "Gemini Watermark Remover：浏览器本地去除 Gemini 水印"
+  },
   "https://gemtranscribe.com": {
     "en_oneliner": "Transcribe audio and video to text with Gemini 3.5 — speaker labels, timestamps, 85+ languages, and TXT, SRT and VTT export.",
     "en_title": "Gem Transcribe",
@@ -23129,6 +23135,12 @@
     "zh_oneliner": "在浏览器里写一句心情或小故事、选个曲风和时长，就能生成一首原创歌曲，还能自己填词、存进曲库随时回放。",
     "zh_title": "Tunemori：用一句话生成原创歌曲的个人 AI 音乐工作室"
   },
+  "https://tunerva.app": {
+    "en_oneliner": "A 90s radio rebuilt for the web: save stations and podcasts to preset keys, with an EQ, a karaoke vocals fader, a sleep timer and local weather — no account, nothing to install.",
+    "en_title": "Tunerva: A 90s clock radio rebuilt as a web app",
+    "zh_oneliner": "把 90 年代收音机做成网页版，预设键存电台与播客，带均衡器、卡拉 OK 人声推子、睡眠定时与本地天气，不用账号、不用安装。",
+    "zh_title": "Tunerva：90 年代时钟收音机，搬进浏览器"
+  },
   "https://turbo51.com/compiler-design/tpc16-turbo-pascal-compiler-written-in-turbo-pascal": {
     "en_oneliner": "A 16-bit Turbo Pascal compiler bootstrapped in Turbo Pascal itself — a treat for retro-programming fans.",
     "en_title": "Turbo Pascal Compiler Written in Turbo Pascal",
@@ -23434,6 +23446,12 @@
     "en_title": "Unive AI: AI College Admissions Assistant",
     "zh_oneliner": "在浏览器里打理整份大学申请：改文书、评 profile、匹配学校和奖学金，按个人情况排好申请路线图。",
     "zh_title": "Unive AI：AI 大学申请助手"
+  },
+  "https://universalcodemaker.com": {
+    "en_oneliner": "Generate 10 barcode and 13 QR code types locally in your browser, customize the look and lay them out as labels — nothing is uploaded, it is free with no account, and guides are included.",
+    "en_title": "Universal Code Maker: QR and barcode generators with labels and guides",
+    "zh_oneliner": "在浏览器本地生成 10 种条码与 13 种二维码，可自定义样式并排成标签，代码与摄像头画面都不上传，免费免账号，还附使用指南。",
+    "zh_title": "Universal Code Maker：二维码与条码生成器，带标签与指南"
   },
   "https://unlab.run": {
     "en_oneliner": "Boot a whole network of Linux machines in a browser tab — Alpine or Debian VMs wired together, with files staying local.",

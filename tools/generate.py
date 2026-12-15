@@ -3874,6 +3874,30 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 00:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 6 条逐条实测后拦下 4 条：Matchday '96
+    # （matchday96.surge.sh）是 Sensible World of Soccer 的网页
+    # 复刻，纯足球游戏，标题门同步加 soccer clone 规则；
+    # ELI5 bot（eli5bot.com）须安装 GitHub App 到仓库才能用，
+    # 网页只是介绍与定价页；Bright Sprouts Academy
+    # （brightsproutsacademy.com）是辅导与升学咨询机构营销站，
+    # 模拟考在需账号的门户里，首页本身不是工具；Topiki
+    # （topiki.ai）是教在本机跑本地 AI 的互动教程，真正跑模型
+    # 须按指引在自己电脑上安装 llama.cpp 与模型，网页内没有
+    # 能直接用的工具。离线验过全库 9652 条，四域名各仅命中
+    # 本条，soccer clone 只命中 Matchday '96 一条，0 误伤。
+    # 同轮 Universal Code Maker（浏览器本地生成二维码与条码、
+    # 带标签与指南）与 Tunerva（90 年代时钟收音机网页版，
+    # 电台/播客/EQ 均在浏览器里用）实测为可直接用的网页
+    # 工具，保留并补翻译
+    "https://matchday96.surge.sh",
+    "https://www.matchday96.surge.sh",
+    "https://eli5bot.com",
+    "https://www.eli5bot.com",
+    "https://brightsproutsacademy.com",
+    "https://www.brightsproutsacademy.com",
+    "https://topiki.ai",
+    "https://www.topiki.ai",
     # 2026-12-15 23:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 6 条逐条实测后拦下 3 条：Mango
     # （mango.keivalya.com）是开源机器人设计智能体框架，须在本地
@@ -8311,6 +8335,12 @@ _TITLE_BLOCK_RES = [
         # 榜；离线验过全库 9917 条，命中 2 条全是纯解谜游戏，
         # 0 误伤；链接门同步封 playdarkagents.com）
         r"\bdeduction puzzles?\b",
+        # “soccer clone”（如“Matchday '96 – Sensible World of Soccer
+        # clone for the web”）：足球游戏复刻的明确说法，纯游戏，
+        # 网页工具标题里不会出现（2026-12-16 00:37 CST 轮：
+        # Matchday '96 混入热点榜；离线验过全库 9652 条，只拦这
+        # 一条，0 误伤；链接门同步封 matchday96.surge.sh）
+        r"\bsoccer clone\b",
         # “mini-game / mini game”（如“Show HN: Borderdraw (Web
         # Mini-Game)”）：小游戏的明确说法，网页工具标题里不会出现
         # （2026-11-23 16:07 CST 轮：Borderdraw 混入当日时间线；离线验过
