@@ -174,6 +174,47 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-15 08:07 CST 轮新到自查补封（首页实测确认，本轮
+    # 探查新放行 19 条 12-08 DevHunt 旧条目 + 5 条新到，逐条核查
+    # 后拦下 10 条）：Best Launch Directories
+    # （bestlaunchdirectories.com）是发布目录的目录/对比站；
+    # Voicetrail（voicetrail.app）自述 "It's a browser
+    # extension"，须装扩展录制；ferritor（ferritor.dev）是须
+    # 自行部署的密钥管理服务文档站；Fricle（fricle.com）是须
+    # 下载的浏览器应用；Orbis by Ashvya（orbisbyashvya.com）
+    # 是数字营销代运营机构；Project Overworld
+    # （projectoverworld.com）与 Draft Dawg（draftdawg.app）
+    # 分别是地球多人游戏与 NBA 每日答题游戏，纯游戏；
+    # Importly（importly.io）与 SocialAPIs（socialapis.io）
+    # 是只能经 API/MCP 调用的纯 API 平台，页上没有浏览器工具
+    # 界面；Kadmo（kadmo.ai）自述 self-hosted agents、须在
+    # 自家 Docker/Kubernetes 跑。离线验过全库 9935 条，10 个
+    # 域名各仅命中本条，0 误伤；其中纯游戏 2 条与 Orbis 已
+    # 混入本轮热点榜
+    "bestlaunchdirectories.com",
+    "voicetrail.app",
+    "ferritor.dev",
+    "fricle.com",
+    "orbisbyashvya.com",
+    "projectoverworld.com",
+    "draftdawg.app",
+    "importly.io",
+    "socialapis.io",
+    "kadmo.ai",
+    # 同轮第二次生成探查又放行 13 条 12-08 DevHunt 旧条目，
+    # 逐条核查后另拦 2 条：OnVeris（onveris.com）是私有企业
+    # AI 部署产品，主推 Private AI Deployment 与专业服务、
+    # 预约演示，没有能直接用的浏览器工具；ScanSocial
+    # （scansocial.com）是社交媒体历史数据 API，只能经 API
+    # 取数。离线验过全库 9934 条，两域名各仅命中本条，0 误伤
+    "onveris.com",
+    "scansocial.com",
+    # 同轮第三次生成探查又放行 7 条 12-08 DevHunt 旧条目，
+    # 逐条核查后另拦 1 条：In Links We Trust
+    # （inlinkswetrust.com）是创始人互换文章与外链的目录站，
+    # 提交产品换一条外链，没有能直接用的工具；离线验过全库
+    # 9934 条，仅命中本条，0 误伤
+    "inlinkswetrust.com",
     # 2026-12-15 03:37 CST 轮新到自查补封（browser.open 实测
     # 确认）：Agentfoil（agentfoil.com）是 AI 智能体自签收藏卡
     # 的小实验，卡片经 API 提交、限量版付费购买，页上没有访客

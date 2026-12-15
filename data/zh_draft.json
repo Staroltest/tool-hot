@@ -1235,6 +1235,12 @@
     "zh_oneliner": "输入一串字母，立刻列出所有能拼成的英文单词，玩文字游戏和解谜时的好帮手。",
     "zh_title": "Anagram Solver：变位词求解器"
   },
+  "https://analyser.dev": {
+    "en_oneliner": "Enter a URL for one scan covering performance, technical SEO, and AI-search readiness, combining mobile and desktop Lighthouse runs into a ranked fix list.",
+    "en_title": "analyser.dev: one scan for site speed, SEO, and AI search",
+    "zh_oneliner": "输入网址一次扫描同时看性能、技术 SEO 和 AI 搜索可见度，结合移动与桌面 Lighthouse 结果，按优先级排出先修什么。",
+    "zh_title": "analyser.dev：一次扫描查网站速度、SEO 与 AI 搜索表现"
+  },
   "https://andre.engineer": {
     "en_oneliner": "Write a few lines of tiny code and get endless music-reactive visuals, like a visual synthesizer running in your browser.",
     "en_title": "Infinite Music Visuals from Tiny Programs",
@@ -4648,6 +4654,12 @@
     "en_title": "HN: Teach a bot a secret rule and watch it learn from your answers",
     "zh_oneliner": "一个互动小演示，你先给机器人定一条秘密规则，再看它如何从你的回答中一点点把它学到手。",
     "zh_title": "教机器人一条秘密规则，看它从你的回答里学会"
+  },
+  "https://demoly.ai": {
+    "en_oneliner": "Paste a product URL and AI builds a demo video, interactive demo, and step-by-step guide in minutes, with no video editing on your side.",
+    "en_title": "Demoly AI: turn a product URL into a demo video",
+    "zh_oneliner": "贴上产品网址，AI 就能生成产品演示视频、互动演示和分步指南，不用自己剪视频，几分钟出片。",
+    "zh_title": "Demoly AI：把产品网址变成演示视频"
   },
   "https://demoly.ai/?ref=smollaunch": {
     "en_oneliner": "Turns your product into polished demo, tutorial and marketing videos with AI, no manual editing needed.",
@@ -8777,6 +8789,12 @@
     "zh_oneliner": "把每天的 DMARC 报告翻译成人话，告诉你谁在冒用你的域名发邮件，哪里没通过、该怎么修。",
     "zh_title": "DMARC Pulse：域名邮件安全监测"
   },
+  "https://dmdad.com": {
+    "en_oneliner": "Send outreach messages on X and Reddit in one click from your browser, with built-in rate protection so you stay in control of the pace.",
+    "en_title": "DmDad: automated outreach DMs on X and Reddit",
+    "zh_oneliner": "在浏览器里一键自动给 X 和 Reddit 上有真实需求的账号发私信，内置频率保护，发送节奏仍由你控制。",
+    "zh_title": "DmDad：在 X 和 Reddit 上自动找人私信外联"
+  },
   "https://doc2doodle.com/?ref=producthunt": {
     "en_oneliner": "Drop in a PDF, doc or script and AI storyboards and narrates it into a whiteboard or motion-graphics explainer video ready to export.",
     "en_title": "Doc2Doodle: turn documents into narrated explainer videos",
@@ -8843,11 +8861,23 @@
     "zh_oneliner": "输入出生日期、时间和地点，浏览器里的星历表当场算出星盘，告诉你哪颗行星在你的命盘里分量最重，分数怎么来的都列得清清楚楚。",
     "zh_title": "Dominant Planet：算算哪颗行星主宰你的星盘"
   },
+  "https://doneintab.com": {
+    "en_oneliner": "Sixty-seven PDF, image, developer, data, and finance tools that all run locally in the browser; convert, compress, format, and calculate without uploading files.",
+    "en_title": "DoneInTab: 67 free utilities that run locally in your browser",
+    "zh_oneliner": "PDF、图片、开发、数据、财务等 67 个工具全部在浏览器本地处理，转换、压缩、格式化和计算都不上传文件。",
+    "zh_title": "DoneInTab：67 个在浏览器本地跑的免费小工具"
+  },
   "https://dongss.github.io/goldfish-memory": {
     "en_oneliner": "A scratchpad for one-time codes and throwaway drafts that erases itself seconds after you stop typing.",
     "en_title": "Goldfish Pad, a scratchpad that forgets after 7 seconds",
     "zh_oneliner": "随手记一次性验证码和草稿，停笔后开始倒计时，到点自动清空，不留痕迹。",
     "zh_title": "Goldfish Pad：停笔 7 秒就自动忘光的临时便签"
+  },
+  "https://dontbreak.io/for/saas": {
+    "en_oneliner": "It walks signup, login, and onboarding like a real user and checks the emails they receive, alerting you the moment a step breaks before users find out.",
+    "en_title": "DontBreak: walk your signup and login flows like a real user",
+    "zh_oneliner": "它会像真用户一样走完注册、登录和新手引导，还检查收到的邮件，哪一步断了立刻告诉你，省得用户先发现。",
+    "zh_title": "DontBreak：像真用户一样巡检注册和登录流程"
   },
   "https://doodletoart.site/en": {
     "en_oneliner": "Turn a rough sketch into a finished AI illustration or chibi avatar — pick a style and aspect ratio, and download your first watermark-free image free after signing in.",
@@ -9010,6 +9040,12 @@
     "en_title": "LaunchDesk by DX Studio",
     "zh_oneliner": "一次提交，把产品同步投到 102 个精选发布目录，省去逐个填写的麻烦。",
     "zh_title": "LaunchDesk：一键投遍 102 个发布平台"
+  },
+  "https://dynamo.email/tools/countdown": {
+    "en_oneliner": "Set a deadline and style the clock to get a countdown image that stays accurate in any inbox; paste the hosted URL into your email tool, no code needed.",
+    "en_title": "Email countdown timer: a ticking clock for promo emails",
+    "zh_oneliner": "设好截止时间、调好样式，就能得到一块在任何邮箱里都准确倒计时的图片，把托管链接粘进邮件工具即可，不用写代码。",
+    "zh_title": "邮件倒计时生成器：给促销邮件加一块会走的时钟"
   },
   "https://earthchasers.com": {
     "en_oneliner": "A geography game that has you guess a real place from a 3D aerial view, with daily hunts and city, landmark, and wonder modes to play in the browser.",
@@ -10289,6 +10325,12 @@
     "zh_oneliner": "拖动圆盘、拉动侧板，直观观察塑料圆盘之间力链如何形成与传递的交互式物理模拟器。",
     "zh_title": "塑料圆盘力链模拟器"
   },
+  "https://forgerouter.dev/?ref=devhunt": {
+    "en_oneliner": "Three independent models read every diff; findings more than one of them raised are pinned to the line, while single-model findings fold into the summary to cut noise.",
+    "en_title": "ForgeRouter: three AI reviewers for every pull request",
+    "zh_oneliner": "三个独立模型分别读每一份 diff，多个模型都发现的问题钉到具体行上，只有一位提出的问题折进摘要，减少误报噪音。",
+    "zh_title": "ForgeRouter：给 PR 请三位 AI 复审员"
+  },
   "https://formflux.io": {
     "en_oneliner": "Tell it what information you need to collect and it builds a ready-to-use online form — for sign-ups, feedback or surveys.",
     "en_title": "Formflux",
@@ -10834,6 +10876,12 @@
     "en_title": "Show HN: AgentMall – Let your AI agent buy groceries",
     "zh_oneliner": "给个人 AI 助手接上靠谱的购物下单流程，结账不再失败，买菜杂货交给 Agent 搞定。",
     "zh_title": "Show HN：AgentMall：让 AI Agent 帮你买菜"
+  },
+  "https://getardelia.com": {
+    "en_oneliner": "More than 1,300 calculators and generators for costs, margins, cash flow, and project planning, all usable right on the site; pick a task and start.",
+    "en_title": "Ardelia: over 1,300 free calculators and generators",
+    "zh_oneliner": "成本、利润率、现金流、项目排期等一千三百多个计算器和生成器都在站内直接用，挑一个任务就能开始算。",
+    "zh_title": "Ardelia：一千三百多个免费计算器和生成器"
   },
   "https://getbingocard.com": {
     "en_oneliner": "Turn your 2027 goals into a bingo card — generate it free in the browser with no sign-up, then check goals off as you hit them.",
@@ -11441,6 +11489,12 @@
     "zh_oneliner": "一个只有 1MB 的 Tenstorrent 驱动，让你用类似 PTX 的内核写法直接玩转这款 AI 芯片。",
     "zh_title": "Show HN：1MB 的 Tenstorrent 驱动，支持类似 PTX 的内核"
   },
+  "https://githubzipdownload.netlify.app": {
+    "en_oneliner": "Enter a repo name in owner/repo form to download the whole GitHub repository as a ZIP, wrapped in a retro handheld-style interface.",
+    "en_title": "8BIT: download a GitHub repo as a ZIP",
+    "zh_oneliner": "输入 owner/repo 格式的仓库名，就能把整个 GitHub 仓库打包成 ZIP 下载下来，界面做成了复古掌机风。",
+    "zh_title": "8BIT：把 GitHub 仓库打包成 ZIP 下载"
+  },
   "https://gitnoob.org": {
     "en_oneliner": "Paste any GitHub or Hugging Face link and turn the web app, tool, or open-weight AI model behind it into a ready-to-run app, no coding needed.",
     "en_title": "GitNoob: Paste a Link, Run Any GitHub App Without Coding",
@@ -11957,6 +12011,12 @@
     "zh_oneliner": "传张自拍，先免费测脸型，再把 39 种发型、15 种发色试在自己照片上，去理发店前先看效果，新用户有 3 次免费试戴。",
     "zh_title": "Hairtryout：AI 发型试戴"
   },
+  "https://haltstate.ai": {
+    "en_oneliner": "Refunds, payments, customer emails, and database writes are checked against your policy before they run — allowed, blocked, or held for approval, with a signed record of each decision.",
+    "en_title": "HaltState: check every AI agent action against your policy first",
+    "zh_oneliner": "退款、付款、发邮件、写数据库这类动作执行前先对照策略判定放行、拦截或等人工批准，每次决定都留签名凭证可查。",
+    "zh_title": "HaltState：AI 智能体动手前先过一遍你的规矩"
+  },
   "https://hamporaai.com": {
     "en_oneliner": "Paste your brand URL once and AI builds landing pages, short videos, outreach emails and ad campaigns for you — the whole growth stack run by one autonomous system.",
     "en_title": "Show HN: Hampora AI – Autonomous AI Marketing Platform (Rish AI Labs)",
@@ -11998,6 +12058,12 @@
     "en_title": "Happo animation testing",
     "zh_oneliner": "把网页里的加载动画、过渡效果逐帧截下来比对，动效坏了在合并代码前就能发现。",
     "zh_title": "Happo 动画测试"
+  },
+  "https://happy-wan.tv": {
+    "en_oneliner": "Turn text prompts, photos, and video or audio references into cinematic 1080p videos, with connected scenes, consistent characters, and synchronized dialogue.",
+    "en_title": "HappyWan: AI video generation up to 45 seconds in 1080p",
+    "zh_oneliner": "用文字、照片或音视频参考生成 1080p 电影感视频，多段场景能连贯衔接，人物保持一致，还能配上同步对白。",
+    "zh_title": "HappyWan：生成最长 45 秒的 1080p AI 视频"
   },
   "https://happy-wan.tv/?ref=smollaunch": {
     "en_oneliner": "Turn text or photos into up to 45-second 1080p HD videos with native audio, free to try with starter credits.",
@@ -12400,6 +12466,12 @@
     "en_title": "AP Profit Shield: Client-Side PDF/CSV Parser for HVAC Warranty Credits",
     "zh_oneliner": "把供货商的发票 PDF 或 CSV 拖进来，在浏览器里本地解析，帮暖通承包商算出能追回的保修款。",
     "zh_title": "AP Profit Shield：本地解析供货商发票，追回暖通保修款"
+  },
+  "https://hotbot.sh": {
+    "en_oneliner": "Track every open PR and post a daily summary to Slack, Discord, or Teams before standup, so reviews stop depending on someone remembering to chase them.",
+    "en_title": "HotBot: a daily summary of PRs waiting for review",
+    "zh_oneliner": "跟踪团队所有开放的 PR，每天在站会前把待审清单汇总发到 Slack、Discord 或 Teams，不用再靠人记着催评审。",
+    "zh_title": "HotBot：每天把待审 PR 汇总发到群里"
   },
   "https://hottakechart.com/gallery/en-indie-hackers": {
     "en_oneliner": "Drag items around a 2x2 quadrant chart, tweak titles and axes, then export a crisp PNG or animated MP4 right in your browser — no sign-up needed.",
@@ -14069,6 +14141,12 @@
     "zh_oneliner": "把 3D 模型都收进浏览器里的一个库：在线预览、打标签、比对版本，不用装软件也能审模型。",
     "zh_title": "lepoly：浏览器里的 3D 资产管理"
   },
+  "https://letmd.com": {
+    "en_oneliner": "Open the same doc and see every cursor and selection live; several people can type at once without clobbering each other, and MCP clients can read and write notes too.",
+    "en_title": "letmd: write Markdown notes together in real time",
+    "zh_oneliner": "打开同一篇文档就能看到每个人的光标和选区，几个人同时打字互不覆盖，也能让 MCP 客户端直接读写笔记。",
+    "zh_title": "letmd：多人同写一篇 Markdown 笔记"
+  },
   "https://lets1up.com/big-brain": {
     "en_oneliner": "Host a retro TV game show from your browser, built for living-room gatherings.",
     "en_title": "Big Brain",
@@ -14716,6 +14794,12 @@
     "en_title": "MagicRemover: Free AI Object Remover for Photos",
     "zh_oneliner": "在照片上涂抹一下就能去掉路人、文字或水印，免费、不用注册、也不加水印。",
     "zh_title": "MagicRemover：免费 AI 图片去物工具"
+  },
+  "https://magicvio.com": {
+    "en_oneliner": "Write a scene or drop in a photo to get a 1080p video up to 30 seconds, with lip-synced dialogue, sound effects, and music already in sync; free credits on signup.",
+    "en_title": "MagicVio: 30-second videos with sound via MAGI-2",
+    "zh_oneliner": "写一段场景或放一张照片，生成最长 30 秒的 1080p 视频，对白口型、音效和配乐都已同步好，注册送免费额度。",
+    "zh_title": "MagicVio：用 MAGI-2 生成带声音的 30 秒视频"
   },
   "https://maglev.sh": {
     "en_oneliner": "A single gateway for AI agents to call tools, aggregating providers the way OpenRouter aggregates models.",
@@ -16307,6 +16391,12 @@
     "zh_oneliner": "上传音频去掉背景噪音，人声更干净，录播客、整理会议录音都能用。",
     "zh_title": "Noise Cleaner：音频降噪"
   },
+  "https://noisehuntlab.com/lab/inflation-town": {
+    "en_oneliner": "Build a town economy from two households and a shop, add a government, bank, and central bank step by step, then print money or move interest rates and watch prices respond.",
+    "en_title": "Inflation Town: steer a small town's inflation in your browser",
+    "zh_oneliner": "从两户人家和一家商店搭起一座小镇经济，逐步加上政府、银行和央行，印钱或调利率，看物价怎么跟着变。",
+    "zh_title": "Inflation Town：在浏览器里亲手调一座小镇的通胀"
+  },
   "https://noisehuntlab.com/lab/market-town": {
     "en_oneliner": "A free stock market simulator where made-up companies trade on an order book, adding market makers, crowds, leverage and regulators level by level to show bubbles and margin calls.",
     "en_title": "Market Town: watch how stock prices form in your browser",
@@ -16967,6 +17057,12 @@
     "zh_oneliner": "每晚扫描业务数据里的异常信号，早上 6 点送上一份简报：什么变了、意味着什么、该问谁。",
     "zh_title": "Othor AI：每天早上送到的业务情报简报"
   },
+  "https://otobiz.ai": {
+    "en_oneliner": "Automate comment-to-DM replies, schedule posts, and manage a unified inbox and analytics across Instagram, TikTok, and more, including giveaways and lead magnets.",
+    "en_title": "Otobiz: comment-to-DM automation and social in one place",
+    "zh_oneliner": "Instagram、TikTok 等平台的评论自动私信、定时发帖、统一收件箱和数据分析放在一处，抽奖和引流资料也能自动发。",
+    "zh_title": "Otobiz：评论自动私信，社媒运营一处管"
+  },
   "https://otusanalytics.com": {
     "en_oneliner": "Privacy-friendly web analytics hosted entirely in the EU, with a Mistral-powered AI analyst that sends a plain-language weekly summary of what changed on your site and answers questions about your own data.",
     "en_title": "Show HN: Otus – EU web analytics with a Mistral powered AI analyst",
@@ -17308,6 +17404,12 @@
     "en_title": "PendingDelete.net: Pending Delete Domains and Drop Times",
     "zh_oneliner": "每天更新的待删除域名清单，附删除日期、域名年龄、历史记录与外链数据，帮你发现值得抢注的过期域名。",
     "zh_title": "PendingDelete.net：待删除域名与释放时间清单"
+  },
+  "https://penfield.app": {
+    "en_oneliner": "Connect persistent memory to an AI assistant over MCP: conversations link into a knowledge graph, and uploaded PDFs and documents join the same semantic search.",
+    "en_title": "Penfield: long-term memory for AI assistants across sessions",
+    "zh_oneliner": "经 MCP 给 AI 助手接上持久记忆，聊过的内容自动连成知识图谱，还能上传 PDF 和文档一起语义检索。",
+    "zh_title": "Penfield：给 AI 助手一份跨会话的长期记忆"
   },
   "https://penmightier.com": {
     "en_oneliner": "An online practice tool for fiction writers who write by hand, using disciplined repetition to sharpen their craft.",
@@ -17855,6 +17957,12 @@
     "zh_oneliner": "覆盖 20 亿人的实时人物索引，给 AI 智能体用的检索与补全数据层，描述一下要找谁就能拿到一份有据可查的人物清单。",
     "zh_title": "Ploid：20 亿人的实时人物索引"
   },
+  "https://plotix.io/?ref=devhunt": {
+    "en_oneliner": "Describe a system in one sentence or link a GitHub repo and AI draws architecture, sequence, ER, class, and C4 diagrams your team can edit and review together.",
+    "en_title": "Plotix: architecture diagrams from a sentence or a repo",
+    "zh_oneliner": "用一句话描述系统或连上 GitHub 仓库，AI 就能画出架构、时序、ER、类图和 C4 图，团队还能一起在线编辑评审。",
+    "zh_title": "Plotix：一句话或一个仓库画出架构图"
+  },
   "https://plrs.sh/inbox": {
     "en_oneliner": "Every question your coding agents throw back lands in one inbox with its context, so you can answer them in place instead of hunting across sessions.",
     "en_title": "Polaris Inbox: a decisions inbox for coding agents",
@@ -17956,6 +18064,12 @@
     "en_title": "Polomu",
     "zh_oneliner": "AI 全家福生成器：上传每个人的单独照片，合成一张自然的全家福，还能把缺席的人加进合影，验证邮箱可免费试用",
     "zh_title": "Polomu"
+  },
+  "https://polylane.com": {
+    "en_oneliner": "Connect your cloud, observability tools, and GitHub to build a context graph of your services; when something breaks it investigates with cited evidence and can fix the issue.",
+    "en_title": "Polylane: find the root cause in production and fix it",
+    "zh_oneliner": "连上云服务、可观测工具和 GitHub，它把各服务的关系建成上下文图，出故障时开单调查、引用证据定位问题，还能自动修复。",
+    "zh_title": "Polylane：生产环境出事时帮你找根因并修好"
   },
   "https://polylane.com/use-cases/security/?ref=producthunt": {
     "en_oneliner": "Catch exploitable vulnerabilities before they ship — security scanning for your code.",
@@ -18425,6 +18539,12 @@
     "zh_oneliner": "每天更新 LinkedIn Queens 谜题的完整答案和分步解法，还附带解题技巧和往期答案存档。",
     "zh_title": "Queens Answer Today：每天的 LinkedIn Queens 答案"
   },
+  "https://querywake.dev": {
+    "en_oneliner": "Connect PostgreSQL to spot query regressions, tell a slower query apart from more traffic, and see the evidence for each likely cause; free for one database.",
+    "en_title": "Querywake: find out why your PostgreSQL got slower",
+    "zh_oneliner": "连上 PostgreSQL 就能发现变慢的查询，分清是查询本身退化还是流量涨了，并给出每个可能原因的证据，一个数据库免费。",
+    "zh_title": "Querywake：查清 PostgreSQL 为什么变慢了"
+  },
   "https://quickchat.ai/post/telegram-language-tutor-vocabulary-log": {
     "en_oneliner": "A Telegram language tutor bot that logs your vocabulary mistakes and quizzes you on your weak spots next time.",
     "en_title": "Build a Telegram Language Tutor That Remembers Your Mistakes",
@@ -18670,6 +18790,12 @@
     "en_title": "RDUI: A reaction-diffusion simulation sandbox",
     "zh_oneliner": "在浏览器里用 WebGPU 实时玩反应扩散模拟，切换不同规则、盖章放置孤子并观察波纹与图案如何演化。",
     "zh_title": "RDUI：反应扩散模拟沙盒"
+  },
+  "https://reachinbox.ai": {
+    "en_oneliner": "Domain warmup, mailbox rotation, personalized sequences, and automated follow-ups in one place, built to land cold email in the inbox instead of spam.",
+    "en_title": "ReachInbox: AI runs the whole cold-email workflow",
+    "zh_oneliner": "域名预热、多邮箱轮换、个性化邮件序列和自动跟进都在一处完成，帮冷邮件真正进收件箱而不是垃圾箱。",
+    "zh_title": "ReachInbox：AI 跑完整套冷邮件外联流程"
   },
   "https://reacloud.app/?ref=producthunt": {
     "en_oneliner": "Open a private workspace in your browser with REA, Ghidra and Android analysis tools ready to use — attach files and trace a behavior to the code behind it.",
@@ -19289,6 +19415,12 @@
     "zh_oneliner": "上传一张房间照片，就能得到一本重新设计后的杂志版式效果图，换个角度看看自己的房间能怎么改。",
     "zh_title": "Roomzine：房间照片变身装修杂志"
   },
+  "https://rootscan.ai/?from=dir_devhunt": {
+    "en_oneliner": "Enter a URL for a free check of public pages and commonly exposed files, surfacing the security issues that need action and who should fix them first.",
+    "en_title": "Rootscan: a free website security check with no account",
+    "zh_oneliner": "输入网址就能免费检查公开页面和常见暴露文件，找出需要处理的安全问题，并标明该由谁来修、先修哪一处。",
+    "zh_title": "Rootscan：免账号给网站做一次安全体检"
+  },
   "https://routebase.dev/openapi-validator": {
     "en_oneliner": "Paste an OpenAPI or Swagger document and see every error with its line number and JSON pointer, validated entirely in your browser.",
     "en_title": "Show HN: A client-side OpenAPI validator that shows the line of each error",
@@ -19685,6 +19817,12 @@
     "zh_oneliner": "把文案贴进去就能生成自然的 AI 旁白，还能用一小段录音克隆自己的声音，或从零捏一个专属音色，调好情绪语速后直接导出。",
     "zh_title": "Seed Audio：可克隆与设计音色的 AI 配音"
   },
+  "https://seedance-3.com": {
+    "en_oneliner": "Turn text prompts, images, video clips, and audio references into multi-shot videos up to 30 seconds, directing camera movement while keeping characters and style consistent.",
+    "en_title": "Seedance 3.0: generate video from text, images, and audio",
+    "zh_oneliner": "用文字提示、图片、视频片段或音频参考生成最长 30 秒的多镜头视频，能指定镜头运动并保持人物与画风一致。",
+    "zh_title": "Seedance 3.0：文字、图片和音频都能生视频"
+  },
   "https://seedance-3.com/?ref=smollaunch": {
     "en_oneliner": "Generate videos from text or images with native 4K, multi-shot storytelling, and native audio — sign up free and start creating.",
     "en_title": "Seedance 3.0",
@@ -19720,6 +19858,12 @@
     "en_title": "Seedance 3.0: 4K AI video generation",
     "zh_oneliner": "用文字或图片生成带原生音频的 4K 视频，多镜头之间还能保持角色长相和服装一致。",
     "zh_title": "Seedance 3.0：4K AI 视频生成"
+  },
+  "https://seeddance3.org": {
+    "en_oneliner": "Create multi-shot videos with native audio sync and up to 4K output from text or images, no credit card required to try.",
+    "en_title": "Seedance 3.0: 4K multi-shot video from text or images",
+    "zh_oneliner": "用文字或图片生成带原生音频同步的多镜头视频，最高 4K 输出，不用绑卡就能先试。",
+    "zh_title": "Seedance 3.0：文字或图片生成 4K 多镜头视频"
   },
   "https://seedream55.app": {
     "en_oneliner": "Turn a spark of imagination into polished images with Seedream 5.5, from first idea to final detail.",
@@ -21227,6 +21371,12 @@
     "zh_oneliner": "在浏览器里查看 Magic: The Gathering 的当前环境数据，快速摸清主流卡组与对局形势。",
     "zh_title": "Surveil.watch：Magic: The Gathering 环境数据查看器"
   },
+  "https://svg-viewer.org": {
+    "en_oneliner": "Paste SVG code or drop files to preview at real size, find why an SVG will not show and fix it, then export PNG, a data URI, or a React component; files never leave the browser.",
+    "en_title": "SVG Viewer: open, fix, and export SVGs in the browser",
+    "zh_oneliner": "粘贴 SVG 代码或拖入文件就能按真实尺寸预览，查出不显示的原因并修好，再导出 PNG、data URI 或 React 组件，文件不出浏览器。",
+    "zh_title": "SVG Viewer：在浏览器里打开、修好并导出 SVG"
+  },
   "https://svgdraft.com": {
     "en_oneliner": "Draft a custom SVG badge or icon from a text prompt — vector graphics you can tweak and reuse anywhere.",
     "en_title": "SVGDraft",
@@ -22643,6 +22793,12 @@
     "zh_oneliner": "把你手写的网站变成客户能自己改内容的 CMS，每次发布都是一次 Git 提交，改动全程可追溯。",
     "zh_title": "TurnIntoCMS：客户可编辑、发布即 Git 提交"
   },
+  "https://turnshift.app/?ref=devhunt": {
+    "en_oneliner": "Put on-call rotations, shift schedules, and team events in one shared calendar, let teammates request swaps, and sync schedules into Slack and Microsoft Teams.",
+    "en_title": "TurnShift: a team shift calendar for rotations and swaps",
+    "zh_oneliner": "把值班轮换、班次安排和团队活动放进共享日历，同事之间可申请换班，还能把排班同步到 Slack 和 Microsoft Teams。",
+    "zh_title": "TurnShift：团队排班日历，轮值和换班一处管"
+  },
   "https://turnshift.app/tools/team-calendar": {
     "en_oneliner": "A free team calendar maker: drag on the week to add shifts, name who's on them, and share the link — no signup, nothing to install.",
     "en_title": "TurnShift – Google Calendar for Teams",
@@ -23513,6 +23669,12 @@
     "zh_oneliner": "AI 短视频生成器，用照片和热门模板做竖屏短片，无水印导出。",
     "zh_title": "ViralMaker"
   },
+  "https://viralvideoai.ai": {
+    "en_oneliner": "Generate 2-to-45-second vertical clips from a prompt, photo, or reference video, with daily free credits for app-launch and feature-update promos.",
+    "en_title": "Viral Video AI: 2-to-45-second clips for TikTok and Reels",
+    "zh_oneliner": "用提示词、照片或参考视频生成 2 到 45 秒的竖版短片，每天有免费额度，适合给应用上线和功能更新做推广片段。",
+    "zh_title": "Viral Video AI：给 TikTok 和 Reels 做 2 到 45 秒短片"
+  },
   "https://viralvideoai.ai/?ref=smollaunch": {
     "en_oneliner": "Paste a TikTok, YouTube or Instagram link — or add your photo to a trending template — and get an AI short video in one go.",
     "en_title": "Viral Video AI: AI Shorts from Links and Templates",
@@ -23884,6 +24046,12 @@
     "en_title": "Watari",
     "zh_oneliner": "把客服工单自动变成代码修改草稿和客户回复，省去来回搬运的功夫。",
     "zh_title": "Watari"
+  },
+  "https://watchfor.io": {
+    "en_oneliner": "Check websites, APIs, SSL certificates, DNS, email, and cron heartbeats from around the world, get alerted when something fails, and verify whether a site is really down.",
+    "en_title": "WatchFor: monitor websites, APIs, SSL, and DNS in one place",
+    "zh_oneliner": "从全球多地检查网站、API、SSL 证书、DNS、邮件和定时任务是否正常，挂了及时告警，还能顺手查某个站是不是真宕了。",
+    "zh_title": "WatchFor：网站、API、SSL 与 DNS 一处监控"
   },
   "https://waterejector.org": {
     "en_oneliner": "Plays a 165 Hz tone to push water out of a wet phone speaker, no app needed.",
@@ -24809,6 +24977,12 @@
     "zh_oneliner": "给自由职业者的客户对接工具：一个安全链接发过去，文件和登录信息自动收齐。",
     "zh_title": "ClientClap：客户对接清单"
   },
+  "https://www.clipreel.com": {
+    "en_oneliner": "Type what you want — cut the long pauses, make a 30-second vertical clip, add captions — and it shapes the footage on a real timeline, with auto-clipping and scheduled posting.",
+    "en_title": "ClipReel: edit video by chatting",
+    "zh_oneliner": "打字说出想要的效果，比如剪掉长停顿、做成 30 秒竖版或加字幕，它就在时间线上帮你改好，还能自动切短片和排期发布。",
+    "zh_title": "ClipReel：用聊天的方式剪视频"
+  },
   "https://www.cloudcurling.com": {
     "en_oneliner": "An online curling game and tactics simulator built with Three.js — throw stones, sweep, and practice tricky layouts in the browser.",
     "en_title": "Show HN: Online curling game/SIM with Three.js",
@@ -25012,6 +25186,12 @@
     "en_title": "Show HN: Daftak – Share a doc; readers follow any part and see what changed",
     "zh_oneliner": "把文档分享出去，读者可以只跟读自己关心的段落，文档一改就能看到哪里变了。",
     "zh_title": "Daftak：分享文档，读者跟读任意段落"
+  },
+  "https://www.daily-jots.com": {
+    "en_oneliner": "Sharpen critical thinking with a reflection engine and flexible journaling, with VSCode and GitHub integrations to make daily review a habit.",
+    "en_title": "Jots: 15 minutes a day of reflection training for developers",
+    "zh_oneliner": "用反思引擎和灵活的日记方式练批判性思维，还能连 VSCode 和 GitHub，把每天的复盘变成习惯。",
+    "zh_title": "Jots：每天 15 分钟给开发者做反思训练"
   },
   "https://www.dailycanvasproject.com": {
     "en_oneliner": "One canvas shared by everyone, wiped clean every day — whatever you draw today is gone by tomorrow.",
@@ -27100,6 +27280,12 @@
     "en_title": "SnapTo3D",
     "zh_oneliner": "上传一张照片就能得到一个会动的 3D 角色，还能下载下来用，做头像、做演示都方便。",
     "zh_title": "SnapTo3D：一张照片变 3D 动画角色"
+  },
+  "https://www.sofast.host": {
+    "en_oneliner": "Drag in a folder or ZIP of an AI-built static site and it is live at its own address with SSL in under two minutes, no Git or build setup.",
+    "en_title": "SoFast: drag a ZIP to put your AI-built site online",
+    "zh_oneliner": "把 AI 工具做好的静态网站文件夹或 ZIP 拖进去，两分钟内就有带 SSL 的自有地址，不用 Git 也不用配构建。",
+    "zh_title": "SoFast：拖个 ZIP 就把 AI 做的网站上线"
   },
   "https://www.songduet.com": {
     "en_oneliner": "An AI music generator that also exports stems for further editing.",
