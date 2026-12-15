@@ -7725,6 +7725,14 @@ BLOCKED_URLS = {
     # Stormcrown），0 误伤
     "https://stormcrown.in",
     "https://www.stormcrown.in",
+    # 2026-12-15 20:07 CST 轮自查补封（browser.open 实测确认）：
+    # Sharednight 睡眠声音测量页（sharednight.com/labs/
+    # sleep-sound-measurements）是 22 种睡眠声音的响度/真峰值/
+    # 循环接缝测量报告（数据表 + 方法说明 + CSV 下载），不是能
+    # 直接用的工具本身；sharednight.com 首页的睡眠声音播放器
+    # 才是工具，只拦这一条报告页链接，不封整个域名
+    "https://sharednight.com/labs/sleep-sound-measurements",
+    "https://www.sharednight.com/labs/sleep-sound-measurements",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

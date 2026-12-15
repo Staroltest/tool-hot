@@ -18401,6 +18401,12 @@
     "zh_oneliner": "把市面上的便携式电站按每可用瓦时多少钱排个序，买大容量电源前先比比谁更划算。",
     "zh_title": "便携式电站按每可用瓦时价格排名"
   },
+  "https://ppindex.dev/en/models/deepseek-v4-1-flash-1214": {
+    "en_oneliner": "Compare DeepSeek V4.1 Flash input, cache-hit and output prices across 29 providers, and recalculate the blended cost with your own coding-agent workload mix.",
+    "en_title": "PPIndex: DeepSeek V4.1 Flash API Prices Compared",
+    "zh_oneliner": "把 DeepSeek V4.1 Flash 在 29 家服务商的输入、缓存命中与输出价格摆在一起比，还能按自己的编码智能体用量比例重算混合成本。",
+    "zh_title": "PPIndex：DeepSeek V4.1 Flash 各家 API 价格对比"
+  },
   "https://pqshift.dev/scan": {
     "en_oneliner": "Paste any public GitHub repo URL to scan it online for post-quantum TLS gaps, no signup needed.",
     "en_title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup",
