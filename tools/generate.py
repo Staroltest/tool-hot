@@ -7718,6 +7718,13 @@ ARTICLE_PATH_SEGMENTS = {
     # 模板详情页是模板库的陈列页，真工具在站首页/编辑器；离线验过全库
     # 7886 条历史条目，含 templates 路径段的仅此 1 条，0 误伤）
     "templates",
+    # “featured”徽章墙页（2026-12-15 14:07 CST 轮：
+    # teaappchecker.app/featured 是“被哪些目录收录”的徽章墙
+    # （Directories and lists that feature Tea App Checker），
+    # 真工具在站首页，徽章墙本身不是能直接用的工具，却进了
+    # 热点榜第 4 条；离线验过全库 9928 条历史条目，含 featured
+    # 路径段的仅此 1 条，0 误伤）
+    "featured",
     # 共享对比结果页（2026-11-22 02:07 CST 轮：keepplain.com/b/... 是
     # “Codex 与 Claude 各建一个 Three.js 章鱼逃出玻璃罐”的四路对比展示页，
     # 点开是别人的会话结果展示，不是能直接用的工具；keepplain.com 首页
