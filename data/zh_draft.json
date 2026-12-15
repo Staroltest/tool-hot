@@ -19199,6 +19199,12 @@
     "zh_oneliner": "用画笔涂抹就能把照片里多余的物体、路人和痕迹擦掉，全程在网页里完成。",
     "zh_title": "RemoveAny：在线擦除照片多余物体"
   },
+  "https://removebackground.me": {
+    "en_oneliner": "Upload an image to cut out a transparent background — three full-resolution PNGs free each day, no sign-in or watermark, with edge touch-ups right in the browser.",
+    "en_title": "Free background remover: 3 PNGs a day, no watermark",
+    "zh_oneliner": "上传图片即可抠出透明背景，每天免费 3 张全分辨率 PNG，不用登录、没有水印，还能在浏览器里修边缘。",
+    "zh_title": "免费去背景：每天 3 张 PNG 无水印"
+  },
   "https://removebackgroundmusic.app": {
     "en_oneliner": "An online AI tool that strips background music from video and audio files and keeps the voice — upload MP4, MOV, MP3, WAV or M4A and download a clean voice track, with 5 free credits for new accounts.",
     "en_title": "Remove Background Music: AI Background Music Remover",

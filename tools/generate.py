@@ -3874,6 +3874,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 18:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 2 条逐条实测后拦下 1 条：Minotauris bench
+    # （minotauris.app/bench）是桌面智能体（macOS/Windows）的
+    # 跑分报告页，只展示 10 个任务的通过率与耗时，复现须在本地
+    # 跑，网页本身没有能直接用的工具，按报告页/桌面应用拦；
+    # 离线验过全库，该链接仅此 1 条，0 误伤。同轮
+    # removebackground.me（每天免费 3 张全分辨率 PNG 去背景、
+    # 无水印免登录）实测为可直接用的网页工具，保留并补翻译
+    "https://www.minotauris.app/bench",
+    "https://minotauris.app/bench",
     # 2026-12-15 17:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 2 条逐条实测后拦下 1 条：Nuv1（nuv1.com）是 DIY
     # 口袋 AI 伴侣，须自购 Waveshare 圆形触摸屏开发板、刷入固件，
