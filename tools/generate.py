@@ -3874,6 +3874,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 21:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 3 条逐条实测后全部拦下：Nonprofits by Cause
+    # （data.charitysense.com/causes）是按类别浏览 223 万非营利
+    # 组织档案的目录页；GradeReform（gradereform.org）是大学
+    # 评分改革请愿与倡议页，内嵌模拟只是论证材料；Dark Agents
+    # （playdarkagents.com）是逻辑推理谜题纯游戏，标题门同步加
+    # deduction puzzles 规则。离线验过全库 9917 条，三域名各仅
+    # 命中本条，deduction puzzles 命中 2 条全是纯解谜游戏，
+    # 0 误伤
+    "https://data.charitysense.com/causes",
+    "https://gradereform.org/?s=hn-show",
+    "https://www.gradereform.org/?s=hn-show",
+    "https://gradereform.org",
+    "https://www.gradereform.org",
+    "https://playdarkagents.com",
+    "https://www.playdarkagents.com",
     # 2026-12-15 18:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 2 条逐条实测后拦下 1 条：Minotauris bench
     # （minotauris.app/bench）是桌面智能体（macOS/Windows）的
@@ -8253,6 +8269,12 @@ _TITLE_BLOCK_RES = [
         # 离线验过全库 4755 条在库条目，命中 7 条全是纯解谜游戏，0 误伤；
         # 链接门同步封 lasergrid.app）
         r"\bpuzzle game\b",
+        # “deduction puzzle(s)”（如“Dark Agents – Logic deduction
+        # puzzles”）：推理谜题的明确说法，纯游戏，网页工具标题里
+        # 不会出现（2026-12-15 21:07 CST 轮：Dark Agents 混入热点
+        # 榜；离线验过全库 9917 条，命中 2 条全是纯解谜游戏，
+        # 0 误伤；链接门同步封 playdarkagents.com）
+        r"\bdeduction puzzles?\b",
         # “mini-game / mini game”（如“Show HN: Borderdraw (Web
         # Mini-Game)”）：小游戏的明确说法，网页工具标题里不会出现
         # （2026-11-23 16:07 CST 轮：Borderdraw 混入当日时间线；离线验过
