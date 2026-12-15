@@ -3869,6 +3869,11 @@ BLOCKED_URLS = {
     # 114 MB 的 SVG 才能启动极慢的 Linux 虚拟机，作者自述
     # pointless，不是能直接用的工具
     "https://twostrangers.live",
+    # 2026-12-15 主聊补封：twostrangers.org 与 .live 是同一匿名
+    # 陌生人聊天站（文案一字不差），12-12 曾误报为新工具，
+    # 同口径精确封禁并清归档残留
+    "https://twostrangers.org",
+    "https://www.twostrangers.org",
     "https://svglinux.pages.dev",
     # 2026-12-15 04:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到条目逐条实测后拦下 2 条：Māheśvara-7
