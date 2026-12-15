@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-15 每日流量轮新到自查补封（curl 实测确认）：
+    # Infotronicx（infotronicx.com，MakerHunt 新到）是印度
+    # 企业软件公司官网，卖 RFID/IoT/ERP/CMMS 等企业系统、
+    # 页上只有 Request a demo，没有点开就能用的浏览器工具，
+    # 本轮已混入热点榜第 4 位。离线验过全库，该域名仅命中
+    # 本条，0 误伤
+    "infotronicx.com",
     # 2026-12-15 16:07 CST 轮新到自查补封（browser.open 实测
     # 确认，本轮探查新放行 8 条 Product Hunt 条目，逐条核查后
     # 拦下 2 条）：Karpo Land（karpo.land）是 AI 智能体的社交
@@ -13049,12 +13056,30 @@ def render_hot(site, hot, generated_at, counts, cfg, lang="zh"):
             if lang == "en" else
             f'更新于 {esc(generated_at)}（北京时间）<span class="lede-rest"> · 最近 7 天共 {counts["total_7d"]} 条 · '
             f'热度按评分随时间衰减，趋势对照上一轮榜单。</span>')
+    # 热点榜介绍（枢纽页真实内容，2026-12-15 每日流量改进）：中英各一份，
+    # 英文零中文；带日报/专题/全部动态内链，说明榜单口径与收录标准。
+    if lang == "en":
+        intro_html = ('<p class="lede">The hot list ranks the 20 newly launched tool websites '
+                      'gaining the most attention right now, refreshed every 30 minutes from '
+                      'Product Hunt, Hacker News Show and other launch sources. Every entry is '
+                      'checked live and must work right in your browser — no articles, no news, '
+                      'no downloads or installs. Prefer a digest? Read '
+                      '<a href="daily.html">today\'s daily picks</a>, browse '
+                      '<a href="topics.html">by topic</a>, or scan '
+                      '<a href="all.html">everything new</a>.</p>')
+    else:
+        intro_html = ('<p class="lede">热点榜是当前最受关注的 20 个新上线工具网站，每半小时'
+                      '从 Product Hunt、Hacker News Show 等信源刷新一次；每条都实测能在浏览器里'
+                      '直接用才上榜，不收文章、新闻和需要下载安装的工具。想看精选合辑，可以看'
+                      '<a href="daily.html">今日日报</a>、按<a href="topics.html">专题浏览</a>，'
+                      '或翻<a href="all.html">全部动态</a>。</p>')
     return (page_open(site, "hot", title, description, prefix="index.html",
                       canonical=site_url + ("/en/hot.html" if lang == "en" else "/hot.html"),
                       ld_items=hot, lang=lang, rel_path="hot.html")
             + f'<div class="m-title">{_L(lang, "热点榜", "Hot List")}</div>'
             + f'<h1>{_L(lang, "热点榜", "Hot List")}</h1>'
             + f'<p class="lede">{lede}</p>'
+            + intro_html
             + hero + subs + rest + method
             + page_close(site, "hot", prefix="index.html", lang=lang))
 
