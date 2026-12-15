@@ -8406,7 +8406,11 @@ def title_gate(*titles):
         # Cooked Yet（猜真图还是 AI 图）、Geography Daily Game
         # Revisited（HN 站内帖）、enduser.fun（LLM 猜答案游戏）、
         # Daily Game Online（游戏站），全是纯游戏，0 误伤）
-        if re.search(r"\bdaily\s+game\b", low):
+        # 2026-12-15 11:07 CST 轮放宽为 daily (browser) game(s)：
+        # NewGameDrops（“daily browser games with same-day answer
+        # pages”，每日游戏加同日答案页）漏进热点榜；离线验过全库
+        # 9940 条，命中 8 条全是每日纯游戏站，0 误伤
+        if re.search(r"\bdaily\s+(?:browser\s+)?games?\b", low):
             return False, "game_title"
         # “-style game”（如“SimCity-style game on real OpenStreetMap
         # cities”“Wordle-style game”“GTA-style game”）：以某游戏为

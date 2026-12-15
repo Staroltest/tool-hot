@@ -17687,6 +17687,12 @@
     "zh_oneliner": "用 AI 把照片做成跳舞、宠物等主题的梗视频。",
     "zh_title": "PhotoToMeme 照片变梗视频"
   },
+  "https://photoview.io": {
+    "en_oneliner": "Collect finished photos and video in one library, curate them into portfolios, then publish as your own photography website with responsive templates and your own domain.",
+    "en_title": "PhotoView: build a portfolio website for your photography",
+    "zh_oneliner": "把修好的照片和视频收进图库，挑图组作品集，再套响应式模板发布成自己的摄影网站，还能绑自有域名。",
+    "zh_title": "PhotoView：给摄影师建作品集网站"
+  },
   "https://pianoblox.com": {
     "en_oneliner": "Free Roblox piano sheets you can practice with in the browser, challenges included — even clumsy players can pick it up.",
     "en_title": "PianoBlox",
@@ -20729,6 +20735,12 @@
     "zh_oneliner": "在浏览器里直接剪播客和媒体的开源编辑器，不用安装，打开就能剪。",
     "zh_title": "SoundEtch：浏览器里的开源播客/媒体编辑器"
   },
+  "https://sp.mapadoroubo.com.br": {
+    "en_oneliner": "Draw a walking route on the map and, drawing on 386,000 phone-theft reports, estimate how risky that stretch is in São Paulo.",
+    "en_title": "São Paulo walking-route phone-theft risk, from 386k reports",
+    "zh_oneliner": "在地图上画出步行路线，结合 38.6 万条手机盗抢报案，估算这段路在 São Paulo 遇上盗抢的风险。",
+    "zh_title": "São Paulo 步行盗抢风险图：按 38.6 万条报案看路线"
+  },
   "https://spa-mvc-pages.duckdns.org/wordmap": {
     "en_oneliner": "WordNet drawn as an explorable mind map — look up a word and follow its meanings outward through linked ideas.",
     "en_title": "Show HN: Wordmap – WordNet but it's a mind-map",
@@ -22498,6 +22510,12 @@
     "en_title": "Pack Planner: Backpacking Weight Calculator",
     "zh_oneliner": "列出徒步装备，自动算出基础重量、穿戴重量和总重，还能导入导出 LighterPack 的 CSV 清单。",
     "zh_title": "Pack Planner 背包重量计算器"
+  },
+  "https://trainolm.com": {
+    "en_oneliner": "Free management software built for Brazilian jiu-jitsu, judo and other martial arts gyms: QR check-ins, belt ranks tracked per discipline, class schedules, digital waivers and Stripe billing, all on the web.",
+    "en_title": "OLM: free member, belt-rank and billing management for martial arts gyms",
+    "zh_oneliner": "专为巴西柔术、柔道等武道馆做的免费管理软件，扫码签到、按项目记腰带段位、排课表、签电子免责书和用 Stripe 收费都在网页里搞定。",
+    "zh_title": "OLM：为武道馆免费管学员、腰带段位与收费"
   },
   "https://transactional.blog/talk/please-implement-a-quorum-database": {
     "en_oneliner": "The author calls for someone to build a quorum database, arguing that the quorum-based consensus mechanism in distributed systems deserves a database of its own.",
