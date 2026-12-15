@@ -3840,6 +3840,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-15 09:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 3 条逐条核查后拦下 1 条：Jopa
+    # （vovala14.github.io/Jopa）自述是 ComfyUI 的前端，页面
+    # 明示 DEMO MODE、示例媒体不会变、提示词不发送到任何地方，
+    # 真正生成须自备 ComfyUI 后端，点开没有能直接用的工具，
+    # 按演示壳/需本地后端拦，只拦这一条链接、不封 github.io。
+    # 同轮 Image Size Finder（浏览器本地批量查图片像素/体积/
+    # DPI，文件不上传）实测为可直接用的工具，保留；AI Exporter
+    # Hub 摘要自述浏览器扩展，已被简介门拦下未上榜
+    "https://vovala14.github.io/Jopa",
     # 2026-12-15 07:07 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 4 条逐条核查后拦下 1 条：Renference 链到 Radicle
     # 代码仓库页（radicle.dpc.pw/nodes/.../rad:...），讲的是在

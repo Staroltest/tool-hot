@@ -12107,6 +12107,12 @@
     "zh_oneliner": "用文字或图片生成 2 到 45 秒带同步音效的 AI 视频，最高 1080p，新账号可免费试一条 5 秒短片。",
     "zh_title": "HappyWan：AI 视频生成工作室"
   },
+  "https://happywana.io": {
+    "en_oneliner": "Start from a sentence, a photo or a reference clip to generate AI short films and product videos in the browser, with a standalone image studio for stills.",
+    "en_title": "HappyWan: make AI short films and product clips from prompts or references",
+    "zh_oneliner": "从一句话、照片或参考片段出发，在浏览器里生成 AI 短片和产品视频，还带一个能单独出图的图片工作室。",
+    "zh_title": "HappyWan：用提示词或参考图做 AI 短片与产品视频"
+  },
   "https://happywanai.art": {
     "en_oneliner": "Turn text, images, or multi-reference boards into cinematic 1080p AI clips with synced sound, all in your browser.",
     "en_title": "HappyWan",
@@ -12844,6 +12850,12 @@
     "en_title": "Images2Layers: turn images into editable PSD layers",
     "zh_oneliner": "上传一张图，AI 把主体、背景等元素拆成一层层可编辑的 PSD，拿到 Photoshop 里接着改。",
     "zh_title": "Images2Layers：把图片拆成可编辑的 PSD 图层"
+  },
+  "https://imagesizefinder.net": {
+    "en_oneliner": "Drop or paste images to batch-check pixel dimensions, exact byte size, aspect ratio, DPI and print specs locally in your browser, or scan an image or webpage URL — files are never uploaded.",
+    "en_title": "Image Size Finder: batch-check image pixels, file size and print dimensions",
+    "zh_oneliner": "拖入或粘贴图片，在浏览器本地批量看像素尺寸、精确字节数、宽高比、DPI 与打印规格，也能贴图片或网页链接扫描，文件不上传。",
+    "zh_title": "Image Size Finder：批量查图片像素、体积与打印尺寸"
   },
   "https://imagetextchanger.com": {
     "en_oneliner": "Upload a photo, box the text you want to change, and the new words match the original size, color, and angle — no Photoshop or source file needed.",
