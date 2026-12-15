@@ -12701,6 +12701,12 @@
     "zh_oneliner": "回答四个问题，估算一个网站或 Web 应用项目的大致价格区间。",
     "zh_title": "Hudsen 网站成本计算器"
   },
+  "https://hueyak.com": {
+    "en_oneliner": "Describe a motif, colors and spacing in one line to generate a tileable square PNG, with an automatic check for visible seams.",
+    "en_title": "HueYak: AI seamless pattern generator",
+    "zh_oneliner": "用一句话描述纹样、配色和间距，生成可平铺的方形 PNG，并自动检查拼接处是否露痕迹。",
+    "zh_title": "HueYak：AI 无缝图案生成器"
+  },
   "https://huggingface.co/drmhse/nano-edge-tts": {
     "en_oneliner": "A lightweight Kokoro-based text-to-speech model running at 70x realtime, try it on Hugging Face.",
     "en_title": "Show HN: Nano-Edge-TTS – 70x realtime, Lightweight Kokoro-based TTS model",
