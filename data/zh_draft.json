@@ -19835,6 +19835,12 @@
     "zh_oneliner": "剖析 IPv6 分配中一种非常隐蔽的故障模式，帮你避开这个容易踩的坑。",
     "zh_title": "IPv6 分配：一种格外隐蔽的故障模式"
   },
+  "https://sayls.io": {
+    "en_oneliner": "Bring WhatsApp, Instagram, and Messenger customer chats into one workspace so your team can share replies and follow up on sales and support without switching apps.",
+    "en_title": "Sayls: CRM for WhatsApp, Instagram, and Messenger",
+    "zh_oneliner": "把 WhatsApp、Instagram 和 Messenger 的客户对话收进一个工作台，团队可分工回复、跟进销售与售后，不用来回切换应用。",
+    "zh_title": "Sayls：WhatsApp、Instagram 与 Messenger 客服 CRM"
+  },
   "https://saypix.io": {
     "en_oneliner": "An AI image editor in plain English: upload a photo, say what to change, and refine step by step — no sign-up needed.",
     "en_title": "Saypix",
