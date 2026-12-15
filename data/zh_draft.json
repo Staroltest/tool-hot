@@ -17237,6 +17237,12 @@
     "zh_oneliner": "一篇万圣节特辑，聊聊哪些化石曾经萦绕在洛夫克拉夫特的脑海里。",
     "zh_title": "困扰洛夫克拉夫特的化石"
   },
+  "https://pamcut.com/en": {
+    "en_oneliner": "Pick places or a route and generate a video whose camera moves across a real map; pins, highlighted regions, captions and narration all sit on one timeline, so changing one stop does not mean rebuilding the whole video.",
+    "en_title": "Pamcut: make animated map videos in your browser",
+    "zh_oneliner": "选好地点或路线，就能生成镜头沿真实地图移动的视频；图钉、区域高亮、字幕与配音都在同一条时间线上调整，改一站不用重做整条片子。",
+    "zh_title": "Pamcut：在浏览器里做会动的地图视频"
+  },
   "https://panelfont.com?ref=smollaunch": {
     "en_oneliner": "A browser-based AI translator for manga and manhwa — it reads the panels and puts the translation back in place.",
     "en_title": "Panel Font: manga translator",

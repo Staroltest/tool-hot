@@ -3361,6 +3361,18 @@ BLOCKED_DOMAINS = {
     # 工具功能，是娱乐内容站不是工具网站；已混入本轮热点榜第 4 名；
     # 离线验过全库 9583 条，仅命中本条，0 误伤
     "suave-art.com",
+    # 2026-12-15 12:37 CST 轮自查补封（browser.open 实测确认）：
+    # Infinite Roll（infinitroll.top）：拖动厕纸卷计米数的浏览器玩具
+    # （"Drag the roll down"、只显示 0.00 m），只能玩、没有完成任务的
+    # 工具功能，纯游戏按游戏口径一律拦；已混入本轮热点榜；离线验过
+    # 全库 9944 条，仅命中本条，0 误伤
+    "infinitroll.top",
+    # Yeponit（yeponit.ai）：销售线索跟进 agent，官网明写 "`yep` CLI
+    # is all you need"、须从 Codex / Claude Code 里指挥，定价页与
+    # 报名全是 "Join the waitlist"，网页上没有能直接用的工具，按
+    # “需要下载安装/只有营销页不收”拦；离线验过全库 9944 条，仅命中
+    # 本条，0 误伤
+    "yeponit.ai",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
