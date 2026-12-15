@@ -18971,6 +18971,12 @@
     "zh_oneliner": "上传一张照片或给出一个想法，套用热门模板一键生成 TikTok、Reels 和 Shorts 短视频，不用自己写提示词",
     "zh_title": "RemakeViral"
   },
+  "https://remipop.com": {
+    "en_oneliner": "Upload a photo and drop it into a trending video template to generate a short clip starring your subject, with text-to-video, image-to-video and prompt-based edits of existing clips also supported.",
+    "en_title": "Remipop: turn photos into short videos with AI templates",
+    "zh_oneliner": "上传一张照片套进热门视频模板，就能生成自己出镜的短片，也支持文生视频、图生视频和把已有片段按提示改一版。",
+    "zh_title": "Remipop：用 AI 模板把照片变成短视频"
+  },
   "https://remipop.com/?ref=smollaunch": {
     "en_oneliner": "Pick a trending video template, swap in your own photos and ideas, and make AI short videos ready for social platforms.",
     "en_title": "Remipop: AI short videos from trending templates",
@@ -24784,6 +24790,12 @@
     "en_title": "Animate images and photos",
     "zh_oneliner": "上传一张照片，选个呼吸、推近或微风等动效，几十秒就能得到一段 5 秒的动态小视频。",
     "zh_title": "让图片动起来"
+  },
+  "https://www.appliedagents.com.au/ai-workflow-test-kit": {
+    "en_oneliner": "A free browser tool with 30 fictional scenarios across enquiry follow-up, client onboarding and support handling, each with an expected result and evidence to check, so teams can catch issues like duplicate jobs before relying on automation.",
+    "en_title": "AI Workflow Test Kit: stress-test AI workflows with 30 fictional jobs before launch",
+    "zh_oneliner": "免费浏览器工具，内置 30 个虚构业务场景，分询价跟进、新客户开通和客服处理三组，逐条给出预期结果与核查证据，方便团队在正式启用自动化前一起排查重复建单之类的问题。",
+    "zh_title": "AI Workflow Test Kit：上线前用 30 个虚构工单压测 AI 工作流"
   },
   "https://www.arcade.software/?ref=producthunt": {
     "en_oneliner": "Describe the video you want and get an on-brand marketing video built around your product in minutes, editable scene by scene.",
