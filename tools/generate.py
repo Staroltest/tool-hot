@@ -3885,6 +3885,10 @@ BLOCKED_EXACT = {
     # Claude Code/Codex 在本地用，本身也不是浏览器工具（2026-12-08
     # 18:37 CST 轮，browser.open 实测确认；已混入当日热点榜）
     "getkeyframes.com",
+    # SourceForge 是开源项目下载/文件托管站，链过去就是下载页不是在线
+    # 工具（2026-12-16 06:07 CST 轮 SMLX 漏进热点榜；全库仅 2 条均为
+    # projects 下载页，0 误伤）
+    "sourceforge.net",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -3894,6 +3898,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 06:07 CST 轮精确封禁：Proof 须连接 Stripe 账号才能生成
+    # 牵引力页、无直接可用工具；Mosaio 为纯 API/MCP 文件处理平台、首页
+    # 只是 JS 空壳。全库各仅命中本条
+    "https://proof.arsalandev.studio",
+    "https://www.mosaio.com",
     # 2026-12-16 04:37 CST 主聊补封（精确链接，不封域名）——
     # 本轮又被执行风险检查拦下，主聊手动生成后核查：Trolley
     # （trolley.dantarcti.ca）是骑购物车下坡的纯游戏；Torii
@@ -7972,6 +7981,10 @@ DOC_PATH_SEGMENTS = {
 AUTH_PATH_SEGMENTS = {
     "signup", "sign-up", "register", "registration",
     "create-account", "signin", "sign-in", "login", "log-in",
+    # .html 后缀形（2026-12-16 06:07 CST 轮：grimoire-archiv.de/login.html
+    # 登录页漏进热点榜；离线验全库 9078 条，login.html 仅命中该条与已封的
+    # margeux 登录页，signup/signin/register.html 0 命中，0 误伤）
+    "login.html", "signup.html", "signin.html", "register.html",
 }
 # 下载/安装味路径段：链到下载页、安装页、发布包、扩展页的都不是在线工具
 DOWNLOAD_PATH_SEGMENTS = {
