@@ -3888,6 +3888,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 02:37 CST 主聊补封（精确链接，不封域名）——
+    # 本轮被执行风险检查拦下，主聊手动生成后核查新到 4 条全拦：
+    # BetterHacker 是 Hacker News 阅读器（新闻阅读不是工具）；
+    # proof-and-cipher/alarms 是比特币风险指标看板（只读展示）；
+    # NeonTerm 是 DOS 串口终端（需下载）；Entrpy/explore 是
+    # AI 记忆服务探索页（服务页非浏览器工具）
+    "https://labs.anaskhan.me/betterhacker",
+    "https://proof-and-cipher.plainchili3.chatgpt.site/alarms",
+    "https://luke8086.dev/neonterm",
+    "https://entrpy.dev/explore",
     # 2026-12-16 00:37 CST 轮自查补封（精确链接，不封域名）——
     # 本轮新到 6 条逐条实测后拦下 4 条：Matchday '96
     # （matchday96.surge.sh）是 Sensible World of Soccer 的网页
