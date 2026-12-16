@@ -7890,6 +7890,13 @@ BLOCKED_URLS = {
     # 链接各仅命中本条，0 误伤
     "https://tamersalama.github.io/annotated-listening/antar",
     "https://vgnsh.xyz/neurigami",
+    # 2026-12-16 09:07 CST 轮自查补封（精确链接，不封域名）——
+    # BigOCast 伦敦页（bigocast.com/questions/atlas/london）实测
+    # 为按公司整理的编程面试题库内容页，混入热点榜第 8 位，
+    # 不是点开就能用的工具；离线验过全库 8814 条，该链接仅
+    # 此 1 条，0 误伤
+    "https://bigocast.com/questions/atlas/london",
+    "https://www.bigocast.com/questions/atlas/london",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
