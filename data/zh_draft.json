@@ -15059,6 +15059,12 @@
     "zh_oneliner": "30 秒修好房源照：提亮 HDR、去杂物、换蓝天、变黄昏、虚拟布景，墙体结构原样保留，每天免费预览 1 张。",
     "zh_title": "Listing Photo Editing：房产照片 AI 精修"
   },
+  "https://listingrvaai.com": {
+    "en_oneliner": "Upload one product photo to automatically generate marketplace-ready product images and listing copy, handy for online sellers who need visuals and descriptions fast.",
+    "en_title": "ListingRVA AI product photos and copy",
+    "zh_oneliner": "上传一张商品照片，自动生成可上架的商品图和 listing 文案，适合电商卖家快速做图写描述。",
+    "zh_title": "ListingRVA AI 商品图与文案生成"
+  },
   "https://listingvirtualstaging.com": {
     "en_oneliner": "Upload a vacant room photo and get a 4K virtually staged image in 15 seconds, with California AB 723 disclosure stamps included — try it free in your browser.",
     "en_title": "Listing Virtual Staging",
@@ -17212,6 +17218,12 @@
     "en_title": "Dutch websites warn of malicious ad code that tried to hack old iPhones",
     "zh_oneliner": "至少 12 家荷兰网站发现广告位里混入了恶意代码，专门盯上系统较旧的 iPhone，提醒用户尽快更新。",
     "zh_title": "荷兰多家网站警告：恶意广告代码试图攻击旧款 iPhone"
+  },
+  "https://nodramadomains.com": {
+    "en_oneliner": "Enter a name to check domain availability, trademark risk and pronunciation in one pass, so you can spot naming pitfalls early.",
+    "en_title": "No Drama Domains name checker",
+    "zh_oneliner": "输入一个名字，一次查清域名可用性、商标风险和发音，帮你给产品起名时提前避坑。",
+    "zh_title": "No Drama Domains 域名与商标检查"
   },
   "https://nofacekit.com": {
     "en_oneliner": "Generate vertical videos with visuals, narration and captions from a brief — faceless reels made your way.",

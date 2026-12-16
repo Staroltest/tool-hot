@@ -4104,6 +4104,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 05:37 CST 轮新到 3 条人工审补封（精确链接）：
+    # Who's Hiring Devs 为开发者招聘信息聚合板，是内容/目录型
+    # 站点而非浏览器即开即用工具；只拦本条链接，不封整域
+    "https://www.whoshiringdevs.com",
+    "https://whoshiringdevs.com",
     # 2026-12-17 04:37 CST 轮新到 6 条人工审补封（精确链接）：
     # Jeeves 为带 App Store/下载信号的晨间闹钟应用；
     # MTA Rewind 为地铁年度数据回顾页。均非浏览器即开
