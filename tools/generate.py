@@ -174,6 +174,20 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 14:07 CST 轮新到自查补封（实测确认）：
+    # iGaming Procurement / Shortlist / Vendors
+    # （igamingprocurement.com、igamingshortlist.com、
+    # igamingvendors.si，MakerHunt 同批新到、两条混入热点榜）
+    # 均为博彩供应商目录/名单站，点开是浏览供应商列表，
+    # 没有能直接用的浏览器工具，按“不收目录页”整域拦。
+    # 离线验过全库 8738 条，三域名仅命中这 3 条，0 误伤；
+    # 同轮二次生成又到同批 igamingsourcing.com（iGaming
+    # Sourcing），同为供应商目录站，一并整域拦，离线验过
+    # 全库 8739 条仅命中本条
+    "igamingprocurement.com",
+    "igamingshortlist.com",
+    "igamingvendors.si",
+    "igamingsourcing.com",
     # 2026-12-16 12:37 CST 轮新到自查补封（实测确认）：
     # ShahPlay（shahplay.ru，MakerHunt 新到）是在线国际
     # 象棋对弈站，属纯游戏，不是工具。离线验过全库
