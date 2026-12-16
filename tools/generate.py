@@ -3571,6 +3571,21 @@ BLOCKED_DOMAINS = {
     # “需要下载安装/只有营销页不收”拦；离线验过全库 9944 条，仅命中
     # 本条，0 误伤
     "yeponit.ai",
+    # 2026-12-16 21:07 CST 轮自查补封（实测确认，离线验全库 8839 条
+    # 各仅命中本条，0 误伤）：
+    # viberpsychosis.com 是自喂式 AI 文化资讯流（模型动态、基准、八卦
+    # 汇编），内容站不是工具网站
+    "viberpsychosis.com",
+    # murmuration.watch 是椋鸟群飞观赏模拟（随本地时间/天气变化的
+    # boids 动画），只能看、没有完成任务的工具功能，纯观赏玩具一律拦
+    "murmuration.watch",
+    # adoptasnowman.vercel.app 是本地 AI 雪人玩具实验（WebTorrent
+    # 传播的 wllama 模型），没有能输入并得到结果的工具功能
+    "adoptasnowman.vercel.app",
+    # hisalonapp.com 是面向理发店的 WhatsApp 预约 SaaS 服务落地页，
+    # 网页上没有访客能直接用的免费工具，按服务落地页口径拦；二次
+    # 生成新到混入热点榜，离线验全库 8826 条仅命中本条，0 误伤
+    "hisalonapp.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

@@ -3389,6 +3389,12 @@
     "zh_oneliner": "拼命拍手就能把自家 IPO 股价拍上去，停手就往下掉，还能对着麦克风真拍手、雇人替你拍。",
     "zh_title": "ANT IPO Simulator：拍手拉升股价的 IPO 模拟游戏"
   },
+  "https://carruler.com/garage-fit/two-car": {
+    "en_oneliner": "Place two US cars in a true-scale 2D/3D garage to check door clearance and walkway space before you commit.",
+    "en_title": "CarRuler Two-Car Garage Fit Visualizer",
+    "zh_oneliner": "按真实比例在 2D/3D 里摆两辆美规车型进车库，提前看清车门能不能开、过道还剩多宽。",
+    "zh_title": "CarRuler 双车位车库适配可视化"
+  },
   "https://cashcraft.app": {
     "en_oneliner": "A free budgeting tool that keeps your numbers precise without making you categorize every transaction.",
     "en_title": "Show HN: Cashcraft – free precise budgeting without categories",
@@ -9149,6 +9155,12 @@
     "zh_oneliner": "输入出生日期、时间和地点，浏览器里的星历表当场算出星盘，告诉你哪颗行星在你的命盘里分量最重，分数怎么来的都列得清清楚楚。",
     "zh_title": "Dominant Planet：算算哪颗行星主宰你的星盘"
   },
+  "https://domstad.online": {
+    "en_oneliner": "A low-poly 3D map of Utrecht with live buses, trams and trains, plus departure times at each stop.",
+    "en_title": "Domstad Live 3D Utrecht Transit Map",
+    "zh_oneliner": "低多边形 3D 乌得勒支地图上实时显示公交、电车和火车位置，点站点还能看发车时刻。",
+    "zh_title": "Domstad 乌得勒支 3D 实时公交地图"
+  },
   "https://doneintab.com": {
     "en_oneliner": "Sixty-seven PDF, image, developer, data, and finance tools that all run locally in the browser; convert, compress, format, and calculate without uploading files.",
     "en_title": "DoneInTab: 67 free utilities that run locally in your browser",
@@ -14351,6 +14363,12 @@
     "zh_oneliner": "帮独立升学顾问收齐学生的活动、推荐信、截止日期和材料，招生资料装进一个档案袋。",
     "zh_title": "Kivora：升学顾问招生管理"
   },
+  "https://kjarni.ai/speech-demo": {
+    "en_oneliner": "Drag the pitch curve of a text-to-speech voice in your browser, stress a word, or make it sing, all running locally.",
+    "en_title": "Kjarni Speech Pitch Editor",
+    "zh_oneliner": "在浏览器里拖动文字转语音的音调曲线，给某个词加重音，甚至让合成语音唱起来，全程本地运行。",
+    "zh_title": "Kjarni 语音音调编辑器"
+  },
   "https://klassikerschrauber.com/diy-ersparnis-rechner": {
     "en_oneliner": "Work out how much you save by fixing your classic car yourself instead of sending it to the shop.",
     "en_title": "Klassikerschrauber DIY Savings Calculator",
@@ -16084,6 +16102,12 @@
     "en_title": "Three Linux VMs in One Browser Tab",
     "zh_oneliner": "一个浏览器标签页里同时启动三台 Linux 虚拟机，每台跑不同的浏览器，免安装、打开就能试。",
     "zh_title": "浏览器里并排跑三台 Linux"
+  },
+  "https://mifanai.app": {
+    "en_oneliner": "Generate and edit AI images and videos in one workspace, remove backgrounds, and connect ideas on a visual canvas.",
+    "en_title": "mifanai AI Image and Video Generator",
+    "zh_oneliner": "在一个工作台里生成和编辑 AI 图片与视频，还能抠图去背景，在可视化画布上把创意串起来。",
+    "zh_title": "mifanai AI 图片与视频生成器"
   },
   "https://migration-acceptance-pilot.albertogrfilho.workers.dev": {
     "en_oneliner": "Check migration redirect destinations against your approved map.",
@@ -22019,6 +22043,12 @@
     "zh_oneliner": "GitHub、AWS、Stripe 等 9700 多个服务的运行状态集中到一处，出故障第一时间就能看到。",
     "zh_title": "Stackpulse：9700 多个服务的运行状态一处看"
   },
+  "https://stacksolutions.dev/deliverability-test": {
+    "en_oneliner": "Grades a domain's SPF, DMARC, MX and BIMI setup right in your browser, no sign-up needed to spot mail-auth gaps.",
+    "en_title": "Email Deliverability Grader for SPF, DMARC, MX and BIMI",
+    "zh_oneliner": "在浏览器本地给域名的 SPF、DMARC、MX 和 BIMI 配置打分，不用注册就能看出邮件认证哪里没配好。",
+    "zh_title": "邮件送达率检查器 SPF/DMARC/MX/BIMI"
+  },
   "https://stacktrace.ai/?ref=producthunt": {
     "en_oneliner": "Real-time steering and guardrails that keep AI agents on track before they go off course.",
     "en_title": "Stacktrace",
@@ -26176,6 +26206,12 @@
     "en_title": "BeforeYouMove: Know the Neighborhood Before You Move",
     "zh_oneliner": "输入一条街或一个小区，生成一份有来源的街区报告，搬家签约前先摸清周边情况。",
     "zh_title": "BeforeYouMove：搬家前先看清街区底细"
+  },
+  "https://www.beingoptimist.com/tools/web-hosting-checker": {
+    "en_oneliner": "Enter a domain to see where a site is hosted, with server IP, ASN, location and CDN details in one lookup.",
+    "en_title": "Web Hosting Checker",
+    "zh_oneliner": "输入域名就能查清网站托管在哪家服务商，连服务器 IP、ASN、所在地和 CDN 情况一并列出来。",
+    "zh_title": "Web Hosting Checker 网站主机查询"
   },
   "https://www.bestmillionstartups.com/100-saas-ideas": {
     "en_oneliner": "A collection of 100 SaaS ideas, each with its target buyer, pricing and an MVP plan.",
