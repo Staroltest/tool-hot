@@ -3665,6 +3665,12 @@
     "zh_oneliner": "英文版中国传统黄历，每天宜忌按古籍规则算出并注明出处，还附农历、节气与吉时。",
     "zh_title": "ChineseHuangli：现代版中国传统黄历"
   },
+  "https://chordwave.ichinaski.com": {
+    "en_oneliner": "Separate song stems and detect chords in your browser with WebGPU, no software to install.",
+    "en_title": "ChordWave Stem Separation and Chord Detection",
+    "zh_oneliner": "用 WebGPU 在浏览器里分离歌曲音轨并检测和弦，练琴扒谱不用装软件。",
+    "zh_title": "ChordWave 音轨分离与和弦检测"
+  },
   "https://christmasai.io": {
     "en_oneliner": "Upload a photo and get a festive dance clip — ready for Christmas cards and party teasers.",
     "en_title": "Christmas AI",
@@ -4354,6 +4360,12 @@
     "en_title": "Covesight",
     "zh_oneliner": "远程求职匹配工具，上传简历后自动配对适合你的远程岗位，每天更新。",
     "zh_title": "Covesight"
+  },
+  "https://cozypageapp.com": {
+    "en_oneliner": "An offline-first reading nook and journal for quiet reading and note-taking in your browser.",
+    "en_title": "Cozy Page Reading Nook and Journal",
+    "zh_oneliner": "离线优先的安静阅读角和日记本，在浏览器里读书、记笔记不受打扰。",
+    "zh_title": "Cozy Page 阅读与日记小屋"
   },
   "https://cpagm.co.uk/instant-quote": {
     "en_oneliner": "Get free guide prices for garden and exterior maintenance around Chester in a few clicks in your browser, no phone call needed.",
@@ -9322,6 +9334,12 @@
     "en_title": "DailyTube Digest: a daily digest of your YouTube, X and Reddit feeds",
     "zh_oneliner": "把关注的 YouTube、X 和 Reddit 动态收进一份每日摘要，不用整天挨个刷信息流。",
     "zh_title": "DailyTube Digest：YouTube、X 与 Reddit 每日摘要"
+  },
+  "https://dubbly.ai": {
+    "en_oneliner": "Translate and dub any podcast into your language and listen to cross-language shows on the web.",
+    "en_title": "Dubbly Podcast Dubbing in Your Language",
+    "zh_oneliner": "把任意播客翻译配音成你的语言，在网页里直接收听跨语言节目。",
+    "zh_title": "Dubbly 播客多语言配音"
   },
   "https://ductus.sorenblank.com": {
     "en_oneliner": "A project that turns handwriting into a usable font — worth a look if you like typefaces with a handwritten feel.",
@@ -14567,6 +14585,12 @@
     "zh_oneliner": "传一张自家花园或后院的照片，AI 先给出改造后的样子，动手花钱之前先看方向对不对。",
     "zh_title": "LandscapePreview：先用 AI 预览你家院子改造效果"
   },
+  "https://landvaluetax.scot": {
+    "en_oneliner": "Estimate how much revenue a land value tax could raise across Scotland on an open-data map.",
+    "en_title": "Scotland Land Value Tax Map",
+    "zh_oneliner": "用开放数据地图估算苏格兰各地征收土地价值税能带来多少收入。",
+    "zh_title": "苏格兰土地价值税地图"
+  },
   "https://lang.foundation/events/port-night": {
     "en_oneliner": "Run the original notes program in the terminal on the left, edit the Foundation code on the right, and run it to compare output — with hints, a reference solution, and ten automatic checks, no install needed.",
     "en_title": "Port Night: Port a Notes CLI to the Foundation Language in Your Browser",
@@ -17170,6 +17194,12 @@
     "en_title": "Rebuild it from the picture Dynamic Programming",
     "zh_oneliner": "一个练算法的互动页面：给你一张图，自己动手把动态规划的解法重建出来，适合备战面试时换个方式练手。",
     "zh_title": "照着图重建出来：动态规划"
+  },
+  "https://nomadspanda.com": {
+    "en_oneliner": "Plan Schengen 90/180 and IRS FEIE 330-day limits locally so your stay days stay within the rules.",
+    "en_title": "NomadsPanda Nomad Day-Count Optimizer",
+    "zh_oneliner": "本地优先地规划申根 90/180 天与美国 FEIE 330 天规则，算清停留天数不超限。",
+    "zh_title": "NomadsPanda 数字游民天数优化器"
   },
   "https://nomio.forth.ink": {
     "en_oneliner": "Preview and batch rename local files in your browser, checking the result before anything changes.",
@@ -20243,6 +20273,12 @@
     "zh_oneliner": "像玩游戏一样做音乐：演奏不同声部、解锁装备，再把灵感写成自己的曲子。",
     "zh_title": "rjam：边玩边写歌的音乐游戏"
   },
+  "https://rlpoker.org": {
+    "en_oneliner": "A free in-browser poker trainer that solves river decisions and reviews range play.",
+    "en_title": "RangeLab Poker River Trainer",
+    "zh_oneliner": "免费的浏览器扑克训练工具，帮你求解河牌决策并复盘范围打法。",
+    "zh_title": "RangeLab 扑克河牌训练器"
+  },
   "https://rmbgnoise.com": {
     "en_oneliner": "Clean noisy audio and video, separate vocals from music, or sharpen speech clarity, with real examples to help pick the right treatment for your recording.",
     "en_title": "RMBG Noise",
@@ -22318,6 +22354,12 @@
     "en_title": "AstraviX Studio",
     "zh_oneliner": "本地优先的模块化工作空间和画布，笔记、计划、看板、思维导图和数据表都能在一个页面里搭起来，数据只存在自己设备上。",
     "zh_title": "AstraviX Studio：本地优先的模块化工作台"
+  },
+  "https://studio.dottape.dev": {
+    "en_oneliner": "Record a two-sided mixtape in your browser and share the whole tape as a single file.",
+    "en_title": "DotTape Two-Sided Mixtape Maker",
+    "zh_oneliner": "在浏览器里录制双面混音带，把整盘磁带打包成一个文件分享给朋友。",
+    "zh_title": "DotTape 双面混音带制作器"
   },
   "https://studio.juudapps.com/global/en?src=ref-ignlab": {
     "en_oneliner": "Edit three packages to make a detailing price list and save it as a PNG, no sign-up",
@@ -29740,6 +29782,12 @@
     "en_title": "Show HN: YC City – every YC company since 2005 as a 3D city",
     "zh_oneliner": "把 2005 年至今的每一家 YC 公司都建成一栋楼，漫步在这座 3D 城市里逛创业史。",
     "zh_title": "YC City：2005 年以来所有 YC 公司组成的 3D 城市"
+  },
+  "https://ycmmm-hub.github.io/pubrescue": {
+    "en_oneliner": "Convert Publisher .pub files to PDF in your browser with WASM, without uploading them to a server.",
+    "en_title": "PubRescue Publisher to PDF Converter",
+    "zh_oneliner": "用 WASM 在浏览器里把 Publisher .pub 文件转成 PDF，文件不用上传服务器。",
+    "zh_title": "PubRescue Publisher 转 PDF"
   },
   "https://yellowstake.com/tools/agent-desk": {
     "en_oneliner": "A free compliance toolkit for US insurance agents who buy leads: check whether a lead can be contacted, vet a whole lead list, and review outreach copy — no account needed.",

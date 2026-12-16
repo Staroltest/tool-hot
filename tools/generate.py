@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 21:37 CST 轮新到手审补封（实测确认）：
+    # Agenz（agenz.co.in）是品牌故事代理落地页，无即开
+    # 即用工具；stift（stift.ink）带 CLI/安装信号，非
+    # 浏览器工具；The Spark（spark.ethanchiu.io）是互动
+    # 短片，非工具。三域离线验过全库各仅命中本条，0 误伤
+    "agenz.co.in",
+    "stift.ink",
+    "spark.ethanchiu.io",
     # 2026-12-16 19:07 CST 轮新到自查补封（实测确认）：
     # Qmetrics（qmetrics.net，HN Show 新到）是开源替代
     # 软件目录站，属目录页不收；Kica（kica.dev，HN Show
