@@ -4097,6 +4097,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 04:07 CST 轮探查 pass 人工审补封（精确链接）：
+    # AWS Amplify 为需 AWS 账号的云开发平台服务落地页，无浏览器
+    # 即开即用工具界面；只拦本条 PH 链接与解析目标，不封整域
+    "https://www.producthunt.com/products/aws",
+    "https://aws.amazon.com/amplify/?ref=producthunt",
+    "https://aws.amazon.com/amplify",
     # 2026-12-17 03:37 CST 轮新到 8 条人工审补封 2 条（精确链接）：
     # Monologue 为需账号与 API 接入的 AI 智能体动态服务落地页、
     # 无浏览器即开即用界面；餐厅 ERP 克隆页实测为无工具界面的

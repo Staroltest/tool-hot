@@ -19727,6 +19727,12 @@
     "zh_oneliner": "上传两张照片，几分钟生成一段双人 AI 说唱视频。",
     "zh_title": "RapTwins 双人说唱视频"
   },
+  "https://rapverse.ai": {
+    "en_oneliner": "Enter a topic or keyword to generate original rap lyrics and full AI rap songs in seconds, handy for birthday shoutouts and freestyle ideas",
+    "en_title": "RapVerse AI Rap Generator",
+    "zh_oneliner": "输入主题或关键词，几秒生成原创说唱歌词和完整 AI 说唱歌曲，适合生日喊话和即兴创作",
+    "zh_title": "RapVerse AI 说唱生成器"
+  },
   "https://rapvideo.app": {
     "en_oneliner": "Make an AI rap video from a topic or your own lyrics and one or two photos — an original beat and a clean rap song, right in your browser.",
     "en_title": "RapVideo AI",
