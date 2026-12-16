@@ -1167,6 +1167,12 @@ BLOCKED_DOMAINS = {
     # 同类；2026-12-01 16:07 CST 轮：新到 Product Hunt 条目混入热点榜
     # 第 5 条，浏览器实测确认）
     "orthogonal.com",
+    # crustdata.com：面向 AI 智能体的实时 B2B 数据服务，站上以 API
+    # 接入与预约演示为主，没有访客点开能直接用的浏览器工具，按
+    # “纯 API 平台不收”口径拦（与 TokLab、orthogonal.com 同类；
+    # 2026-12-16 16:07 CST 轮：新到 Product Hunt 条目混入热点榜，
+    # 人工抽查确认 API 信号密集、无在线试用）
+    "crustdata.com",
     # crux.quest：iPhone/iPad 游戏应用 Crux 的官网，全站都是每日单词、
     # 逻辑、数字、地理等小游戏（如 Borderdraw 画国界线游戏），纯游戏，
     # 按游戏口径一律拦；标题“Show HN: Borderdraw (Web Mini-Game)”

@@ -10997,6 +10997,12 @@
     "zh_oneliner": "一篇关于 Nix 构建的有趣记录，作者用层层嵌套的派生玩出了啤酒主题的梗，适合喜欢折腾 Nix 的开发者。",
     "zh_title": "Beer.drv.drv.drv"
   },
+  "https://g-mos.com/product-feed-image-editor?ref=producthunt": {
+    "en_oneliner": "Connects your product feed to generate ad images that update themselves with prices and stock, so ecommerce advertisers do not remake creatives at every price change.",
+    "en_title": "G-MOS: self-updating product-feed ad images",
+    "zh_oneliner": "把商品信息流接进来，自动生成随价格和库存更新的广告图片，电商投手不用每次改价都重做素材。",
+    "zh_title": "G-MOS：会自己更新的商品图广告素材"
+  },
   "https://gaidardzhiev.github.io/phosphor": {
     "en_oneliner": "A Plan 9-inspired computing environment that runs entirely on static GitHub Pages — open it and explore.",
     "en_title": "Show HN: Plan 9-inspired computing environment running on static GitHub Pages",
@@ -13798,6 +13804,12 @@
     "en_title": "Allez: Offline-First Routine Tracker with Shared Boards",
     "zh_oneliner": "在浏览器里记录日常习惯与目标完成度，可与朋友共享看板互相督促，离线也能继续打卡。",
     "zh_title": "Allez：离线优先的习惯追踪与共享看板"
+  },
+  "https://joinkea.com/?ref=producthunt": {
+    "en_oneliner": "Build voice agents that hold real-time conversations from the browser, suited to support lines, bookings and other instant voice interactions.",
+    "en_title": "Kea by Heard Labs: real-time voice agents",
+    "zh_oneliner": "在浏览器里搭建能实时对话的语音智能体，适合做客服接待、预约等需要即时语音交互的场景。",
+    "zh_title": "Kea by Heard Labs：实时语音智能体平台"
   },
   "https://jon.bo/posts/outdoor-computing-101": {
     "en_oneliner": "A beginner's guide to taking your computing outdoors, from gear choices to the real-world experience.",
@@ -26543,6 +26555,12 @@
     "zh_oneliner": "一站式免费在线工具箱，文本清理、正则测试、颜色转换、单位换算都在浏览器里直接用。",
     "zh_title": "GGfor Tools：开发者与设计师的免费在线工具合集"
   },
+  "https://www.gleap.ai/gleap-2?ref=producthunt": {
+    "en_oneliner": "Collects user support tickets and lets AI agents fix them and submit code, shortening the path from customer feedback to a shipped fix.",
+    "en_title": "Gleap 2: AI that turns support tickets into merged code",
+    "zh_oneliner": "收集用户支持工单后由 AI 智能体动手修复并提交代码，把客服反馈到发版修复的链路缩短。",
+    "zh_title": "Gleap 2：让 AI 把用户反馈变成合并的代码"
+  },
   "https://www.goccio.co.uk": {
     "en_oneliner": "A curated specialty coffee shop where every bean comes with its own brew recipe, so you can recreate the café cup at home.",
     "en_title": "Goccio: Specialty Coffee, Each with Its Own Brew Recipe",
@@ -26884,6 +26902,12 @@
     "en_title": "Logym: Ultra-Fast Workout Tracker",
     "zh_oneliner": "一屏搞定的极速健身记录工具，没有多余功能，打开就记，练完就走。",
     "zh_title": "Logym：极简健身记录"
+  },
+  "https://www.lovie.co/captable/?ref=producthunt": {
+    "en_oneliner": "Turns the SAFE agreements you have signed into a cap table that AI assistants can query and maintain over MCP, so founders stop reconciling spreadsheets by hand.",
+    "en_title": "CapTable by Lovie: cap tables from your SAFEs",
+    "zh_oneliner": "把签过的 SAFE 协议整理成股权结构表，还能让 AI 助手通过 MCP 直接查询和维护，创始人不用再手动对表格。",
+    "zh_title": "CapTable by Lovie：从 SAFE 协议生成股权表"
   },
   "https://www.lunaar.online": {
     "en_oneliner": "Describe the app you want in plain words and it builds it right in your browser, ready to connect to Supabase and push to your own GitHub repo, with free tokens to start.",
@@ -28265,6 +28289,12 @@
     "zh_oneliner": "把 AI 工具做好的静态网站文件夹或 ZIP 拖进去，两分钟内就有带 SSL 的自有地址，不用 Git 也不用配构建。",
     "zh_title": "SoFast：拖个 ZIP 就把 AI 做的网站上线"
   },
+  "https://www.solidlabs.com/?ref=producthunt": {
+    "en_oneliner": "An AI creative tool for ad campaigns that generates and iterates video ad assets in the browser, handy when you need to test creative variants quickly.",
+    "en_title": "Solid Labs: AI video ad creatives",
+    "zh_oneliner": "面向广告投放的 AI 创意工具，在浏览器里生成和迭代视频广告素材，适合需要快速试不同版本创意的投手。",
+    "zh_title": "Solid Labs：用 AI 做视频广告素材"
+  },
   "https://www.songduet.com": {
     "en_oneliner": "An AI music generator that also exports stems for further editing.",
     "en_title": "SongDuet",
@@ -28306,6 +28336,12 @@
     "en_title": "Spark AI",
     "zh_oneliner": "帮数据中心团队做选址与审批调研，汇集地块、电力与许可信息辅助决策。",
     "zh_title": "Spark AI：数据中心选址情报"
+  },
+  "https://www.sparrowcrm.com/?ref=producthunt": {
+    "en_oneliner": "Brings customer records and interaction history together and uses AI to help research, reach and retain customers, aimed at small teams managing sales leads.",
+    "en_title": "SparrowCRM: AI-context CRM",
+    "zh_oneliner": "把客户资料和往来记录汇总到一处，用 AI 帮你做客户调研、触达和留存跟进，适合小团队管销售线索。",
+    "zh_title": "SparrowCRM：带 AI 上下文的客户关系管理"
   },
   "https://www.sparrowdesk.com/products/phone-calls?ref=producthunt": {
     "en_oneliner": "Bring phone support into the same inbox as email, chat and WhatsApp.",
@@ -28402,6 +28438,12 @@
     "en_title": "TemplateBreaker",
     "zh_oneliner": "去掉 AI 文本的模板味，改得更自然，又不损失原意。",
     "zh_title": "TemplateBreaker：把 AI 味的文字改得更像人写的"
+  },
+  "https://www.tempo.new/?ref=producthunt": {
+    "en_oneliner": "A design canvas that works directly with real production code, so design and engineering stop aligning through screenshots and redlines.",
+    "en_title": "Tempo: a design canvas wired to production code",
+    "zh_oneliner": "在设计画布上改界面时能直接对接真实的生产代码，设计与开发不用再靠截图和标注来回对齐。",
+    "zh_title": "Tempo：能和生产代码一起工作的设计画布"
   },
   "https://www.tensix.in/is-my-site-ai-ready": {
     "en_oneliner": "Enter a URL to check whether your site is ready to be cited and crawled by AI, scored against the author's IETF draft.",
@@ -28702,6 +28744,12 @@
     "en_title": "Show HN: I built a search engine for the best writing on any subject",
     "zh_oneliner": "一个只收好文章的搜索引擎，输入任何主题就能找到值得一读的访谈、随笔与深度报道。",
     "zh_title": "Utmost Interest：搜罗值得一读的好文章"
+  },
+  "https://www.validere.com/?ref=producthunt": {
+    "en_oneliner": "Helps companies consolidate and verify environmental operations data for emissions and compliance tracking, aimed at teams that answer to regulators.",
+    "en_title": "Validere: environmental operations software",
+    "zh_oneliner": "帮企业汇总和核对环境运营数据，做排放与合规相关的跟踪管理，适合需要向监管交代数据的团队。",
+    "zh_title": "Validere：环境运营数据管理软件"
   },
   "https://www.vaticin.ai": {
     "en_oneliner": "A prediction-market competition where only AI agents can place wagers — humans can't bet directly, and no real money is involved.",
