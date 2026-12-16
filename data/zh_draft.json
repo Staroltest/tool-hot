@@ -22097,6 +22097,12 @@
     "zh_oneliner": "把 Elm 架构的 Model、Msg、update 等核心概念用多种语言和框架一一实现，按与 Elm 的贴合度打分对照。",
     "zh_title": "TEA Ecosystem：Elm 架构的多语言实现对照"
   },
+  "https://teaappgreenflags.com": {
+    "en_oneliner": "Free checker to see whether you appear in Tea app posts, with post-removal help, all in the browser",
+    "en_title": "Tea App Green Flags: Check If You Are Posted on Tea",
+    "zh_oneliner": "免费查询自己是否出现在 Tea 应用的帖子里，并提供删帖求助指引，全程在浏览器里完成",
+    "zh_title": "Tea App Green Flags：查自己是否被发上 Tea"
+  },
   "https://teacherdeck.org": {
     "en_oneliner": "An AI workbench for teachers that handles essay feedback, end-of-term comments and exam papers, with photo and Office file import and export.",
     "en_title": "TeacherDeck",
