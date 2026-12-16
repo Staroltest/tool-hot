@@ -174,6 +174,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 15:07 CST 轮新到自查补封（实测确认）：
+    # drcnotify（drcnotify.com，MakerHunt 新到）是短信/
+    # WhatsApp/OTP 消息服务落地页，页面无可用浏览器工具，
+    # 属纯服务/API 平台，整域拦。离线验过全库 8737 条，
+    # 该域名仅命中本条，0 误伤
+    "drcnotify.com",
+    # 同轮二次生成新到：TrendMeme（trendmeme.net，MakerHunt）
+    # 是每日梗图趋势榜内容站，点开是浏览榜单、没有生成工具，
+    # 整域拦。离线验过全库 8740 条仅命中本条，0 误伤
+    "trendmeme.net",
     # 2026-12-16 14:07 CST 轮新到自查补封（实测确认）：
     # iGaming Procurement / Shortlist / Vendors
     # （igamingprocurement.com、igamingshortlist.com、
@@ -3951,6 +3961,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 15:07 CST 轮新到自查补封（实测确认）：
+    # Leadalf（leadalf.com 首页，MakerHunt 新到、混入热点榜）
+    # 是 AI 销售获客 SaaS 服务落地页，须注册使用、无即开即用
+    # 工具；其 /free-tools/ 子页是真工具，故只精确拦首页链接、
+    # 不封整域。全库 8737 条仅命中本条，0 误伤
+    "https://leadalf.com",
     # 2026-12-16 12:07 CST 主聊补封：Ballistik（ballistik.io）
     # 是浏览器足球对战纯游戏。Genjutsu AI 与 Smew AI 为浏览器
     # 视频工具，保留补翻译

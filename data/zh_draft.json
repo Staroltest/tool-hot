@@ -3983,6 +3983,12 @@
     "zh_oneliner": "把粗糙的想法贴出来，收集反馈和投票，再找到愿意一起把它做出来的开发者、设计师和早期支持者。",
     "zh_title": "CoIdea：为创意找合伙人，一起把想法做出来"
   },
+  "https://coinovaboost.com/compare-posts": {
+    "en_oneliner": "Compare two Instagram or TikTok posts by engagement rate and interactions per thousand views",
+    "en_title": "Compare Posts by Coinova Boost",
+    "zh_oneliner": "按互动率和每千次浏览互动数对比两条 Instagram 或 TikTok 帖子",
+    "zh_title": "Coinova Boost 帖子对比"
+  },
   "https://collecto.rs/?ref=producthunt": {
     "en_oneliner": "Catalog anything you collect — Pokémon cards, vinyl, LEGO, plants — by snapping a photo for AI identification, then display and share it beautifully, free with no item limit.",
     "en_title": "collecto.rs",
@@ -4618,6 +4624,12 @@
     "en_title": "DashScore",
     "zh_oneliner": "帮外卖骑手算清每一单的真实收入：每英里多少钱、扣掉油费剩多少、时薪是多少。",
     "zh_title": "DashScore"
+  },
+  "https://dasserv.online/tools": {
+    "en_oneliner": "A browser toolkit for images, RAW and PSD files, ZIP archives and subtitles",
+    "en_title": "Cuefold Browser Toolkit",
+    "zh_oneliner": "在浏览器里处理图片、RAW 与 PSD 文件、ZIP 压缩包和字幕的工具合集",
+    "zh_title": "Cuefold 浏览器工具箱"
   },
   "https://data.beetl.io/flights": {
     "en_oneliner": "Tracks US airport ground stops in real time, showing how long flights take to recover — check before you head to the airport.",
@@ -10457,6 +10469,12 @@
     "zh_oneliner": "用文字、图片或关键帧生成 AI 视频，可选 720p 或 1080p，还能调运镜和配音。",
     "zh_title": "Flux 3 Max AI：文生视频与图生视频"
   },
+  "https://fluxklein.ai": {
+    "en_oneliner": "Run the Flux Klein AI model online to generate images and short videos",
+    "en_title": "Flux Klein AI Image and Video",
+    "zh_oneliner": "在线运行 Flux Klein AI 模型，生成图片和短视频",
+    "zh_title": "Flux Klein AI 生图与视频"
+  },
   "https://fmrl.live": {
     "en_oneliner": "Publish a website or livestream with no server at all: the content lives in your browser tab, and visitors load it straight from your browser over WebRTC.",
     "en_title": "fmrl.live - a site that lets you host a website, content, or livestream from a browser tab, and serves it directly to clients over WebRTC",
@@ -13564,6 +13582,18 @@
     "en_title": "ANAY Ads ROI Calculator: what an ad budget returns",
     "zh_oneliner": "填入广告预算（卢比），估算点击、线索、单个客户成本、ROAS 和利润，投放前先算账。",
     "zh_title": "ANAY 广告 ROI 计算器：预算能换来多少点击和利润"
+  },
+  "https://itsanay.com/tools/image-compressor": {
+    "en_oneliner": "Compress, resize and convert JPG, PNG and WebP images locally without uploading",
+    "en_title": "Image Compressor by ANAY IT Solutions",
+    "zh_oneliner": "不上传文件，在本地压缩、缩放并转换 JPG、PNG 和 WebP 图片",
+    "zh_title": "ANAY IT Solutions 图片压缩器"
+  },
+  "https://itsanay.com/tools/qr-code-generator": {
+    "en_oneliner": "Generate free static QR codes for links, WhatsApp, UPI payments, Wi-Fi and contact cards",
+    "en_title": "QR Code Generator by ANAY IT Solutions",
+    "zh_oneliner": "免费生成链接、WhatsApp、UPI 付款、Wi-Fi 和名片用的静态二维码",
+    "zh_title": "ANAY IT Solutions 二维码生成器"
   },
   "https://itsbenlong.com/floppyface": {
     "en_oneliner": "Upload a selfie and get a springy 3D head you can grab, stretch, and spin, just like Mario 64's face.",
@@ -24316,6 +24346,12 @@
     "en_title": "Viewoo",
     "zh_oneliner": "不用注册 TikTok 账号也能浏览公开主页和视频，搜一下用户名就能看。",
     "zh_title": "Viewoo：不用登录也能看公开 TikTok 主页"
+  },
+  "https://vikaseditor.io": {
+    "en_oneliner": "Upload a photo and use AI to recreate the trending Vikas Edit style",
+    "en_title": "Vikas Editor AI Photo Edits",
+    "zh_oneliner": "上传照片，用 AI 复刻热门的 Vikas Edit 修图风格",
+    "zh_title": "Vikas Editor AI 修图"
   },
   "https://vilk.ai/en": {
     "en_oneliner": "An AI workforce platform for businesses: describe a task in plain language and hire one of 35 specialist AI agents — marketing, legal, finance, sales, design and more — to deliver content, contracts, reports and customer replies in one workspace.",
