@@ -3599,6 +3599,12 @@
     "zh_oneliner": "先看一段圣诞睡衣舞，再自己策划一场双人舞，节日视频就有了主角。",
     "zh_title": "Christmas Pajama Dance：圣诞睡衣舞"
   },
+  "https://christmasmoneymoney.com": {
+    "en_oneliner": "Upload one or two photos to generate a 9:16 vertical solo or duo Christmas-themed AI dance video, ready to post on social media.",
+    "en_title": "Christmas Money Remix",
+    "zh_oneliner": "上传一两张照片，生成 9:16 竖版的单人或双人圣诞主题 AI 舞蹈视频，适合直接发到社交平台。",
+    "zh_title": "Christmas Money Remix 圣诞舞蹈视频生成器"
+  },
   "https://christmasphotoboothai.com": {
     "en_oneliner": "Turn two photos into a 17-second Christmas photo booth video.",
     "en_title": "Christmas Photo Booth AI",
@@ -15670,6 +15676,12 @@
     "en_title": "Mermaid Flow",
     "zh_oneliner": "把每周重复的工作画成一张流程图：从模板出发、一键连上 GitHub、Slack 或 Notion，智能体按固定步骤执行，还能定时自动跑，每一步都看得见、查得到。",
     "zh_title": "Mermaid Flow 智能体工作流"
+  },
+  "https://meshcrate.vip": {
+    "en_oneliner": "Open and inspect 3D model files right in your browser, checking mesh and appearance without installing desktop software.",
+    "en_title": "MeshCrate",
+    "zh_oneliner": "直接在浏览器里打开和查看 3D 模型文件，不用安装桌面软件就能检查网格与外观。",
+    "zh_title": "MeshCrate 在线 3D 模型查看器"
   },
   "https://meshsprout.com": {
     "en_oneliner": "Upload concept art or a reference photo and get an AI-generated textured 3D model; inspect it from every angle in the browser, remesh to quads, auto-rig humanoids, and export GLB or FBX for game engines and Blender.",
