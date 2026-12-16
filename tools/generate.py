@@ -3961,6 +3961,24 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 15:37 CST 轮新到 40 条人工审补封（精确链接）：
+    # Chinese Bestiary 为山海经内容/参考站；Klaila 为按摩师预约目录；
+    # TradingDays.ai 为纯 API 平台；Snowbistro 为滑雪运营商比价目录；
+    # JuicedResume /employers 为雇主服务落地页；Honey & Thyme 为
+    # 食谱内容页；PRICELESS 为照片观察小游戏私测页。全库各仅命中
+    # 本条，0 误伤
+    "https://chinesebestiary.com",
+    "https://klaila.app",
+    "https://tradingdays.ai",
+    "https://snowbistro.com",
+    "https://juicedresume.com/employers",
+    "https://honey-thyme.pages.dev",
+    "https://priceless-private-beta.netlify.app",
+    # 同轮二次生成新放行 2 条补封：ComparaAsesorías 为西班牙
+    # 会计/税务顾问比价目录；CLSkillsHub 为需下载安装的 Claude
+    # 技能包站，均非浏览器即开即用工具
+    "https://comparaasesorias.com",
+    "https://clskillshub.com",
     # 2026-12-16 15:07 CST 轮新到自查补封（实测确认）：
     # Leadalf（leadalf.com 首页，MakerHunt 新到、混入热点榜）
     # 是 AI 销售获客 SaaS 服务落地页，须注册使用、无即开即用
