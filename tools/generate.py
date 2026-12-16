@@ -174,6 +174,27 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 18:37 CST 轮新到自查补封（实测确认）：
+    # KnackHound（knackhound.online，MakerHunt 新到）是
+    # AI 编码 agent 技能目录/检索站，技能须装进 agent
+    # 才能用，按目录页不收口径整域拦（同 skilltrove.dev
+    # 先例）；OutPost AI（recruitoutpost.com，MakerHunt
+    # 新到）是海外招聘服务落地页，无可用浏览器工具；
+    # OtterAPI（otterapi.top，MakerHunt 新到）是按量付费
+    # AI API 网关，属纯 API 平台；Cymothoe（cymothoe.eu，
+    # HN Show 新到）是学航海的互动手册/教程内容站，
+    # 以阅读为主、没有能直接用的工具（同 Headstart
+    # 互动教程先例）。四条均混入热点榜；离线验过全库
+    # 8788 条，四域名各仅命中本条，0 误伤
+    "knackhound.online",
+    "recruitoutpost.com",
+    "otterapi.top",
+    "cymothoe.eu",
+    # 同轮积压放行补封：LarkTune（larktune.com，HN Show
+    # 11-20 旧条目，本轮探查第 29 次尝试才放行）是歌曲/
+    # 艺人聆听落地页，页面无任何可用工具控件，属内容页
+    # 不是工具。离线验过全库 8787 条仅命中本条，0 误伤
+    "larktune.com",
     # 2026-12-16 15:07 CST 轮新到自查补封（实测确认）：
     # drcnotify（drcnotify.com，MakerHunt 新到）是短信/
     # WhatsApp/OTP 消息服务落地页，页面无可用浏览器工具，

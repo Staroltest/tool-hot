@@ -19403,6 +19403,12 @@
     "zh_oneliner": "给个主题就能写词、作曲再配成竖屏说唱视频，照片放进去，主角就是你自己。",
     "zh_title": "Rap Video Generator：说唱歌词与视频一键生成"
   },
+  "https://rapvideos.io/diss-track-generator": {
+    "en_oneliner": "Turn a playful roast into a short video with rap vocals and a beat, made for teasing friends.",
+    "en_title": "AI Diss Track Generator",
+    "zh_oneliner": "把一句调侃变成带说唱人声和节拍的短视频，适合拿来逗朋友。",
+    "zh_title": "AI Diss Track 生成器"
+  },
   "https://rating.so": {
     "en_oneliner": "Watches your domain rating and pings you whenever it changes, so you never have to check manually.",
     "en_title": "Rating.so – Domain Rating Monitor That Pings You on Every Change",
