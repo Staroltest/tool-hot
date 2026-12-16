@@ -4097,6 +4097,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 03:37 CST 轮新到 8 条人工审补封 2 条（精确链接）：
+    # Monologue 为需账号与 API 接入的 AI 智能体动态服务落地页、
+    # 无浏览器即开即用界面；餐厅 ERP 克隆页实测为无工具界面的
+    # 纯文本空壳。均非即开即用工具，不封各自整域；两链接离线
+    # 验过全库各仅命中本条，0 误伤
+    "https://www.monologue.events",
+    "https://monologue.events",
+    "https://restaurant.typeser.com",
     # 2026-12-17 02:37 CST 轮新到 4 条人工审补封 2 条（精确链接）：
     # Gingerbread War 为纯游戏；Notedux MCP 为纯 MCP 服务落地页、
     # 无浏览器可用界面。均非即开即用工具，不封各自整域

@@ -3419,6 +3419,12 @@
     "zh_oneliner": "一份关于 1600 至 1800 年间苏格兰与英格兰北部文盲状况与社会关系的 PDF 文献。",
     "zh_title": "1600–1800 年苏格兰与英格兰北部的文盲与社会（PDF）"
   },
+  "https://catyearstohumanyears.net": {
+    "en_oneliner": "Convert a cat's age to human years and back, with kitten months and growth milestones alongside.",
+    "en_title": "Catkind: Cat Age to Human Years Calculator",
+    "zh_oneliner": "把猫的年龄换算成人类年龄，也能反向换算，还附小猫月龄与成长里程碑对照。",
+    "zh_title": "Catkind：猫年龄换算计算器"
+  },
   "https://ccdeck.com/?ref=producthunt": {
     "en_oneliner": "Compare credit cards directly against the issuers’ own terms, so you can find the one that fits you.",
     "en_title": "ccdeck: compare credit cards straight from provider terms",
@@ -4300,6 +4306,12 @@
     "en_title": "ConvertQBO: bank CSV to QuickBooks QBO in the browser",
     "zh_oneliner": "把银行导出的 CSV 在浏览器里转成 QuickBooks 能导入的 .qbo 文件，账目数据不用上传到服务器。",
     "zh_title": "ConvertQBO：银行 CSV 转 QuickBooks QBO"
+  },
+  "https://cooklang.github.io/spec-2.0-demo": {
+    "en_oneliner": "Try the Cooklang recipe format's DAG proposal online: edit a recipe and see how its step dependencies form a graph.",
+    "en_title": "Cooklang DAG Proposal Demo: Recipe Dependency Graph Editor",
+    "zh_oneliner": "在线试玩 Cooklang 菜谱格式的 DAG 提案，在编辑器里改菜谱并查看步骤依赖关系如何成图。",
+    "zh_title": "Cooklang DAG 提案演示：菜谱依赖图编辑器"
   },
   "https://copytango.com": {
     "en_oneliner": "Count words, restyle and clean up text in one place — a handy set of small tools for working with words.",
@@ -10006,6 +10018,12 @@
     "en_title": "Ezostylia",
     "zh_oneliner": "跟着 Luna 探索塔罗、占星和梦境象征，波兰语界面，抽牌解梦都能在线完成。",
     "zh_title": "Ezostylia：波兰语塔罗占星解梦"
+  },
+  "https://ezphotoeditor.com": {
+    "en_oneliner": "Edit and generate portrait photos with AI in the browser, built around everyday selfies and creator workflows.",
+    "en_title": "EzPhotoEditor: AI Photo Editor in the Browser",
+    "zh_oneliner": "在浏览器中用 AI 修图和生成人像照片，面向日常自拍与创作者的修图流程。",
+    "zh_title": "EzPhotoEditor：浏览器里的 AI 照片编辑器"
   },
   "https://f1-metrix-front.vercel.app": {
     "en_oneliner": "An interactive data visualization that puts Formula 1 drivers from every era side by side so you can decide for yourself who the greatest of all time really was.",
@@ -22241,6 +22259,12 @@
     "zh_oneliner": "上传照片或手绘稿，AI 帮你转成干净的纹身镂空模板，还能按实际尺寸打印到转印纸上。",
     "zh_title": "纹身镂空模板制作器"
   },
+  "https://stencilmaker.io": {
+    "en_oneliner": "Upload a photo or logo and generate a printable, cut-ready stencil in the browser, no sign-up needed.",
+    "en_title": "Stencil Maker: Turn a Logo into a Stencil",
+    "zh_oneliner": "上传照片或 Logo 就能在浏览器里生成可打印、可裁切的镂空模板，无需注册。",
+    "zh_title": "Stencil Maker：把 Logo 变成镂空模板"
+  },
   "https://stencilroom.xyz": {
     "en_oneliner": "Turn artwork into a tattoo stencil in the browser: clean black linework, set the real size in millimetres, export a print-ready PDF. Free, no sign-in.",
     "en_title": "Stencil Room",
@@ -22726,6 +22750,12 @@
     "en_title": "Show HN: Free Website Feedback Tool with Screenshots",
     "zh_oneliner": "在网站上直接收集带截图的用户反馈，不用装插件也不用写代码，点开就能用。",
     "zh_title": "Tackshot：带截图的免费网站反馈工具"
+  },
+  "https://tactile.earth/cloudburst": {
+    "en_oneliner": "Find your hometown, grow a cloud above it, and watch rain trickle down the relief map.",
+    "en_title": "Cloudburst: Pour Water Over a Relief Map",
+    "zh_oneliner": "找到你的家乡、在上空聚起一朵云，看雨水顺着立体地形图慢慢流淌下来。",
+    "zh_title": "Cloudburst：在地形图上浇水的互动地图"
   },
   "https://tadahgift.com": {
     "en_oneliner": "Make an interactive virtual gift — a 3D gift box, birthday cake, or love letter — and send it with a link.",
@@ -28966,6 +28996,12 @@
     "en_title": "Talyn",
     "zh_oneliner": "在并行的云端沙箱里同时跑 Claude Code 和 Codex，多个 AI 编程助手一起干活。",
     "zh_title": "Talyn：并行跑多个 AI 编程智能体"
+  },
+  "https://www.tantool.online": {
+    "en_oneliner": "PDF and image utilities plus assorted calculators gathered on one no-sign-up site, ready to pick and use right away.",
+    "en_title": "Tantool: 83 Free Online Tools in One Place",
+    "zh_oneliner": "把 PDF、图片处理和各类计算器收进一个免注册的站点，打开就能挑一个直接用。",
+    "zh_title": "Tantool：83 个免费在线工具合集"
   },
   "https://www.teacake.app": {
     "en_oneliner": "Spread ideas freely across a canvas and connect them however they fit, made for people who think in jumps rather than outlines.",
