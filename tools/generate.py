@@ -174,6 +174,56 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 19:07 CST 轮新到自查补封（实测确认）：
+    # Qmetrics（qmetrics.net，HN Show 新到）是开源替代
+    # 软件目录站，属目录页不收；Kica（kica.dev，HN Show
+    # 新到）是搜索/抓取 API 与远程 MCP 平台，属纯 API
+    # 平台；Positron Flux（positronflux.com，HN Show 新到）
+    # 是工程交付指标 SaaS 落地页（预约演示/注册），无
+    # 即开即用工具；Clypy Teams（clypy.app，Product Hunt
+    # 新到）是 Mac/Windows/Linux/iPhone/Android 跨平台
+    # 应用，需下载安装。四域名离线验过全库 8787 条各仅
+    # 命中本条（Clypy 库内为 PH 链接、解析后命中），0 误伤
+    "qmetrics.net",
+    # 同轮二次生成新放行补封：SightPrice（sightprice.com）
+    # 是面向独立酒店的房价监测 SaaS 服务落地页（注册/
+    # 每日报告），无即开即用浏览器工具，整域拦
+    "sightprice.com",
+    # 同轮 Ignlab 批量新到 41 条人工审补封（实测确认）：
+    # Review WiZZard 企业名录、Giraffe Hosting 主机服务、
+    # Hypeless 股市新闻、Optanik 三站 IT SaaS/RMM 远程
+    # 桌面、One More Hand 扑克谜题纯游戏、LoftChats
+    # Chrome/Edge 扩展、fitorgOS 健身房管理软件、
+    # SCMSigma 制造 ERP SaaS、CoreMate AI 获客服务，
+    # 均非浏览器即开即用工具，整域拦；各域离线验过
+    # 全库仅命中本条，0 误伤
+    "reviewwizzard.com",
+    "giraffehosting.co.uk",
+    "hypeless.in",
+    "optanikkeyring.com",
+    "optaniksupport.com",
+    "optanik.com",
+    "playonemorehand.com",
+    "loftchats.pages.dev",
+    "fitorgos.de",
+    "scmsigma.com",
+    "core-mate.com",
+    # 同轮积压放行第二批人工审补封（实测确认）：
+    # WordSearchPal 单词搜索谜题游戏、Homaster 楼宇
+    # 委员会应用、SquishyLoop 解压小游戏、Bidvix
+    # AI 增长服务落地页、DropManual 游戏攻略计算站、
+    # Oralumia 生肖测评内容站、DevPulse AI 开发者
+    # 新闻资源站，均非浏览器即开即用工具，整域拦
+    "wordsearchpal.com",
+    "homaster.co.il",
+    "squishyloop.com",
+    "bidvix.com",
+    "dropmanual.com",
+    "oralumia.com",
+    "godevpulseai.com",
+    "kica.dev",
+    "positronflux.com",
+    "clypy.app",
     # 2026-12-16 18:37 CST 轮新到自查补封（实测确认）：
     # KnackHound（knackhound.online，MakerHunt 新到）是
     # AI 编码 agent 技能目录/检索站，技能须装进 agent
@@ -4008,6 +4058,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 19:07 CST 轮：PE Island Style 为按语言
+    # 着色的资源/讲解页，非即开即用工具，精确链接封禁
+    # （全库仅命中本条，不封 perpetual.education 整域）
+    "https://perpetual.education/resources/island-style",
+    # 同轮 Ignlab 批量补封（精确链接）：Pixel Wars 为
+    # 付费像素广告墙；AI Release QA 为 Shopify 付费
+    # 离线产品页；NEO 为 B2B 销售软件落地页。各仅
+    # 命中本条，不封整域
+    "https://makemecurious.com/pixel-wars",
+    "https://pyymjg-u7.myshopify.com/products/ai-release-qa-professional",
+    "https://ptechpartners.com/ai-revenue-platform",
+    "https://www.ptechpartners.com/ai-revenue-platform",
+    # 同轮积压第二批：RateProof 为付费 Excel 工作簿
+    # 产品页，非浏览器工具，精确链接封禁
+    "https://kws001122-cpu.github.io/rateproof",
     # 2026-12-16 18:07 CST 轮：Order Reconciliation 500 的
     # patch-papyrus 子域与今日已收录的 chain-search 子域为同一
     # 工具同批重复投稿（同标题、同发布时间），精确链接封禁
