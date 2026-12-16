@@ -11015,6 +11015,12 @@
     "zh_oneliner": "把普通文字变成花体、斜体、哥特风等好看字体，直接复制去 Instagram、TikTok 或游戏昵称里用。",
     "zh_title": "Generador de Letras Bonitas：花体字生成器"
   },
+  "https://genjutsu-ai.app": {
+    "en_oneliner": "Upload a clip and reference images to swap a character, outfit, product or background, or restyle it, keeping the original motion.",
+    "en_title": "Genjutsu AI: edit clips, keep the motion",
+    "zh_oneliner": "上传片段和参考图，换掉人物、服装、产品或背景，也可整体换风格，原动作保留不动。",
+    "zh_title": "Genjutsu AI：换人换景不丢动作的视频编辑"
+  },
   "https://genjutsulite.com": {
     "en_oneliner": "Pick a scene and make it yours.",
     "en_title": "GenjutsuLite",
@@ -20926,6 +20932,12 @@
     "en_title": "SmailOS: email and social messages in one shared team inbox",
     "zh_oneliner": "把邮箱、WhatsApp 和各社交账号的消息收进同一列表，分派负责人、AI 先起草回复由人确认，14 天免费试用不用绑卡。",
     "zh_title": "SmailOS：邮件与社交消息汇进一个团队共享收件箱"
+  },
+  "https://smew.ai": {
+    "en_oneliner": "Pick a trending TikTok or Reels template, upload your photo, and get a short video with sound, no prompt needed.",
+    "en_title": "Smew AI: viral video generator from your photo",
+    "zh_oneliner": "挑一个 TikTok、Reels 热门模板，上传照片就生成带声音的短视频，不用写提示词。",
+    "zh_title": "Smew AI：一张照片生成爆款短视频"
   },
   "https://smol-ninja.github.io/little-brain": {
     "en_oneliner": "A tiny Mac menu bar app that keeps track of your Codex sessions, so you no longer have to babysit each one through notifications.",

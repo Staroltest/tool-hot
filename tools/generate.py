@@ -3928,6 +3928,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 12:07 CST 主聊补封：Ballistik（ballistik.io）
+    # 是浏览器足球对战纯游戏。Genjutsu AI 与 Smew AI 为浏览器
+    # 视频工具，保留补翻译
+    "https://ballistik.io",
     # 2026-12-16 06:07 CST 轮精确封禁：Proof 须连接 Stripe 账号才能生成
     # 牵引力页、无直接可用工具；Mosaio 为纯 API/MCP 文件处理平台、首页
     # 只是 JS 空壳。全库各仅命中本条
