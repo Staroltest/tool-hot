@@ -773,6 +773,12 @@
     "zh_oneliner": "浏览器里的平台：AI 智能体帮你规划、搭建、检查代码。",
     "zh_title": "AI CodeOps：浏览器里的 AI 编程"
   },
+  "https://aiconsistentcharacter.net": {
+    "en_oneliner": "Generate a character with the same face in every image, no LoRA training needed, ideal for comics and short dramas.",
+    "en_title": "ConsistentCharacterAI",
+    "zh_oneliner": "生成每张图里都是同一张脸的角色，无需训练 LoRA，适合连载漫画和短剧创作。",
+    "zh_title": "ConsistentCharacterAI 一致性角色生成"
+  },
   "https://aicroauditor.com": {
     "en_oneliner": "Use AI to audit a website for the barriers that stop visitors from enquiring or buying.",
     "en_title": "AI CRO Auditor: Website Conversion Audit",
@@ -1288,6 +1294,12 @@
     "en_title": "Animated Logo AI: Animate Your Logo",
     "zh_oneliner": "把现成的 PNG、SVG 或 JPG 标志变成动态 Logo，8 种动效带音效可在浏览器里预览，免费下 720p MP4，高清和透明视频按需付费。",
     "zh_title": "Animated Logo AI：Logo 一键变动效"
+  },
+  "https://animateimg.org": {
+    "en_oneliner": "Upload a photo and turn it into a short MP4 video with motion, from portraits and product shots to old pictures.",
+    "en_title": "AI Animate Image",
+    "zh_oneliner": "上传一张照片，用 AI 生成带动作的短 MP4 视频，人像、产品图和老照片都能动。",
+    "zh_title": "AI Animate Image 图片动起来"
   },
   "https://animateoldphotosai.com": {
     "en_oneliner": "Upload an old photo and get a short video where the people blink and smile gently, with restore and colorize included.",
@@ -16133,6 +16145,12 @@
     "zh_oneliner": "跟 AI 聊天就能作歌：用大白话描述想要的歌，改改歌词和风格，一次拿到两首成品。",
     "zh_title": "MusicBun"
   },
+  "https://musicflick.com": {
+    "en_oneliner": "Turn the catchiest few seconds of your song into a 1080p AI music video ready for short-video platforms.",
+    "en_title": "MusicFlick AI Music Video Generator",
+    "zh_oneliner": "截取歌曲里最抓耳的几秒，用 AI 做成 1080p 音乐视频，适合发短视频平台。",
+    "zh_title": "MusicFlick AI 音乐视频生成器"
+  },
   "https://musicrank.org/?ref=producthunt": {
     "en_oneliner": "Every streaming chart added up into one, so you can see the whole internet's music heat in a single ranking.",
     "en_title": "musicrank",
@@ -19349,6 +19367,12 @@
     "zh_oneliner": "专注社会公益领域的远程和混合工作招聘板，1000 多个在招岗位、约 350 家机构，免费注册浏览。",
     "zh_title": "Remotely Good：公益远程工作招聘板"
   },
+  "https://remove-text.com": {
+    "en_oneliner": "Use AI to erase text and subtitles from images, handy for product shots, screenshots, and manga pages.",
+    "en_title": "AI Remove Text from Images",
+    "zh_oneliner": "用 AI 抹掉图片里的文字与字幕，适合清理商品图、截图和漫画画面。",
+    "zh_title": "AI Remove Text 图片去字"
+  },
   "https://removeany.ai": {
     "en_oneliner": "Brush over unwanted objects, passersby, and marks to erase them from a photo, all in the browser.",
     "en_title": "RemoveAny: Erase Unwanted Objects from Photos Online",
@@ -22097,6 +22121,12 @@
     "zh_oneliner": "把照片或草稿转成干净的纹身转印线稿，在浏览器里调线条，按 A4 或 Letter 实际尺寸打印。",
     "zh_title": "纹身转印图案制作"
   },
+  "https://tattoostencilmaker.org": {
+    "en_oneliner": "Trace a photo, sketch, or existing tattoo into a black-line stencil ready to print and transfer.",
+    "en_title": "Tattoo Stencil Maker",
+    "zh_oneliner": "把照片、草图或现有纹身描成黑线模板，生成可直接打印转印的纹身线稿。",
+    "zh_title": "Tattoo Stencil Maker 纹身模板生成器"
+  },
   "https://tattootryon.art": {
     "en_oneliner": "See how any tattoo looks on your own body before you commit to ink.",
     "en_title": "TattooTryOn",
@@ -22996,6 +23026,12 @@
     "en_title": "Transcribe A Reel: Reels to text",
     "zh_oneliner": "公开 Ins 短视频粘过来，转成干净的文字稿，直接复制就能用。",
     "zh_title": "Transcribe A Reel：Reel 转文字"
+  },
+  "https://transcribebolt.com": {
+    "en_oneliner": "Upload a recording or video to get an editable, timestamped transcript with SRT and VTT subtitle export.",
+    "en_title": "TranscribeBolt Audio to Text",
+    "zh_oneliner": "上传录音或视频即可转成带时间戳、可编辑的文字稿，还能导出 SRT、VTT 字幕。",
+    "zh_title": "TranscribeBolt 音频转文字"
   },
   "https://transcript.you": {
     "en_oneliner": "Get a transcript of any YouTube video in one click — handy for finding quotes or taking notes.",
@@ -28288,6 +28324,12 @@
     "en_title": "Terminal UI Examples and Themes",
     "zh_oneliner": "在线浏览各类终端界面组件示例与配色主题，挑一款顺眼的给命令行工具换上新皮肤。",
     "zh_title": "TypeUI 终端界面示例与主题"
+  },
+  "https://www.typingchinese.club": {
+    "en_oneliner": "Learn Chinese by typing pinyin, with HSK word lists, tone training, stroke-order animations, and FSRS spaced review.",
+    "en_title": "TypingChinese: Learn Mandarin by Typing Pinyin",
+    "zh_oneliner": "靠打拼音学中文，带 HSK 词表、声调训练、笔顺动画和 FSRS 间隔复习。",
+    "zh_title": "TypingChinese 拼音打字学中文"
   },
   "https://www.typingcompiler.com/test?title=Rust%3A%20Custom%20Fibonacci%20Iterator": {
     "en_oneliner": "Practice typing with real code snippets instead of random words — this one is a hand-written Rust Fibonacci iterator.",
