@@ -1173,6 +1173,16 @@ BLOCKED_DOMAINS = {
     # 2026-12-16 16:07 CST 轮：新到 Product Hunt 条目混入热点榜，
     # 人工抽查确认 API 信号密集、无在线试用）
     "crustdata.com",
+    # 2026-12-16 16:37 CST 轮新到 HN 条目人工审补封（全库各仅命中本条）：
+    # playveil.io 为在线围棋/棋盘纯游戏站，按游戏口径拦；
+    # nocap.day 为许愿墙加趣味记账页，非工具；
+    # racklist.dev 为 homelab 装机展示与社区讨论站，非工具；
+    # goldfish.getalby.com 为开源比特币硬件签名器项目页，须自制硬件，
+    # 非浏览器即开即用工具（只封该子域，不封 getalby.com）
+    "playveil.io",
+    "nocap.day",
+    "racklist.dev",
+    "goldfish.getalby.com",
     # crux.quest：iPhone/iPad 游戏应用 Crux 的官网，全站都是每日单词、
     # 逻辑、数字、地理等小游戏（如 Borderdraw 画国界线游戏），纯游戏，
     # 按游戏口径一律拦；标题“Show HN: Borderdraw (Web Mini-Game)”
@@ -3967,6 +3977,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 16:37 CST 轮：The Illustrated Guide to SVG 为图文
+    # 教程/指南页，非即开即用工具，精确链接封禁（全库仅命中本条）
+    "https://xfq.github.io/svg-tutorial",
     # 2026-12-16 15:37 CST 轮新到 40 条人工审补封（精确链接）：
     # Chinese Bestiary 为山海经内容/参考站；Klaila 为按摩师预约目录；
     # TradingDays.ai 为纯 API 平台；Snowbistro 为滑雪运营商比价目录；

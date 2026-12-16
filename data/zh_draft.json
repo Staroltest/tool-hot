@@ -23621,6 +23621,12 @@
     "zh_oneliner": "把 90 年代收音机做成网页版，预设键存电台与播客，带均衡器、卡拉 OK 人声推子、睡眠定时与本地天气，不用账号、不用安装。",
     "zh_title": "Tunerva：90 年代时钟收音机，搬进浏览器"
   },
+  "https://tunewishes.com": {
+    "en_oneliner": "An online AI song maker that turns stories and memories into personal songs, free to try with no sign-up",
+    "en_title": "TuneWishes AI Song Generator",
+    "zh_oneliner": "把故事和回忆变成专属歌曲的在线 AI 作曲工具，免注册即可试作",
+    "zh_title": "TuneWishes AI 歌曲生成器"
+  },
   "https://turbo51.com/compiler-design/tpc16-turbo-pascal-compiler-written-in-turbo-pascal": {
     "en_oneliner": "A 16-bit Turbo Pascal compiler bootstrapped in Turbo Pascal itself — a treat for retro-programming fans.",
     "en_title": "Turbo Pascal Compiler Written in Turbo Pascal",
