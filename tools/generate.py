@@ -12717,6 +12717,52 @@ def render_period(site, kind, report, base="", prev=None, next_=None, canonical=
         f'<p class="more-note">'
         f'<a href="{base}daily.html">{_L(lang, "日报", "Daily")}</a> · <a href="{base}weekly.html">{_L(lang, "周报", "Weekly")}</a> · '
         f'<a href="{base}monthly.html">{_L(lang, "月报", "Monthly")}</a> · <a href="{base}daily/archive.html">{_L(lang, "往期存档", "Archive")}</a></p>')
+    # 日报/周报/月报介绍（枢纽页真实内容，2026-12-16 每日流量改进）：按窗口
+    # 区分三类合辑，中英各一份、英文零中文，内链热点榜/专题/往期存档；
+    # 存档页 base 为 ../，链接随 base 走。
+    _period_intros = {
+        "daily": (
+            "日报从过去 24 小时新发现的工具网站里挑出最值得点开的一批：每条都实测"
+            "能在浏览器里直接用，不收文章、新闻和需要下载安装的工具。想看此刻的"
+            f'热度去<a href="{base}hot.html">热点榜</a>，按方向找去'
+            f'<a href="{base}topics.html">专题</a>，错过往期可翻'
+            f'<a href="{base}daily/archive.html">往期存档</a>。',
+            "The daily digest picks the most worth-trying tool websites discovered in "
+            "the past 24 hours. Every entry is checked live and must work right in "
+            "your browser — no articles, no news, no downloads or installs. For what "
+            f'is trending right now see the <a href="{base}hot.html">hot list</a>, '
+            f'browse <a href="{base}topics.html">by topic</a>, or catch up in the '
+            f'<a href="{base}daily/archive.html">archive</a>.'),
+        "weekly": (
+            "周报是过去 7 天的滚动精选：上线当天没被注意、之后持续有人用的工具"
+            "网站会在这里浮上来。每条都实测能在浏览器里直接用，不收文章、新闻和"
+            f'需要下载安装的工具。只想看今天的新工具看<a href="{base}daily.html">日报</a>，'
+            f'按方向找去<a href="{base}topics.html">专题</a>，实时热度在'
+            f'<a href="{base}hot.html">热点榜</a>。',
+            "The weekly digest is a rolling selection from the past 7 days, surfacing "
+            "tool websites that kept gaining users after launch day. Every entry is "
+            "checked live and must work right in your browser — no articles, no news, "
+            f'no downloads or installs. For today only, read the '
+            f'<a href="{base}daily.html">daily digest</a>; browse '
+            f'<a href="{base}topics.html">by topic</a> or check the live '
+            f'<a href="{base}hot.html">hot list</a>.'),
+        "monthly": (
+            "月报是过去 30 天的滚动精选，窗口最长，适合一次补齐这个月最值得收藏"
+            "的新工具网站。每条都实测能在浏览器里直接用，不收文章、新闻和需要下载"
+            f'安装的工具。追新看<a href="{base}daily.html">日报</a>，看一周走势看'
+            f'<a href="{base}weekly.html">周报</a>，按方向找去'
+            f'<a href="{base}topics.html">专题</a>。',
+            "The monthly digest is a rolling selection from the past 30 days — the "
+            "longest window, and the fastest way to catch up on the month's most "
+            "worth-saving new tool websites. Every entry is checked live and must "
+            "work right in your browser — no articles, no news, no downloads or "
+            f'installs. For the newest, read the <a href="{base}daily.html">daily '
+            f'digest</a>; for the week\'s trend, the '
+            f'<a href="{base}weekly.html">weekly digest</a>; or browse '
+            f'<a href="{base}topics.html">by topic</a>.'),
+    }
+    _intro_zh, _intro_en = _period_intros[kind]
+    intro_html = f'<p class="lede">{_intro_en if lang == "en" else _intro_zh}</p>'
     if rel_path is None:
         rel_path = kind + ".html"
     brand = f'{esc(_name(site, lang))} {name}' if lang == "en" else f'{esc(_name(site, lang))}{name}'
@@ -12734,7 +12780,7 @@ def render_period(site, kind, report, base="", prev=None, next_=None, canonical=
             + f'<div class="m-title">{name}</div>'
             + f'<div class="report-shell"><div class="masthead"><div class="mp-brand">'
             f'{_logo(44)}<b>{brand}</b><span class="mp-issue">{issue_txt}</span></div>'
-            + f'<p class="mp-meta">{meta}</p>{period_nav}</div>'
+            + f'<p class="mp-meta">{meta}</p>{period_nav}{intro_html}</div>'
             + f'<div class="well" style="margin-top:16px"><span class="kicker">{_L(lang, "速览", "At a glance")}</span>'
             f'<p>{esc(report["summary"])}</p></div>'
             + f'<h2 class="sec">{picked}{": " if lang == "en" else " "}{len(items)}{" items" if lang == "en" else " 条"}</h2>'
