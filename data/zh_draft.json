@@ -14231,6 +14231,12 @@
     "zh_oneliner": "查 A 股连板天梯、晋级率、龙虎榜与题材档案，免登录",
     "zh_title": "KK Capital A股涨停复盘"
   },
+  "https://keptpdf.com": {
+    "en_oneliner": "Automatically redact sensitive information in PDFs locally in your browser, with no file upload",
+    "en_title": "KeptPDF PDF Auto-Redaction",
+    "zh_oneliner": "在浏览器本地自动遮盖 PDF 中的敏感信息，无需上传文件",
+    "zh_title": "KeptPDF PDF 自动脱敏"
+  },
   "https://kerox.ai": {
     "en_oneliner": "Call Seedance, Seedream, Wan and more to generate images and videos right in your browser — no install, available on the web or via API.",
     "en_title": "Kerox",

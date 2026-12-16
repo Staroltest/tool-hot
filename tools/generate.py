@@ -4097,6 +4097,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 01:07 CST 轮新到 4 条人工审补封（精确链接）：
+    # DAWG 为互动论文/教程页；Hushfall 为 68 张地图的 FPS 纯游戏；
+    # lkuffo 为个人在手机上跑语义搜索的实验记录页。均非即开即用
+    # 工具，精确链接封禁，不封各自整域
+    "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "https://sumosizedginger.github.io/Hushfall",
+    "https://www.lkuffo.com/duckdb-vector-search-on-phone",
     # 2026-12-17 00:07 CST 轮新到 8 条人工审补封（精确链接）：
     # Word Spies 为与 LLM 多模态能力比拼的纯游戏；Stanfordbunny
     # 为域名出售互动商店；Silencio 超市为多人推购物车的趣味
