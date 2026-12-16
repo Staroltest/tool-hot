@@ -4061,6 +4061,12 @@
     "zh_oneliner": "免费的在线摩斯电码翻译工具，文字和摩斯码互转，瞬间完成。",
     "zh_title": "摩斯电码翻译器"
   },
+  "https://codrag-xi.vercel.app": {
+    "en_oneliner": "Turn any GitHub repository into a question-answering knowledge base, with answers cited down to the exact line of code, so exploring an unfamiliar project no longer means opening files one by one.",
+    "en_title": "CodeRAG — Ask Questions About Any GitHub Repo",
+    "zh_oneliner": "把任意 GitHub 仓库变成可提问的知识库，回答附带精确到行的代码引用，读陌生项目不用再逐个文件翻。",
+    "zh_title": "CodeRAG 代码仓库问答"
+  },
   "https://coemic.app/?ref=producthunt": {
     "en_oneliner": "A voice comic player that adds voice acting to manga, with switchable audio tracks and panel-by-panel reading.",
     "en_title": "coemic",
@@ -19102,6 +19108,12 @@
     "en_title": "Show HN: Scan a public GitHub repo for post-quantum TLS gaps, no signup",
     "zh_oneliner": "贴上任意公开 GitHub 仓库地址，就能在线扫描它有没有后量子 TLS 安全缺口，不用注册。",
     "zh_title": "PQShift：扫描公开 GitHub 仓库的后量子 TLS 缺口"
+  },
+  "https://pre-flight.in": {
+    "en_oneliner": "A free web reading app built for flights and offline moments: prepare your content ahead of time and keep reading comfortably in airplane mode.",
+    "en_title": "Preflight — Offline Reading for Flights",
+    "zh_oneliner": "为飞行和离线场景准备的免费网页阅读应用，提前备好内容，开启飞行模式也能安心读。",
+    "zh_title": "Preflight 航班离线阅读"
   },
   "https://prefera.si": {
     "en_oneliner": "Autonomous SEO + GEO. Rank on Google and get recommended by AI.",

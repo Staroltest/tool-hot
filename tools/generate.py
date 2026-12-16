@@ -4097,6 +4097,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 02:37 CST 轮新到 4 条人工审补封 2 条（精确链接）：
+    # Gingerbread War 为纯游戏；Notedux MCP 为纯 MCP 服务落地页、
+    # 无浏览器可用界面。均非即开即用工具，不封各自整域
+    "https://ginger.tinq.dev?src=hn",
+    "https://ginger.tinq.dev",
+    "https://mcp.notedux.com",
     # 2026-12-17 01:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
     # Pocket Models 与 LUNE 为纯游戏；Panel Club 为喜剧节目目录；
     # Audiophile.fm 为电台聆听页。均非即开即用工具，不封整域
