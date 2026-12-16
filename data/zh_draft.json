@@ -21557,6 +21557,12 @@
     "zh_oneliner": "把移动应用的 PDF 工作计划转成条条可追溯的规格说明，再打包交接给编程智能体去实现。",
     "zh_title": "Workplan Studio：把 PDF 工作计划变成可追溯规格"
   },
+  "https://stlfixer.org": {
+    "en_oneliner": "Drop in an STL, OBJ or 3MF file your slicer rejected and fix holes, flipped triangles and non-manifold edges in one click, with files processed locally",
+    "en_title": "STL Fixer: Repair Broken STL Files Online",
+    "zh_oneliner": "把切片软件报错的 STL、OBJ、3MF 文件拖进来，一键补洞、翻正三角面并修复非流形边，文件只在本机处理",
+    "zh_title": "STL Fixer：在线修复损坏的 STL 文件"
+  },
   "https://stlify.ai": {
     "en_oneliner": "Upload one photo of a pet, car or face and get a watertight, print-ready STL in minutes — set the size, add a flat base, and download.",
     "en_title": "Stlify – photo to watertight, printable STL",
