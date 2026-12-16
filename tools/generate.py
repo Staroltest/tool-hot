@@ -174,6 +174,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 08:07 CST 轮新到自查补封（实测确认）：
+    # AUTOMATER.ai（automater.ai，MakerHunt 新到，混入热点
+    # 第 1 位）是桌面/移动端应用套件，托盘面板与桌面工作区
+    # 须在本机安装运行，不是点开就能用的浏览器工具；
+    # Mantis（mantis.kulku.eu，HN Show 新到）源站简介自述
+    # 为猜测所想物品的推荐小游戏，属纯游戏。离线验过全库
+    # 8911 条，两域名各仅命中本条，0 误伤
+    "automater.ai",
+    "mantis.kulku.eu",
     # 2026-12-16 07:07 CST 轮新到自查补封（实测确认）：
     # Polydag（polydag.com，HN Show 新到）只有 AI 工作流
     # 编译器营销落地页、无应用入口，点开没有能直接用的
