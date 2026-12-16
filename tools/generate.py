@@ -3987,6 +3987,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 18:07 CST 轮：Order Reconciliation 500 的
+    # patch-papyrus 子域与今日已收录的 chain-search 子域为同一
+    # 工具同批重复投稿（同标题、同发布时间），精确链接封禁
+    # 重复条，保留先收录的一条；不封 ship.place 整域
+    "https://patch-papyrus-h6jsn.ship.place",
     # 2026-12-16 16:37 CST 轮：The Illustrated Guide to SVG 为图文
     # 教程/指南页，非即开即用工具，精确链接封禁（全库仅命中本条）
     "https://xfq.github.io/svg-tutorial",
