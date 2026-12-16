@@ -3563,6 +3563,12 @@
     "zh_oneliner": "每天从 eBay 抓二手配件价，按性能与价格排好整机方案，还能自己搭配置比一比，打开网页直接用。",
     "zh_title": "CheapRig：按性价比挑二手电脑配件的装机助手"
   },
+  "https://cheatlove.com/en": {
+    "en_oneliner": "See what a public Instagram profile shares openly, so you can quickly tell what an account reveals",
+    "en_title": "CheatLove Public Instagram Profile Viewer",
+    "zh_oneliner": "查看一个公开 Instagram 主页对外分享了哪些资料信息，快速了解账号露出了什么",
+    "zh_title": "CheatLove 公开 Instagram 资料查看"
+  },
   "https://check.importflow.dev": {
     "en_oneliner": "Paste your SQL and check a PostgreSQL migration before you build the import — it flags what the source must provide and what could break, all in your browser.",
     "en_title": "Show HN: PG Import Check – Analyze PostgreSQL schemas before importing data",
@@ -9316,6 +9322,12 @@
     "en_title": "Show HN: Used-car years to avoid, from 960k NHTSA complaints, with open data",
     "zh_oneliner": "输入品牌、车型和年份，就能看到该车每个年份的 0 到 100 分避坑评分，评分依据是美国官方的车主投诉、召回与碰撞测试数据。",
     "zh_title": "DriveClue：查二手车哪些年份要避开"
+  },
+  "https://drosophila.io": {
+    "en_oneliner": "Explore the complete fruit fly brain connectome live in a browser terminal, for anyone curious about neuroscience and wiring data",
+    "en_title": "Fruit Fly Connectome in a Browser Terminal",
+    "zh_oneliner": "在浏览器终端里实时探索完整的果蝇大脑连接组，适合对神经科学和连接数据感兴趣的人研究把玩",
+    "zh_title": "果蝇连接组浏览器终端"
   },
   "https://drumremover.com": {
     "en_oneliner": "Strip the drum track out of a song locally with no upload, handy for practice, transcription or making backing tracks.",
@@ -23087,6 +23099,12 @@
     "zh_oneliner": "一个新联盟想换种方式训练前沿基础模型：多家机构联合出资出力，而不是由一家巨头单打独斗。",
     "zh_title": "Tapestry 项目：用联盟模式训练前沿基础模型"
   },
+  "https://thecalchq.com": {
+    "en_oneliner": "40 offline-first, zero-login web calculators you can open and use right away for everyday and work numbers",
+    "en_title": "TheCalcHQ Online Calculator Collection",
+    "zh_oneliner": "40 个离线优先、无需登录的网页计算器，打开就能算日常和工作里的各种数值",
+    "zh_title": "TheCalcHQ 在线计算器合集"
+  },
   "https://thechipmunksdance.com": {
     "en_oneliner": "Make your own chipmunks dance video in the browser.",
     "en_title": "The Chipmunks Dance",
@@ -26770,6 +26788,12 @@
     "en_title": "Show HN: AI Map Harness – A map generate by AI",
     "zh_oneliner": "向地图提一个问题，它只给你想要的答案和标记，告别密密麻麻的街道与图钉。",
     "zh_title": "AI Map Harness：AI 原生新地图"
+  },
+  "https://www.eatfooze.com": {
+    "en_oneliner": "Compare the price and estimated arrival time of the same order across DoorDash, Uber Eats and Grubhub before you order",
+    "en_title": "EatFooze Food Delivery Price Comparison",
+    "zh_oneliner": "比较 DoorDash、Uber Eats 与 Grubhub 上同一订单的价格和预计送达时间，点餐前先看哪家更划算",
+    "zh_title": "EatFooze 外卖比价"
   },
   "https://www.economist.com/briefing/2026/11/12/can-the-ai-boom-make-enough-money-to-sustain-itself": {
     "en_oneliner": "The Economist asks the key question: the AI boom is burning enormous sums — is it making enough to sustain itself?",

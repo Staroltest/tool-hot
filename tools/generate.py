@@ -4097,6 +4097,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 00:07 CST 轮新到 8 条人工审补封（精确链接）：
+    # Word Spies 为与 LLM 多模态能力比拼的纯游戏；Stanfordbunny
+    # 为域名出售互动商店；Silencio 超市为多人推购物车的趣味
+    # 页面；CreatorPing 排行榜为扫描结果数据页。均非即开即用
+    # 工具，精确链接封禁，不封各自整域
+    "https://wordspies.com/images",
+    "https://stanfordbunny.com",
+    "https://silencio.es/supermarket",
+    "https://creatorping.online/leaderboard",
     # 2026-12-16 20:07 CST 轮：Die by the Sword style game 为
     # 纯游戏（WebGL 骑士竞技场）；Picture of the Day 为每日
     # 图片内容查看页，均非即开即用工具，精确链接封禁，
