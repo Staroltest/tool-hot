@@ -11345,6 +11345,12 @@
     "zh_oneliner": "输入任意 GitHub 用户名，就能把他这一年的贡献做成可以一步步播放的年度回顾故事。",
     "zh_title": "GitHub Wrapped：把一年的 GitHub 变成故事"
   },
+  "https://github.burd.in/u/buburdin": {
+    "en_oneliner": "Turn a GitHub contribution heatmap into a playable music-box melody, and swap usernames to hear other people's commit rhythms",
+    "en_title": "A Music Box for Your GitHub Contribution Graph",
+    "zh_oneliner": "把 GitHub 贡献热力图变成可播放的八音盒旋律，换个用户名就能听听别人的提交节奏",
+    "zh_title": "GitHub 贡献图音乐盒"
+  },
   "https://github.com/AltharIDE/althar": {
     "en_oneliner": "An open-source IDE where AI agents review each other's work — for readers curious about multi-agent development workflows.",
     "en_title": "Show HN: Althar – an open-source IDE where agents review each other's work",
@@ -14410,6 +14416,12 @@
     "en_title": "Letter Visitors",
     "zh_oneliner": "一眼看出访客是谁、来自哪家公司，还有哪些 AI 在读你的页面，顺带回放他们的浏览过程。",
     "zh_title": "Letter Visitors：看清谁在读你的网站"
+  },
+  "https://letter4u.org": {
+    "en_oneliner": "Make a shareable digital letter with photos, music and text, edited in the browser and ready to send",
+    "en_title": "Letter4U: Shareable Digital Letters",
+    "zh_oneliner": "把照片、音乐和文字做成一封可分享的数字信件，在浏览器里编辑好就能发给对方",
+    "zh_title": "Letter4U：可分享的数字信件"
   },
   "https://letterforyou.app": {
     "en_oneliner": "Make a digital letter that opens like a gift, for messages that deserve a little ceremony.",
@@ -23207,6 +23219,12 @@
     "zh_oneliner": "AI 产品摄影：虚拟试穿、珠宝图、影棚照，拍不出就生成。",
     "zh_title": "Vitri：AI 产品摄影"
   },
+  "https://tshirtdesignai.com": {
+    "en_oneliner": "Turn an idea into a T-shirt graphic in the browser and preview it on a shirt, handy for print designs and merch mockups",
+    "en_title": "TshirtDesignAI: AI T-Shirt Design Generator",
+    "zh_oneliner": "输入想法就能在浏览器里生成 T 恤图案并预览上身效果，适合做印花设计和周边打样",
+    "zh_title": "TshirtDesignAI：AI 设计 T 恤图案"
+  },
   "https://tt.box": {
     "en_oneliner": "Free TikTok creator tools in one box: emoji codes, bio fonts, captions, coin calculators and Shop profit tools.",
     "en_title": "tt.box",
@@ -24070,6 +24088,12 @@
     "en_title": "Video Cutter AI: Turn Long Videos into Viral Shorts",
     "zh_oneliner": "把长视频、播客和网络研讨会交给 AI，自动剪出适合短视频平台的精彩片段。",
     "zh_title": "Video Cutter AI：长视频一键剪成短视频"
+  },
+  "https://video-frame-extractor.org": {
+    "en_oneliner": "Upload a video and capture frames at chosen timestamps as images, no editing software needed for covers or stills",
+    "en_title": "Video Frame Extractor: Grab Frames From Video",
+    "zh_oneliner": "上传视频后按时间点截取画面帧并保存为图片，不用装剪辑软件就能挑封面和素材图",
+    "zh_title": "Video Frame Extractor：视频抽帧工具"
   },
   "https://videoaimaker.app": {
     "en_oneliner": "Upload a photo and get a five-second AI video in about a minute — free to try, no sign-up, no watermark.",
