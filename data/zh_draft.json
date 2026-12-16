@@ -1097,6 +1097,12 @@
     "zh_oneliner": "免费检查 AI 爬虫能不能找到、读懂并引用你的网站内容。",
     "zh_title": "AI SEO Audits：AI 爬虫可见性检查"
   },
+  "https://aiseotracker.com": {
+    "en_oneliner": "See where your brand ranks in answers from ChatGPT, Gemini and Perplexity, which sources get cited, and where you lag behind competitors.",
+    "en_title": "AI SEO Tracker: AI Search Visibility Tracking",
+    "zh_oneliner": "查你的品牌在 ChatGPT、Gemini 和 Perplexity 等 AI 回答里排第几、被引用了哪些来源，顺便看看和竞品差在哪。",
+    "zh_title": "AI SEO Tracker：AI 搜索可见度追踪"
+  },
   "https://aishouldercarry.com": {
     "en_oneliner": "Make the TikTok shoulder-carry trend video from two photos with AI.",
     "en_title": "AI Shoulder Carry",
@@ -20837,6 +20843,12 @@
     "zh_oneliner": "把音频、视频或公开视频链接转成可编辑的文字稿，整理访谈和会议记录更省事。",
     "zh_title": "ScribeAny：音视频转文字"
   },
+  "https://scribiz.com": {
+    "en_oneliner": "Drop in a video or audio file to get a transcript, with the slides and code inside read out too — handy for tidying up lectures and meeting recordings.",
+    "en_title": "Scribiz: Video and Audio Transcription Tool",
+    "zh_oneliner": "把视频或音频丢进来就能生成文字稿，还能顺带读出里面的幻灯片和代码，整理网课和会议录像很省事。",
+    "zh_title": "Scribiz：视频与音频转文字工具"
+  },
   "https://scribvoice.com": {
     "en_oneliner": "Turn voice recordings into transcripts in minutes, with 38 languages, speaker labels, timestamps and SRT export.",
     "en_title": "ScribVoice",
@@ -20860,6 +20872,12 @@
     "en_title": "SealBook: Run a Whole Investigation from Raw Files to Signed Findings",
     "zh_oneliner": "上传文件、扫描件、录音和视频，AI 帮你找出人物、矛盾与关联，每条结论都能追溯到原文出处，再由真人签字封存成案。",
     "zh_title": "SealBook：从原始证据到签署结论的 AI 调查工具"
+  },
+  "https://sealcarve.com": {
+    "en_oneliner": "Design your own stamp or seal in the browser, tweak the text and style, then export it as a PNG or SVG file.",
+    "en_title": "SealCarve Online Stamp Maker",
+    "zh_oneliner": "在浏览器里排版设计自己的印章或图章，调好文字和样式就能导出 PNG 或 SVG 文件拿去用。",
+    "zh_title": "SealCarve 在线印章制作器"
   },
   "https://sealpaste.com": {
     "en_oneliner": "80 developer tools that run entirely in your browser, from JSON formatting to JWT decoding, flagging API keys in anything you paste.",
@@ -27922,6 +27940,12 @@
     "en_title": "Optimizing On-Device Inference for Apple Silicon",
     "zh_oneliner": "Perplexity 的技术文章，讲怎么在 Apple Silicon 上把端侧推理跑得更快，关心本地 AI 性能的开发者可以看看。",
     "zh_title": "在 Apple Silicon 上优化端侧推理"
+  },
+  "https://www.petaivideo.com": {
+    "en_oneliner": "Upload a photo of your cat or dog and turn it into a vertical 9:16 AI pet video, ready to post on social media.",
+    "en_title": "PetAIVideo: Turn Pet Photos into AI Videos",
+    "zh_oneliner": "上传一张猫或狗的照片，就能生成一条竖屏 9:16 的 AI 宠物短视频，适合直接发社交平台。",
+    "zh_title": "PetAIVideo：宠物照片变 AI 视频"
   },
   "https://www.phanera.com/?ref=producthunt": {
     "en_oneliner": "AI personas explore your website in a real browser and attempt real tasks, then hand you session replays and prioritised usability findings in minutes.",

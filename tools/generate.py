@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 04:37 CST 轮新到 6 条人工审补封（实测确认）：
+    # LinkDR（linkdr.com）是按条售卖编辑外链的服务，非
+    # 自助浏览器工具；Gradient Garden（gradientgarden.com）
+    # 是给 AI 的游戏乐园/纯娱乐实验。均整域拦；两域离线
+    # 验过全库 8749 条各仅命中本条，0 误伤
+    "linkdr.com",
+    "gradientgarden.com",
     # 2026-12-16 22:37 CST 轮新到手审补封（实测确认）：
     # ColoTycoon（colotycoon.com）是数据中心经营纯游戏；
     # Stealthbox（wooten-labs.com）是需本地安装的 AI
@@ -4097,6 +4104,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 04:37 CST 轮新到 6 条人工审补封（精确链接）：
+    # Jeeves 为带 App Store/下载信号的晨间闹钟应用；
+    # MTA Rewind 为地铁年度数据回顾页。均非浏览器即开
+    # 即用工具，不封各自整域；两链接离线验过全库各仅
+    # 命中本条，0 误伤
+    "https://aggressive.se/jeeves",
+    "https://aggressive.se/jeeves/",
+    "https://data.mta.info/rewind",
     # 2026-12-17 04:07 CST 轮探查 pass 人工审补封（精确链接）：
     # AWS Amplify 为需 AWS 账号的云开发平台服务落地页，无浏览器
     # 即开即用工具界面；只拦本条 PH 链接与解析目标，不封整域
