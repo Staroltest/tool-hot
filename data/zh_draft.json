@@ -21977,6 +21977,12 @@
     "zh_oneliner": "免费计算房间面积、英尺英寸换算与整箱地板用量。",
     "zh_title": "Square Footage Calculator：英尺英寸面积计算器"
   },
+  "https://squarefootagehub.com/mortar-calculator": {
+    "en_oneliner": "Enter brick or block wall dimensions and joint width to get the mortar volume and number of bags needed, no guesswork for renovation estimates.",
+    "en_title": "Square Footage Hub Mortar Calculator",
+    "zh_oneliner": "输入砖块或砌块墙面的尺寸与灰缝宽度，直接算出所需砂浆体积和袋数，装修估料不用再靠经验猜。",
+    "zh_title": "Square Footage Hub 砂浆用量计算器"
+  },
   "https://squidmaps.io": {
     "en_oneliner": "Draw points, routes and areas on a clean basemap, give every place a story, and publish the map as a link anyone can open — no account needed to try it first.",
     "en_title": "Show HN: Squidmaps – make web maps without code and publish them instantly",
@@ -26440,6 +26446,12 @@
     "en_title": "Cortex Calculator",
     "zh_oneliner": "免费的美国房贷计算器，50 个州和华盛顿特区都覆盖。",
     "zh_title": "Cortex Calculator：美国房贷计算器"
+  },
+  "https://www.countedtime.com": {
+    "en_oneliner": "A sign-up-free, local-first focus timer and time tracker that starts right in the page, with data kept in your own browser.",
+    "en_title": "Counted Time Focus Timer",
+    "zh_oneliner": "免注册的本地优先专注计时与时间追踪工具，打开页面就能开始计时，数据留在自己浏览器里。",
+    "zh_title": "Counted Time 专注计时器"
   },
   "https://www.coverpin.com": {
     "en_oneliner": "Manage business entities, locations, permits, tax obligations, and insurance across 90+ jurisdictions.",

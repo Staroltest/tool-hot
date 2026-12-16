@@ -4058,6 +4058,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-16 20:07 CST 轮：Die by the Sword style game 为
+    # 纯游戏（WebGL 骑士竞技场）；Picture of the Day 为每日
+    # 图片内容查看页，均非即开即用工具，精确链接封禁，
+    # 不封 gamedevpl.github.io 与 learntosolveit.com 整域
+    "https://gamedevpl.github.io/gdc/sword-control",
+    "https://picture.learntosolveit.com",
     # 2026-12-16 19:07 CST 轮：PE Island Style 为按语言
     # 着色的资源/讲解页，非即开即用工具，精确链接封禁
     # （全库仅命中本条，不封 perpetual.education 整域）
