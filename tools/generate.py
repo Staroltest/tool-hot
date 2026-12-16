@@ -174,6 +174,22 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 22:37 CST 轮新到手审补封（实测确认）：
+    # ColoTycoon（colotycoon.com）是数据中心经营纯游戏；
+    # Stealthbox（wooten-labs.com）是需本地安装的 AI
+    # 代理浏览器；Stand-In TV（psk-intellect.com）带
+    # Mac 下载信号；Doodle Duet（gameplayer2.com）是
+    # 双人盲画纯游戏；LittleReply（littlereply.com）是
+    # 表单后端服务落地页；Calex（calex-app.shibao.dev）
+    # 是 CalDAV/CardDAV 服务器。均非浏览器即开即用
+    # 工具，整域拦；六域离线验过全库 8820 条各仅命中
+    # 本条，0 误伤
+    "colotycoon.com",
+    "wooten-labs.com",
+    "psk-intellect.com",
+    "gameplayer2.com",
+    "littlereply.com",
+    "calex-app.shibao.dev",
     # 2026-12-16 21:37 CST 轮新到手审补封（实测确认）：
     # Agenz（agenz.co.in）是品牌故事代理落地页，无即开
     # 即用工具；stift（stift.ink）带 CLI/安装信号，非
@@ -8167,6 +8183,12 @@ ARTICLE_PATH_SEGMENTS = {
     # 用的工具，却进了热点榜第 1 条；离线验过全库 8993 条历史条目，
     # 含 reports 路径段的仅此 1 条，0 误伤）
     "reports",
+    # “report”单数报告页（2026-12-16 22:37 CST 轮：
+    # cleardocket.paran.app/report/2026-fda-510k-review-times
+    # 是 FDA 审查时长研究报告页，不是能直接用的工具，却进了
+    # 热点榜；离线验过全库 8820 条，含 report 路径段的共
+    # 2 条，另一条 homm3arena.com/report 同为报告页，0 误伤）
+    "report",
     # “how-it-works”原理解释页（2026-12-04 14:37 CST 轮：
     # thinpack.dev/how-it-works 是“怎么把 tsc 打进 9 MiB”的原理解释页，
     # 却进了热点榜第 2 条；离线验过全库 7114 条历史条目，含 how-it-works

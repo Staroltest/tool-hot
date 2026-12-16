@@ -21389,6 +21389,12 @@
     "zh_oneliner": "SIP、贷款 EMI、定存、公积金和所得税等印度常用理财计算器合集",
     "zh_title": "Simple Finance 印度理财计算器"
   },
+  "https://simpleipam.com/analyze": {
+    "en_oneliner": "Paste in a firewall config and instantly see how your whole IP address space is used and divided.",
+    "en_title": "SimpleIPAM – Turn a Firewall Config into an IP Address Map",
+    "zh_oneliner": "把防火墙配置粘进来，立刻看清整段 IP 地址空间的占用与划分。",
+    "zh_title": "SimpleIPAM 防火墙 IP 地址地图"
+  },
   "https://simplestcalc.com": {
     "en_oneliner": "Calculate your course grade and weighted average right in the browser, and work out the final exam score you need to hit your target.",
     "en_title": "SimplestCalc",
@@ -25306,6 +25312,12 @@
     "en_title": "Waarning: check if your email is in a public breach index, no account needed",
     "zh_oneliner": "输入邮箱就能对照公开泄露索引看有没有中招、涉及哪家公司和什么数据，不用注册也不用绑卡，查完再决定先处理哪一处。",
     "zh_title": "Waarning：免账号查邮箱有没有进公开泄露名单"
+  },
+  "https://wagehourengine.com": {
+    "en_oneliner": "Run a sample audit with no sign-up to catch multi-state overtime and break-penalty calculation errors before payday.",
+    "en_title": "WageHourEngine – No-Signup US Pre-Payroll Audit Sandbox",
+    "zh_oneliner": "不用注册就能跑示例审计，提前查出多州加班费与休息违规罚款的计算错误。",
+    "zh_title": "WageHourEngine 美国发薪前审计沙盒"
   },
   "https://waistest.net": {
     "en_oneliner": "Forty free WAIS-style practice questions online, with an estimated IQ and five subtest scores calculated locally in your browser.",
