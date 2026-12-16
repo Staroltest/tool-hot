@@ -1183,6 +1183,16 @@ BLOCKED_DOMAINS = {
     "nocap.day",
     "racklist.dev",
     "goldfish.getalby.com",
+    # raslak.works：面向建筑与服务企业的运营管理 SaaS 落地页，站上以
+    # 产品介绍与注册入口为主、带安装信号，没有访客点开能直接用的
+    # 浏览器工具，按服务落地页口径拦（2026-12-16 17:07 CST 轮查
+    # 全日归档翻译缺口时发现，12-09 入库、全库仅命中本条）
+    "raslak.works",
+    # zhiyuanv.com：NoteRecall 本地优先 AI 笔记的官网，Mac/Windows/Linux
+    # 桌面应用、须下载安装，不是浏览器里能直接用的工具（2026-12-16
+    # 17:07 CST 轮新到 HN 条目混入热点榜，人工实测确认下载信号；
+    # 全库 2 条均为 NoteRecall 页面）
+    "zhiyuanv.com",
     # crux.quest：iPhone/iPad 游戏应用 Crux 的官网，全站都是每日单词、
     # 逻辑、数字、地理等小游戏（如 Borderdraw 画国界线游戏），纯游戏，
     # 按游戏口径一律拦；标题“Show HN: Borderdraw (Web Mini-Game)”
