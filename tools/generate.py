@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-16 11:07 CST 轮新到自查补封（实测确认）：
+    # Michael Nugent DDS（thepasadenatexasdentist.com，
+    # MakerHunt 新到，混入热点榜）是牙科诊所服务落地页，
+    # 没有点开就能用的浏览器工具。离线验过全库 8736 条，
+    # 该域名仅命中本条，0 误伤
+    "thepasadenatexasdentist.com",
     # 2026-12-16 10:07 CST 轮新到自查补封（实测确认）：
     # AIGoCode（aigocode.net，MakerHunt 新到，混入热点榜）
     # 是面向编码模型的 API 中转平台，站内为模型列表、
