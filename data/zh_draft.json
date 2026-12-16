@@ -947,6 +947,12 @@
     "zh_oneliner": "全量同步只占不到 1MB 的 iCloud 空间，NewsNinja 靠键值存储把同步做得又轻又快。",
     "zh_title": "NewsNinja 如何用不到 1MB 的 iCloud 同步全部数据"
   },
+  "https://aiobjectremover.org": {
+    "en_oneliner": "Erase unwanted objects, people, text, and watermarks from photos.",
+    "en_title": "AI Object Remover",
+    "zh_oneliner": "一键擦掉照片里多余的物体、人物、文字和水印。",
+    "zh_title": "AI Object Remover 智能去物"
+  },
   "https://aiocalendar.com": {
     "en_oneliner": "Generate calendars with holidays for various countries right in your browser, no sign-up needed, in monthly, yearly or weekly layouts, and export them as PDF, Word or Excel files.",
     "en_title": "Aiocalendar: Generate printable calendars for free",
@@ -2218,6 +2224,12 @@
     "en_title": "AI Face Shape Detection and Custom Beard Design",
     "zh_oneliner": "上传自拍，AI 在浏览器本地识别你的脸型，生成最适合的胡须造型，脸型测试和款式匹配免费，生成图片按次计费。",
     "zh_title": "AI 胡须造型设计"
+  },
+  "https://beatrapper.com": {
+    "en_oneliner": "Type a topic, paste lyrics, or upload a beat to get a full AI rap song.",
+    "en_title": "BeatRapper AI Rap Generator",
+    "zh_oneliner": "输入主题、贴上歌词或上传伴奏，就能生成一首完整的 AI 说唱歌曲。",
+    "zh_title": "BeatRapper AI 说唱生成"
   },
   "https://beautylove.ai": {
     "en_oneliner": "A collection of AI beauty tools with a built-in attractiveness test to help you find the right one.",
@@ -12353,6 +12365,12 @@
     "zh_oneliner": "在浏览器里把一句话或一张静图变成最长约 45 秒、带原生音频的短视频，不用装桌面软件。",
     "zh_title": "HappyWan：在线 AI 视频生成器"
   },
+  "https://happywanclip.com": {
+    "en_oneliner": "Turn a prompt or photo into a short video clip with native sound.",
+    "en_title": "HappyWan Clip AI Video",
+    "zh_oneliner": "把提示词或照片做成带原生声音的短视频片段。",
+    "zh_title": "HappyWan Clip AI 视频"
+  },
   "https://happywangen.com": {
     "en_oneliner": "Turn a prompt or a few reference images into up to 45 seconds of cinematic AI video with Alibaba's Wan model, with synced dialogue and sound built in.",
     "en_title": "HappyWanGen",
@@ -12964,6 +12982,12 @@
     "en_title": "ICONS",
     "zh_oneliner": "品牌在这里按真实粉丝数据找创作者下单：发帖合作或 AI 肖像授权分开报价、在线签约付款，创作者自己定价、每一步都要本人点头才生效。",
     "zh_title": "ICONS 创作者预订平台"
+  },
+  "https://identifybyphoto.com": {
+    "en_oneliner": "Upload a photo and let AI identify what the object is and explain it.",
+    "en_title": "Identify By Photo Object Identifier",
+    "zh_oneliner": "上传一张照片，AI 帮你认出画面里是什么东西并给出说明。",
+    "zh_title": "Identify By Photo 拍照识物"
   },
   "https://idle.news/blog/the-unread-library": {
     "en_oneliner": "An essay on the unread library: thirty thousand books at home, and never enough time to read them.",
@@ -15185,6 +15209,12 @@
     "zh_oneliner": "为婚礼做歌、做视频、做照片的 AI 工作室，定制第一支舞的歌、情侣视频与旅行婚纱照，做好先预览再导出。",
     "zh_title": "Make Weddings Easy：AI 婚礼歌曲与视频工作室"
   },
+  "https://makeyouroc.com": {
+    "en_oneliner": "Turn a text description or sketch into a full-body character image, with three-view sheets for later work.",
+    "en_title": "MakeYourOC Character Generator",
+    "zh_oneliner": "把文字设定或草图变成全身角色图，还能生成三视图方便后续创作。",
+    "zh_title": "MakeYourOC 角色生成"
+  },
   "https://maklo.ai": {
     "en_oneliner": "Write a clear nanny agreement for your family and work out hours, overtime and holiday pay against its terms.",
     "en_title": "maklo: Nanny Agreements, Hours and Pay",
@@ -16084,6 +16114,12 @@
     "en_title": "Movoa AI",
     "zh_oneliner": "不限量生成带声音的 AI 视频，首条片段免费，拍多少条都一个价。",
     "zh_title": "Movoa AI"
+  },
+  "https://movsona.com": {
+    "en_oneliner": "Turn text prompts or image frames into HD short videos with sound.",
+    "en_title": "Movsona MAGI-2 Video Generator With Sound",
+    "zh_oneliner": "把文字提示或图片帧做成带声音的高清短视频。",
+    "zh_title": "Movsona MAGI-2 有声视频生成"
   },
   "https://mozolite.com": {
     "en_oneliner": "Paste a URL to see how search engines and AI assistants read your page, with 200+ checks ranked by search impact and a plain fix for each.",
@@ -19133,6 +19169,12 @@
     "zh_oneliner": "上传照片就能生成单人或双人说唱视频，让照片里的人开口唱起来。",
     "zh_title": "RapTake：照片变说唱视频"
   },
+  "https://raptwins.com": {
+    "en_oneliner": "Upload two photos to make a two-person AI rap video in minutes.",
+    "en_title": "RapTwins AI Rap Video",
+    "zh_oneliner": "上传两张照片，几分钟生成一段双人 AI 说唱视频。",
+    "zh_title": "RapTwins 双人说唱视频"
+  },
   "https://rapvideo.app": {
     "en_oneliner": "Make an AI rap video from a topic or your own lyrics and one or two photos — an original beat and a clean rap song, right in your browser.",
     "en_title": "RapVideo AI",
@@ -19210,6 +19252,12 @@
     "en_title": "Read Your Pet's Lab: AI explanations of pet bloodwork and X-rays",
     "zh_oneliner": "上传猫狗的验血报告或 X 光片，AI 用大白话逐项解释数值，并列出下次见兽医该问的问题。",
     "zh_title": "Read Your Pet's Lab：AI 解读宠物化验单与 X 光"
+  },
+  "https://realaiphoto.com": {
+    "en_oneliner": "Make AI images look more like real camera photos, with natural skin and lighting.",
+    "en_title": "RealAIPhoto Realism Enhancer",
+    "zh_oneliner": "把 AI 生成图处理得更像相机实拍，皮肤与光影更自然。",
+    "zh_title": "RealAIPhoto 真实感修图"
   },
   "https://realscaner.com": {
     "en_oneliner": "Photograph a page with your phone and fix perspective, crop and brightness right in the browser, then export a clean multi-page PDF or image, signature included.",
@@ -21221,6 +21269,12 @@
     "zh_oneliner": "上传一张图片，用 AI 在浏览器里生成高分辨率的 3D 网格模型，适合快速做素材原型。",
     "zh_title": "Sparc3D：把图片生成高分辨率 3D 网格模型"
   },
+  "https://sparkpict.com": {
+    "en_oneliner": "Generate images online from prompts with several image models, no API key needed.",
+    "en_title": "SparkPict AI Image Generator",
+    "zh_oneliner": "在线用多款图像模型按提示词生成图片，无需自己准备接口密钥。",
+    "zh_title": "SparkPict AI 生图"
+  },
   "https://sparkpix.ai": {
     "en_oneliner": "Make AI-generated photos look real, upscale to 4K, fix hands, and unblur images — a full photo editor that runs in the browser.",
     "en_title": "SparkPix: AI Photo Editor",
@@ -23206,6 +23260,12 @@
     "en_title": "Show HN: I built a tool to animate your code",
     "zh_oneliner": "贴上代码、写一句想弄明白的问题，它就生成带旁白的动态图解，讲清代码各部分是怎么配合工作的。",
     "zh_title": "Codeclip：把代码变成会动的讲解视频"
+  },
+  "https://tryh3.com": {
+    "en_oneliner": "Pick a viral AI video trend and upload your photo to recreate the routine.",
+    "en_title": "TryH3 Viral Video Trends",
+    "zh_oneliner": "选一个热门 AI 视频玩法，上传照片就能套用同款动作效果。",
+    "zh_title": "TryH3 热门视频玩法"
   },
   "https://tryhousepaint.com": {
     "en_oneliner": "Upload a photo of your house or room and try real paint shades from Sherwin-Williams, Benjamin Moore and more in seconds, then export a color schedule for your HOA or painter.",
@@ -29116,6 +29176,12 @@
     "en_title": "Zilvo: Linked Scraper and AI Company Analyzer",
     "zh_oneliner": "一套 AI 增长工具：从领英和谷歌地图抓取线索并逐条校验，再用 AI 分析公司、写博客和社媒文案。",
     "zh_title": "Zilvo：领英线索抓取与 AI 公司分析"
+  },
+  "https://zimage-turbo.org": {
+    "en_oneliner": "Turn text prompts into photorealistic images quickly with Z-Image Turbo.",
+    "en_title": "Zimageturbo Fast Image Generator",
+    "zh_oneliner": "用 Z-Image Turbo 快速把文字提示变成写实风格图片。",
+    "zh_title": "Zimageturbo 极速生图"
   },
   "https://zipzax.com": {
     "en_oneliner": "475+ free online tools for PDFs, images, video, developers and AI writing, all in one place — open and use, no hunting across sites.",
