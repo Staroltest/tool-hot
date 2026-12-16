@@ -14693,6 +14693,12 @@
     "zh_oneliner": "开洗衣店前先调研当地市场，看看地段值不值得投，少走弯路。",
     "zh_title": "LaundromatScout：自助洗衣店选址调研"
   },
+  "https://lavjulesang.com": {
+    "en_oneliner": "Add a few details about the recipient and generate a personalized Danish Christmas song in minutes, ready to give as a holiday gift.",
+    "en_title": "Lavjulesang: Danish Christmas Song Generator",
+    "zh_oneliner": "填几个关于收礼人的细节，几分钟生成一首专属的丹麦圣诞歌曲，适合当作节日小礼物送人。",
+    "zh_title": "Lavjulesang：丹麦圣诞歌曲生成器"
+  },
   "https://layerx.xyz/ai-gateway?ref=producthunt": {
     "en_oneliner": "Manage your company's AI — models, access, and usage — from one place.",
     "en_title": "AI Gateway",
@@ -25042,6 +25048,12 @@
     "en_title": "VideoBGcut",
     "zh_oneliner": "在浏览器里去掉视频背景，免费还不用注册，换个背景接着剪。",
     "zh_title": "视频抠像：浏览器里去背景"
+  },
+  "https://videoclipper.co/youtube-clipper": {
+    "en_oneliner": "Paste a YouTube link and trim a segment by timestamp right in the browser, no editing software to install.",
+    "en_title": "VideoClipper: Online YouTube Video Clipper",
+    "zh_oneliner": "粘贴 YouTube 链接、按时间戳截取片段，在浏览器里就能剪出需要的视频段落，不用装剪辑软件。",
+    "zh_title": "VideoClipper：YouTube 视频在线剪辑器"
   },
   "https://videocompress.io": {
     "en_oneliner": "Compress a video online down to the exact MB size you need — shrink oversized clips before sending them.",

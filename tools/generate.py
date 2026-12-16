@@ -4104,6 +4104,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 07:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
+    # Local LLM Lab 为无交互控件的个人进度追踪页；WGSL 页为布料与
+    # 光照图形演示；Trippy 为 iMessage 机器人落地页、无网页工具界面；
+    # Pokékid 为儿童内容探索页。均非浏览器即开即用工具，不封各自整域
+    "http://104.207.89.106:8110",
+    "http://104.207.89.106:8110/",
+    "https://mehmetoguzderin.github.io/wgsl-202612-flash-1214/index.html",
+    "https://www.trippyapp.xyz",
+    "https://www.trippyapp.xyz/",
+    "https://trippyapp.xyz",
+    "https://trippyapp.xyz/",
+    "https://pokekid.eu",
+    "https://pokekid.eu/",
     # 2026-12-17 06:37 CST 轮新到 3 条人工审补封 2 条（精确链接）：
     # Hamelin Cats 为纯游戏；随机加载提示页为娱乐内容页。
     # 均非浏览器即开即用工具，不封各自整域
