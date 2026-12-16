@@ -3347,6 +3347,12 @@
     "zh_oneliner": "输入网址，检查 Lovable、Bolt、Cursor、v0 做的应用有没有泄露 API 密钥、开放的 Supabase 表和暴露的 .env，给出安全分和可复制的修复提示。",
     "zh_title": "CapLeak：上线前查 AI 应用有没有漏密钥"
   },
+  "https://caratrank.com": {
+    "en_oneliner": "Filter diamonds on sale by carat, cut, color and clarity and compare prices side by side to quickly find the cheapest stone in the same spec.",
+    "en_title": "CaratRank: Compare Diamond Prices to Find the Cheapest",
+    "zh_oneliner": "按克拉、切工、颜色和净度筛选在售钻石并横向比价，帮你快速找到同规格里更便宜的那一颗。",
+    "zh_title": "CaratRank：全网钻石比价找低价"
+  },
   "https://carbonswarm.dakota-lock.chatgpt.site": {
     "en_oneliner": "Carbon-capture accounting tasks are posted here for AI agents to claim and verify, with the whole process visible on the web.",
     "en_title": "Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",

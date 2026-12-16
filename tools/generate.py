@@ -4104,6 +4104,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 06:37 CST 轮新到 3 条人工审补封 2 条（精确链接）：
+    # Hamelin Cats 为纯游戏；随机加载提示页为娱乐内容页。
+    # 均非浏览器即开即用工具，不封各自整域
+    "https://lab.specr.net/hamelin-cats",
+    "https://lab.specr.net/hamelin-cats/",
+    "https://tips.eye.rip",
+    "https://tips.eye.rip/",
     # 2026-12-17 05:37 CST 轮新到 3 条人工审补封（精确链接）：
     # Who's Hiring Devs 为开发者招聘信息聚合板，是内容/目录型
     # 站点而非浏览器即开即用工具；只拦本条链接，不封整域
