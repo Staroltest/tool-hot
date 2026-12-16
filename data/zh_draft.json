@@ -21287,6 +21287,12 @@
     "zh_oneliner": "在浏览器里拆解一台真车：32 节带动画的 3D 课程覆盖发动机到刹车，前三节免费，油门、换挡、差速锁都能亲手操作。",
     "zh_title": "Show HN：Spark to Wheels，用交互式 3D 课程讲清汽车怎么工作"
   },
+  "https://sparkyniner.github.io/undertone": {
+    "en_oneliner": "Send encrypted messages between two devices over near-ultrasonic sound, right in the browser with no network or app install needed",
+    "en_title": "Undertone: Encrypted Messaging over Ultrasound",
+    "zh_oneliner": "用近超声波在两台设备之间传加密消息，打开网页就能发，不用联网也不用装应用",
+    "zh_title": "Undertone：超声波加密传讯"
+  },
   "https://speaking.plus": {
     "en_oneliner": "Turn the English you understand into English you can speak: short line-by-line lessons, scored pronunciation, and real-life roleplays.",
     "en_title": "Speaking+",
@@ -23068,6 +23074,12 @@
     "en_title": "OLM: free member, belt-rank and billing management for martial arts gyms",
     "zh_oneliner": "专为巴西柔术、柔道等武道馆做的免费管理软件，扫码签到、按项目记腰带段位、排课表、签电子免责书和用 Stripe 收费都在网页里搞定。",
     "zh_title": "OLM：为武道馆免费管学员、腰带段位与收费"
+  },
+  "https://tranhoangtu-it.github.io/mcp-shield": {
+    "en_oneliner": "Paste your Claude or Cursor MCP config to audit it for security risks offline, without the config ever leaving your machine",
+    "en_title": "MCP Shield: Claude/Cursor Config Security Auditor",
+    "zh_oneliner": "把 Claude 或 Cursor 的 MCP 配置粘进来离线检查安全隐患，配置不出本机就能看清风险点",
+    "zh_title": "MCP Shield：Claude/Cursor 配置安全审计"
   },
   "https://transactional.blog/talk/please-implement-a-quorum-database": {
     "en_oneliner": "The author calls for someone to build a quorum database, arguing that the quorum-based consensus mechanism in distributed systems deserves a database of its own.",

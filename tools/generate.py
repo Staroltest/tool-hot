@@ -3453,6 +3453,10 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-16 13:37 CST 轮人工审补封：All UGC Creators
+    # （allugccreators.com）是 UGC 创作者/机构目录与雇佣市场页，
+    # 点开是浏览筛选名单、不是能直接用的工具，按“不收目录页”整域拦
+    "allugccreators.com",
     # 2026-12-09 08:07 CST 轮自查补封：Niklas Buschmann 个人博客
     # （niklasbuschmann.github.io），/leverage 是 2022 年“Leveraging the
     # S&P 500”博文页（带 NEXT POST / PREVIOUS POST 导航），带交互图表的
