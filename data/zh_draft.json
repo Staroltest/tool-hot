@@ -11273,6 +11273,12 @@
     "zh_oneliner": "把普通文字变成花体、斜体、哥特风等好看字体，直接复制去 Instagram、TikTok 或游戏昵称里用。",
     "zh_title": "Generador de Letras Bonitas：花体字生成器"
   },
+  "https://genesis-agent-tools.genesisagenttools.workers.dev": {
+    "en_oneliner": "Enter an MCP server address to automatically audit its security configuration and check for risks online for free",
+    "en_title": "Velqiris MCP Security Scanner",
+    "zh_oneliner": "输入 MCP 服务器地址即可自动审计其安全配置，免费在线检查潜在风险",
+    "zh_title": "Velqiris MCP 安全扫描器"
+  },
   "https://genjutsu-ai.app": {
     "en_oneliner": "Upload a clip and reference images to swap a character, outfit, product or background, or restyle it, keeping the original motion.",
     "en_title": "Genjutsu AI: edit clips, keep the motion",
@@ -25822,6 +25828,12 @@
     "en_title": "CanSlipXML Guard: Canadian Tax XML Checker",
     "zh_oneliner": "在浏览器里检查并修复 T4、T4A、T5 的 XML 文件，报送 CRA 前先过一遍。",
     "zh_title": "CanSlipXML Guard：加拿大税表 XML 校验修复"
+  },
+  "https://wisharo.com/greeting-card-maker": {
+    "en_oneliner": "Describe an idea or pick a template, add a name, and make a greeting card online with no sign-up",
+    "en_title": "Wisharo Greeting Card Maker",
+    "zh_oneliner": "描述想法或从模板中挑选，填上名字就能在线做出一张贺卡，免注册直接用",
+    "zh_title": "Wisharo 贺卡制作器"
   },
   "https://wisho.world": {
     "en_oneliner": "Describe what you need in your own words and it finds matching products and services, then shows how the options differ.",

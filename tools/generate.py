@@ -4097,6 +4097,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 01:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
+    # Pocket Models 与 LUNE 为纯游戏；Panel Club 为喜剧节目目录；
+    # Audiophile.fm 为电台聆听页。均非即开即用工具，不封整域
+    "https://pocketmodels.riskgaming.com/welcome",
+    "https://lunefps.com",
+    "https://panelclub.my/index",
+    "https://audiophile.fm",
+    # Apmix 为纯 AI API 网关平台，无在线工具，精确链接封禁
+    "https://apmix.ai",
     # 2026-12-17 01:07 CST 轮新到 4 条人工审补封（精确链接）：
     # DAWG 为互动论文/教程页；Hushfall 为 68 张地图的 FPS 纯游戏；
     # lkuffo 为个人在手机上跑语义搜索的实验记录页。均非即开即用
