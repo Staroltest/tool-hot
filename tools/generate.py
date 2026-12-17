@@ -4200,6 +4200,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 20:07 CST 轮新到 5 条人工审补封 1 条（精确链接）：
+    # AI SEO Robot 为需注册开通的 AI 博客代写 SaaS 服务落地页，
+    # 页面只有营销与开通入口、无可直接使用的工具界面；离线验过
+    # 全库仅命中本条，0 误伤，不封整域
+    "https://aiseorobot.com",
+    "https://aiseorobot.com/",
+    # 同轮二次生成新到 1 条人工审补封：valecagir 为伊斯坦布尔
+    # 摩托快递服务商站，无可直接使用的工具界面；只拦这一条链接
+    "https://www.valecagir.com",
+    "https://www.valecagir.com/",
     # 2026-12-17 17:37 CST 轮新到 5 条人工审补封 2 条（精确链接）：
     # Post-Quantum Blockchains 为区块链抗量子能力信息追踪页
     # （数据榜单，非可操作工具）；PocketContext 链到的是服务

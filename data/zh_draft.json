@@ -1871,6 +1871,12 @@
     "zh_oneliner": "免费星盘计算器，输入出生时间地点就能看行星、宫位与相位，还能测两人合盘与速配。",
     "zh_title": "AstroWise"
   },
+  "https://atacama.sh/app": {
+    "en_oneliner": "Chat in your browser with a large language model trained from scratch — just open the page and start.",
+    "en_title": "Atacama: Chat With a From-Scratch LLM in Your Browser",
+    "zh_oneliner": "直接在浏览器里和一款从零训练的大语言模型对话，打开页面就能聊。",
+    "zh_title": "Atacama：在浏览器里聊自研大模型"
+  },
   "https://atelier.drippy3d.com/?ref=producthunt": {
     "en_oneliner": "A browser-based 3D creative studio for streetwear brands: generate graphics with AI, drape them on 3D blanks, and export photorealistic campaign lookbooks without opening Photoshop.",
     "en_title": "Atelier by Drippy",
@@ -18329,6 +18335,12 @@
     "zh_oneliner": "AI 音视频剪辑工具，改字幕稿就能删掉口头禅和重复片段，声音还是你自己的，不用再拖时间轴。",
     "zh_title": "Paraphrase：像改文字一样剪音频"
   },
+  "https://parfumtracker.app/en": {
+    "en_oneliner": "Compare the price of the same fragrance across US stores to see where it costs less before you buy.",
+    "en_title": "ParfumTracker: Compare Fragrance Prices Across Stores",
+    "zh_oneliner": "在美国多家商店之间对比同一款香水的售价，买之前先看看哪家更便宜。",
+    "zh_title": "ParfumTracker：跨店比香水价格"
+  },
   "https://parquet.tracerrecart.com": {
     "en_oneliner": "Open, inspect, query, edit, and export Apache Parquet files locally in your browser — virtualized grid, SQL, and CSV/JSON/Parquet export, no upload.",
     "en_title": "Parquet Inspector: Local Parquet Viewer, Editor & SQL",
@@ -19816,6 +19828,12 @@
     "en_title": "Show HN: Brand logos as SVG/PNG with CDN links and light/dark variants",
     "zh_oneliner": "245 个品牌标志一处找齐，图标与字标、浅色深色版本任选，SVG、PNG 下载或复制 CDN 链接即用。",
     "zh_title": "品牌 Logo 库：245 个品牌标志，SVG/PNG 导出与 CDN 链接"
+  },
+  "https://radiologypractices.com/cost-estimator": {
+    "en_oneliner": "Estimate what imaging exams cost in the US using CMS rates, so you know the ballpark before booking.",
+    "en_title": "U.S. Imaging Cost Estimator",
+    "zh_oneliner": "按 CMS 费率估算影像检查在美国的大致费用，做检查前先心里有数。",
+    "zh_title": "美国影像检查费用估算器"
   },
   "https://ragdollsandbox.com": {
     "en_oneliner": "A free ragdoll physics sandbox in your browser — toss, drop and fling ragdolls around and watch them tumble by the laws of physics.",
@@ -25120,6 +25138,12 @@
     "en_title": "ValentineAsk",
     "zh_oneliner": "免费生成情人节表白链接，带会跑开的“不要”按钮和火漆封口信封，几秒做出一张能分享的表白卡。",
     "zh_title": "ValentineAsk：情人节表白链接生成器"
+  },
+  "https://valuon.online/verify": {
+    "en_oneliner": "Check Ed25519-signed digital receipts and their live refund status by scanning a QR code or uploading a PDF.",
+    "en_title": "Valuon: Verify Digital Receipts by QR Code or PDF",
+    "zh_oneliner": "用 Ed25519 签名核验数字收据真伪，还能实时查退款状态，扫二维码或传 PDF 就能验。",
+    "zh_title": "Valuon：扫码或上传 PDF 验证数字收据"
   },
   "https://vanschema.com": {
     "en_oneliner": "Plan a campervan conversion with built-in calculators, sorting layout, power, water and budget in one place.",
