@@ -4109,6 +4109,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 13:37 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # Zipt 条目链到的是其自家一条示例短链的 JS 跳转页，点开即跳往
+    # 别站、到不了短链工具本体，根站对探查返回 403；只拦这一条
+    # 链接，不封 zipt.io 整域，日后链到工具本体的条目仍可收
+    "https://www.zipt.io/psetlt",
+    "https://www.zipt.io/psetlt/",
     # 2026-12-17 10:07 CST 轮新到 4 条人工审补封 2 条（精确链接）：
     # Rustty Rabbit 为需部署运行的 AMQP 消息中间件（服务端软件），
     # Astrograph 为 Astroneer 游戏资源/合成图谱（游戏攻略型），
