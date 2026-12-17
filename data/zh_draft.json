@@ -18527,6 +18527,12 @@
     "zh_oneliner": "算多肽复溶的剂量和注射体积，配上注射器图示，一眼看清该抽多少。",
     "zh_title": "PepPlotter：多肽复溶计算器，带注射器图示"
   },
+  "https://percentageincreasecalculator.app": {
+    "en_oneliner": "Enter any two values to get the third, with step-by-step formulas and a chart, so percentage-change math needs no manual formula work.",
+    "en_title": "Percentage Increase Calculator",
+    "zh_oneliner": "输入任意两个数值就能算出第三个，附分步公式和图表，百分比增减这类小账不用再手动套公式。",
+    "zh_title": "Percentage Increase Calculator：百分比增减计算器"
+  },
   "https://percentages.in": {
     "en_oneliner": "Free online percentage, discount and Indian GST calculators — everyday percentage math in one place.",
     "en_title": "Percentages.in",
@@ -25312,6 +25318,12 @@
     "en_title": "Video Frame Extractor: Grab Frames From Video",
     "zh_oneliner": "上传视频后按时间点截取画面帧并保存为图片，不用装剪辑软件就能挑封面和素材图",
     "zh_title": "Video Frame Extractor：视频抽帧工具"
+  },
+  "https://video2text.net": {
+    "en_oneliner": "Upload a video in your browser and get a timestamped transcript with multilingual recognition and speaker separation, exportable as subtitle files.",
+    "en_title": "Video to Text: Turn Videos into Transcripts",
+    "zh_oneliner": "把视频上传到浏览器里就能转成带时间戳的文字稿，支持多语言识别和说话人区分，还能导出字幕文件。",
+    "zh_title": "Video to Text：视频一键转文字稿"
   },
   "https://videoaimaker.app": {
     "en_oneliner": "Upload a photo and get a five-second AI video in about a minute — free to try, no sign-up, no watermark.",

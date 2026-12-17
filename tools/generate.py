@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 17:37 CST 轮新到 5 条人工审补封（实测确认）：
+    # Clayre（tryclayre.com）是代运营社交媒体的 done-for-you
+    # 服务落地页（waitlist），无浏览器即开即用工具，整域拦；
+    # 离线验过全库仅命中本条，0 误伤
+    "tryclayre.com",
     # 2026-12-17 16:07 CST 轮热点榜人工审补封（实测确认）：
     # Mailspring 2.0（getmailspring.com）是需下载安装的桌面
     # 邮件客户端，链接页为产品发布页、无浏览器即开即用工具；
@@ -4170,6 +4175,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 17:37 CST 轮新到 5 条人工审补封 2 条（精确链接）：
+    # Post-Quantum Blockchains 为区块链抗量子能力信息追踪页
+    # （数据榜单，非可操作工具）；PocketContext 链到的是服务
+    # 演示页（截图/视频导览，到不了工具本体）。均不封整域，
+    # 离线验过全库各仅命中本条，0 误伤
+    "https://balance0014.github.io/post-quantum-blockchains",
+    "https://balance0014.github.io/post-quantum-blockchains/",
+    "https://www.pocketcontext.com/demo",
+    "https://www.pocketcontext.com/demo/",
     # 2026-12-17 13:37 CST 轮新到 2 条人工审补封 1 条（精确链接）：
     # Zipt 条目链到的是其自家一条示例短链的 JS 跳转页，点开即跳往
     # 别站、到不了短链工具本体，根站对探查返回 403；只拦这一条
