@@ -4254,6 +4254,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 同轮二次生成新到 SunHost Resorts 为度假公寓租赁站，
+    # 非浏览器可直接用的工具，精确链接拦，不封整个域名
+    "https://sunhostresorts.com",
+    "https://sunhostresorts.com/",
+    "https://www.sunhostresorts.com",
+    "https://www.sunhostresorts.com/",
+    # 2026-12-18 04:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Traffic Doctor 为需注册并连接 Search Console/Bing 账号
+    # 才能用的 SEO 仪表盘 SaaS 落地页，首页点开不能直接用，
+    # 非浏览器可直接用的工具；只拦这一条链接，不封整个域名
+    "https://traffic.doctor",
+    "https://traffic.doctor/",
     # 2026-12-18 03:37 CST 轮新到人工审补封 5 条（精确链接）：
     # Aether 为塔罗占卜娱乐站、Calernia 为小说世界地图内容页、
     # Dormouse 为需下载的终端应用（页上下载信号明显）、
