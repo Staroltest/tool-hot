@@ -174,6 +174,23 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 21:37 CST 轮新到 34 条人工审补封 10 域（实测确认）：
+    # Fortnite Rosie 游戏攻略、Capital Reads/Books About Film
+    # 书籍目录、Ring History 赛事历史数据库、Bookstorez 电子书
+    # 市场、Vetofox 纯 API 风控平台、DDANJJAK 友谊问卷、
+    # Luna Alley 塔罗运势、Noctist 流星模拟观赏、StructPR 需
+    # 安装的 GitHub App，均非浏览器即开即用工具；离线验全库
+    # 8729 条各仅命中本条，0 误伤
+    "fortniterosie.com",
+    "capitalreads.com",
+    "booksaboutfilm.com",
+    "ringhistory.com",
+    "bookstorez.io",
+    "vetofox.com",
+    "ddanjjack.grow-it.kr",
+    "lunaalley.com",
+    "noctist.com",
+    "structpr.dev",
     # 2026-12-17 19:37 CST 轮审计上一轮未发布生成补封（实测确认）：
     # MakerHunt 一批公司官网混入——hizlivalecagir.com 是代客泊车
     # 服务公司、arccnc.com.tr 是 CNC 路由器设备公司、
@@ -4206,6 +4223,18 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 21:37 CST 轮新到人工审补封 4 条（精确链接）：
+    # 日语家庭短语卡为单张内容卡、MT Sheet Merge 为需安装的
+    # Sheets 插件、ExtraWork Ledger 为下载模板型台账、
+    # Catalog Drift Check 为无可用功能的试点落地页；离线验
+    # 全库各仅命中本条，0 误伤，不封各自整域
+    "https://betterthanhtml.com/workshop/atdxmggs",
+    "https://betterthanhtml.com/workshop/atdxmggs/",
+    "https://mosttechnologies.in/apps/mt-sheet-merge-split",
+    "https://mosttechnologies.in/apps/mt-sheet-merge-split/",
+    "https://extrawork-ledger.bloomybear1.chatgpt.site",
+    "https://extrawork-ledger.bloomybear1.chatgpt.site/",
+    "https://catalog-drift-check.silkencity512.chatgpt.site/?src=directory",
     # 2026-12-17 20:37 CST 轮三次生成新到 10 条人工审补封 2 条
     # （精确链接）：同屋 Roomie House 为虚拟室友陪聊娱乐、
     # ImportSidekick 为代找代验中国供应商的服务落地页，均非
