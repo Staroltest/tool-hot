@@ -2711,6 +2711,12 @@
     "zh_oneliner": "在浏览器里输入选题或粘贴脚本，AI 就帮你写文案、配音、配图并逐词对齐字幕，生成不用露脸的 TikTok、Shorts 和 Reels 短视频，导出前还能逐场景修改重生成。",
     "zh_title": "Blipix：AI 无脸短视频生成器"
   },
+  "https://blissplot.com": {
+    "en_oneliner": "Enter a Dutch address to see road, rail, aircraft and industrial noise sources on a map and judge how loud a new home will be.",
+    "en_title": "Show HN: I put noise sensors outside homes, then built a noise map for all of NL",
+    "zh_oneliner": "输入荷兰地址，就能在地图上看到道路、铁路、飞机与工业等噪音来源，帮你判断新家周边吵不吵。",
+    "zh_title": "blissplot：查荷兰住址周边的噪音地图"
+  },
   "https://blobbies.souravinsights.com": {
     "en_oneliner": "Type your initials and instantly get a cute little blob avatar that's unmistakably yours.",
     "en_title": "Show HN: Blobbies – Cute little avatars with your initials",
@@ -12665,6 +12671,12 @@
     "zh_oneliner": "给 GTA 6 创作者做的剪辑工具箱：AI 剪 Shorts、做封面、写开场钩子，还能查下架风险、算播放收益，站内直接用。",
     "zh_title": "GTAVIclipper：GTA 6 短视频剪辑工具箱"
   },
+  "https://gtfs.media": {
+    "en_oneliner": "Turn GTFS transit data into live maps, stop schedules and display boards that riders and operators can open right in the browser.",
+    "en_title": "Show HN: GTFS.media – Open-source live displays, maps, and schedules, from GTFS",
+    "zh_oneliner": "将 GTFS 公交数据生成实时地图、站点时刻表与信息屏展示，乘客与运营方都能直接在网页查看。",
+    "zh_title": "GTFS.media：把公交数据变成地图与时刻表"
+  },
   "https://guardlayer.io": {
     "en_oneliner": "Automated security scanning for Next.js + Supabase apps — catch exposed keys, missing RLS, and unprotected Server Actions before they reach production, with the exact fix.",
     "en_title": "GuardLayer",
@@ -16420,6 +16432,12 @@
     "en_title": "Megumi Planner",
     "zh_oneliner": "和邻里一起打理一块菜园，种菜的同时也把社区的交情种出来了。",
     "zh_title": "Megumi Planner：一起种菜的社区花园"
+  },
+  "https://meisan.no": {
+    "en_oneliner": "Connect your accounting system to your Google profile so every finished job automatically triggers a review request, with no manual chasing.",
+    "en_title": "Show HN: Meisan – Automatic Google review requests from invoices",
+    "zh_oneliner": "把会计系统与 Google 商家资料连起来，每完成一单就自动向客户发出评价邀请，省去手动催评。",
+    "zh_title": "Meisan：发票完成自动索取 Google 评价"
   },
   "https://melbourneinmotion.vercel.app": {
     "en_oneliner": "A live simulation of every tram and train running in Melbourne, turning city transit into a visualization — for readers who like transport data visuals.",

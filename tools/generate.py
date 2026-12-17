@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-18 00:07 CST 轮新到 6 条人工审补封 3 域（实测确认）：
+    # StockGone 是代投广告的 done-for-you 服务落地页、
+    # GafBrain 只有故事页与 GitHub 自建入口（自托管）、
+    # partner.bz 是合伙人压力测试问卷，均非浏览器即开即用
+    # 工具；离线验全库 8667 条各仅命中本条，0 误伤
+    "stockgone.app",
+    "gafbrain.gaf.nyc",
+    "partner.bz",
     # 2026-12-17 21:37 CST 轮新到 34 条人工审补封 10 域（实测确认）：
     # Fortnite Rosie 游戏攻略、Capital Reads/Books About Film
     # 书籍目录、Ring History 赛事历史数据库、Bookstorez 电子书
