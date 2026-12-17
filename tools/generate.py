@@ -174,6 +174,19 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 19:37 CST 轮审计上一轮未发布生成补封（实测确认）：
+    # MakerHunt 一批公司官网混入——hizlivalecagir.com 是代客泊车
+    # 服务公司、arccnc.com.tr 是 CNC 路由器设备公司、
+    # adsreklam.com.tr 是广告代理公司、furkanotomatikkapi.com 是
+    # 自动门系统公司，均为联系方式/WhatsApp 型企业官网；
+    # vozohealth.com（Vozo EHR）是医疗诊所 EHR/RCM SaaS 落地页
+    # （带应用商店与定价信号），无浏览器即开即用工具。均整域拦；
+    # 离线验过全库 8634 条各仅命中本条，0 误伤
+    "hizlivalecagir.com",
+    "arccnc.com.tr",
+    "adsreklam.com.tr",
+    "furkanotomatikkapi.com",
+    "vozohealth.com",
     # 2026-12-17 17:37 CST 轮新到 5 条人工审补封（实测确认）：
     # Clayre（tryclayre.com）是代运营社交媒体的 done-for-you
     # 服务落地页（waitlist），无浏览器即开即用工具，整域拦；

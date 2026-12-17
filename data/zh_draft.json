@@ -15923,6 +15923,12 @@
     "zh_oneliner": "把数学按上百个分支和子领域铺成一张可点开浏览的知识地图，每个分支下都挂着对应的概念和想法。",
     "zh_title": "Math 2.0：按分支浏览的交互式数学地图"
   },
+  "https://mathai.io": {
+    "en_oneliner": "Type or snap a math problem in your browser and Math AI returns a step-by-step solution, no sign-up needed.",
+    "en_title": "Math AI Math Solver",
+    "zh_oneliner": "在浏览器里输入或拍照上传数学题，Math AI 会给出带步骤的解答，不用注册就能直接算。",
+    "zh_title": "Math AI 数学求解器"
+  },
   "https://mathfell.com": {
     "en_oneliner": "A running ledger of math problems AI systems claim to have solved, each marked claimed, disputed, already known, reviewed, or verified in Lean, with sources and status history.",
     "en_title": "The Math Fell: A Ledger of AI Claims to Have Solved Math Problems",
@@ -18382,6 +18388,12 @@
     "en_title": "PauseCrew: Everyday Decision Tools",
     "zh_oneliner": "一组帮你做日常小决定的免费工具，从吃什么到家务安排都能随手算一算。",
     "zh_title": "PauseCrew：日常决策与生活小工具合集"
+  },
+  "https://pavoai.net": {
+    "en_oneliner": "Enter a prompt or upload assets in your browser and Pavo AI generates AI videos for quick clips and social content.",
+    "en_title": "Pavo AI Video Generator",
+    "zh_oneliner": "在浏览器里输入提示词或上传素材，Pavo AI 就能生成 AI 视频，适合快速做短片和社媒素材。",
+    "zh_title": "Pavo AI 视频生成器"
   },
   "https://pawlightmemorial.com": {
     "en_oneliner": "A free online pet memorial — light a candle, leave a flower, and create a keepsake.",
