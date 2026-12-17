@@ -25,9 +25,9 @@
 <url><loc>https://staroltest.github.io/tool-hot/topics/developer.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/assistant.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/topics/launch.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/open-source.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/automation.html</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/topics/launch.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/productivity.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/topics/tutorial.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/08c8bb77eb25721274be8c188d76ea1b80905b60.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -55,7 +55,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/bd553da8d6fa386528fa130719504d44a7ec0f0b.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/783f092c96795f116f26b566dcf248fab2706e94.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/685baef4f687590bebf69019e4034d6b4c1a0d73.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/729eb1df82b696c2db36d1c86fd2357af2facceb.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/d5cd8b5b4be1adf4064140a8a7c5efbee0aa3979.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/ebc7462165631c41c469c2be0a14f796f47d94a7.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/705bc800ec9f718a7107d5de419eec3c2cf923fe.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -86,6 +85,8 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/1155654aec92cad1bebbe43b8117d752b9bbf754.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/57915b49e5caf0e5862d8b7bdce1a0ea0954ffeb.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/f678b5cc589a633f866884cb9878c6c98b0ad2aa.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/40d5c4aa94937b7eccb2daa99cd935893b4f8d87.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/57f0e4290c6077926138d5ba36332fdb9248a81d.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/34576bc9f158a9a1f6f660da16f59b65fabf3c73.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/911b3c0b848fdb9161c824430d2d1bc6d551fe84.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/66b8e721f40f2371040d0a693420d4aadda45399.html</loc><lastmod>2026-11-18</lastmod></url>
@@ -110,7 +111,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/60e9e1ad993079f523bb25a409fdee92ea3db5eb.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/d0109a3c4dff0b6b36340c52eae7813eff2b5416.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/03a0a92def28d6828ed10507ba7335882f7f3998.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/a6d26a23e8a683624f09f621fd30c5d9c7c66b9e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/19d9ac5565e11c62435b7cff6ba49ffa286e3e0e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/e6883b74a6617549f37b591836b91fd114a73d90.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/78abcaed1301c0199a5c3ff4cb6b2f3a925f6cd8.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -230,6 +230,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/0ba59264bd627bf5d814aaf273af15a3ec64f179.html</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/85e1a8c03120a548eea54b1cf5125968962ed15d.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/66a580a195c773da360fffbc851df60a9081a71b.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/7c8663ad5a2001ebea0a3e6d0039bcd5e36aee6e.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/a9909ebbfa35fa8cc931e33aafaa3cc7a897679e.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/00f2203992bceaf635b8bc6f72f7cfcc81859a5b.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/6c2b5b581f275cb6482d74495ee7c56392b60f03.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -322,9 +323,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/46755c1f5654f599b7b0add4201ad53ffed60056.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/800a07f3ba474c5ccf40183c2889dc20ca1b0e98.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/a338755c16cc8c1cdecaae44a6e671b3d0a60649.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/637cae2b6c14fe08e1dd769dda47684f3c815ce9.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/fdbc2cd5915ea6544cfc5c844fd7e32501660c29.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/27f2d7c5611f8bc25256e776ba57a3e185763837.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/ecdca9302a5c42f3b80de305578833764c443ace.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/a8b8cefd0517c5ba850b1a903e9fd9ab36e37ed2.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/44a8528fa3291d3c58a9a561465834be744890e2.html</loc><lastmod>2026-12-04</lastmod></url>
@@ -412,6 +410,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/294d50d34a49649b4972ca09f356d1a2f81e5ac4.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/28fda27ddfc9057b95e6f2038fd3a631fed1d9ff.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/425012778113a6532019d053eb7006f2e3bb85a3.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/729eb1df82b696c2db36d1c86fd2357af2facceb.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/8ca9738d7c494d9bab5a61f544f6e154bf25ac4f.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/0b90b6c8209325c8d4d0e3d3eddc19c1147f056e.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/2ce088564c6074983f60eb634bec09cb9ebeeedc.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -865,11 +864,8 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/579c05a9f0fa3a6400c278f8d5312cf1659c64c1.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/d921d1df980e97a93140ecdfba66d533709625d5.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/c6b3b1d0facc263a8a3eb7238108faccea2b5861.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/1b2e2148a3714e9fb51d59a19a2979161d777750.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/9343742bbed88795849152982afa2e0e6f9cd3d1.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/a6d26a23e8a683624f09f621fd30c5d9c7c66b9e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/c93961acba02743af3c0d24be66c580e5e45d3fc.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/1792d18369d11a0a6b99c73d1f33633091a90332.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/items/a071df5142ca30c3ec2f072d5fc29b81156c172f.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/6afa02fbf4f41ce02e64fa02af315eaffde7cc18.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/f0e05587d461ae90731061d751a3013b11fbb6ca.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/eb02c2a00bab05b2a3a52934da2e1ee06f3358cf.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -2098,6 +2094,9 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/88c6fd819da79873ceede0242c1bb6ce20d1e848.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/8f9fb24c4c16bd45d30b325abcb00b27d9daeca5.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/0c26ac61741335fb6e085bd71365ea892367831a.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/637cae2b6c14fe08e1dd769dda47684f3c815ce9.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/fdbc2cd5915ea6544cfc5c844fd7e32501660c29.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/27f2d7c5611f8bc25256e776ba57a3e185763837.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/6de04bea52794f23d7e1fb34986044bd68a937cf.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/eadc7bf7dea5c194568ce1e492f2038e71a42732.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/5f1e612b265254c31d14c48a2fc4fd70f36798f3.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -3163,6 +3162,10 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/e1c3d55bafbaf13b7809b0da4e8d3bc153adcc4c.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/d22a128aaa0b251a4a06c422e9bb4ee63dda4e68.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/aa4a9a6b87565ffe308104195c6aff739c06293d.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/1b2e2148a3714e9fb51d59a19a2979161d777750.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/9343742bbed88795849152982afa2e0e6f9cd3d1.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/1792d18369d11a0a6b99c73d1f33633091a90332.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/a071df5142ca30c3ec2f072d5fc29b81156c172f.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/16f697ed74047b7b6c75f1326501585fefda4d64.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/262f146bf1918be80d5e7e060ad0cc42a172538a.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/06c66fc9de6be17b58428d8937cf32925fab5ec0.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -3497,6 +3500,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/items/cdc473e61fa1e41c0b7e3003ed5d43b272195bb5.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/cddfa961dfee5f2ca1e341cbba82818143c7a695.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/cde346cd2d3a5ffb9f120d85fff3f88212e487fc.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/items/ce1401f56a063c1d9b08d65e0c5df27068fd9f0f.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/ce229c3560edc3606959d3dfb145a1013f430ecc.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/cec00145dd50db81b4fd52d260dc179d6cedb582.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/items/cef89b6eb55d8069d04ff3cc13513369dd3dd129.html</loc><lastmod>2026-12-17</lastmod></url>
@@ -3599,9 +3603,9 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/Development.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/Assistant.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/workflow.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/topics/Launch.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/open-source.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/Automation.html</loc><lastmod>2026-12-17</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/topics/Launch.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/Productivity.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/topics/tutorial.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/08c8bb77eb25721274be8c188d76ea1b80905b60.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -3629,7 +3633,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/bd553da8d6fa386528fa130719504d44a7ec0f0b.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/783f092c96795f116f26b566dcf248fab2706e94.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/685baef4f687590bebf69019e4034d6b4c1a0d73.html</loc><lastmod>2026-12-15</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/729eb1df82b696c2db36d1c86fd2357af2facceb.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/d5cd8b5b4be1adf4064140a8a7c5efbee0aa3979.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/ebc7462165631c41c469c2be0a14f796f47d94a7.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/705bc800ec9f718a7107d5de419eec3c2cf923fe.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -3660,6 +3663,8 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/1155654aec92cad1bebbe43b8117d752b9bbf754.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/57915b49e5caf0e5862d8b7bdce1a0ea0954ffeb.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/f678b5cc589a633f866884cb9878c6c98b0ad2aa.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/40d5c4aa94937b7eccb2daa99cd935893b4f8d87.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/57f0e4290c6077926138d5ba36332fdb9248a81d.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/34576bc9f158a9a1f6f660da16f59b65fabf3c73.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/911b3c0b848fdb9161c824430d2d1bc6d551fe84.html</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/66b8e721f40f2371040d0a693420d4aadda45399.html</loc><lastmod>2026-11-18</lastmod></url>
@@ -3684,7 +3689,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/60e9e1ad993079f523bb25a409fdee92ea3db5eb.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/d0109a3c4dff0b6b36340c52eae7813eff2b5416.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/03a0a92def28d6828ed10507ba7335882f7f3998.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/a6d26a23e8a683624f09f621fd30c5d9c7c66b9e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/19d9ac5565e11c62435b7cff6ba49ffa286e3e0e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/e6883b74a6617549f37b591836b91fd114a73d90.html</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/78abcaed1301c0199a5c3ff4cb6b2f3a925f6cd8.html</loc><lastmod>2026-12-15</lastmod></url>
@@ -3804,6 +3808,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/0ba59264bd627bf5d814aaf273af15a3ec64f179.html</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/85e1a8c03120a548eea54b1cf5125968962ed15d.html</loc><lastmod>2026-11-29</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/66a580a195c773da360fffbc851df60a9081a71b.html</loc><lastmod>2026-11-29</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/7c8663ad5a2001ebea0a3e6d0039bcd5e36aee6e.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/a9909ebbfa35fa8cc931e33aafaa3cc7a897679e.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/00f2203992bceaf635b8bc6f72f7cfcc81859a5b.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/6c2b5b581f275cb6482d74495ee7c56392b60f03.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -3896,9 +3901,6 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/46755c1f5654f599b7b0add4201ad53ffed60056.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/800a07f3ba474c5ccf40183c2889dc20ca1b0e98.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/a338755c16cc8c1cdecaae44a6e671b3d0a60649.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/637cae2b6c14fe08e1dd769dda47684f3c815ce9.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/fdbc2cd5915ea6544cfc5c844fd7e32501660c29.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/27f2d7c5611f8bc25256e776ba57a3e185763837.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/ecdca9302a5c42f3b80de305578833764c443ace.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/a8b8cefd0517c5ba850b1a903e9fd9ab36e37ed2.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/44a8528fa3291d3c58a9a561465834be744890e2.html</loc><lastmod>2026-12-04</lastmod></url>
@@ -3986,6 +3988,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/294d50d34a49649b4972ca09f356d1a2f81e5ac4.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/28fda27ddfc9057b95e6f2038fd3a631fed1d9ff.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/425012778113a6532019d053eb7006f2e3bb85a3.html</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/729eb1df82b696c2db36d1c86fd2357af2facceb.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/8ca9738d7c494d9bab5a61f544f6e154bf25ac4f.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/0b90b6c8209325c8d4d0e3d3eddc19c1147f056e.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/2ce088564c6074983f60eb634bec09cb9ebeeedc.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -4439,11 +4442,8 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/579c05a9f0fa3a6400c278f8d5312cf1659c64c1.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/d921d1df980e97a93140ecdfba66d533709625d5.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/c6b3b1d0facc263a8a3eb7238108faccea2b5861.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/1b2e2148a3714e9fb51d59a19a2979161d777750.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/9343742bbed88795849152982afa2e0e6f9cd3d1.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/a6d26a23e8a683624f09f621fd30c5d9c7c66b9e.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/c93961acba02743af3c0d24be66c580e5e45d3fc.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/1792d18369d11a0a6b99c73d1f33633091a90332.html</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://staroltest.github.io/tool-hot/en/items/a071df5142ca30c3ec2f072d5fc29b81156c172f.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/6afa02fbf4f41ce02e64fa02af315eaffde7cc18.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/f0e05587d461ae90731061d751a3013b11fbb6ca.html</loc><lastmod>2026-12-01</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/eb02c2a00bab05b2a3a52934da2e1ee06f3358cf.html</loc><lastmod>2026-12-11</lastmod></url>
@@ -5672,6 +5672,9 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/88c6fd819da79873ceede0242c1bb6ce20d1e848.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/8f9fb24c4c16bd45d30b325abcb00b27d9daeca5.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/0c26ac61741335fb6e085bd71365ea892367831a.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/637cae2b6c14fe08e1dd769dda47684f3c815ce9.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/fdbc2cd5915ea6544cfc5c844fd7e32501660c29.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/27f2d7c5611f8bc25256e776ba57a3e185763837.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/6de04bea52794f23d7e1fb34986044bd68a937cf.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/eadc7bf7dea5c194568ce1e492f2038e71a42732.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/5f1e612b265254c31d14c48a2fc4fd70f36798f3.html</loc><lastmod>2026-12-14</lastmod></url>
@@ -6737,6 +6740,10 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/e1c3d55bafbaf13b7809b0da4e8d3bc153adcc4c.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/d22a128aaa0b251a4a06c422e9bb4ee63dda4e68.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/aa4a9a6b87565ffe308104195c6aff739c06293d.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/1b2e2148a3714e9fb51d59a19a2979161d777750.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/9343742bbed88795849152982afa2e0e6f9cd3d1.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/1792d18369d11a0a6b99c73d1f33633091a90332.html</loc><lastmod>2026-12-14</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/a071df5142ca30c3ec2f072d5fc29b81156c172f.html</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/16f697ed74047b7b6c75f1326501585fefda4d64.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/262f146bf1918be80d5e7e060ad0cc42a172538a.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/06c66fc9de6be17b58428d8937cf32925fab5ec0.html</loc><lastmod>2026-12-08</lastmod></url>
@@ -7071,6 +7078,7 @@
 <url><loc>https://staroltest.github.io/tool-hot/en/items/cdc473e61fa1e41c0b7e3003ed5d43b272195bb5.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/cddfa961dfee5f2ca1e341cbba82818143c7a695.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/cde346cd2d3a5ffb9f120d85fff3f88212e487fc.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://staroltest.github.io/tool-hot/en/items/ce1401f56a063c1d9b08d65e0c5df27068fd9f0f.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/ce229c3560edc3606959d3dfb145a1013f430ecc.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/cec00145dd50db81b4fd52d260dc179d6cedb582.html</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://staroltest.github.io/tool-hot/en/items/cef89b6eb55d8069d04ff3cc13513369dd3dd129.html</loc><lastmod>2026-12-17</lastmod></url>

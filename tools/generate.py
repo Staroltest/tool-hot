@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 14:37 CST 轮新到人工审补封（实测确认）：
+    # Deployz（deployz.dev）是把 SaaS 部署到客户 AWS
+    # 账户的 B2B 服务落地页，无浏览器即开即用工具
+    # 控件，整域拦；离线验过全库 8620 条仅命中本条，
+    # 0 误伤
+    "deployz.dev",
     # 2026-12-17 12:07 CST 轮新到人工审补封（实测确认）：
     # OniConnect（oniconnectrmm.com）是监控 Windows 电脑的
     # RMM 服务，需在被监控电脑装代理，非浏览器即开即用

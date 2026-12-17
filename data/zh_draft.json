@@ -20537,6 +20537,12 @@
     "zh_oneliner": "按员工可用时间和各班次所需人数自动编排并调整轮班表",
     "zh_title": "Rotaply 排班表工具"
   },
+  "https://rotating.joshu.dev": {
+    "en_oneliner": "Generate artwork in your browser with a tiny model and tweak the parameters to explore different visuals",
+    "en_title": "A Tiny Model Generates Art",
+    "zh_oneliner": "在浏览器里用一个小模型实时生成艺术作品，调整参数就能探索不同的画面效果",
+    "zh_title": "小模型生成艺术作品"
+  },
   "https://routebase.dev/openapi-validator": {
     "en_oneliner": "Paste an OpenAPI or Swagger document and see every error with its line number and JSON pointer, validated entirely in your browser.",
     "en_title": "Show HN: A client-side OpenAPI validator that shows the line of each error",
@@ -24658,6 +24664,12 @@
     "en_title": "Upronix – Free uptime monitoring and visual status page builder",
     "zh_oneliner": "免费监测网站在线状态，还能拖出一个直观的状态页向外展示。",
     "zh_title": "Upronix：免费运行监测与可视化状态页"
+  },
+  "https://upsearch.io": {
+    "en_oneliner": "Paste a URL to get your top three SEO fixes in a minute, no signup needed",
+    "en_title": "UpSearch Quick SEO Audit",
+    "zh_oneliner": "粘贴网址即可在一分钟内拿到最重要的三条 SEO 改进建议，无需注册",
+    "zh_title": "UpSearch SEO 快速诊断"
   },
   "https://upstream.do": {
     "en_oneliner": "Email, drafted in your voice.",
