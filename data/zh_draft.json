@@ -17129,6 +17129,12 @@
     "zh_oneliner": "在浏览器里用文字或多张参考图生成 4 到 30 秒带原生音频的 720p 视频，还能续剪和延长已有片段。",
     "zh_title": "Muse Video 2：带原生音频的 AI 视频生成器"
   },
+  "https://muse-video-ai.com": {
+    "en_oneliner": "Generate 4 to 30 second 720p AI videos with native sound in the browser.",
+    "en_title": "Muse Video: AI video generation with native sound",
+    "zh_oneliner": "在浏览器里生成 4 到 30 秒、720p 且带原生声音的 AI 视频。",
+    "zh_title": "Muse Video：带原生声音的 AI 视频生成"
+  },
   "https://museai.pro": {
     "en_oneliner": "Describe what you need in words to generate music, ambient soundscapes and audio effects in your browser, tweak the style, mood and length, then export it ready to use.",
     "en_title": "Muse AI: An AI Music Studio in Your Browser",
@@ -17182,6 +17188,12 @@
     "en_title": "MV Maker",
     "zh_oneliner": "上传一首歌或贴个 TikTok 链接，AI 按节拍剪画面、逐词打歌词，几分钟生成竖屏或横屏音乐视频，每天可免费导出一次。",
     "zh_title": "MV Maker：把任意歌曲变成音乐视频"
+  },
+  "https://mychatrecap.com/v3": {
+    "en_oneliner": "Turns your sessions with ChatGPT, Claude, Gemini and other AI tools into browsable interactive albums and a year-in-review recap.",
+    "en_title": "Chat Recap: Turn your AI chats into a year-in-review album",
+    "zh_oneliner": "把你与 ChatGPT、Claude、Gemini 等 AI 的对话会话整理成可浏览的互动专辑与年度回顾。",
+    "zh_title": "Chat Recap：把 AI 对话做成年度专辑"
   },
   "https://myclaw.ai/?ref=producthunt": {
     "en_oneliner": "Build a team of AI teammates in the cloud — each with its own role for research, writing or coding — that works in your tools around the clock.",
