@@ -13319,6 +13319,9 @@ def render_archive(site, daily_entries, weekly_entries, monthly_entries, lang="z
             + f'<div class="m-title">{_L(lang, "往期存档", "Archive")}</div>'
             + f'<h1>{_L(lang, "往期存档", "Archive")}</h1>'
             + f'<p class="lede">{lede}</p>'
+            + (f'<p class="hub-intro">Every issue below is a snapshot of the browser-ready tool websites we verified that day, week or month — converters, generators, calculators and editors you can open and use, never articles or downloads. Start from the <a href="../daily.html">latest daily digest</a>, browse by <a href="../topics.html">category</a>, or check the <a href="../hot.html">hot list</a> for what is trending now.</p>'
+               if lang == "en" else
+               f'<p class="hub-intro">下面每一期都是当天、当周或当月实测通过的工具网站合订本——点开就能在浏览器里用的转换器、生成器、计算器和编辑器，不收文章与下载类工具。想看最新一期去<a href="../daily.html">日报</a>，按分类找去<a href="../topics.html">专题</a>，想知道现在什么最热看<a href="../hot.html">热点榜</a>。</p>')
             + f'<h2 class="sec">{_L(lang, "日报", "Daily")}</h2>' + daily_section()
             + period_section(_L(lang, "周报", "Weekly"), weekly_entries, "周报")
             + period_section(_L(lang, "月报", "Monthly"), monthly_entries, "月报")
