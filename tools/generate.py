@@ -4104,6 +4104,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 10:07 CST 轮新到 4 条人工审补封 2 条（精确链接）：
+    # Rustty Rabbit 为需部署运行的 AMQP 消息中间件（服务端软件），
+    # Astrograph 为 Astroneer 游戏资源/合成图谱（游戏攻略型），
+    # 均非浏览器即开即用工具，不封各自整域；Photo Timestamp 链到
+    # /zh/faq 常见问题页，由新增 faq 路径段门拦下
+    "https://rmq.digitalxero.dev",
+    "https://rmq.digitalxero.dev/",
+    "https://astrograph.akuk.in",
+    "https://astrograph.akuk.in/",
     # 2026-12-17 09:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
     # goodbuild 为儿童游戏平台，属纯游戏、非浏览器工具；实测
     # 确认，离线验过全库仅命中本条，0 误伤，不封整域
@@ -8313,6 +8322,11 @@ ARTICLE_PATH_SEGMENTS = {
     # /transcript 本身是能用的会话查看工具，只拦 /b/ 路径段；离线验过
     # 全库 1176 条过门条目，只多拦这一条，0 误伤）
     "b",
+    # “faq”常见问题页（2026-12-17 10:07 CST 轮：timestamp.fit/zh/faq
+    # 是照片时间戳工具的常见问题页，页上无任何输入控件，真工具在
+    # 站首页，却进了热点榜；离线验过全库，含 faq 路径段的仅此
+    # 1 条，0 误伤）
+    "faq",
 }
 # 文档/API 参考味路径段：链到 API 文档、开发者文档页的不是能直接用的
 # 工具站本身（2026-11-18 18:37 CST 轮：readplace.com/developers 是
