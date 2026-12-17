@@ -5273,6 +5273,12 @@
     "zh_oneliner": "扣掉路费、耗材和平台费，算清一单上门汽车精洗每小时的实际收入。",
     "zh_title": "Detail Margin：算算上门洗车一小时到底赚多少"
   },
+  "https://dev.niceasthis.com/tablehub/maidenhead": {
+    "en_oneliner": "View ham radio Maidenhead locator codes on a map",
+    "en_title": "Maidenhead Locator Map",
+    "zh_oneliner": "在地图上查看业余无线电 Maidenhead 定位编码",
+    "zh_title": "Maidenhead 定位网格地图"
+  },
   "https://dev.to/0xas1fsec404/--96p": {
     "en_oneliner": "A first-hand account of sitting Microsoft's AZ-401 beta exam for the Agentic DevOps Engineer Expert certification, including honest notes on preparation and what the exam covers.",
     "en_title": "My AZ-401 Exam Experience | Microsoft Certified: Agentic DevOps Engineer Expert",
@@ -18790,6 +18796,12 @@
     "en_title": "Pdfable",
     "zh_oneliner": "在浏览器里点一下就能改 PDF 原有的文字，不用转格式也不用装软件。",
     "zh_title": "Pdfable：直接点改 PDF 里的文字"
+  },
+  "https://pdfancy.com": {
+    "en_oneliner": "Edit PDF text in the browser keeping the original font",
+    "en_title": "PDFancy",
+    "zh_oneliner": "在浏览器里编辑 PDF 文字并保留原字体",
+    "zh_title": "PDFancy PDF 在线编辑"
   },
   "https://pdfbop.com": {
     "en_oneliner": "A free PDF editor that runs entirely in your browser — no install, no sign-up, just open it and edit your PDFs.",

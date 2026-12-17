@@ -261,6 +261,15 @@ BLOCKED_DOMAINS = {
     # 控件，整域拦；离线验过全库 8620 条仅命中本条，
     # 0 误伤
     "deployz.dev",
+    # 2026-12-18 07:07 PST 轮被拦后主聊人工审补封：
+    # ROM 实现页、赛车模拟游戏、重力玩具、事故地图查看页、
+    # 研究图解内容页、时区 API、学习应用落地页，均非工具
+    "openii.gs",
+    "open-racer.com",
+    "modjolt.github.io",
+    "truckdefendant.com",
+    "picstract.com",
+    "focused-edu.vercel.app",
     # 2026-12-18 02:37 PST 轮被拦后主聊人工审补封：
     # 温室公司/自动门公司/建站公司官网、攀爬游戏、驾驶模拟游戏、
     # SaaS 落地页、本地推理服务、世界统计查看页、VPN 服务，均非工具
@@ -4223,6 +4232,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 07:07 PST 轮被拦后主聊人工审补封：
+    # worldclock 时区 API 页为纯 API，非浏览器工具，精确链接拦
+    "https://www.worldclock.com/time-api",
+    "https://www.worldclock.com/time-api/",
     # 2026-12-17 21:37 CST 轮新到人工审补封 4 条（精确链接）：
     # 日语家庭短语卡为单张内容卡、MT Sheet Merge 为需安装的
     # Sheets 插件、ExtraWork Ledger 为下载模板型台账、
