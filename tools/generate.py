@@ -8559,6 +8559,16 @@ BLOCKED_URLS = {
     # Chess for aerial warfare"，是空战版象棋对弈纯游戏、不是能
     # 直接用的工具，按游戏口径一律拦；只拦这一条链接，不封域名
     "https://aerial-chess.kdqed.com",
+    # 2026-12-18 07:07 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 10 条逐条实测后拦下 3 条：AI Automation for
+    # Beginners 是免费课程样品/入门资料页（课程与订阅信号），
+    # 不是点开就能用的工具；Sofatofu 是面向 AI 智能体的 CRM，
+    # 靠 MCP/CLI 接入使用、不是浏览器里直接用的工具；lukstei
+    # 的 dsh-plugins 页是插件使用指南（文档页，插件需安装），
+    # 不是工具本身。三条都只拦精确链接，不封整个域名
+    "https://aiautomationforbeginners.com",
+    "https://sofatofu.com",
+    "https://lukstei.com/dsh-plugins",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {

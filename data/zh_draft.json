@@ -9329,6 +9329,12 @@
     "zh_oneliner": "用真实数据集玩猜分布的小游戏，练一练凭直觉判断数据长什么样。",
     "zh_title": "Distroguess：猜真实数据的分布形状"
   },
+  "https://dividendcalculator.me": {
+    "en_oneliner": "Enter your holdings and dividend yield to estimate expected payout income, a quick planner for investors living on dividend cash flow.",
+    "en_title": "Dividend Calculator: Estimate Your Dividend Income",
+    "zh_oneliner": "输入持仓和股息率就能算出预期分红收入，适合靠股息现金流做规划的投资者快速测算。",
+    "zh_title": "Dividend Calculator：股息收益计算器"
+  },
   "https://dlearena.com": {
     "en_oneliner": "A daily puzzle games hub — 30+ daily games, free, no account.",
     "en_title": "DLE Arena",
@@ -9484,6 +9490,12 @@
     "en_title": "Dorothy Merge",
     "zh_oneliner": "优化 AI token 消耗，减少不必要的开支，并追踪任务效率。",
     "zh_title": "Dorothy Merge AI 成本优化"
+  },
+  "https://dotplane.ai/app": {
+    "en_oneliner": "Write SQL, browse databases and analyze data right in the browser, without hopping between separate tools for queries and charts.",
+    "en_title": "Dotplane: SQL Editor with Built-in Data Analysis",
+    "zh_oneliner": "在浏览器里写 SQL、浏览数据库并直接做数据分析，查询和图表不用在多个工具之间来回切换。",
+    "zh_title": "Dotplane：内置数据分析的 SQL 编辑器"
   },
   "https://dovirtualstaging.com": {
     "en_oneliner": "Virtual staging for $9 once — six photos staged and yours forever, a cheap way to make empty rooms look lived-in.",
@@ -13168,6 +13180,12 @@
     "en_title": "HeyArlo",
     "zh_oneliner": "给网站装一个懂产品的 AI 助手，用聊天或语音接待访客、演示产品、跟进线索，不用注册就能先试演示。",
     "zh_title": "HeyArlo：会聊天、会卖货的网站 AI 客服"
+  },
+  "https://heycurio.app": {
+    "en_oneliner": "Save articles into a clean reading space and work through them at your own pace, a Readwise alternative for heavy readers.",
+    "en_title": "Curio: An Open-Source Alternative to Readwise",
+    "zh_oneliner": "把想读的文章收进一个干净的阅读空间慢慢看，是给重度阅读者准备的 Readwise 替代选择。",
+    "zh_title": "Curio：Readwise 的开源平替阅读工具"
   },
   "https://heymode.app": {
     "en_oneliner": "An open-source agent that operates your phone's apps on your behalf.",
@@ -20681,6 +20699,12 @@
     "zh_oneliner": "挑热门视频模板换上自己的照片和想法，几下就能做出适合社交平台发布的 AI 短视频。",
     "zh_title": "Remipop：套模板做 AI 短视频"
   },
+  "https://remitlocal.com": {
+    "en_oneliner": "Parse healthcare remittance and claim EDI files into Excel right in the browser and reconcile EFT payments, with files never leaving your machine.",
+    "en_title": "RemitLocal: Convert EDI 835/837 to Excel Locally in the Browser",
+    "zh_oneliner": "医疗汇款和理赔的 EDI 文件直接在浏览器里解析成 Excel，还能顺手做 EFT 对账，文件不离开本机。",
+    "zh_title": "RemitLocal：浏览器本地把 EDI 835/837 转成 Excel"
+  },
   "https://remix.one/?ref=producthunt": {
     "en_oneliner": "Agents take an idea through research and testing to a shipped release, working directly on your real app.",
     "en_title": "Remix 2.0",
@@ -21947,6 +21971,12 @@
     "zh_oneliner": "上传三张照片生成 13 秒地铁三人舞 AI 视频，竖屏成片直接发短视频平台。",
     "zh_title": "Shake It Off AI：三人舞蹈视频生成"
   },
+  "https://shane98c.github.io/wiki-geoparquet": {
+    "en_oneliner": "Wikipedia's geographic entries packaged as a GeoParquet dataset you can search and explore on the web, handy for developers playing with geo data.",
+    "en_title": "Wiki-Geoparquet: Wikipedia Geo Data as a Browsable Dataset",
+    "zh_oneliner": "把维基百科的地理条目做成 GeoParquet 数据集并在网页上直接检索查看，适合想玩地理数据的开发者。",
+    "zh_title": "Wiki-Geoparquet：维基地理数据的在线演示"
+  },
   "https://shanshenbuaivideo.com": {
     "en_oneliner": "Upload a photo and use AI to generate a short dancing video, right in the browser.",
     "en_title": "ShanShenBu AI Video: Photo to dance video generator",
@@ -22889,6 +22919,12 @@
     "zh_oneliner": "输入公司网址，AI 自动梳理竞品并对比价格、功能与套餐，帮 SaaS 创业者摸清对手底细。",
     "zh_title": "Spyfolio：AI 竞品调研"
   },
+  "https://sql-builder.hesamian.com": {
+    "en_oneliner": "Build SQL queries with C# syntax backed by AOT and LINQ expressions, right in the browser, a handy playground for .NET developers.",
+    "en_title": "SQL Query Builder: A C# Playground with AOT and LINQ Support",
+    "zh_oneliner": "用带 AOT 和 LINQ 表达式支持的 C# 写法拼 SQL 查询，在线就能试，适合 .NET 开发者练手。",
+    "zh_title": "SQL Query Builder：C# 风格的 SQL 构建演练场"
+  },
   "https://sql-in-depth.vedgupta.in": {
     "en_oneliner": "A WASM SQLite workbench that runs entirely in the browser, paired with a hands-on guide to how databases work inside.",
     "en_title": "Show HN: SQL in Depth – In-browser WASM SQLite workbench and DB internals guide",
@@ -23056,6 +23092,12 @@
     "en_title": "StatusMeter: Anonymous real-time status generator for anything",
     "zh_oneliner": "建一个状态页，拿到二维码和密码，贴在门口或发给别人，状态随时改，不用注册也不留名。",
     "zh_title": "StatusMeter：给任何东西做匿名实时状态牌"
+  },
+  "https://stayintab.com": {
+    "en_oneliner": "A full set of developer and payment-message tools that run inside the browser tab, so sensitive data never gets uploaded.",
+    "en_title": "StayInTab: Developer and ISO 20022 Tools in a Browser Sandbox",
+    "zh_oneliner": "一整套开发和支付报文工具都跑在浏览器标签页里，数据不上传，处理敏感报文时更安心。",
+    "zh_title": "StayInTab：浏览器沙箱里的开发与 ISO 20022 工具"
   },
   "https://staynearer.com": {
     "en_oneliner": "Enter a venue location to filter hotels within walking distance and skip the commute during your event.",
@@ -25360,6 +25402,12 @@
     "en_title": "Ultrascale",
     "zh_oneliner": "按品牌调性自动撰写并发布内容的 AI 助手，另附 SEO 检测等免费小工具。",
     "zh_title": "Ultrascale"
+  },
+  "https://unblender.unoci.dev": {
+    "en_oneliner": "Open the page and get a complete Blender 4.3 modeling environment with nothing to install, great for quick edits or a first try.",
+    "en_title": "Unblender: Full Blender 4.3 Running in a Browser Tab",
+    "zh_oneliner": "不用安装，打开网页就是一整套 Blender 4.3 建模环境，临时改个模型或体验一下都很方便。",
+    "zh_title": "Unblender：完整 Blender 4.3 跑在浏览器标签页里"
   },
   "https://unblur-image.io": {
     "en_oneliner": "Fix blurry photos in the browser, with free credits every day and no account needed to start.",
