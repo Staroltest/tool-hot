@@ -174,6 +174,44 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 16:07 CST 轮热点榜人工审补封（实测确认）：
+    # Mailspring 2.0（getmailspring.com）是需下载安装的桌面
+    # 邮件客户端，链接页为产品发布页、无浏览器即开即用工具；
+    # Research AI Guide（researchaiguide.com）是 AI 研究工具
+    # 对比/指南站，非可用工具本身。均整域拦；离线验过全库
+    # 各仅命中本条，0 误伤
+    "getmailspring.com",
+    "researchaiguide.com",
+    # 同轮补查日归档缺译条目人工审补封（实测确认）：
+    # Faslaunch（faslaunch.com）是 AI 创业公司数据库/目录；
+    # Meccha Maps（mecchamaps.com）是游戏攻略指南站；
+    # Aina Ring（aina.com）、Vocci（vocci.ai）是智能戒指
+    # 硬件产品页；Plumbline（plumblinesecurity.com）是
+    # MCP 服务器托管服务；Ateve（ateve.ai）是给 AI 用的
+    # 实时数据 API 平台；Perfai（perfai.ai）是自主代理
+    # 安全测试服务。均无浏览器即开即用工具控件，整域拦；
+    # 离线验过全库各仅命中本条，0 误伤
+    "faslaunch.com",
+    "mecchamaps.com",
+    "aina.com",
+    "vocci.ai",
+    "plumblinesecurity.com",
+    "ateve.ai",
+    "perfai.ai",
+    # 同轮新放行条目人工审补封（实测确认）：Expat Radar
+    # Spain（expatradar.es）是西班牙移居指数与外籍人士
+    # 目录数据站；YourQ（yourq.net）是关系契合度问答
+    # 测评。均非可用工具，整域拦；离线验过全库各仅命中
+    # 本条，0 误伤
+    "expatradar.es",
+    "yourq.net",
+    # 同轮积压放行条目人工审补封（实测确认）：GoldStarred
+    # （goldstarred.com）是线上商家点评站；Hey Holly
+    # （heyholly.ai）是给英国技工与小商家的 AI 代接电话
+    # 服务。均非浏览器即开即用工具，整域拦；离线验过全库
+    # 各仅命中本条，0 误伤
+    "goldstarred.com",
+    "heyholly.ai",
     # 2026-12-17 15:37 CST 轮新到人工审补封（实测确认）：
     # Trustline（trustline.app）是给 AI 代理用的电子签名
     # MCP/REST API 服务落地页；DataFlirt（dataflirt.com）

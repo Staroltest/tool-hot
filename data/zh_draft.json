@@ -2123,6 +2123,12 @@
     "zh_oneliner": "按驻地邮编、军衔与家属情况算 2026 年美军住房津贴，不用登录、独立免费工具。",
     "zh_title": "BAHCalcPro：免费美军住房津贴计算器"
   },
+  "https://bailinzhou.cv/ogcardpack": {
+    "en_oneliner": "Make 1200x630 social sharing cards without a subscription",
+    "en_title": "OG Card Pack",
+    "zh_oneliner": "不用订阅，生成 1200×630 的社交分享卡片图",
+    "zh_title": "OG Card Pack 分享图生成"
+  },
   "https://bakodo.jp": {
     "en_oneliner": "A free online barcode generator with no sign-up, covering 111 formats including JAN, Code128 and QR codes — type in your data to generate, print at real size in millimeters, or batch-produce labels.",
     "en_title": "Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)",
@@ -3407,6 +3413,18 @@
     "zh_oneliner": "拼命拍手就能把自家 IPO 股价拍上去，停手就往下掉，还能对着麦克风真拍手、雇人替你拍。",
     "zh_title": "ANT IPO Simulator：拍手拉升股价的 IPO 模拟游戏"
   },
+  "https://carloancalc.pk/installment-offer-checker": {
+    "en_oneliner": "Compare the full real cost of a car financing quote in Pakistan",
+    "en_title": "CarLoanCalc.pk Installment Offer Checker",
+    "zh_oneliner": "对比巴基斯坦汽车分期报价的全部实际成本",
+    "zh_title": "CarLoanCalc.pk 分期报价核对"
+  },
+  "https://carpaymentcalculator.app": {
+    "en_oneliner": "Work out auto loan payments with credit-based rates, ZIP tax and a full amortization schedule",
+    "en_title": "Car Payment Calculator",
+    "zh_oneliner": "按信用利率和邮编税率算月供，并给出完整还款摊销表",
+    "zh_title": "汽车贷款月供计算器"
+  },
   "https://carruler.com/garage-fit/two-car": {
     "en_oneliner": "Place two US cars in a true-scale 2D/3D garage to check door clearance and walkway space before you commit.",
     "en_title": "CarRuler Two-Car Garage Fit Visualizer",
@@ -3580,6 +3598,12 @@
     "en_title": "Chatmizer: AI chatbot for WhatsApp, Instagram & TikTok",
     "zh_oneliner": "给 WhatsApp、Instagram 和 TikTok 做 AI 客服机器人，不用写代码就能自动回消息、跟进客户和卖货。",
     "zh_title": "Chatmizer：WhatsApp 与社媒 AI 客服机器人"
+  },
+  "https://chatway.app": {
+    "en_oneliner": "Live chat and AI customer support together in one inbox",
+    "en_title": "Chatway Live Chat Support",
+    "zh_oneliner": "把网站在线聊天和 AI 客服收进同一个收件箱",
+    "zh_title": "Chatway 在线客服"
   },
   "https://cheaprig.com": {
     "en_oneliner": "Ranks used PC parts from eBay by performance per dollar every day, with ready-made builds for each budget — open it in the browser and start picking parts.",
@@ -3899,6 +3923,12 @@
     "zh_oneliner": "在线去掉录音里的背景噪音，让访谈、播客和视频里的人声更清晰。",
     "zh_title": "Clean Voice AI 降噪"
   },
+  "https://clearreply-desk.paddedpastry32.chatgpt.site": {
+    "en_oneliner": "Generate invoice payment reminders and complaint letters for free",
+    "en_title": "ClearReply Desk Letter Generator",
+    "zh_oneliner": "免费生成发票催款提醒和投诉信",
+    "zh_title": "ClearReply Desk 催款信生成"
+  },
   "https://clientish.co": {
     "en_oneliner": "An all-in-one client management workspace for agencies and freelancers — clients, projects, billing and support in one place with a client portal.",
     "en_title": "Clientish",
@@ -4066,6 +4096,12 @@
     "en_title": "Code Python Online",
     "zh_oneliner": "免费的在线 Python IDE 与编译器，浏览器里直接写代码、跑脚本、练编程，不用安装任何东西。",
     "zh_title": "Code Python Online：浏览器里直接写跑 Python"
+  },
+  "https://coderigor.dev": {
+    "en_oneliner": "Learn programming by running examples and solving short exercises in your browser",
+    "en_title": "CodeRigor Programming Practice",
+    "zh_oneliner": "在浏览器里运行示例、做短练习来学编程",
+    "zh_title": "CodeRigor 编程练习"
   },
   "https://codersera.com/tools/ai-agent-task-board": {
     "en_oneliner": "A task board that runs several AI coding agents in parallel — queue tasks, let agents pick them up and report back, no signup needed.",
@@ -4462,6 +4498,12 @@
     "en_title": "Creatify Max",
     "zh_oneliner": "把产品链接或一句话交给 AI，自动生成能投放的广告素材，边跑边优化，省掉来回改稿的时间。",
     "zh_title": "Creatify Max：AI 广告智能体"
+  },
+  "https://creator-deal-radar.beige-stone-6455.chatgpt.site": {
+    "en_oneliner": "Calculate free video output and compare the real cost of AI subscriptions",
+    "en_title": "AI Creator Deal Radar",
+    "zh_oneliner": "算免费视频额度并对比各家 AI 订阅的实际成本",
+    "zh_title": "AI Creator Deal Radar 订阅比价"
   },
   "https://creatune.ai/instrumental-music-maker": {
     "en_oneliner": "Describe the mood, genre and instruments you have in mind and get an original vocal-free track in about a minute — free to start, no credit card required.",
@@ -5014,6 +5056,12 @@
     "en_title": "Denison",
     "zh_oneliner": "存链接、笔记、划线、照片与 PDF 的个人资料库：不用文件夹、不用整理，每样东西自动打标签、写摘要，靠语义搜索找回。",
     "zh_title": "Denison：存什么都行的个人资料库"
+  },
+  "https://deposio.fr": {
+    "en_oneliner": "Take security deposits by card pre-authorisation without charging the card, for rentals and bookings",
+    "en_title": "Deposio Online Deposit Pre-authorisation",
+    "zh_oneliner": "用银行卡预授权在线收取押金而不真扣款，适合租赁和预订场景",
+    "zh_title": "Deposio 在线押金预授权"
   },
   "https://depost.ai/?ref=producthunt": {
     "en_oneliner": "An AI agent that learns your brand voice, past posts, and knowledge base, then drafts, designs, schedules, and publishes LinkedIn content in your style — the more you use it, the more it sounds like you.",
@@ -9071,6 +9119,12 @@
     "zh_oneliner": "上传照片，套上六种 CCD 与 Y2K 复古滤镜，还能加日期戳和 LCD 边框，全程在浏览器里处理，不用注册也没有水印。",
     "zh_title": "Digicam Effect：照片一键变身 2000 年代数码相机风"
   },
+  "https://digital.lazyplex.com/tools/real-estate-lead-funnel-calculator": {
+    "en_oneliner": "Calculate lead, qualified buyer, site-visit and booking costs from your own campaign data",
+    "en_title": "Real Estate Lead Funnel Calculator",
+    "zh_oneliner": "用自家投放数据算线索、合格买家、看房和成交的单客成本",
+    "zh_title": "房产线索漏斗计算器"
+  },
   "https://dinoignacio.com/lcars/?source=wp": {
     "en_oneliner": "Browse Wikipedia in a Star Trek LCARS interface — the world's largest library, starship style.",
     "en_title": "Star Trek-themed Wikipedia Reader",
@@ -9412,6 +9466,12 @@
     "en_title": "Real algebraic curves toy",
     "zh_oneliner": "拖动红色圆点，实时查看通过这些点的代数曲线，还能从预设曲线族里挑或自己输入多项式，是个直观好玩的数学可视化小工具。",
     "zh_title": "代数曲线小玩具：拖动圆点，实时探索实代数曲线"
+  },
+  "https://duidanjiang-works.perkymoose16384.chatgpt.site": {
+    "en_oneliner": "Check payouts and courier fees against Excel records right in your browser",
+    "en_title": "Duidanjiang Reconciliation Checker",
+    "zh_oneliner": "直接在浏览器里拿 Excel 记录核对回款和快递费",
+    "zh_title": "对单匠"
   },
   "https://dx-chart.com": {
     "en_oneliner": "AI-assisted charting for acupuncturists.",
@@ -10720,6 +10780,12 @@
     "en_title": "3D Solar System and Milky Way Explorer",
     "zh_oneliner": "在浏览器里用 WebGL 漫游太阳系和银河系的三维模型，还能看到许多新发现的海王星外天体。",
     "zh_title": "三维太阳系与银河系模拟"
+  },
+  "https://fobdocs.com": {
+    "en_oneliner": "Create export invoices and packing lists from one set of shipment details",
+    "en_title": "FOBDocs Export Documents",
+    "zh_oneliner": "填一次货运信息，同时生成出口发票和装箱单",
+    "zh_title": "FOBDocs 出口单据生成"
   },
   "https://focushours.app/app": {
     "en_oneliner": "Track your weekly focus hours on side projects — local-first, right in your browser.",
@@ -12911,6 +12977,12 @@
     "zh_oneliner": "输入地点就能翻看从 1924 年到今天的历史航拍，看自家房子、城市或土地这些年怎么变的。",
     "zh_title": "Historic Aerial View：从 1924 年航拍看你家那片地"
   },
+  "https://hitpanapp.com/skincare-routine-order": {
+    "en_oneliner": "Tick the products you own to get the right morning and night order, plus which actives not to mix",
+    "en_title": "Skincare Routine Order Builder",
+    "zh_oneliner": "勾选手头的产品排出早晚使用顺序，并提示哪些成分不能混用",
+    "zh_title": "护肤顺序搭配器"
+  },
   "https://hitpdx.com": {
     "en_oneliner": "A local events guide for Portland with hierarchical filtering, so finding something to do tonight takes seconds.",
     "en_title": "Show HN: HitPDX – local events with hierarchical filtering",
@@ -13000,6 +13072,12 @@
     "en_title": "HomeCanvas AI",
     "zh_oneliner": "报上房间数和面积，AI 就画出一张尺寸自洽、每间房都有门的户型图，还能接着改、导出 CAD。",
     "zh_title": "HomeCanvas AI：户型图生成器"
+  },
+  "https://homecostgo.com": {
+    "en_oneliner": "Free home project cost calculators with cited US price ranges",
+    "en_title": "HomeCostGo Project Calculators",
+    "zh_oneliner": "免费的家庭装修项目成本计算器，附美国价格区间出处",
+    "zh_title": "HomeCostGo 家装成本计算器"
   },
   "https://homeenergycalculators.com": {
     "en_oneliner": "Calculators for planning home energy upgrades — solar size and payback, EV charging, batteries and backup power.",
@@ -13793,6 +13871,12 @@
     "zh_oneliner": "给同时用 Cliniko 和 QuickBooks 的小型诊所做的发票搬运小服务，自动同步，有免费档和沙箱可试。",
     "zh_title": "Show HN：把 Cliniko 发票自动搬到 QuickBooks 的小服务"
   },
+  "https://invoicegenerator.run": {
+    "en_oneliner": "Generate PDF invoices, receipts and quotes in seconds, no sign-up needed",
+    "en_title": "Invoice Generator",
+    "zh_oneliner": "无需注册，几秒生成 PDF 发票、收据和报价单",
+    "zh_title": "Invoice Generator 发票生成器"
+  },
   "https://invoicegeneratorpro.io": {
     "en_oneliner": "A free online invoice generator for professional PDF invoices in under two minutes, no signup.",
     "en_title": "Invoice Generator Pro",
@@ -14339,6 +14423,12 @@
     "zh_oneliner": "自动追踪最新 CVE 并生成攻击用例，还能在沙箱里用子智能体测 IDOR 这类漏洞，专给自家 vibe coding 应用做体检。",
     "zh_title": "Keybrum：自动追踪 CVE 的渗透测试工具"
   },
+  "https://keyplar.com/?ref=producthunt": {
+    "en_oneliner": "Deliver license keys and downloads for Stripe sales with a customer portal on your own domain",
+    "en_title": "Keyplar Digital Fulfillment",
+    "zh_oneliner": "给 Stripe 商家发许可证密钥和下载文件，并提供自有域名下的客户门户",
+    "zh_title": "Keyplar 数字商品交付"
+  },
   "https://keytrace.dev": {
     "en_oneliner": "An identity scheme promising one identity with many proofs — a new face in identity tooling worth keeping an eye on.",
     "en_title": "Keytrace – One identity, many proofs",
@@ -14723,6 +14813,12 @@
     "zh_oneliner": "填几个关于收礼人的细节，几分钟生成一首专属的丹麦圣诞歌曲，适合当作节日小礼物送人。",
     "zh_title": "Lavjulesang：丹麦圣诞歌曲生成器"
   },
+  "https://layerpx.com/?ref=producthunt": {
+    "en_oneliner": "Paste the mess in your head and get a plan, keep a few things for today and share the board",
+    "en_title": "LayerPx Visual Planner",
+    "zh_oneliner": "把脑子里的杂事粘贴进来整理成计划，今天先做几件，其余各归其位，还能分享看板",
+    "zh_title": "LayerPx 可视化计划板"
+  },
   "https://layerx.xyz/ai-gateway?ref=producthunt": {
     "en_oneliner": "Manage your company's AI — models, access, and usage — from one place.",
     "en_title": "AI Gateway",
@@ -14812,6 +14908,12 @@
     "en_title": "LHT Reader: Open 10k Documents in a Second",
     "zh_oneliner": "一秒内打开装着上万份文档的文件夹，翻找浏览都不卡，本地文档随开随读。",
     "zh_title": "LHT Reader：万份文档秒开阅读器"
+  },
+  "https://legance.nl": {
+    "en_oneliner": "Draft Dutch complaint letters and formal objections online",
+    "en_title": "Legance Dutch Letter Drafter",
+    "zh_oneliner": "在线起草荷兰语投诉信和异议书",
+    "zh_title": "Legance 荷兰投诉信起草"
   },
   "https://leiecheck.com": {
     "en_oneliner": "Search the U.S. OIG health care exclusion list free by name, business, or NPI before you hire, contract, or bill.",
@@ -15232,6 +15334,12 @@
     "en_title": "Riemann Atlas – An interactive map of the Riemann Hypothesis proof",
     "zh_oneliner": "把黎曼猜想的证明拆成一张可缩放探索的星图，沿着章节节点一步步看懂证明的来龙去脉。",
     "zh_title": "Riemann Atlas：交互式探索黎曼猜想证明的星图"
+  },
+  "https://longdivisioncalculator.info": {
+    "en_oneliner": "An online calculator that shows long division worked out step by step",
+    "en_title": "Long Division Calculator",
+    "zh_oneliner": "一步步演示长除法计算过程的在线计算器",
+    "zh_title": "长除法计算器"
   },
   "https://longreads.com/2026/11/12/ice-loss-ravenna-koenig": {
     "en_oneliner": "A Longreads feature on the people and stories behind disappearing ice.",
@@ -16391,6 +16499,12 @@
     "zh_oneliner": "不用忍受算法推荐和广告，自己在 GitHub Pages 上搭一个只推你关心内容的定制信息流。",
     "zh_title": "Murfalo：用 GitHub Pages 搭建自己的定制信息流"
   },
+  "https://mm7382.github.io/pec-ai-agent-training/wifi-lab/?lang=en": {
+    "en_oneliner": "A free interactive simulator for indoor Wi-Fi router placement and coverage",
+    "en_title": "Wi-Fi Signal Lab",
+    "zh_oneliner": "免费交互模拟室内 Wi-Fi 路由器摆放位置的信号覆盖",
+    "zh_title": "Wi-Fi Signal Lab 信号模拟"
+  },
   "https://mochicheeks.com": {
     "en_oneliner": "Add a playful blush effect to your photos — a quick, fun touch for editing and sharing.",
     "en_title": "Mochi Cheeks Maker – add a playful blush effect to photos",
@@ -17110,6 +17224,12 @@
     "en_title": "Newsology",
     "zh_oneliner": "追踪同一新闻事件在不同媒体的讲述方式，对照立场偏差自己判断，还能跟进事件后续发展。",
     "zh_title": "Newsology"
+  },
+  "https://newsongai.com": {
+    "en_oneliner": "Turn Bible verses, prayers and worship lyrics into Christian music in styles like acoustic worship and gospel piano",
+    "en_title": "NewSongAI Worship Music Generator",
+    "zh_oneliner": "把经文、祷告和敬拜歌词变成基督教音乐，可选原声敬拜、福音钢琴等风格",
+    "zh_title": "NewSongAI 敬拜音乐生成"
   },
   "https://newsstand.email": {
     "en_oneliner": "Your subscribed newsletters arrive as one book on your Kindle every morning, or read them on the web and any eReader.",
@@ -18173,6 +18293,12 @@
     "zh_oneliner": "在浏览器里把照片抠图、报纸文字特写和剪贴字母标题做成纸艺风动画，调好版式与动效后导出图片、GIF 或视频，给剪辑加一层手工拼贴感。",
     "zh_title": "PaperAnimationLab：纸艺风格视频动画编辑器"
   },
+  "https://paperkin-print-studio.greatslug16.chatgpt.site": {
+    "en_oneliner": "Resize printable wall art for five frame ratios and generate a buyer guide",
+    "en_title": "Paperkin Wall Art Resizer",
+    "zh_oneliner": "把可打印墙画适配五种画框比例，并生成买家指南",
+    "zh_title": "Paperkin 墙画尺寸适配"
+  },
   "https://papirhus.com": {
     "en_oneliner": "An online whiteboard for teams working with AI — capture ideas on one shared canvas as you go.",
     "en_title": "Show HN: Papirhus – A whiteboard for teams working with AI",
@@ -18682,6 +18808,12 @@
     "en_title": "PicTextEditor",
     "zh_oneliner": "直接在浏览器里改图片上的文字：替换、擦除或翻译海报、包装和截图里的文案，不用 Photoshop 和源文件。",
     "zh_title": "PicTextEditor"
+  },
+  "https://pictionary-word-generator.app": {
+    "en_oneliner": "1,925 prompts across 40+ themes with timer and scoring, ready for game night",
+    "en_title": "Pictionary Word Generator",
+    "zh_oneliner": "1925 个提示词、40 多个主题，带计时和计分，聚会开局就能用",
+    "zh_title": "你画我猜词卡生成器"
   },
   "https://pictory.ai/?ref=producthunt": {
     "en_oneliner": "Turn an idea into a complete video, and keep editing it in Pictory, Claude or ChatGPT.",
@@ -20555,6 +20687,12 @@
     "zh_oneliner": "把 OpenAPI 或 Swagger 文档贴进来，每个错误都标出行号和 JSON 指针，校验全在浏览器本地跑，文档不上传。",
     "zh_title": "OpenAPI 验证器：贴入文档，逐行定位错误"
   },
+  "https://rowsandmeasures.web.app/rewards": {
+    "en_oneliner": "Catch swapped editions and missing add-ons before a crowdfunding batch ships",
+    "en_title": "Crowdfunding Order Checker",
+    "zh_oneliner": "发货前查出众筹订单里拿错的版本和漏掉的加购项",
+    "zh_title": "众筹订单核对器"
+  },
   "https://royalty-split-calculator-production.up.railway.app": {
     "en_oneliner": "Split song royalties fairly by percentage, with a split sheet both sides can sign — no arguments over co-writes.",
     "en_title": "Song Split Calculator",
@@ -20872,6 +21010,12 @@
     "en_title": "Extra Revision Fee Calculator",
     "zh_oneliner": "把多花的工时和时薪换算成修改报价，还能顺手生成可编辑的客户邮件。",
     "zh_title": "额外修改收费计算器"
+  },
+  "https://scopepress-kit.totalname7.chatgpt.site": {
+    "en_oneliner": "Build freelance proposals offline and print them to PDF",
+    "en_title": "Scopepress Proposal Builder",
+    "zh_oneliner": "离线制作自由职业项目提案，并打印成 PDF",
+    "zh_title": "Scopepress 提案制作"
   },
   "https://scorpion-ai1.vercel.app": {
     "en_oneliner": "A Portuguese AI chat assistant for Q&A and image generation and editing, right in the browser.",
@@ -21454,6 +21598,12 @@
     "en_title": "Show HN: Shutters – Photos and More",
     "zh_oneliner": "作者的妈妈是摄影师兼艺术家，嫌现有工具存图、分享、整理都不顺手，作者就给她做了 Shutters，帮她打理作品。",
     "zh_title": "Shutters：照片与更多"
+  },
+  "https://sidechime.tech/?ref=producthunt": {
+    "en_oneliner": "Find potential customers in social conversations and reply at the right moment",
+    "en_title": "SideChime Social Lead Finder",
+    "zh_oneliner": "在社交对话里找到潜在客户，帮你在合适时机回复",
+    "zh_title": "SideChime 社交获客助手"
   },
   "https://sidedoorreview.com": {
     "en_oneliner": "Turn five-star reviews and video recommendations from colleagues and clients into one shareable professional profile, so your work speaks before you do.",
@@ -22282,6 +22432,12 @@
     "en_title": "StarInterview",
     "zh_oneliner": "写下你的面试回答，AI 按 STAR 结构逐项打分、告诉你哪里要加数字和细节，免费练，不用注册。",
     "zh_title": "StarInterview：STAR 面试回答陪练"
+  },
+  "https://starlitletter.com": {
+    "en_oneliner": "Make free animated Christmas cards with a magical 3D tree",
+    "en_title": "Starlit Letter Christmas Cards",
+    "zh_oneliner": "免费制作带 3D 圣诞树的动画圣诞贺卡",
+    "zh_title": "Starlit Letter 圣诞贺卡"
   },
   "https://starport.im/geminids": {
     "en_oneliner": "Work out the best local viewing window and radiant altitude for the 2026 Geminids from your location, so you know when to look up.",
@@ -23129,6 +23285,12 @@
     "zh_oneliner": "免注册开只收不发的临时邮箱，接注册邮件和验证码，不暴露私人地址。",
     "zh_title": "TempMailboxes：临时邮箱"
   },
+  "https://tenancydesk.org": {
+    "en_oneliner": "Online software that helps landlords in England stay on top of tenancy compliance",
+    "en_title": "TenancyDesk Landlord Compliance",
+    "zh_oneliner": "帮英格兰房东管理租赁合规事项的在线软件",
+    "zh_title": "TenancyDesk 房东合规管理"
+  },
   "https://tend.gg/?ref=producthunt": {
     "en_oneliner": "Set your rate, share a link, and let anyone book a paid meeting with you — they pay when they book.",
     "en_title": "Tend",
@@ -23152,6 +23314,12 @@
     "en_title": "Terralingua TOEFL to IELTS Score Converter",
     "zh_oneliner": "TOEFL iBT 总分和 IELTS 分数带双向换算，顺带估算对应的 CEFR 等级。",
     "zh_title": "Terralingua 分数换算：TOEFL 与 IELTS 互查"
+  },
+  "https://teslafsd.app/fsd-cost-calculator": {
+    "en_oneliner": "Estimate the total cost of a Tesla FSD subscription over 1 to 120 months",
+    "en_title": "Tesla FSD Cost Calculator",
+    "zh_oneliner": "估算 Tesla FSD 订阅 1 到 120 个月的总花费",
+    "zh_title": "Tesla FSD 订阅成本计算器"
   },
   "https://tesseracted.com/experiments-llm-os": {
     "en_oneliner": "A tiny 52 KB WebAssembly engine that runs the Qwen3.5-2B model right in a browser tab — no install, no server needed.",
@@ -23291,6 +23459,12 @@
     "zh_oneliner": "一位双语 AI 创业导师，帮创业者想清楚下一步该怎么走。",
     "zh_title": "GOAT AI 2.0：双语 AI 创业导师"
   },
+  "https://thegtmlead.com": {
+    "en_oneliner": "An online tool that helps product marketing teams coordinate launch timing and materials",
+    "en_title": "The GTM Lead Release Enablement",
+    "zh_oneliner": "帮产品营销团队统筹产品发布节奏与物料的在线工具",
+    "zh_title": "The GTM Lead 发布协同"
+  },
   "https://thehill.com/homenews/administration/6221360-duffy-blames-congress-air-traffic": {
     "en_oneliner": "US Transportation Secretary Duffy blames the nationwide ground stop on Congress's lack of funding.",
     "en_title": "Duffy pins ground stop on Congress's lack of funding",
@@ -23416,6 +23590,12 @@
     "en_title": "ThreadMyPic",
     "zh_oneliner": "把一张照片转成可打印的圆形绕线画图纸，照着钉线就能做出一幅线艺作品。",
     "zh_title": "照片转绕线画图案"
+  },
+  "https://threadssticker.com": {
+    "en_oneliner": "Save stickers and GIFs from public Threads posts",
+    "en_title": "Threads Sticker Saver",
+    "zh_oneliner": "保存公开 Threads 帖子里的贴纸和 GIF 动图",
+    "zh_title": "Threads 贴纸保存器"
   },
   "https://three.dev/?ref=devhunt-v1-open-signup-launch": {
     "en_oneliner": "Find out how your AI agent fails — from your users, not your logs.",
@@ -24647,6 +24827,12 @@
     "zh_oneliner": "UpCube 的 AI 产品家族：对话、写代码、做研究和创意工作，都在一个入口里。",
     "zh_title": "Ethen：AI 助手（对话、代码与研究）"
   },
+  "https://upgrow.vn": {
+    "en_oneliner": "Pricing, cash-flow and break-even calculators built for Vietnamese small businesses",
+    "en_title": "Upgrow Small Business Calculators",
+    "zh_oneliner": "为越南小商家准备的定价、现金流和盈亏平衡计算器",
+    "zh_title": "Upgrow 小生意计算器"
+  },
   "https://uplife.cloud/tools/tea-timer": {
     "en_oneliner": "A gongfu tea timer with water temperature and leaf amount guidance that lengthens each steep infusion by infusion.",
     "en_title": "Uplife Tea Timer: a gongfu timer with temperature and leaf guidance",
@@ -25036,6 +25222,12 @@
     "en_title": "Verto: In-Browser Media Converter",
     "zh_oneliner": "在浏览器里直接转音频和视频格式，文件全程不上传服务器，也没有大小限制。",
     "zh_title": "Verto：浏览器本地媒体转换器"
+  },
+  "https://verysmartchat.biz": {
+    "en_oneliner": "Search jobs across 80+ Telegram channels and job boards in one place",
+    "en_title": "SmartChat Job Search",
+    "zh_oneliner": "一处搜索 80 多个 Telegram 频道和招聘站的职位",
+    "zh_title": "SmartChat 职位聚合搜索"
   },
   "https://vetal.dev/xray": {
     "en_oneliner": "A voice-powered mock interview engine that quizzes you on your own repo, the job, system design, and coding — with a free 10-minute round to start.",
@@ -25678,6 +25870,12 @@
     "en_title": "WaveTinker – 39 Audio Tools That Run in the Browser",
     "zh_oneliner": "把音频文件拖进浏览器就能用，39 种效果随便叠加——慢速混响、夜核、低音增强、8D 环绕、变调变速，全部本地处理不上传。",
     "zh_title": "WaveTinker：39 个浏览器内音频工具"
+  },
+  "https://waycheck.xiayi-3251.chatgpt.site": {
+    "en_oneliner": "Check shipping charges and refunds against your own estimate, one parcel at a time",
+    "en_title": "WayCheck Shipping Checker",
+    "zh_oneliner": "逐票核对实际运费和退款与自己的预估是否一致",
+    "zh_title": "WayCheck 运费核对"
   },
   "https://wealthcone.com": {
     "en_oneliner": "A finance planning demo that keeps your data in your own browser, letting you model savings, retirement income, and taxes to see whether a long-term plan holds up.",
@@ -26662,6 +26860,12 @@
     "en_title": "Show HN: Cloudish – Cloud for agents to deploy containers themselves",
     "zh_oneliner": "你的 AI 助手自己领密钥、自己把刚搭好的网站或 API 部署上线并持续运行，预付费额度花完即停，不用你插手服务器。",
     "zh_title": "Cloudish：让 AI 助手自己部署容器的云"
+  },
+  "https://www.clueso.io/?ref=producthunt": {
+    "en_oneliner": "Create, edit and translate product demo and training videos in the browser, and keep them in sync when content changes",
+    "en_title": "Clueso AI Video Creation",
+    "zh_oneliner": "在浏览器里创建、剪辑和翻译产品演示与培训视频，内容更新后还能同步刷新",
+    "zh_title": "Clueso AI 视频创作"
   },
   "https://www.cnbc.com/2026/11/14/foundation-payroll-ceo-loan.html": {
     "en_oneliner": "A robot soldier startup backed by Eric Trump can no longer pay its staff, and CNBC reports its founder allegedly embezzled $4.6 million, turning a once-hyped military AI story upside down.",
