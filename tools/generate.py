@@ -3713,6 +3713,12 @@ BLOCKED_DOMAINS = {
     # 核心玩法是每日竞选、没有工具功能，纯游戏按游戏口径一律拦；
     # 只封该子域，不影响 pages.dev 上其他工具站
     "playmutuals.pages.dev",
+    # 2026-12-17 21:07 CST 轮自查补封（实测确认，离线验全库 8689 条
+    # 仅命中本条，0 误伤）：peak.unfoldml.com 是给拉取请求做自动
+    # 研究实验的智能体服务，页面是 JS 空壳、无访客能直接用的浏览器
+    # 工具，成品依赖连接代码仓库运行，按服务落地页口径拦；只封该
+    # 子域，不影响 unfoldml.com 其他页面
+    "peak.unfoldml.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

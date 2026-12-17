@@ -18239,6 +18239,12 @@
     "zh_oneliner": "在浏览器里的 VS Code 工作间里做真实项目学编程，苏格拉底式 AI 老师在旁边一步步带你做，第一节课免费。",
     "zh_title": "Orange Code Space：边做项目边学编程"
   },
+  "https://orastudioagency.fr/en/tools/client-intake-desk?source=ignlab": {
+    "en_oneliner": "Fill in a client intake desk to turn raw requirements into a structured, exportable brief before work starts.",
+    "en_title": "Client Intake Desk: client brief builder",
+    "zh_oneliner": "把客户需求填进受理台，整理成结构化简报并导出，方便开工前对齐范围。",
+    "zh_title": "Client Intake Desk：客户需求受理简报工具"
+  },
   "https://orbit-ai-v3.vercel.app/?ref=directory": {
     "en_oneliner": "Explains the hard parts of your courses, remembers how you learn, and keeps classes and deadlines in one place",
     "en_title": "Orbit AI Course Tutor",
@@ -18647,6 +18653,12 @@
     "zh_oneliner": "给承包商的 AI SaaS 平台：接单、记账、收款都管。",
     "zh_title": "Payflo：承包商 SaaS"
   },
+  "https://pcdiy.com": {
+    "en_oneliner": "Everyday utilities like file conversion and code formatting run locally in your browser, so files never leave your device.",
+    "en_title": "PCDIY: free online tools that run locally",
+    "zh_oneliner": "文件转换、代码格式化等常用小工具都在浏览器本地运行，文件不用上传到服务器。",
+    "zh_title": "PCDIY：本地运行的免费在线工具集"
+  },
   "https://pdf.fan/ocr-pdf": {
     "en_oneliner": "Make scanned PDFs searchable in your browser — OCR runs locally, no account needed.",
     "en_title": "PDF Fan",
@@ -18922,6 +18934,12 @@
     "en_title": "PhotoCraft",
     "zh_oneliner": "免费在线修图工具，图层、蒙版、滤镜都有，全在浏览器里跑。",
     "zh_title": "PhotoCraft：免费在线修图"
+  },
+  "https://photocv.fr": {
+    "en_oneliner": "Upload a photo and generate a professional CV or LinkedIn profile picture with AI, no studio visit needed.",
+    "en_title": "PhotoCV: AI CV and LinkedIn profile photos",
+    "zh_oneliner": "上传照片用 AI 生成专业的简历照和 LinkedIn 头像，不用去照相馆。",
+    "zh_title": "PhotoCV：AI 简历与 LinkedIn 头像生成"
   },
   "https://photogenerai.com": {
     "en_oneliner": "Generate and edit photos from a text prompt or an uploaded image — swap backgrounds and restyle shots in a single sentence.",
@@ -29956,6 +29974,12 @@
     "en_title": "Jensen Huang might be plotting a return and more of the latest Nvidia drama",
     "zh_oneliner": "The Verge 的最新报道，聊黄仁勋离任风波的后续动向，以及他是否可能重返 Nvidia。",
     "zh_title": "黄仁勋可能正在谋划回归，Nvidia 最新风波盘点"
+  },
+  "https://www.thiepcuoionline.com.vn": {
+    "en_oneliner": "Build a wedding e-invitation from templates with built-in RSVP collection, free to create and share.",
+    "en_title": "Pudwedding: free online wedding invitation maker",
+    "zh_oneliner": "挑模板在线做婚礼电子请柬，带 RSVP 回复收集，免费创建和分享。",
+    "zh_title": "Pudwedding：免费在线婚礼请柬制作"
   },
   "https://www.timbreai.net": {
     "en_oneliner": "A ten-minute conversation and a few samples of your writing teach any AI your voice — every rule shows its evidence and exports to ChatGPT, Claude or plain text.",
