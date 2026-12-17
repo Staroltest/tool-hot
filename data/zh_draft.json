@@ -1583,6 +1583,12 @@
     "zh_oneliner": "在浏览器里跑两千次模拟，算算公司上市、市场崩盘或提前退休对你的财务意味着什么。",
     "zh_title": "Kilter：模拟人生财务假设，公司上市、股市崩盘、提前退休会怎样"
   },
+  "https://app.typeroof.org/app/wikipedia": {
+    "en_oneliner": "An open-source parametric typography tool for adjusting variable-font axes like weight and width with live layout preview",
+    "en_title": "TypeRoof: Parametric Typography With Variable Fonts",
+    "zh_oneliner": "开源的参数化排版工具，用可变字体实时调节字重、宽度等轴向并预览版面效果",
+    "zh_title": "TypeRoof 参数化排版工具"
+  },
   "https://app.weaveos.com/start?plan=max&ref=producthunt": {
     "en_oneliner": "High-quality coding agent work without frontier-model prices.",
     "en_title": "Weave Code Max",
@@ -1990,6 +1996,12 @@
     "en_title": "AudioClear",
     "zh_oneliner": "上传录音或视频链接，AI 帮你降噪、增强人声，还能把歌曲拆成独立音轨，直接在浏览器里试听结果。",
     "zh_title": "AudioClear：AI 音频清理、降噪与分轨"
+  },
+  "https://audiototext.studio": {
+    "en_oneliner": "Transcribes audio to text online using Whisper and Nova-3 models running on Workers AI",
+    "en_title": "AudioToText Studio: Audio Transcription Online",
+    "zh_oneliner": "在线把音频转成文字稿，基于 Whisper 与 Nova-3 模型在 Workers AI 上运行",
+    "zh_title": "AudioToText Studio 音频转文字"
   },
   "https://audiotwin.info": {
     "en_oneliner": "Turn your music taste into a poster and discover similar songs, all with your consent.",
@@ -4024,6 +4036,12 @@
     "en_title": "ClearReply Desk Letter Generator",
     "zh_oneliner": "免费生成发票催款提醒和投诉信",
     "zh_title": "ClearReply Desk 催款信生成"
+  },
+  "https://clementrog.com/font": {
+    "en_oneliner": "Averages letters drawn by everyone's fingers into an ever-evolving typeface you can view and try online",
+    "en_title": "Finger Font: A Font Averaged From Finger Drawings",
+    "zh_oneliner": "把大家用手指画出的字母取平均，生成一套不断演变的字体，可在线查看与试用",
+    "zh_title": "Finger Font 手绘平均字体"
   },
   "https://clientish.co": {
     "en_oneliner": "An all-in-one client management workspace for agencies and freelancers — clients, projects, billing and support in one place with a client portal.",
@@ -11200,6 +11218,12 @@
     "en_title": "FreeGenDoc: Free Document Tools",
     "zh_oneliner": "发票、简历、PDF 工具都在这一个站里，免费在线用。",
     "zh_title": "FreeGenDoc：免费文档工具合集"
+  },
+  "https://freehtmltomarkdown.com": {
+    "en_oneliner": "Converts HTML, web pages and sitemaps into clean Markdown text for free",
+    "en_title": "HTML to Markdown Converter",
+    "zh_oneliner": "免费把 HTML、网页链接和站点地图转换成干净的 Markdown 文本",
+    "zh_title": "HTML 转 Markdown 转换器"
   },
   "https://freeimagegenerator.app": {
     "en_oneliner": "Generate AI images online for free — four at a time — plus one-click headshots, caricatures, and YouTube thumbnails.",
@@ -31000,6 +31024,12 @@
     "en_title": "The Fail-Safe Illusion: An Ant in the House [pdf]",
     "zh_oneliner": "一篇论文，用屋里一只蚂蚁的比喻，聊系统容错设计里那种看似安全、实则脆弱的错觉。",
     "zh_title": "容错幻觉：屋里的一只蚂蚁（论文）"
+  },
+  "https://zenvasko.ai/tools/no-buy-2027": {
+    "en_oneliner": "Build your 2027 no-buy rules without an account and track them over 365 days, with data kept locally",
+    "en_title": "No-Buy 2027 Rules Builder and Tracker",
+    "zh_oneliner": "免登录制定 2027 年不消费规则，并用 365 天追踪表记录执行情况，数据只存在本地",
+    "zh_title": "No-Buy 2027 不买年规则生成器"
   },
   "https://zenvasko.ai/tools/product-photos": {
     "en_oneliner": "Drop in hundreds of product photos and resize them locally in your browser with zero uploads, handy for standardizing images before listing.",

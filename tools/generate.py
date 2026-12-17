@@ -8457,6 +8457,11 @@ BLOCKED_URLS = {
     # 此 1 条，0 误伤
     "https://bigocast.com/questions/atlas/london",
     "https://www.bigocast.com/questions/atlas/london",
+    # 2026-12-17 22:07 CST 轮当日归档自查补封（标题自述确认）：
+    # Aerial Chess（aerial-chess.kdqed.com）标题自写 "I adapted
+    # Chess for aerial warfare"，是空战版象棋对弈纯游戏、不是能
+    # 直接用的工具，按游戏口径一律拦；只拦这一条链接，不封域名
+    "https://aerial-chess.kdqed.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
