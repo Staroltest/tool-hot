@@ -13799,6 +13799,12 @@
     "zh_oneliner": "不用重训整个模型，只动少数几个休眠神经元就能植入后门，拆解这种隐蔽的木马手法。",
     "zh_title": "木马解剖：只改几个休眠神经元就能给 LLM 埋后门"
   },
+  "https://intactqr.com": {
+    "en_oneliner": "Generate static QR codes in your browser with the content encoded directly in the pattern, so they never depend on a redirect service to keep working, and check print clarity before you print",
+    "en_title": "IntactQR: Static QR Codes That Never Expire",
+    "zh_oneliner": "在浏览器里生成内容直接写进图案的静态二维码，不依赖跳转服务所以不会失效，还能先检查打印出来是否清晰可扫",
+    "zh_title": "IntactQR：不会过期的静态二维码"
+  },
   "https://intel.fencer.dev/?ref=producthunt": {
     "en_oneliner": "Find exploited vulnerabilities in your dependencies, free.",
     "en_title": "Fencer Intel",

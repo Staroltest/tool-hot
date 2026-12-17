@@ -3674,6 +3674,15 @@ BLOCKED_DOMAINS = {
     # 网页上没有访客能直接用的免费工具，按服务落地页口径拦；二次
     # 生成新到混入热点榜，离线验全库 8826 条仅命中本条，0 误伤
     "hisalonapp.com",
+    # 2026-12-17 16:37 CST 轮自查补封（实测确认，离线验全库 8668 条
+    # 各仅命中本条，0 误伤）：
+    # hellofrommyai.com 是 AI 提问展示实验站（各 AI 提一个问题供浏览，
+    # 页面无输入、无能完成任务的工具功能），内容/实验站不是工具网站
+    "hellofrommyai.com",
+    # playmutuals.pages.dev 是每日为国家投票选“最佳朋友”的投票游戏，
+    # 核心玩法是每日竞选、没有工具功能，纯游戏按游戏口径一律拦；
+    # 只封该子域，不影响 pages.dev 上其他工具站
+    "playmutuals.pages.dev",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
