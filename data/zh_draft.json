@@ -22247,6 +22247,12 @@
     "zh_oneliner": "在线设计并下载定制橡皮章、公司印章与 Logo，免费的印章制作器，不用任何设计功底。",
     "zh_title": "Stampdy：在线免费印章制作器"
   },
+  "https://standup.tools": {
+    "en_oneliner": "A shared speaker board for online standups and retrospectives that keeps the speaking order clear and shows who is talking now.",
+    "en_title": "Standup Tools: Standup and Retrospective Board",
+    "zh_oneliner": "给线上站会和复盘准备的共享发言看板，能排清发言顺序、看清当前谁在讲，让会议节奏更紧凑。",
+    "zh_title": "Standup Tools：站会与复盘协作工具"
+  },
   "https://staple.horse": {
     "en_oneliner": "An xkcd-inspired pastebin — paste text and get a short link made of three memorable words.",
     "en_title": "Show HN: Horsebin – an xkcd-inspired paste bin with a 3-word id you can remember",
