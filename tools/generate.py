@@ -4254,6 +4254,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 04:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Budget Bonfire 为品牌付费上榜的 B2B 营销排行榜，
+    # 点开不能直接当工具用，非浏览器可直接用的工具；
+    # 只拦这一条链接，不封整个域名
+    "https://www.budgetbonfire.com",
+    "https://www.budgetbonfire.com/",
+    "https://budgetbonfire.com",
+    "https://budgetbonfire.com/",
     # 同轮二次生成新到 SunHost Resorts 为度假公寓租赁站，
     # 非浏览器可直接用的工具，精确链接拦，不封整个域名
     "https://sunhostresorts.com",

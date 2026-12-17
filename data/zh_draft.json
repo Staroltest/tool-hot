@@ -11549,6 +11549,12 @@
     "zh_oneliner": "在浏览器本地设计并模拟智能体的权限策略，先想清楚哪些请求需要人工批准再上线，不用接真实智能体、不用执行任何操作。",
     "zh_title": "GateLedger：智能体权限策略模拟器"
   },
+  "https://gateweather.com/compare": {
+    "en_oneliner": "Compares GateWeather against ECMWF, GFS and other forecast models, scoring next-day high and low temperature errors against what airports actually measured.",
+    "en_title": "GateWeather: Do weather forecasts actually hit?",
+    "zh_oneliner": "把 GateWeather 与 ECMWF、GFS 等主流预报模型放在一起，用机场实测数据逐日核对次日最高、最低温的误差。",
+    "zh_title": "GateWeather：天气预报到底准不准"
+  },
   "https://gatrends.com/?ref=producthunt": {
     "en_oneliner": "Watch the keywords you care about: when an unusual spike appears across news, search and communities, it pings you on Telegram, and you can ask Claude or ChatGPT what is rising and why.",
     "en_title": "GAtrends: Keyword Spike Alerts",
@@ -26578,6 +26584,12 @@
     "en_title": "Web8: No-code website builder with code export, no account needed",
     "zh_oneliner": "打开就能可视化搭单页网站，免费版不用注册、数据存在浏览器本地，搭好可把 HTML、CSS 和 JS 一并导出，拿去任意主机托管，不被平台绑住。",
     "zh_title": "Web8：免账号无代码建站，成品可导出代码"
+  },
+  "https://webbae.greg.technology": {
+    "en_oneliner": "Brings the Beatnik audio engine from 2000s Nokia phones into the browser with WebAssembly, ready to try right on the page.",
+    "en_title": "webbae: The Beatnik audio engine from 2000s Nokia phones, in WebAssembly",
+    "zh_oneliner": "用 WebAssembly 把 2000 年代诺基亚手机的 Beatnik 音频引擎搬进浏览器，打开页面就能直接试听和把玩。",
+    "zh_title": "webbae：在浏览器里重现诺基亚 Beatnik 音频引擎"
   },
   "https://webhosting.today/market-insights": {
     "en_oneliner": "A live leaderboard mapping 438 million domains to their hosting providers, filterable by country to see rankings and migrations.",
