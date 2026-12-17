@@ -4240,6 +4240,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 02:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Breach 为终端黑客主题纯游戏，按游戏口径一律拦，
+    # 只拦这一条链接，不封整个域名
+    "https://breachgame.xyz",
+    "https://breachgame.xyz/",
+    # 同轮二次生成新到 SystemsPal 为承包商建站与 AI 系统
+    # 代运营服务落地页，非浏览器可直接用的工具，精确链接拦
+    "https://systemspal.com",
+    "https://systemspal.com/",
     # 2026-12-18 01:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Wovi 为互动 CS/数据库/AI 课程站，属课程内容非浏览器工具，
     # 只拦这一条链接，不封整个域名

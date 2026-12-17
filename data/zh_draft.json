@@ -839,6 +839,12 @@
     "zh_oneliner": "AI 视频小品：第一次走进高级咖啡馆，座位坐错了，笑话却坐对了。",
     "zh_title": "AI 高级咖啡馆：第一次去高档咖啡馆"
   },
+  "https://aifruit.video": {
+    "en_oneliner": "Generate short videos of talking fruit characters with AI, right in the browser, ready to share.",
+    "en_title": "AI Fruit: Talking fruit short videos in the browser",
+    "zh_oneliner": "用 AI 生成水果角色开口说话的短视频，打开网页就能创作和分享。",
+    "zh_title": "AI Fruit：在浏览器里生成会说话的水果短视频"
+  },
   "https://aigifgenerator.pro": {
     "en_oneliner": "Generate looping GIFs from text or images with AI.",
     "en_title": "AI GIF Generator - Text to GIF and Image to GIF",
@@ -4216,6 +4222,12 @@
     "en_title": "Code Python Online",
     "zh_oneliner": "免费的在线 Python IDE 与编译器，浏览器里直接写代码、跑脚本、练编程，不用安装任何东西。",
     "zh_title": "Code Python Online：浏览器里直接写跑 Python"
+  },
+  "https://coderats.llc": {
+    "en_oneliner": "Orchestrates agent CLI workflows into repeatable steps, driven with Vim-style controls in the browser.",
+    "en_title": "Sudoer: A Vim-first IDE built around agent CLIs",
+    "zh_oneliner": "把智能体命令行流程编排成可重复执行的步骤，在浏览器里以 Vim 式操作驱动开发任务。",
+    "zh_title": "Sudoer：以 Vim 操作为核心、围绕智能体 CLI 的 IDE"
   },
   "https://coderigor.dev": {
     "en_oneliner": "Learn programming by running examples and solving short exercises in your browser",
@@ -21893,6 +21905,12 @@
     "zh_oneliner": "上传三张照片生成 13 秒地铁三人舞 AI 视频，竖屏成片直接发短视频平台。",
     "zh_title": "Shake It Off AI：三人舞蹈视频生成"
   },
+  "https://shanshenbuaivideo.com": {
+    "en_oneliner": "Upload a photo and use AI to generate a short dancing video, right in the browser.",
+    "en_title": "ShanShenBu AI Video: Photo to dance video generator",
+    "zh_oneliner": "上传一张照片，用 AI 生成人物跳舞的短视频，在网页里就能完成。",
+    "zh_title": "ShanShenBu AI Video：照片生成跳舞视频"
+  },
   "https://sharednight.com": {
     "en_oneliner": "Press play for pink, brown and other sleep noises synthesized live in your browser instead of looping a recording — made for winding down before bed.",
     "en_title": "Shared Night: A Sleep-Sound Player with Live-Generated Noise",
@@ -22996,6 +23014,12 @@
     "en_title": "StatusMeter: Anonymous real-time status generator for anything",
     "zh_oneliner": "建一个状态页，拿到二维码和密码，贴在门口或发给别人，状态随时改，不用注册也不留名。",
     "zh_title": "StatusMeter：给任何东西做匿名实时状态牌"
+  },
+  "https://staynearer.com": {
+    "en_oneliner": "Enter a venue location to filter hotels within walking distance and skip the commute during your event.",
+    "en_title": "Staynearer: Find hotels within walking distance of a venue",
+    "zh_oneliner": "输入活动场馆位置，筛选步行距离内的酒店，省去活动期间的通勤折腾。",
+    "zh_title": "Staynearer：找步行可达会场的酒店"
   },
   "https://staysecure.sh/?ref=producthunt": {
     "en_oneliner": "Connect a repository and it continuously scans for vulnerabilities, exposed secrets and outdated dependencies, explains the risks and opens reviewable fix PRs.",
@@ -25210,6 +25234,12 @@
     "en_title": "Show HN: TypePart – Text to CAD that measures the part it made",
     "zh_oneliner": "用一句话描述支架、盒子这类功能零件，它就生成精确的 3D 实体并逐项核对尺寸，免费预览，导出 STL 和 STEP 拿去打印。",
     "zh_title": "TypePart：文字生成 CAD 零件，还会自检尺寸"
+  },
+  "https://typerion.dev": {
+    "en_oneliner": "An open-source polyglot notebook with no local install — open the page to mix and run code in multiple languages.",
+    "en_title": "Typerion: A polyglot notebook that runs in the browser",
+    "zh_oneliner": "开源的多语言笔记本环境，无需本地安装，打开网页就能混写和运行多种语言的代码。",
+    "zh_title": "Typerion：在浏览器里运行的多语言笔记本"
   },
   "https://typetogif.com": {
     "en_oneliner": "Type text and turn it into an animated GIF, handy for memes and presentation graphics.",
@@ -28348,6 +28378,12 @@
     "en_title": "Jobfloor",
     "zh_oneliner": "AI 求职匹配工具，上传简历后逐条告诉你为什么适合这份工作，每个岗位还会给一个匹配分数。",
     "zh_title": "Jobfloor"
+  },
+  "https://www.jotlee.ai": {
+    "en_oneliner": "A set of AI tools for job hunting and career growth, helping you organize application materials and plan next steps.",
+    "en_title": "Jotlee: An AI-powered career toolkit",
+    "zh_oneliner": "面向求职与职业发展的 AI 工具集合，帮你整理求职材料、规划下一步行动。",
+    "zh_title": "Jotlee：AI 职业工具箱"
   },
   "https://www.justpuffin.tech/?ref=producthunt": {
     "en_oneliner": "Give your AI agent its own email address, Discord and Telegram seats and a calendar: it drafts replies from your documents and nothing goes out until you approve it.",
