@@ -16715,6 +16715,12 @@
     "zh_oneliner": "输入主题或脚本，AI 自动写稿、配音、配画面、加字幕和音乐，一键生成可直接发布的竖屏短视频，全程不用露脸，也不用学剪辑。",
     "zh_title": "My Faceless Reels"
   },
+  "https://myfinancevitals.app": {
+    "en_oneliner": "Plan your budget around each paycheck and get a single spendable number, without tracking every expense",
+    "en_title": "Vitals — Budget by Paycheck",
+    "zh_oneliner": "按每次发薪的周期规划预算，最后只给出一个可花的数字，省去逐笔记账的麻烦",
+    "zh_title": "Vitals 按工资周期做预算"
+  },
   "https://myhn.dev": {
     "en_oneliner": "A fast, modern web reader for Hacker News stories, Ask, Show and comments, with keyboard shortcuts.",
     "en_title": "MHN: A Modern Reader for Hacker News",
