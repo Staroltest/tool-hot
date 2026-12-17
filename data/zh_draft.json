@@ -2405,6 +2405,12 @@
     "zh_oneliner": "跟 AI 版的「更高自我」对话，做反思、定计划、校准状态，把教练式对话变成每天的习惯。",
     "zh_title": "BE THE ONE：遇见更高版本的自己"
   },
+  "https://betterhumanizer.ai": {
+    "en_oneliner": "Rewrite AI text to sound human while keeping citations",
+    "en_title": "Better Humanizer",
+    "zh_oneliner": "把 AI 生成文本改写得更自然并保留引用",
+    "zh_title": "Better Humanizer AI 文本人性化"
+  },
   "https://beyourtools.com": {
     "en_oneliner": "A free collection of 300+ browser-based tools — JSON formatters, image converters, PDF tools and more — that run entirely locally with nothing uploaded.",
     "en_title": "BeYourTools: 300+ Free Browser Tools",
@@ -22907,6 +22913,12 @@
     "zh_oneliner": "粘贴 SVG 代码或拖入文件就能按真实尺寸预览，查出不显示的原因并修好，再导出 PNG、data URI 或 React 组件，文件不出浏览器。",
     "zh_title": "SVG Viewer：在浏览器里打开、修好并导出 SVG"
   },
+  "https://svganimator.org": {
+    "en_oneliner": "Animate SVG graphics in the browser and export them",
+    "en_title": "SVGAnimator",
+    "zh_oneliner": "在浏览器里给 SVG 图形加动画并导出",
+    "zh_title": "SVGAnimator SVG 动画生成器"
+  },
   "https://svgdraft.com": {
     "en_oneliner": "Draft a custom SVG badge or icon from a text prompt — vector graphics you can tweak and reuse anywhere.",
     "en_title": "SVGDraft",
@@ -27874,6 +27886,12 @@
     "en_title": "Lunaar: describe an app, launch it today",
     "zh_oneliner": "用大白话描述想要的应用，它直接在浏览器里把应用搭出来，可接 Supabase 数据库、推送到自己的 GitHub 仓库，新账号有免费额度可先试。",
     "zh_title": "Lunaar：一句话描述生成应用"
+  },
+  "https://www.madiroom.com/?ref=producthunt": {
+    "en_oneliner": "Generate multitrack MIDI music online",
+    "en_title": "Madiroom Studio",
+    "zh_oneliner": "在线生成多轨 MIDI 音乐",
+    "zh_title": "Madiroom Studio AI 作曲"
   },
   "https://www.magicpatterns.com/magicos?ref=producthunt": {
     "en_oneliner": "Describe an app in words and it builds a working one, with design tweaks and new features a few clicks away in the browser.",

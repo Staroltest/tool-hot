@@ -231,6 +231,18 @@ BLOCKED_DOMAINS = {
     # 控件，整域拦；离线验过全库 8620 条仅命中本条，
     # 0 误伤
     "deployz.dev",
+    # 2026-12-18 02:37 PST 轮被拦后主聊人工审补封：
+    # 温室公司/自动门公司/建站公司官网、攀爬游戏、驾驶模拟游戏、
+    # SaaS 落地页、本地推理服务、世界统计查看页、VPN 服务，均非工具
+    "mirzatarim.com",
+    "metoks.com",
+    "ectasarim.com",
+    "plouf.bazia.dev",
+    "metergraph.dev",
+    "drive.getbutterfly.com",
+    "infercloud.brassinai.com",
+    "onestats.org",
+    "petrovich.party",
     # 2026-12-17 12:07 CST 轮新到人工审补封（实测确认）：
     # OniConnect（oniconnectrmm.com）是监控 Windows 电脑的
     # RMM 服务，需在被监控电脑装代理，非浏览器即开即用
