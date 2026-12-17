@@ -4200,6 +4200,64 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 20:37 CST 轮三次生成新到 10 条人工审补封 2 条
+    # （精确链接）：同屋 Roomie House 为虚拟室友陪聊娱乐、
+    # ImportSidekick 为代找代验中国供应商的服务落地页，均非
+    # 浏览器即开即用工具；离线验过全库各仅命中本条，0 误伤，
+    # 不封各自整域
+    "https://roomie.aishejipai.top",
+    "https://roomie.aishejipai.top/",
+    "https://importsidekick.com",
+    "https://importsidekick.com/",
+    # 2026-12-17 20:37 CST 轮二次生成新到 33 条人工审补封 12 条
+    # （精确链接）：Sprites 为代做代投广告服务、MyInfluencer 为
+    # 网红数据库目录、Nextline 为 Mac/Windows 桌面会议应用、
+    # Great Work Labs 为纯 API 模型平台、SERP X-Ray 为索引代提交
+    # 服务、Contractorbell 为保险续保线索数据、Minecraft The Sift
+    # 与 Best MW4 为游戏数据/攻略追踪、Shanhe Atlas 为游戏引擎
+    # 策略地图资产演示、GlobalDev 为新站发布目录、KhuiWai 为
+    # LINE 群翻译机器人、AlphaDrama 为只有展示定价的 AI 视频
+    # 服务落地页。均非浏览器即开即用工具，离线验过全库各仅命中
+    # 本条，0 误伤，不封各自整域
+    "https://sprites.ai",
+    "https://sprites.ai/",
+    "https://myinfluencer.co",
+    "https://myinfluencer.co/",
+    "https://nextline.bling.new",
+    "https://nextline.bling.new/",
+    "https://labs.greatwork.company",
+    "https://labs.greatwork.company/",
+    "https://serpxray.com",
+    "https://serpxray.com/",
+    "https://contractorbell.com",
+    "https://contractorbell.com/",
+    "https://thesift.online",
+    "https://thesift.online/",
+    "https://bestmw4.com/camo-tracker",
+    "https://bestmw4.com/camo-tracker/",
+    "https://atlas.dynasturn.com/?lang=en",
+    "https://globaldev.store",
+    "https://globaldev.store/",
+    "https://khuiwai.com",
+    "https://khuiwai.com/",
+    "https://www.getalphadrama.com",
+    "https://www.getalphadrama.com/",
+    # 2026-12-17 20:37 CST 轮新到 34 条人工审补封 5 条（精确链接）：
+    # KrillSprint 为 30 秒答题竞速、Meowdoku Online 为纯游戏加攻略站，
+    # 均属纯游戏；MyZia 为代运营式 AI 搜索优化服务落地页、BriefJet
+    # 为客户报告服务落地页、Ondarlin 为只有展示与定价的 AI 视频生成
+    # 落地页，均无可直接使用的工具界面。离线验过全库各仅命中本条，
+    # 0 误伤，不封各自整域
+    "https://krillsprint.com",
+    "https://krillsprint.com/",
+    "https://meowdokuonline.com",
+    "https://meowdokuonline.com/",
+    "https://myzia.io",
+    "https://myzia.io/",
+    "https://briefjet.elvenflint1026.chatgpt.site",
+    "https://briefjet.elvenflint1026.chatgpt.site/",
+    "https://ondarlin.com",
+    "https://ondarlin.com/",
     # 2026-12-17 20:07 CST 轮新到 5 条人工审补封 1 条（精确链接）：
     # AI SEO Robot 为需注册开通的 AI 博客代写 SaaS 服务落地页，
     # 页面只有营销与开通入口、无可直接使用的工具界面；离线验过
