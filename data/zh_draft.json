@@ -17123,6 +17123,12 @@
     "zh_oneliner": "交互式 3D 人体肌肉图谱，点一块肌肉就能看到练它的动作，健身查动作很直观。",
     "zh_title": "Muscle.fyi：3D 肌肉图谱，点开看每块肌肉对应的训练动作"
   },
+  "https://muse-video-2.net": {
+    "en_oneliner": "Generate 4 to 30 second 720p videos with native audio from text or multiple reference images in the browser, and extend or re-edit existing clips.",
+    "en_title": "Muse Video 2: AI Video Generator with Native Audio",
+    "zh_oneliner": "在浏览器里用文字或多张参考图生成 4 到 30 秒带原生音频的 720p 视频，还能续剪和延长已有片段。",
+    "zh_title": "Muse Video 2：带原生音频的 AI 视频生成器"
+  },
   "https://museai.pro": {
     "en_oneliner": "Describe what you need in words to generate music, ambient soundscapes and audio effects in your browser, tweak the style, mood and length, then export it ready to use.",
     "en_title": "Muse AI: An AI Music Studio in Your Browser",
