@@ -17279,6 +17279,12 @@
     "zh_oneliner": "免费的股市模拟器，虚构公司在订单簿上交易，逐级加入做市商、跟风人群、杠杆与监管，看泡沫和爆仓如何发生。",
     "zh_title": "Market Town：在浏览器里看股市价格如何形成"
   },
+  "https://noisemeterforclassroom.com": {
+    "en_oneliner": "Measure classroom volume in real time with your browser microphone, with audio processed only on your device and never sent out, so teachers can keep an eye on how quiet the room is.",
+    "en_title": "Classroom Noise Meter",
+    "zh_oneliner": "在浏览器里用麦克风实时测教室音量，音频只在本机处理、不外传，适合老师直观把控课堂安静程度。",
+    "zh_title": "教室噪音计"
+  },
   "https://noiztech.com/videoconverter": {
     "en_oneliner": "Turn a vertical video into a landscape one with a blurred background, right in your browser.",
     "en_title": "NoizTech Portrait to Landscape: blurred-fill video conversion",

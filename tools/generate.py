@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 12:07 CST 轮新到人工审补封（实测确认）：
+    # OniConnect（oniconnectrmm.com）是监控 Windows 电脑的
+    # RMM 服务，需在被监控电脑装代理，非浏览器即开即用
+    # 工具，整域拦；离线验过全库 8634 条仅命中本条，0 误伤
+    "oniconnectrmm.com",
     # 2026-12-17 04:37 CST 轮新到 6 条人工审补封（实测确认）：
     # LinkDR（linkdr.com）是按条售卖编辑外链的服务，非
     # 自助浏览器工具；Gradient Garden（gradientgarden.com）
