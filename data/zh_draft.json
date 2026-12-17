@@ -26579,6 +26579,12 @@
     "zh_oneliner": "给自由职业者的客户对接工具：一个安全链接发过去，文件和登录信息自动收齐。",
     "zh_title": "ClientClap：客户对接清单"
   },
+  "https://www.clipboardapp.org": {
+    "en_oneliner": "Transfer files and clipboard content between your phone and computer right in a browser tab, with nothing to install.",
+    "en_title": "Clipboard Share: Move Files Between Phone and PC",
+    "zh_oneliner": "在浏览器标签页里就能把文件和剪贴板内容在手机与电脑之间互传，不用装应用",
+    "zh_title": "Clipboard Share：手机与电脑间传文件"
+  },
   "https://www.clipreel.com": {
     "en_oneliner": "Type what you want — cut the long pauses, make a 30-second vertical clip, add captions — and it shapes the footage on a real timeline, with auto-clipping and scheduled posting.",
     "en_title": "ClipReel: edit video by chatting",

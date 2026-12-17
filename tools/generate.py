@@ -4104,6 +4104,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 09:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # goodbuild 为儿童游戏平台，属纯游戏、非浏览器工具；实测
+    # 确认，离线验过全库仅命中本条，0 误伤，不封整域
+    "https://goodbuild.cc",
+    "https://goodbuild.cc/",
     # 2026-12-17 08:07 CST 轮新到 6 条人工审补封 2 条（精确链接）：
     # Drive 为真实地图道路驾驶模拟，属纯游戏；Agent Threads 为
     # 面向智能体的 API/MCP 通信平台，属纯 API 平台。均非浏览器
