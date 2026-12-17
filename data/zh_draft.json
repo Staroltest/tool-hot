@@ -1013,6 +1013,12 @@
     "zh_oneliner": "合并、压缩 PPTX 都在本地浏览器完成不上传，还能把 PDF 或一句话变成一份可编辑的演示文稿。",
     "zh_title": "AIPPT.org：浏览器里的免费 PPT 工具箱"
   },
+  "https://aippt.org/compress-ppt": {
+    "en_oneliner": "Shrink PPT and PPTX files right in your browser by re-encoding oversized images, with no upload and slides that stay sharp.",
+    "en_title": "Browser-Only PPTX Compressor",
+    "zh_oneliner": "不用上传文件，在浏览器本地就能把 PPT、PPTX 里的超大图片重新编码瘦身，幻灯片看起来依然清晰。",
+    "zh_title": "浏览器端 PPTX 压缩器"
+  },
   "https://airankingpro.com": {
     "en_oneliner": "Track the questions your buyers ask AI every day: open a dated answer, see which pages it cites, and compare the evidence after you change your site.",
     "en_title": "AI Ranking Pro",
@@ -13133,6 +13139,12 @@
     "zh_oneliner": "把 HTML 表单变成邮件通知、Slack 更新和带签名的 webhook，粘贴一个网址就能收提交，不用搭后端，还能通过 MCP 接编码 agent。",
     "zh_title": "html.contact：不用写后端，表单提交直达邮箱与 Slack"
   },
+  "https://htmlcodeviewer.org": {
+    "en_oneliner": "Paste HTML and preview it live in a sandbox, with a console, an error list and click-to-source, so debugging a page needs no constant refreshing.",
+    "en_title": "HTML Code Viewer with Live Preview",
+    "zh_oneliner": "粘贴 HTML 代码就能在沙盒里实时预览效果，还带控制台、错误列表和点击定位源码，调试页面不用反复刷新。",
+    "zh_title": "HTML Code Viewer 在线预览"
+  },
   "https://hub.pharen.de/?ref=producthunt": {
     "en_oneliner": "One AI workspace for your whole team — chats, docs, projects, mail and calendar in one place, with agents handling routine work and you approving the critical steps.",
     "en_title": "Pharen Hub",
@@ -24389,6 +24401,12 @@
     "zh_oneliner": "用纯文本语法随手敲出数学公式，实时渲染成规整的公式排版。",
     "zh_title": "Type Formula：像打纯文本一样输入数学公式"
   },
+  "https://typeguru.org": {
+    "en_oneliner": "Adaptive lessons unlock one key at a time and show which finger to use, so touch-typing practice slowly builds a shared 3D world, no sign-up needed.",
+    "en_title": "TypeGuru Touch Typing Trainer",
+    "zh_oneliner": "自适应课程逐个解锁按键并提示该用哪根手指，练盲打的同时还能一点点搭起共享的 3D 世界，免注册。",
+    "zh_title": "TypeGuru 打字训练"
+  },
   "https://typepart.com": {
     "en_oneliner": "Describe a functional part in plain words and get an exact 3D solid with every dimension checked against your request; preview free, export STL and STEP for printing.",
     "en_title": "Show HN: TypePart – Text to CAD that measures the part it made",
@@ -25918,6 +25936,12 @@
     "en_title": "Wiro AI: one platform for generative AI",
     "zh_oneliner": "一个平台玩遍生成式 AI：一千多种图片、视频、语音模型随便跑。",
     "zh_title": "Wiro AI：一站式生成式 AI"
+  },
+  "https://wisdomtable.ai": {
+    "en_oneliner": "Bring a tough life question to a table of AI sages, convene the council, and hear advice from several angles at once.",
+    "en_title": "The Wisdom Table AI Council",
+    "zh_oneliner": "把心里的难题抛给一桌 AI 智者，召集他们一起讨论，给你多角度的生活建议。",
+    "zh_title": "The Wisdom Table AI 智者圆桌"
   },
   "https://wisebase.si/canslip": {
     "en_oneliner": "Check and repair Canadian T4, T4A and T5 XML files in the browser before filing them with the CRA.",

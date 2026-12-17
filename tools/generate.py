@@ -4104,6 +4104,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-17 08:07 CST 轮新到 6 条人工审补封 2 条（精确链接）：
+    # Drive 为真实地图道路驾驶模拟，属纯游戏；Agent Threads 为
+    # 面向智能体的 API/MCP 通信平台，属纯 API 平台。均非浏览器
+    # 即开即用工具，不封各自整域
+    "https://drive.getbutterfly.com",
+    "https://drive.getbutterfly.com/",
+    "https://threads.swerdlow.dev",
+    "https://threads.swerdlow.dev/",
     # 2026-12-17 07:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
     # Local LLM Lab 为无交互控件的个人进度追踪页；WGSL 页为布料与
     # 光照图形演示；Trippy 为 iMessage 机器人落地页、无网页工具界面；
