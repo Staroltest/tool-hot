@@ -13187,6 +13187,12 @@
     "zh_oneliner": "一个只有 3900 万参数的神经网络实时生成 Doom 世界，直接在浏览器里就能开玩。",
     "zh_title": "Micro-Doom：在 3900 万参数神经网络里玩 Doom"
   },
+  "https://huggingface.co/spaces/pocketmemory-ai/omnimetric": {
+    "en_oneliner": "Upload the original 3D model and its converted copy, and it compares parts, shapes and structure item by item into a readable difference report",
+    "en_title": "OmniMetric: Compare a 3D Model Before and After Conversion",
+    "zh_oneliner": "上传原始 3D 模型和转换后的副本，它会逐项比对部件、形状与结构，生成一份看得懂的差异报告",
+    "zh_title": "OmniMetric：对比转换前后 3D 模型差异"
+  },
   "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator": {
     "en_oneliner": "Play with an optical computing simulator in your browser to see how LLM weights would run on optical hardware and get a feel for optical inference.",
     "en_title": "Show HN: On Simulating LLMs on Optical Hardware",

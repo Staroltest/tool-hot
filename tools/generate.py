@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-17 15:37 CST 轮新到人工审补封（实测确认）：
+    # Trustline（trustline.app）是给 AI 代理用的电子签名
+    # MCP/REST API 服务落地页；DataFlirt（dataflirt.com）
+    # 是网页抓取 API/MCP/托管抓取平台。均无浏览器即开
+    # 即用工具控件，整域拦；离线验过全库 8615 条各仅
+    # 命中本条，0 误伤
+    "trustline.app",
+    "dataflirt.com",
     # 2026-12-17 14:37 CST 轮新到人工审补封（实测确认）：
     # Deployz（deployz.dev）是把 SaaS 部署到客户 AWS
     # 账户的 B2B 服务落地页，无浏览器即开即用工具
