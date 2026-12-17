@@ -17219,6 +17219,12 @@
     "zh_oneliner": "输入地址或邮编，立刻查出所属县与时区，查位置信息的小工具。",
     "zh_title": "MyLocationInfo：查邮编、县与时区"
   },
+  "https://mymagus.app": {
+    "en_oneliner": "A lightweight CRM and project tracker for freelancers and small teams, with automations and a cat helper for managing clients.",
+    "en_title": "MyMagus: A CRM with automations and a cat helper",
+    "zh_oneliner": "面向自由职业者与小团队的轻量 CRM 与项目跟踪工具，带自动化流程，还有一只猫咪助手陪你管客户。",
+    "zh_title": "MyMagus：带自动化与猫咪助手的 CRM"
+  },
   "https://mynutritionlabel.com": {
     "en_oneliner": "Generate FDA-format nutrition labels from your recipe — it calculates calories and nutrients, flags allergens, and exports a free high-resolution PNG.",
     "en_title": "My Nutrition Label",
@@ -17266,6 +17272,12 @@
     "en_title": "My Valentine Website",
     "zh_oneliner": "填个名字就能生成带会躲的「拒绝」按钮的情人节表白页，对方点头后还能看到回复和约会计划。",
     "zh_title": "My Valentine Website：30 秒生成情人节表白链接"
+  },
+  "https://nailexcel.com": {
+    "en_oneliner": "An online practice space with a built-in Excel formula engine, where you write formulas and see results as you learn the common functions.",
+    "en_title": "NailExcel: Learn Excel formulas by doing",
+    "zh_oneliner": "内置 Excel 公式引擎的在线练习场，边写公式边看结果反馈，适合想把常用函数练熟的人。",
+    "zh_title": "NailExcel：在练习中学会 Excel 公式"
   },
   "https://namegenhub.com/generator/name-color-palette-generator": {
     "en_oneliner": "Type a name and get the same five HEX and RGB colors every time, calculated from its letters.",
@@ -26806,6 +26818,12 @@
     "en_title": "Wingdings Translator",
     "zh_oneliner": "Wingdings 符号和普通文字来回互译，输入即出结果。",
     "zh_title": "Wingdings 符号翻译器"
+  },
+  "https://winkhat.com/try": {
+    "en_oneliner": "A free Secret Santa draw tool that strictly avoids the exclusion pairs you set, so nobody draws someone they should not.",
+    "en_title": "WinkHat: A Secret Santa draw that respects exclusions",
+    "zh_oneliner": "免费的秘密圣诞抽签工具，抽签时严格避开你设定的排除组合，不用担心抽到不该抽的人。",
+    "zh_title": "WinkHat：不踩排除名单的秘密圣诞抽签"
   },
   "https://wiral.social": {
     "en_oneliner": "Write, design and schedule LinkedIn posts in your own voice, all in one place.",

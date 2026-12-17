@@ -3753,6 +3753,20 @@ BLOCKED_DOMAINS = {
     # 工具，成品依赖连接代码仓库运行，按服务落地页口径拦；只封该
     # 子域，不影响 unfoldml.com 其他页面
     "peak.unfoldml.com",
+    # 2026-12-18 02:37 CST 轮自查补封（实测确认，离线验全库 8658 条
+    # 各仅命中本条，0 误伤）：
+    # playdeepcut.io 是每日七题答题游戏（答案越冷门得分越高），纯游戏
+    # 按游戏口径一律拦；标题门同步加 daily trivia 规则（全库命中 3 条
+    # 全是每日答题纯游戏）
+    "playdeepcut.io",
+    # mightycamera.com 是带激光雷达与 SLAM 的无人机/机器人相机硬件
+    # 产品页，卖的是实体硬件、网页上没有能直接用的工具，按硬件产品页
+    # 口径拦
+    "mightycamera.com",
+    # shipitnext.com 是把产品发布做成共享海洋航行与排行榜的游戏化
+    # 发布展示站，核心是竞逐排名、没有能完成任务的工具功能，按游戏化
+    # 展示站口径拦
+    "shipitnext.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -9301,6 +9315,12 @@ def title_gate(*titles):
         # pages”，每日游戏加同日答案页）漏进热点榜；离线验过全库
         # 9940 条，命中 8 条全是每日纯游戏站，0 误伤
         if re.search(r"\bdaily\s+(?:browser\s+)?games?\b", low):
+            return False, "game_title"
+        # “daily trivia”（如“Deep Cut - Daily trivia where popular
+        # answers make you lose”）：每日答题类纯游戏，按游戏口径一律
+        # 拦（2026-12-18 02:37 CST 轮：Deep Cut 已进热点榜；离线验过
+        # 全库 8658 条，命中 3 条全是每日答题纯游戏，0 误伤）
+        if re.search(r"\bdaily\s+trivia\b", low):
             return False, "game_title"
         # “-style game”（如“SimCity-style game on real OpenStreetMap
         # cities”“Wordle-style game”“GTA-style game”）：以某游戏为
