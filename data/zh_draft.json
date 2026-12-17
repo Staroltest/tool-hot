@@ -15425,6 +15425,12 @@
     "zh_oneliner": "一个页面收齐你的视频、店铺、预约、音乐和社交账号，几秒搭好，也能让 AI 帮你生成，免费就能用。",
     "zh_title": "Link.bio：免费个人链接主页"
   },
+  "https://linkaudit.app/scan": {
+    "en_oneliner": "Scan your website the way ChatGPT's search crawler sees it and check which pages and content it can actually read.",
+    "en_title": "LinkAudit: See Your Site as an AI Crawler",
+    "zh_oneliner": "以 ChatGPT 搜索爬虫的视角扫描你的网站，看它实际能读到哪些页面与内容。",
+    "zh_title": "LinkAudit：AI 爬虫视角站点检查"
+  },
   "https://linkbit.live/?ref=producthunt": {
     "en_oneliner": "A free URL shortener with custom slugs, click analytics, a UTM builder and QR codes that AI agents can also call via API and MCP.",
     "en_title": "LinkBit",
@@ -30526,6 +30532,12 @@
     "en_title": "I built a site that shows every satellite that passed over any location",
     "zh_oneliner": "输入地球上任意地点，看看有哪些成像、气象、雷达和载人卫星从它上空飞过。",
     "zh_title": "watched.earth：查任意地点上空飞过的卫星"
+  },
+  "https://www.wealthqube.app/demo": {
+    "en_oneliner": "Track multi-currency assets and liabilities in a spreadsheet-style view and see your net worth at a glance.",
+    "en_title": "WealthQube: Multi-Currency Net-Worth Tracker",
+    "zh_oneliner": "用电子表格式的界面记录多币种资产与负债，一眼看清自己的净资产变化。",
+    "zh_title": "WealthQube：多币种净资产追踪"
   },
   "https://www.web2labs.com/studio": {
     "en_oneliner": "Find the clips worth cutting from spoken recordings, so creators spend less time scrubbing through audio.",

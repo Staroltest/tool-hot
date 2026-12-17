@@ -4254,6 +4254,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 03:37 CST 轮新到人工审补封 5 条（精确链接）：
+    # Aether 为塔罗占卜娱乐站、Calernia 为小说世界地图内容页、
+    # Dormouse 为需下载的终端应用（页上下载信号明显）、
+    # PressAudit 为政治人格测试问卷、Actowa 为试点期门店
+    # 对话监听服务落地页，均非浏览器可直接用的工具；
+    # 只拦这几条链接，不封各自整域
+    "https://aetherreadings.com",
+    "https://aetherreadings.com/",
+    "https://calernia.fyi/map",
+    "https://calernia.fyi/map/",
+    "https://dormouse.sh/tools",
+    "https://dormouse.sh/tools/",
+    "https://pressaudit.org/free-political-personality-test",
+    "https://pressaudit.org/free-political-personality-test/",
+    "https://actowa.com",
+    "https://actowa.com/",
     # 2026-12-18 02:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Breach 为终端黑客主题纯游戏，按游戏口径一律拦，
     # 只拦这一条链接，不封整个域名
