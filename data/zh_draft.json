@@ -23243,6 +23243,12 @@
     "zh_oneliner": "一本系统梳理无神论观点的在线文集，从哲学和历史角度展开论述，适合对这个话题感兴趣的读者慢慢读。",
     "zh_title": "《无神论圣经》"
   },
+  "https://sudokuprintable.me": {
+    "en_oneliner": "Generate Sudoku puzzles online by variant and grid size, then export a print-ready PDF for class or daily practice.",
+    "en_title": "Sudoku Printable",
+    "zh_oneliner": "按变体和棋盘大小在线生成数独题，排版好后导出 PDF 直接打印，适合课堂和日常练习。",
+    "zh_title": "Sudoku Printable 数独打印生成器"
+  },
   "https://sulphur3.net": {
     "en_oneliner": "Turn text or images into short AI videos in your browser — no ComfyUI or GPU required.",
     "en_title": "Sulphur 3",
