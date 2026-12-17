@@ -15083,6 +15083,12 @@
     "zh_oneliner": "实时盯 Binance、OKX、Bybit、Bitget 的爆仓流水，附巨鲸榜、恐慌贪婪指数和爆仓计算器。",
     "zh_title": "liquidation.lol：加密合约爆仓实时看板"
   },
+  "https://list-randomizer.org": {
+    "en_oneliner": "Paste in a list to shuffle it, pick winners, or split it into groups, saving the manual work for draws and team picks.",
+    "en_title": "List Randomizer",
+    "zh_oneliner": "把名单粘贴进来就能随机打乱顺序、抽选获胜者或自动分组，抽奖和分队时省去手工洗牌。",
+    "zh_title": "List Randomizer 列表随机排序"
+  },
   "https://listingphotoediting.com": {
     "en_oneliner": "AI real estate photo editor: HDR enhancement, declutter, sky swap, twilight and virtual staging in about 30 seconds, with 1 free preview a day.",
     "en_title": "Listing Photo Editing",
