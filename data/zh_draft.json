@@ -10097,6 +10097,12 @@
     "zh_oneliner": "免费的欧盟增值税计算器，还能生成发票，顺带一堆给自由职业者的 GDPR 小工具。",
     "zh_title": "Eutaxflow：欧盟增值税计算器"
   },
+  "https://evatype.dev": {
+    "en_oneliner": "Brings the iconic Evangelion English lettering to the web with live text preview, handy as a fan-design reference.",
+    "en_title": "Evatype: Evangelion-Style Web Fonts",
+    "zh_oneliner": "把《新世纪福音战士》标志性的英文字体搬到网页上，可直接预览输入文字的效果，适合做同人设计参考。",
+    "zh_title": "Evatype 新世纪福音战士风格字体"
+  },
   "https://evenleads.com/gigs": {
     "en_oneliner": "A live feed of people publicly asking to hire freelancers, so you can follow up and pitch your services.",
     "en_title": "Show HN: Evenleads – a live feed of freelance hiring asks",
@@ -22703,6 +22709,12 @@
     "zh_oneliner": "把录音、音视频或媒体链接转成可编辑的转录、字幕和可搜索笔记，全程在浏览器里完成。",
     "zh_title": "Speech Notes：语音转可检索文字笔记"
   },
+  "https://speedandreading.com": {
+    "en_oneliner": "Practice speed reading in your browser with RSVP word-by-word flashing and adjustable pace for repeat drills.",
+    "en_title": "Speed Reading RSVP Trainer",
+    "zh_oneliner": "用 RSVP 逐词闪现的方式在浏览器里练速读，可调速度反复练习，适合想提升阅读效率的人。",
+    "zh_title": "Speed Reading RSVP 速读训练"
+  },
   "https://spellwarden.ai": {
     "en_oneliner": "Check what your AI agents load before they load it — a security scan for skills and MCP servers.",
     "en_title": "Spellwarden: security for agent skills",
@@ -23500,6 +23512,12 @@
     "en_title": "Systemap: architecture you can play",
     "zh_oneliner": "画好架构图，按下播放：数据流、认证、请求路径都动起来给你看。",
     "zh_title": "Systemap：架构图动起来"
+  },
+  "https://t0mg.github.io/selfig": {
+    "en_oneliner": "Upload a photo and AI builds your LEGO minifigure with an orderable parts list, turning you into a brick figure.",
+    "en_title": "Selfig: Turn Your Photo into a LEGO Minifig Parts List",
+    "zh_oneliner": "上传一张照片，AI 会帮你拼出对应的 LEGO 人仔并列出可下单的零件清单，把自己做成积木小人。",
+    "zh_title": "Selfig：照片生成 LEGO 人仔零件清单"
   },
   "https://t9xt.com": {
     "en_oneliner": "Paste text or upload a PDF or DOCX to tell human writing from AI-assisted and AI-generated work, with an eye on humanized rewrites too; 5,000 words are free.",
@@ -27328,6 +27346,12 @@
     "en_title": "Bluwhale Financial AI Agents",
     "zh_oneliner": "连上你的财务画像后，AI 智能体按你的实际资产情况给建议，理财分析不用从零讲起。",
     "zh_title": "Bluwhale：围绕个人财务画像的 AI 智能体"
+  },
+  "https://www.boisetoday.co/3d": {
+    "en_oneliner": "Roam a 3D model of Boise in your browser, complete with people and live weather, for a quick feel of the city's layout.",
+    "en_title": "Boise in 3D: Interactive City Map",
+    "zh_oneliner": "在浏览器里漫游博伊西的三维城市模型，还能看到行人与实时天气，适合快速感受这座城市的街区布局。",
+    "zh_title": "Boise in 3D 博伊西三维城市地图"
   },
   "https://www.brettmacfarlane.com/blog/2026/innovation-mentorship-ejxzc": {
     "en_oneliner": "With industries in flux and directions changing constantly, this article looks at innovation and mentorship to explore how workers today can find their footing amid uncertainty.",

@@ -4240,6 +4240,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 01:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Wovi 为互动 CS/数据库/AI 课程站，属课程内容非浏览器工具，
+    # 只拦这一条链接，不封整个域名
+    "https://wovi.world/courses",
+    "https://wovi.world/courses/",
     # 2026-12-18 07:07 PST 轮被拦后主聊人工审补封：
     # worldclock 时区 API 页为纯 API，非浏览器工具，精确链接拦
     "https://www.worldclock.com/time-api",
