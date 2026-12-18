@@ -2975,6 +2975,12 @@
     "zh_oneliner": "在浏览器里直接运行 Bo 这门栈式实验语言，带示例和谜题，写几行就能看到栈的变化。",
     "zh_title": "Bo Playground：在线试玩 Bo 编程语言"
   },
+  "https://bombastra.com/?ref=producthunt": {
+    "en_oneliner": "Describe a place or share a video, then explore the generated 3D world together in your browser.",
+    "en_title": "Bombastra: Build Shared Worlds by Chatting",
+    "zh_oneliner": "描述一个地方或分享一段视频，就能在浏览器里和朋友一起探索生成的 3D 世界。",
+    "zh_title": "Bombastra：用对话构建共享世界"
+  },
   "https://bongoponji.com": {
     "en_oneliner": "Look up Bengali tithi dates and festivals for free to plan ahead.",
     "en_title": "Bongoponji: Bengali Panchang and Festival Dates",
@@ -11621,6 +11627,12 @@
     "zh_oneliner": "给摄影师和摄像师的在线客户画廊，客户能在线选片、留反馈、下载成片，还能直接卖打印品。",
     "zh_title": "GalleryDock：摄影师的在线客户选片画廊"
   },
+  "https://gamabl.com/?ref=producthunt": {
+    "en_oneliner": "Describe a game in chat to generate a 3D world and play it right in your browser, then remix maps, characters and rules.",
+    "en_title": "Gamabl: Make 3D Games by Chatting",
+    "zh_oneliner": "用聊天描述就能生成 3D 游戏世界并在浏览器里直接玩，还能改地图、角色和规则。",
+    "zh_title": "Gamabl：聊天做 3D 游戏"
+  },
   "https://game-dna.pages.dev/site/preview": {
     "en_oneliner": "101 playable game elements, each with a copyable prompt and a ready module, so your coding agent can add real game feel to your browser game.",
     "en_title": "Show HN: Game DNA – 101 game features for coding agents, tested on unseen games",
@@ -12754,6 +12766,12 @@
     "en_title": "Gridize",
     "zh_oneliner": "用 AI 生成 2D 游戏用的像素小人精灵图与动画。",
     "zh_title": "Gridize 像素画生成"
+  },
+  "https://gridmakering.com": {
+    "en_oneliner": "Upload a reference photo, customize rows, columns, line color and opacity to add a drawing grid, then export PNG or JPG free with no sign-up.",
+    "en_title": "Grid Maker for Drawing",
+    "zh_oneliner": "上传参考照片，自定义行列、线条颜色和透明度加绘画网格，免费免注册导出 PNG 或 JPG。",
+    "zh_title": "Grid Maker for Drawing 绘画网格制作"
   },
   "https://gridy.app": {
     "en_oneliner": "Overlay a calibrated square drawing grid on any reference photo right in your browser, so you can copy proportions cell by cell — plus image splitting, poster tiling, and printable grid paper.",
@@ -19181,6 +19199,12 @@
     "zh_oneliner": "算多肽复溶的剂量和注射体积，配上注射器图示，一眼看清该抽多少。",
     "zh_title": "PepPlotter：多肽复溶计算器，带注射器图示"
   },
+  "https://peptidedosagecalculator.app": {
+    "en_oneliner": "Convert a known peptide dose into milliliters and U-100 syringe units, free with no sign-up and calculated on your device.",
+    "en_title": "Peptide Dosage Calculator",
+    "zh_oneliner": "把已知的肽剂量换算成毫升和 U-100 注射器单位，免费免注册、本地计算。",
+    "zh_title": "Peptide Dosage Calculator 肽剂量计算器"
+  },
   "https://percentageincreasecalculator.app": {
     "en_oneliner": "Enter any two values to get the third, with step-by-step formulas and a chart, so percentage-change math needs no manual formula work.",
     "en_title": "Percentage Increase Calculator",
@@ -22715,6 +22739,12 @@
     "zh_oneliner": "一个 Mac 菜单栏小应用，专治 Codex 会话太多管不过来，不用再靠通知盯着每个会话的进度。",
     "zh_title": "little-brain：把 Codex 会话放进 Mac 菜单栏"
   },
+  "https://snap.brila.ai/?ref=producthunt": {
+    "en_oneliner": "Film your shop or studio and say what you do, and Snap turns it into a one-page website people can find in search and AI.",
+    "en_title": "Snap by Brila: Film a Video, Get a Website",
+    "zh_oneliner": "拍一段店铺或工作室的视频并说清你做什么，Snap 就能把它变成一个能在搜索和 AI 里被找到的一页网站。",
+    "zh_title": "Snap by Brila：拍视频生成网站"
+  },
   "https://snapbead.com": {
     "en_oneliner": "Turn photos into printable fuse bead patterns you can follow bead by bead.",
     "en_title": "SnapBead Fuse Bead Patterns",
@@ -23069,6 +23099,12 @@
     "zh_oneliner": "免费在线抽奖转盘，转动时结果始终清晰可见，适合抽奖、点名和随机分组。",
     "zh_title": "Spin the Wheel：结果不被转盘遮住的免费抽奖转盘"
   },
+  "https://spitball.ing/?ref=producthunt": {
+    "en_oneliner": "Talk and sketch with your team and AI teammates on a shared canvas, turning brainstorms into prototypes you can try.",
+    "en_title": "Spitball Team Brainstorm Canvas",
+    "zh_oneliner": "团队和 AI 队友在共享画布上边聊边画，把头脑风暴变成能试的原型。",
+    "zh_title": "Spitball 团队头脑风暴画布"
+  },
   "https://splitbillcalculator.app": {
     "en_oneliner": "Split a bill fairly in seconds — enter the total and the headcount and see who owes what.",
     "en_title": "Split Bill Calculator",
@@ -23362,6 +23398,12 @@
     "en_title": "Stencil Room",
     "zh_oneliner": "把画稿转成纹身描图：线条清理、按毫米定尺寸、导出可打印的 PDF，全程浏览器本地完成，免费不用注册。",
     "zh_title": "Stencil Room：纹身描图纸制作器"
+  },
+  "https://stepinside.app/?ref=producthunt": {
+    "en_oneliner": "Turn a property listing link or street address into a walkable 3D home tour with a floor plan you can share.",
+    "en_title": "stepinside: Listing to 3D Home Tour",
+    "zh_oneliner": "把房产列表链接或街道地址变成可走动的 3D 室内参观，还能看平面图和分享。",
+    "zh_title": "stepinside：房源变 3D 看房"
   },
   "https://stetup.com/capture": {
     "en_oneliner": "Turn a list of URLs or a sitemap into a single PDF of full-page captures — archive a whole site in one go.",
@@ -25031,6 +25073,12 @@
     "zh_oneliner": "作者呼吁有人实现一个 Quorum 数据库，聊分布式系统里用法定人数达成共识的那套机制该怎么落地。",
     "zh_title": "请实现一个 Quorum 数据库"
   },
+  "https://transcribe.usesuzu.com/?ref=producthunt": {
+    "en_oneliner": "Turn a song into sheet music for every instrument, transcribed in your browser.",
+    "en_title": "Suzu Transcribe: Song to Sheet Music",
+    "zh_oneliner": "把一首歌转成各个乐器都能看的乐谱，在浏览器里完成转写。",
+    "zh_title": "Suzu Transcribe 歌曲转乐谱"
+  },
   "https://transcribeareel.com": {
     "en_oneliner": "Turn a public Instagram Reel into clean, copy-ready text.",
     "en_title": "Transcribe A Reel: Reels to text",
@@ -25649,6 +25697,12 @@
     "zh_oneliner": "作者记录自己如何通过不断纠正，把一段人机对话维持到 50 万词，聊长期对话里的对齐与漂移。",
     "zh_title": "我用持续纠正维持了 50 万词的人机对话"
   },
+  "https://ulpaso.app/?ref=producthunt": {
+    "en_oneliner": "Turn lyrics into songs in your browser, rearrange a recording or make an instrumental, and play the vocal synth and piano while editing track by track.",
+    "en_title": "ulpaso AI Music Studio",
+    "zh_oneliner": "在浏览器里把歌词变成歌曲、改编录音或做纯音乐，还能直接弹合成人声和钢琴逐轨编辑。",
+    "zh_title": "ulpaso AI 音乐工作室"
+  },
   "https://ultrascale.io": {
     "en_oneliner": "AI agents that write and publish content in your brand voice, plus free SEO audit tools.",
     "en_title": "Ultrascale",
@@ -25684,6 +25738,12 @@
     "en_title": "Show HN: UnboundedFigures – A collaborative workspace for mathematical research",
     "zh_oneliner": "不用学历和头衔也能发数学想法、组队做项目、一起啃开放问题，讨论直接在网页上进行。",
     "zh_title": "UnboundedFigures：人人都能参与的数学协作空间"
+  },
+  "https://uncensoredwriter.com": {
+    "en_oneliner": "Pick a genre, point of view and length, and generate a full AI story scene in your browser.",
+    "en_title": "UncensoredWriter AI Story Generator",
+    "zh_oneliner": "选好题材、视角和篇幅，在浏览器里生成完整的 AI 故事场景。",
+    "zh_title": "UncensoredWriter AI 故事生成"
   },
   "https://unfold.mom": {
     "en_oneliner": "A reading tool that breaks a sentence into clickable ideas — click one and it unfolds into an explanation right where it sits, and each explanation can unfold further as you dig deeper.",
@@ -27353,6 +27413,12 @@
     "zh_oneliner": "78 个免费小工具合集，PDF、图片、文本、计算器都有，打开就能用，不用注册。",
     "zh_title": "WorkIQ 免费在线工具箱"
   },
+  "https://worklayer-neural-canvas.web.app/?ref=producthunt": {
+    "en_oneliner": "An interactive canvas where AI draws as it talks and you change what happens next, with built-in scenes to explore.",
+    "en_title": "Neural Canvas",
+    "zh_oneliner": "AI 边讲边画的互动画布，你来决定接下来发生什么，还能打开内置场景试玩。",
+    "zh_title": "Neural Canvas 神经画布"
+  },
   "https://worktada.com/?ref=producthunt": {
     "en_oneliner": "Add your repos, posts, and videos to build one shareable portfolio page that stays current everywhere, with page-view analytics and optional job matches.",
     "en_title": "WorkTada: Gather Your Work Links into One Portfolio Page",
@@ -28679,6 +28745,12 @@
     "zh_oneliner": "图片压缩、裁剪、格式转换、去背景、OCR 识字全都在浏览器本地跑，不用上传、不用注册，还能把常用步骤存成可复用的处理流程。",
     "zh_title": "IMG Free Toolkit：本地优先的图片处理套件"
   },
+  "https://www.infinomni.tech/replay?ref=producthunt": {
+    "en_oneliner": "Build and edit 3D robot simulation scenes in your browser, run the physics in real time and give robots instructions.",
+    "en_title": "Infinomni Robot 3D Simulation Editor",
+    "zh_oneliner": "在浏览器里构建和编辑机器人 3D 仿真场景，实时运行物理模拟并给机器人下指令。",
+    "zh_title": "Infinomni 机器人 3D 仿真编辑"
+  },
   "https://www.infoboxing.net": {
     "en_oneliner": "It shows you only a Wikipedia infobox and asks you to guess the article — a quick guessing game that tests your knowledge and eye for detail.",
     "en_title": "Show HN: Infoboxing – Guess the Wikipedia article from its infobox",
@@ -29080,6 +29152,12 @@
     "en_title": "Nanobana",
     "zh_oneliner": "把主流 AI 图片和视频模型聚在一个工作室里，作图、做视频不用到处换站。",
     "zh_title": "Nanobana：多模型 AI 图片视频工作室"
+  },
+  "https://www.nanocorp.so/?ref=producthunt": {
+    "en_oneliner": "Describe your business idea and let AI agents build, launch and run your online business from the browser.",
+    "en_title": "NanoCorp AI Online Business Builder",
+    "zh_oneliner": "描述你的业务想法，让 AI 智能体在浏览器里帮你搭建、启动并运营在线业务。",
+    "zh_title": "NanoCorp AI 在线业务构建"
   },
   "https://www.nationalgeographic.com/travel/article/explore-folklore-in-malta-witches-vampires-ancient-aliens": {
     "en_oneliner": "A National Geographic journey through Malta's folklore of witches, vampires and ancient aliens, full of travel inspiration.",
@@ -31294,6 +31372,12 @@
     "en_title": "Show HN: SketchProbe – decode Apache DataSketches binaries, runs via WebAssembly",
     "zh_oneliner": "把 MongoDB、Parquet 或 Spark 里导出的 DataSketches 密文粘贴进来，直接在浏览器里解出 HLL、Theta、KLL 等 sketch 的估算结果，全程不上传数据。",
     "zh_title": "SketchProbe：浏览器里解码 Apache DataSketches"
+  },
+  "https://yakatale.com/?ref=producthunt": {
+    "en_oneliner": "Pick an icon for each chapter of your kid's Yoto Make Your Own cards, so the player lights up with their own choices.",
+    "en_title": "Yakatale Yoto Card Icon Maker",
+    "zh_oneliner": "给孩子的 Yoto 自制卡片每一章挑图标，让播放器亮起时是孩子自己选的图案。",
+    "zh_title": "Yakatale Yoto 卡片图标制作"
   },
   "https://yakshed.com/lamp": {
     "en_oneliner": "The author built a 40,000-lumen lamp by hand, from parts to cooling — a project for DIY fans to learn from.",

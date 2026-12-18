@@ -174,6 +174,36 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-18 16:07 CST 轮二次生成探查 pass 24 条人工审补封 13 域
+    # （实测确认）：Heedeo/agentcall/Revternal 为面向企业或智能体的
+    # API 与服务落地页，StackBlaze/KADS/Revolte 为需接入账号的
+    # B2B 平台售卖页，Clipwing 为团队代制作视频的服务页，
+    # Space World 96 为 3D 展会漫游、Cubicles 为办公室元宇宙游戏，
+    # FeatureTape 为桌面应用，Hebbian RUA 为机器人硬件服务，
+    # FindMeProfit 为 iPhone 拍摄应用，Aura 为可穿戴硬件，
+    # 均非浏览器即开即用工具；各域全库仅命中本条
+    "heedeo.com",
+    "agentcall.dev",
+    "stackblaze.com",
+    "revternal.com",
+    "clipwing.pro",
+    "spaceworld.homerow.club",
+    "kads.ai",
+    "featuretape.com",
+    "hebbianrobotics.com",
+    "cubicles.lol",
+    "aura.talk",
+    "findmeprofit.com",
+    "revolte.ai",
+    # 2026-12-18 16:07 CST 轮探查 pass 6 条人工审补封 4 域（实测确认）：
+    # Periscope 为面向企业的智能体就绪审计/演示服务落地页、
+    # RightFont 为需下载的 Mac/Windows 原生字体管理器、
+    # Murshid 为需下载的桌面浏览器、Drift: One Life 为在人体内
+    # 探索的纯游戏，均非浏览器即开即用工具；各域全库仅命中本条
+    "getperiscope.ai",
+    "rightfontapp.com",
+    "murshid.one",
+    "body-atlas-drift.divyaansh.chatgpt.site",
     # 2026-12-18 14:07 CST 轮新到 2 条人工审补封 1 域（源站简介确认）：
     # Talebound Puzzle Solver 为 WoW 游戏谜题解法/攻略站，
     # 属游戏答案站而非通用工具；离线验全库 8695 条仅命中本条，0 误伤
