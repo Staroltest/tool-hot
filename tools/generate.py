@@ -4363,6 +4363,11 @@ BLOCKED_URLS = {
     "https://www.aitankarena.com/",
     "https://xkqr.org/ashes-and-odds",
     "https://xkqr.org/ashes-and-odds/",
+    # 2026-12-18 06:07 PST 轮新到人工审补封 1 条（精确链接）：
+    # StreetSiege 3D 为输入街道在 3D 场景防守的纯游戏，
+    # 按游戏口径一律拦；只拦这一条链接，不封 beacon.host 整域
+    "https://streetsiege-3d.beacon.host",
+    "https://streetsiege-3d.beacon.host/",
     # 2026-12-18 15:37 CST 轮新到人工审补封 2 条（精确链接）：
     # 3Pick2 为每日三选二纯游戏，按游戏口径一律拦；
     # Meta-Information 为提示词主题文章页，非工具；

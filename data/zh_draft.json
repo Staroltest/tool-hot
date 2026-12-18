@@ -12791,6 +12791,12 @@
     "zh_oneliner": "为森林修复项目众筹的平台，在网页上选一份植树计划、支持种出一整片森林，还能实时看到自己的正向影响。",
     "zh_title": "GreenWedge：众筹森林修复平台"
   },
+  "https://gridfinitygenerator.net/gridfinity-drawer-layout": {
+    "en_oneliner": "Plan Gridfinity drawer layouts in the browser, with automatic print-bed splitting and STL/3MF export",
+    "en_title": "Gridfinity Drawer Layout Planner",
+    "zh_oneliner": "在浏览器里规划 Gridfinity 抽屉布局，自动按打印床尺寸拆分并导出 STL/3MF 文件",
+    "zh_title": "Gridfinity 抽屉布局规划器"
+  },
   "https://gridize.dev": {
     "en_oneliner": "Generate AI pixel-art sprites and animations for 2D games.",
     "en_title": "Gridize",
@@ -22745,6 +22751,12 @@
     "zh_oneliner": "把几个滑雪场的 3D 地形并排放在一起比，雪道和落差一目了然。",
     "zh_title": "Slope Spy：3D 滑雪场并排对比"
   },
+  "https://slot.luckhub.cc/global-entry?lang=en": {
+    "en_oneliner": "Check Global Entry and NEXUS interview openings with no login, and spot bookable times fast",
+    "en_title": "Global Entry/NEXUS Slot Checker",
+    "zh_oneliner": "免登录查询 Global Entry 与 NEXUS 面试空位，快速找到可预约的时间",
+    "zh_title": "Global Entry/NEXUS 名额查询"
+  },
   "https://slowed-and-reverb-maker.com": {
     "en_oneliner": "Upload a WAV or MP3, slow it down, add reverb, and export the full mix — slowed-down tracks in minutes.",
     "en_title": "Slowed And Reverb Maker",
@@ -30826,6 +30838,12 @@
     "en_title": "Anvil: Build Websites and Apps by Chatting with AI",
     "zh_oneliner": "用一句话说出想要什么，它就设计、检查并发布一个能直接访问的网站或应用，商店、预订系统、仪表盘都能做。",
     "zh_title": "Anvil：用聊天造网站和应用的 AI 搭建器"
+  },
+  "https://www.trylock.dev": {
+    "en_oneliner": "A self-serve penetration testing service that probes live web apps to surface security flaws early",
+    "en_title": "TryLock Online Web App Pentesting",
+    "zh_oneliner": "自助式渗透测试服务，针对线上 Web 应用发起安全检测，帮开发者提前发现漏洞",
+    "zh_title": "TryLock 在线网站渗透测试"
   },
   "https://www.tryyourselfs.com": {
     "en_oneliner": "A collection of 100+ free online tools covering PDFs, images, text and everyday conversions.",
