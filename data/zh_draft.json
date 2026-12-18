@@ -1949,6 +1949,12 @@
     "zh_oneliner": "填入你的网址，它会派一个前沿 AI 智能体真刀真枪地试着闯你的网站，再告诉你它完成了哪些操作、风险有多高。",
     "zh_title": "Proof of Human：测测 AI 智能体能否绕过你的网站安全防线"
   },
+  "https://assortedfantasy.github.io/knot-check": {
+    "en_oneliner": "Compare your tying steps against an animation to tell an easily loosened granny knot from a secure square knot",
+    "en_title": "Animated Shoelace Knot Checker",
+    "zh_oneliner": "用动画一步步对照系法，判断自己系的是容易松开的奶奶结还是牢固的方结",
+    "zh_title": "鞋带结检查器（动画版）"
+  },
   "https://astartech.ai/quickstart": {
     "en_oneliner": "Upload a Gym environment to train PPO, DQN or SAC agents on GPUs, then get an API for the trained agent.",
     "en_title": "Show HN: Vibe – Upload a Gym Environment, Train PPO/DQN/SAC on GPUs, Get an API",
@@ -2068,6 +2074,12 @@
     "en_title": "AudioClear",
     "zh_oneliner": "上传录音或视频链接，AI 帮你降噪、增强人声，还能把歌曲拆成独立音轨，直接在浏览器里试听结果。",
     "zh_title": "AudioClear：AI 音频清理、降噪与分轨"
+  },
+  "https://audioconvert.app": {
+    "en_oneliner": "Turn recordings into transcripts in the browser, generate SRT/VTT subtitles, and use handy audio utilities",
+    "en_title": "Audio Convert",
+    "zh_oneliner": "在浏览器里把录音转成文字稿，生成 SRT/VTT 字幕，还附带常用音频小工具",
+    "zh_title": "Audio Convert 音频转文字工具"
   },
   "https://audiocutter.me": {
     "en_oneliner": "Trim MP3, WAV and more right in your browser, with no upload or account.",
