@@ -174,6 +174,21 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-18 12:07 CST 轮新到 36 条人工审补封 5 域（源站简介确认）：
+    # Yujun Cloud 为云服务器/VPS 销售落地页、Sumbreak Answer 为
+    # LinkedIn 每日游戏答案/提示站、preme.dev 为观看 AI 模型打
+    # Magic 牌的演示页、Hemzi 为派对游戏/聊天应用、GoPod 为播客
+    # 推广服务落地页，均非浏览器即开即用工具；离线验全库
+    # 8705 条各仅命中本条，0 误伤
+    "yujuncloud.com",
+    "sumbreakanswer.com",
+    "preme.dev",
+    "hemzi.app",
+    "gopod.io",
+    # 同轮二次生成新到 Zentrik 为 B2B 产品管理软件售卖页
+    # （预约演示/免费试用入口），访客点开没有能直接用的工具，
+    # 按售卖页口径拦；全库仅命中本条，0 误伤
+    "zentrik.ai",
     # 2026-12-18 10:37 CST 轮新到 1 条人工审补封 1 域（源站简介确认）：
     # Onei AI 是 AI 工具/技能/MCP 服务器的精选目录站，
     # 非浏览器即开即用工具本身；离线验全库 8661 条仅命中本条，0 误伤
@@ -4284,6 +4299,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 12:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # WE20 Convention Finder 为桌游大会活动目录查找页，
+    # 非浏览器即开即用工具本身；只拦这一条链接，不封整个域名
+    "https://www.we20.de/events",
+    "https://www.we20.de/events/",
+    "https://we20.de/events",
+    "https://we20.de/events/",
     # 2026-12-18 04:37 CST 轮新到人工审补封 1 条（精确链接）：
     # Budget Bonfire 为品牌付费上榜的 B2B 营销排行榜，
     # 点开不能直接当工具用，非浏览器可直接用的工具；
