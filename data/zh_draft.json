@@ -1325,6 +1325,12 @@
     "zh_oneliner": "打开就测：当前连接用的密钥交换是不是后量子算法，一目了然。",
     "zh_title": "Show HN：你的浏览器/SSH 客户端用上后量子密钥交换了吗？"
   },
+  "https://amlookingfor.com": {
+    "en_oneliner": "Type what you need and search US grants, scholarships, free software and AI tools in one go, instead of hunting site by site.",
+    "en_title": "amlookingfor — One Search for Free Resources",
+    "zh_oneliner": "输入想找的东西，一次搜遍美国补助金、奖学金、免费软件和 AI 工具，省去逐个站点翻找。",
+    "zh_title": "amlookingfor 一站式搜索免费资源"
+  },
   "https://amni-scient.com/amni-cad": {
     "en_oneliner": "Parametric 3D modeling in the browser, with built-in stress analysis and airflow simulation — design, test, and export drawings all in one page.",
     "en_title": "Show HN: Amni-CAD – parametric CAD with stress and flow simulation in a browser",
@@ -12928,6 +12934,12 @@
     "en_title": "Show HN: Hackerllion – A daily trivia game where rare answers get you root",
     "zh_oneliner": "每天一局冷知识竞答，答案越罕见得分越高，答对冷门题就能拿到 root 权限。",
     "zh_title": "Hackerllion：答得越冷门，权限越高"
+  },
+  "https://hackerme.ai": {
+    "en_oneliner": "Enter a domain you own to run a free website security scan, with daily automatic rechecks and no card required.",
+    "en_title": "HackerMe Website Security Scanner",
+    "zh_oneliner": "输入自有域名就能免费跑一遍网站安全扫描，还能设置每日自动复查，不用绑卡。",
+    "zh_title": "HackerMe 网站安全扫描"
   },
   "https://hackernoon.com/11-15-2026-newsletter?source=rss": {
     "en_oneliner": "A small NumPy preprocessing example that makes the views-versus-copies pitfall in machine learning click.",
