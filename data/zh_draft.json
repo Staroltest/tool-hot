@@ -15149,6 +15149,12 @@
     "zh_oneliner": "编一段节奏，它会像真鼓手那样演奏出来，带人味的轻重缓急，不是死板的节拍器。",
     "zh_title": "Knockbox：像鼓手一样打拍子的鼓机"
   },
+  "https://knowthyself.page": {
+    "en_oneliner": "Chat in your browser with an AI that skips the flattery — the deeper the topic, the better.",
+    "en_title": "SANA, the AI That Won't Suck Up to You",
+    "zh_oneliner": "直接在浏览器里与一个不说奉承话的 AI 深聊，话题越深入越好。",
+    "zh_title": "SANA 不迎合你的 AI 对话"
+  },
   "https://kobi.music/research/dettato": {
     "en_oneliner": "Upload a recording and this lightweight model transcribes it to MIDI right in your browser, with the result ready to download.",
     "en_title": "Show HN: I made an audio-to-MIDI model 60x more efficient",
@@ -21707,6 +21713,12 @@
     "zh_oneliner": "一个没有信息流、没有广告的实名社交网络，只和认识的人安静地保持联系。",
     "zh_title": "Sanctuary：没有信息流和广告的实名安静社交网络"
   },
+  "https://sandboxwars.dev": {
+    "en_oneliner": "Pick two sandbox providers and compare their features, pricing and startup claims side by side for your workload.",
+    "en_title": "Sandbox Wars Sandbox Provider Comparison",
+    "zh_oneliner": "选两家沙盒服务商并排比功能、价格与启动表现，帮你挑适合自己负载的那家。",
+    "zh_title": "Sandbox Wars 沙盒服务商对比"
+  },
   "https://sanping-demo.caleb-y-lyu.chatgpt.site/en/studio?from=directory": {
     "en_oneliner": "Turn three screenshots into a short product demo video, entirely in the browser.",
     "en_title": "Sanping Screenshot to Product Demo Video",
@@ -25378,6 +25390,12 @@
     "en_title": "Buzz Cut Filter",
     "zh_oneliner": "上传一张自拍，看看自己留 #0 到 #8 不同卡尺的寸头是什么样子，五官胡子眼镜都不动，只换头发。",
     "zh_title": "Buzz Cut Filter：寸头效果预览"
+  },
+  "https://trycardmaker.com": {
+    "en_oneliner": "Design and print your own Pokémon-style fan trading cards in the browser, with no account or install needed.",
+    "en_title": "TryCardMaker Pokémon-Style Fan Card Editor",
+    "zh_oneliner": "在浏览器里设计并打印专属的宝可梦风格粉丝收藏卡，无需注册账号或安装软件。",
+    "zh_title": "TryCardMaker 宝可梦风格粉丝卡牌编辑器"
   },
   "https://trycodeclip.com": {
     "en_oneliner": "Turn code and a prompt into a narrated motion-graphics video that shows how the pieces of your code fit together.",

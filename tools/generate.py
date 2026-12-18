@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 02:37 CST 轮二次生成新到 3 条人工审补封 1 域
+    # （实测确认）：Pixel Router 为面向开发者的图像/视频模型
+    # API 与 MCP 平台，非浏览器即开即用工具；全库仅命中本条
+    "pixelrouter.ai",
     # 2026-12-19 02:07 CST 轮新到 4 条人工审补封 1 子域（实测确认）：
     # city.dubdigger.com 为把音乐数据库渲染成 3D 城市的交互艺术
     # 可视化页，非浏览器即开即用工具；全库仅命中本条
@@ -9089,6 +9093,13 @@ _TITLE_BLOCK_RES = [
         # AAR 已进当日归档，browser.open 实测确认为托管 API + MCP
         # 服务器；离线验过全库 8401 条，只多拦这一条，0 误伤
         r"\brecommendation\s+api\b",
+        # “one API”（如“one API for image and video models”）：标题
+        # 明说产品本身是统一 API 接口，是面向开发者的 API 平台、
+        # 站上没有能直接用的工具；2026-12-19 02:37 CST 轮：
+        # Pixel Router 已进热点榜，实测确认为 API + MCP 平台；
+        # 离线验过全库 8697 条，标题含 one API 共 3 条，全是
+        # API 平台，0 误伤
+        r"\bone\s+api\b",
         r"\b(desktop|mobile)\s+(app|application|version|edition|client|software)\b",
         # “任务栏”（如“lyrics in your taskbar”）：任务栏是 Windows 桌面
         # 专属概念，网页工具标题里不会出现（2026-11-17 03:00 CST 轮：Lirico）
