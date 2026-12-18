@@ -21491,6 +21491,12 @@
     "zh_oneliner": "在浏览器里用一个小模型实时生成艺术作品，调整参数就能探索不同的画面效果",
     "zh_title": "小模型生成艺术作品"
   },
+  "https://rothiracalculator.app": {
+    "en_oneliner": "Estimate Roth IRA eligibility and long-term growth for free, with a side-by-side comparison against a Traditional IRA.",
+    "en_title": "Roth IRA Calculator: Retirement Savings Estimator",
+    "zh_oneliner": "免费估算 Roth IRA 的缴存资格与长期增长，还能和 Traditional IRA 并排对比哪种更划算。",
+    "zh_title": "Roth IRA Calculator 退休储蓄计算器"
+  },
   "https://routebase.dev/openapi-validator": {
     "en_oneliner": "Paste an OpenAPI or Swagger document and see every error with its line number and JSON pointer, validated entirely in your browser.",
     "en_title": "Show HN: A client-side OpenAPI validator that shows the line of each error",
@@ -26123,6 +26129,12 @@
     "zh_oneliner": "免费生成情人节表白链接，带会跑开的“不要”按钮和火漆封口信封，几秒做出一张能分享的表白卡。",
     "zh_title": "ValentineAsk：情人节表白链接生成器"
   },
+  "https://valuationvertigo.com/map": {
+    "en_oneliner": "An interactive map tracing investments, compute contracts and credit between AI giants, showing how money flows through the industry.",
+    "en_title": "Valuation Vertigo: Interactive Map of AI Money Flows",
+    "zh_oneliner": "一张可交互探索的地图，追踪 AI 巨头之间的投资、算力合同与信贷关系，看清钱在行业里如何流动。",
+    "zh_title": "Valuation Vertigo AI 资金流向交互地图"
+  },
   "https://valuon.online/verify": {
     "en_oneliner": "Check Ed25519-signed digital receipts and their live refund status by scanning a QR code or uploading a PDF.",
     "en_title": "Valuon: Verify Digital Receipts by QR Code or PDF",
@@ -28294,6 +28306,12 @@
     "en_title": "E-ROE Website Check-up",
     "zh_oneliner": "发布网页之前先跑一遍 7 项 HTML 检查，揪出页面里的技术硬伤。",
     "zh_title": "E-ROE 网站检查"
+  },
+  "https://www.easyaimail.com": {
+    "en_oneliner": "Pick a visual template, fill in the key details, and AI drafts a fully formatted HTML email right in the browser.",
+    "en_title": "EasyAImail: AI Email Writer",
+    "zh_oneliner": "选一个可视化模板、补齐关键信息，AI 就能在网页里生成一封排版完整的 HTML 邮件草稿。",
+    "zh_title": "EasyAImail AI 邮件写作"
   },
   "https://www.easyreturn.co.in/download-itr-computation": {
     "en_oneliner": "Turn your ITR JSON file into a professionally formatted income tax computation PDF online, free and with no sign-up.",
@@ -31648,6 +31666,12 @@
     "en_title": "Zimageturbo Fast Image Generator",
     "zh_oneliner": "用 Z-Image Turbo 快速把文字提示变成写实风格图片。",
     "zh_title": "Zimageturbo 极速生图"
+  },
+  "https://zipsite.eu": {
+    "en_oneliner": "Upload your site files to publish them at an HTTPS address, free for personal projects and hosted in the EU.",
+    "en_title": "Zipsite: Static Site Hosting",
+    "zh_oneliner": "把网站文件打包上传就能发布成带 HTTPS 的在线站点，个人项目免费，服务器在欧盟。",
+    "zh_title": "Zipsite 静态网站托管"
   },
   "https://zipzax.com": {
     "en_oneliner": "475+ free online tools for PDFs, images, video, developers and AI writing, all in one place — open and use, no hunting across sites.",

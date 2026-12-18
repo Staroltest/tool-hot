@@ -3855,6 +3855,10 @@ BLOCKED_DOMAINS = {
     # 启发），纯游戏没有能完成任务的工具功能，按游戏口径一律拦
     # （2026-12-18 11:07 CST 轮：热点榜第 3 条混入，实测确认）
     "playcateno.com",
+    # 2026-12-18 19:37 CST 轮自查补封（实测确认）：layamgroup.com
+    # 是全球人力外包/劳动力解决方案公司的服务落地页，网页上没有
+    # 能直接用的工具，按服务公司落地页口径封整个域名
+    "layamgroup.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -8683,6 +8687,27 @@ BLOCKED_URLS = {
     # Telegram 机器人项目展示页（机器人与代码仓库信号），不是点开
     # 就能在浏览器里直接用的工具；只拦这一条链接
     "https://emreocel.com/projeler/praxi-bot",
+    # 2026-12-18 19:37 CST 轮自查补封（精确链接，不封域名）——
+    # 本轮新到 4 条逐条实测后拦下 2 条：weddingvenuelist.co.uk
+    # 是英格兰与威尔士持证婚礼场地的目录检索站（目录页口径）；
+    # snewpapers.com/connect 是把 AI 接入历史报纸档案的 MCP
+    # 连接说明页，靠连接器接入、不是浏览器里直接用的工具
+    # （主站档案检索本身不受影响）。两条都只拦精确链接
+    "https://weddingvenuelist.co.uk",
+    "https://www.weddingvenuelist.co.uk",
+    "https://snewpapers.com/connect",
+    # 同轮二次生成新到补封（精确链接，不封域名）：Purrsuit 是
+    # 2 分钟撸猫的 3D 休闲纯游戏，按游戏口径拦；Tribunl 是面向
+    # 智能体任务的 TEE 存证评测服务落地页，靠接入使用、不是
+    # 浏览器里直接用的工具；valuationvertigo.com 根域与已收录
+    # 的 /map 是同一张交互地图，根域条目为重复收录，只拦根域
+    # 这一条、保留 /map
+    "https://purrsuit.danieldafoe.com/?ref=producthunt",
+    "https://purrsuit.danieldafoe.com",
+    "https://thetribunl.com",
+    "https://www.thetribunl.com",
+    "https://valuationvertigo.com",
+    "https://www.valuationvertigo.com",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
