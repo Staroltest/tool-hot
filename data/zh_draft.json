@@ -15215,6 +15215,12 @@
     "zh_oneliner": "输入售价、成本、运费和手续费，算出保本广告回报与真实利润",
     "zh_title": "OpsCraft 保本 ROAS 计算器"
   },
+  "https://kynthai.app": {
+    "en_oneliner": "Plan family medication schedules on the web, set reminders, and keep caregivers in sync on doses.",
+    "en_title": "Kynthai",
+    "zh_oneliner": "在网页上为家人排用药计划、设提醒，并让照护者同步跟进服药情况。",
+    "zh_title": "Kynthai：家庭用药提醒与照护协作"
+  },
   "https://kypaku.github.io/pages/ca2026": {
     "en_oneliner": "Define a rule, run a one-dimensional cellular automaton and study its space-time diagram — or let it scan thousands of rules and tag the interesting ones.",
     "en_title": "CA2026 – 1D Cellular Automaton Simulator and Rule Search",
@@ -25906,6 +25912,12 @@
     "en_title": "Upronix – Free uptime monitoring and visual status page builder",
     "zh_oneliner": "免费监测网站在线状态，还能拖出一个直观的状态页向外展示。",
     "zh_title": "Upronix：免费运行监测与可视化状态页"
+  },
+  "https://upscaler.studio": {
+    "en_oneliner": "Upload a video or image in your browser and use cloud AI to upscale its resolution and enhance quality for post-production.",
+    "en_title": "Upscaler Studio",
+    "zh_oneliner": "在浏览器里上传视频或图片，用云端 AI 放大分辨率并增强画质，适合创作者做后期修复。",
+    "zh_title": "Upscaler Studio：在线 AI 视频与图片放大增强"
   },
   "https://upsearch.io": {
     "en_oneliner": "Paste a URL to get your top three SEO fixes in a minute, no signup needed",
