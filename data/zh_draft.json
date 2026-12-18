@@ -4391,6 +4391,12 @@
     "zh_oneliner": "把你的 Claude.md 和 Agents.md 拿去跟 4 万个公开仓库对照，看看自己的 Agent 配置写得怎么样。",
     "zh_title": "Show HN：Claude.md 普查：拿你的配置跟 4 万个公开仓库比一比"
   },
+  "https://concrete-calculator.me": {
+    "en_oneliner": "Enter the slab area and thickness to estimate the concrete volume you need, so small building and renovation jobs order closer to the right amount.",
+    "en_title": "Concrete Calculator: Estimate Concrete Volume",
+    "zh_oneliner": "输入施工面积和厚度就能估算所需混凝土体积，装修和小型工程备料前先算一遍，少买也少浪费。",
+    "zh_title": "Concrete Calculator：混凝土用量计算器"
+  },
   "https://concretecalculator.fun": {
     "en_oneliner": "Estimate concrete for slabs, columns and footings online, with practical notes on mixes and measurements.",
     "en_title": "Concrete Calculator Fieldnotes",
