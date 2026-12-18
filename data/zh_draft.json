@@ -161,6 +161,12 @@
     "zh_oneliner": "在真正运行前模拟多轮对话的 token 消耗、提示缓存、上下文压缩和子智能体分叉，先看清一次任务大概要花多少钱。",
     "zh_title": "Agent-cost-radar：先模拟 AI 智能体的 token 账单再真跑"
   },
+  "https://5um-4n.github.io/glsl-transitions": {
+    "en_oneliner": "Preview WebGL and GLSL transition effects in the browser and copy the code straight into your own project.",
+    "en_title": "GLSL-transitions — Transition Effect Gallery",
+    "zh_oneliner": "在浏览器里预览 WebGL 与 GLSL 转场效果，挑中后直接复制代码用到自己的项目里。",
+    "zh_title": "GLSL-transitions 转场效果画廊"
+  },
   "https://5um-4n.github.io/shader-garden": {
     "en_oneliner": "A zero-dependency generative art playground in the browser",
     "en_title": "Shader-Garden: Canvas 2D and WebGPU generative art",
@@ -1462,6 +1468,12 @@
     "en_title": "Show HN: Interactive map of Mars with \"Streets\" view",
     "zh_oneliner": "像逛地图应用一样浏览火星地表，还能切换到街道风格视图看地名与地貌。",
     "zh_title": "火星交互地图：带街道视图的火星漫游"
+  },
+  "https://any-save.com": {
+    "en_oneliner": "Paste a public video link from YouTube, TikTok and similar platforms to save the video right in your browser.",
+    "en_title": "AnySave — Online Video Downloader",
+    "zh_oneliner": "把 YouTube、TikTok 等平台的公开视频链接粘进来，即可在浏览器里保存视频。",
+    "zh_title": "AnySave 在线视频下载"
   },
   "https://anyaihub.com": {
     "en_oneliner": "AI image and video generation in one place — try different models without signing up all over town.",

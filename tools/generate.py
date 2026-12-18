@@ -4342,6 +4342,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 17:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # AI Tank Arena 为在线坦克纯游戏、Ashes and Odds 为
+    # 卡牌构建 roguelike 纯游戏，按游戏口径一律拦；
+    # 只拦这两条链接，不封各自整域
+    "https://aitankarena.com",
+    "https://aitankarena.com/",
+    "https://www.aitankarena.com",
+    "https://www.aitankarena.com/",
+    "https://xkqr.org/ashes-and-odds",
+    "https://xkqr.org/ashes-and-odds/",
     # 2026-12-18 15:37 CST 轮新到人工审补封 2 条（精确链接）：
     # 3Pick2 为每日三选二纯游戏，按游戏口径一律拦；
     # Meta-Information 为提示词主题文章页，非工具；
