@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 05:37 CST 轮新到 3 条人工审补封 2 域（实测确认）：
+    # Niblings/Bloody Nora 为 $29 硬件 puck 的产品页、Sýndarvík
+    # 为 GTA 风格开放世界纯游戏，均非浏览器即开即用工具
+    "bloodynora.ai",
+    "syndarvik.is",
     # 2026-12-19 02:37 CST 轮二次生成新到 3 条人工审补封 1 域
     # （实测确认）：Pixel Router 为面向开发者的图像/视频模型
     # API 与 MCP 平台，非浏览器即开即用工具；全库仅命中本条

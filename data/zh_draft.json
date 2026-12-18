@@ -22901,6 +22901,12 @@
     "zh_oneliner": "把 HTML、Mhtml 与 WebArchive 网页快照在本地转成 Markdown 或 PDF，不用上传。",
     "zh_title": "网页快照本地转 Markdown/PDF"
   },
+  "https://snapshrink-tools.pages.dev": {
+    "en_oneliner": "Compress, convert and resize images locally in your browser, exporting WebP, JPEG, PNG or multi-size ICO icons with no upload",
+    "en_title": "SnapShrink Browser Image Compressor & Converter",
+    "zh_oneliner": "在浏览器本地压缩、转换和缩放图片，可输出 WebP、JPEG、PNG 或多尺寸 ICO 图标，无需上传",
+    "zh_title": "SnapShrink 浏览器图片压缩转换"
+  },
   "https://snazo.org": {
     "en_oneliner": "Turn long videos into short AI clips for free with no watermark, ready to post on social media.",
     "en_title": "CleanCut",
