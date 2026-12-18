@@ -4373,6 +4373,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 07:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Distribution Factory 为给 Claude Code/Codex 编程代理用的
+    # 开源营销产品页，工具不在浏览器里直接用；只拦这一条链接
+    "https://telosplatforms.com/products/distribution-factory",
+    "https://telosplatforms.com/products/distribution-factory/",
     # 2026-12-19 00:07 CST 轮新到人工审补封 1 条（精确链接）：
     # UTF-8 Crash Course 为五节互动课程/讲解页，非工具本身；
     # 只拦这一条链接，不封 github.io 整域
