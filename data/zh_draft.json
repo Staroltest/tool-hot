@@ -929,6 +929,12 @@
     "zh_oneliner": "把照片拖进来就能看到哪些隐藏元数据会触发平台的 AI 标注，并一键把它们剥掉再分享。",
     "zh_title": "AI Label Clean：查出让照片被标“AI 信息”的隐藏元数据并清除"
   },
+  "https://ailayereditor.com": {
+    "en_oneliner": "Upload a JPG or PNG to split it into separate layers in your browser, then move, hide or swap them and export a layered PSD or transparent PNGs.",
+    "en_title": "AI Layer Editor: Split an Image into Editable Layers",
+    "zh_oneliner": "上传 JPG 或 PNG，就能在浏览器里把画面拆成独立图层，移动、隐藏或替换后导出分层 PSD 与透明 PNG。",
+    "zh_title": "AI Layer Editor：把图片拆成可编辑图层"
+  },
   "https://aimakegif.org": {
     "en_oneliner": "A free browser GIF maker that turns videos and pictures into animated GIFs.",
     "en_title": "Aimakegif",
@@ -23704,6 +23710,12 @@
     "en_title": "TalkBelow – Free Comments Widget for Static Websites",
     "zh_oneliner": "一行代码就能给静态网站加上免费评论区的小工具。",
     "zh_title": "TalkBelow – 静态网站免费评论组件"
+  },
+  "https://talksnip.com": {
+    "en_oneliner": "Find the best moments in podcasts, interviews and streams and turn them into captioned 9:16 clips ready for short-video platforms.",
+    "en_title": "TalkSnip: Turn Long Videos into Vertical Clips",
+    "zh_oneliner": "为播客、访谈和直播录像找出精彩片段，自动剪成带字幕的 9:16 竖屏短片，适合直接发到短视频平台。",
+    "zh_title": "TalkSnip：把长视频剪成竖屏短片"
   },
   "https://talktomedoja.net": {
     "en_oneliner": "Turn one photo into a 12-second Talk to Me Doja cheek-cupping sway dance video.",
