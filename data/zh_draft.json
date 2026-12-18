@@ -4001,6 +4001,12 @@
     "zh_oneliner": "查看 ChatGPT、Claude、Gemini 和 Perplexity 回答时有没有提到并推荐你的业务。",
     "zh_title": "CiteGap：AI 是否推荐你的生意"
   },
+  "https://citerepair.com": {
+    "en_oneliner": "Enter a brand or site to see whether leading AI search engines mention you, cite your pages, or send the traffic to competitors instead, and spot the citation gaps.",
+    "en_title": "CiteRepair: AI Search Citation Checker",
+    "zh_oneliner": "输入品牌或网址，看看主流 AI 搜索在回答里有没有提到你、引用你的站，还是把流量给了竞品，顺手找出引用缺口。",
+    "zh_title": "CiteRepair：AI 搜索引用检查"
+  },
   "https://citesieve.braivex.com": {
     "en_oneliner": "Asks ChatGPT, Gemini and four more AI engines every day which brands they name and cite, so you can track how your brand shows up in AI answers.",
     "en_title": "CiteSieve: See How ChatGPT and Perplexity Cite Your Brand",
