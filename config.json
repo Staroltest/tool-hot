@@ -292,6 +292,19 @@
         ]
       },
       {
+        "h": "收录标准",
+        "paras": [
+          "一条工具要进榜，先过两关：链接必须解析到工具本身（不是目录页、文章页或仓库页），打开后还必须能在浏览器里直接用——需要下载安装的桌面应用、手机应用、浏览器扩展和自托管工具都不收，纯游戏、问卷测评和只有营销页没有可用工具的站点也不收。",
+          "每条新收录都会先实测目标网站本身，确认能打开、能直接用才上榜；实测不过的不会出现在热点榜、日报和专题里。"
+        ]
+      },
+      {
+        "h": "从这里开始",
+        "paras": [
+          "想知道现在什么最热，看<a href=\"hot.html\">热点榜</a>；想一次看完今天的新工具，看<a href=\"daily.html\">日报</a>；按用途找工具，去<a href=\"topics.html\">专题</a>（AI、开发、设计、效率、数据、开源）；最近 30 天的全部新工具在<a href=\"all.html\">全部动态</a>，往期合辑在<a href=\"daily/archive.html\">往期存档</a>。"
+        ]
+      },
+      {
         "h": "制作人",
         "paras": [
           "Staroltest（Darin Petrov）。"
@@ -312,6 +325,19 @@
           "Collect — public RSS sources, fetched every 30 minutes; links are resolved to the tool itself, and only usable tool sites are listed.",
           "Score — rule-based scoring (recency, relevance, source), not AI scoring.",
           "Publish — only titles, one-line summaries and links to the originals, no full text republished."
+        ]
+      },
+      {
+        "h": "What we list",
+        "paras": [
+          "A tool has to pass two checks before it lists: the link must resolve to the tool itself (not a directory page, an article or a repository page), and it must work directly in your browser once opened. Desktop apps, mobile apps, browser extensions and self-hosted tools that need a download or install are not listed, and neither are pure games, quizzes or marketing pages with no usable tool behind them.",
+          "Every new listing is checked against the live website first and only appears on the hot list, in the daily digest and in topics once it is confirmed to open and work right away."
+        ]
+      },
+      {
+        "h": "Start here",
+        "paras": [
+          "See what is trending now on the <a href=\"hot.html\">hot list</a>, catch up on today's new tools in the <a href=\"daily.html\">daily digest</a>, or browse by use case in <a href=\"topics.html\">topics</a> (AI, developer, design, productivity, data and open source). The full last 30 days live in <a href=\"all.html\">all items</a>, and past issues are in the <a href=\"daily/archive.html\">archive</a>."
         ]
       },
       {
