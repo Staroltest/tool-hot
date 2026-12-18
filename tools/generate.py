@@ -4312,6 +4312,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 15:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # 3Pick2 为每日三选二纯游戏，按游戏口径一律拦；
+    # Meta-Information 为提示词主题文章页，非工具；
+    # 只拦这两条链接，不封各自整域
+    "https://3pick2.com",
+    "https://3pick2.com/",
+    "https://www.3pick2.com",
+    "https://www.3pick2.com/",
+    "https://real-egor.wtf/meta-information.html",
+    "https://real-egor.wtf/meta-information.html/",
+    # 同轮二次生成新到 Engain 为高价 Reddit 营销服务落地页，
+    # 首页点开不能直接当工具用，精确链接拦，不封整个域名
+    "https://www.engain.io",
+    "https://www.engain.io/",
+    "https://engain.io",
+    "https://engain.io/",
     # 2026-12-18 12:07 CST 轮新到人工审补封 1 条（精确链接）：
     # WE20 Convention Finder 为桌游大会活动目录查找页，
     # 非浏览器即开即用工具本身；只拦这一条链接，不封整个域名

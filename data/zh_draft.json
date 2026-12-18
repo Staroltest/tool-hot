@@ -11171,6 +11171,12 @@
     "zh_oneliner": "拖动圆盘、拉动侧板，直观观察塑料圆盘之间力链如何形成与传递的交互式物理模拟器。",
     "zh_title": "塑料圆盘力链模拟器"
   },
+  "https://forge-independent.netly.workers.dev": {
+    "en_oneliner": "Describe what you need in the browser and let AI create and automate your own web applications.",
+    "en_title": "Forge Independent AI App Builder",
+    "zh_oneliner": "在浏览器里描述需求，让 AI 帮你创建并自动化自己的网页应用。",
+    "zh_title": "Forge Independent AI 应用构建"
+  },
   "https://forgerouter.dev/?ref=devhunt": {
     "en_oneliner": "Three independent models read every diff; findings more than one of them raised are pinned to the line, while single-model findings fold into the summary to cut noise.",
     "en_title": "ForgeRouter: three AI reviewers for every pull request",
