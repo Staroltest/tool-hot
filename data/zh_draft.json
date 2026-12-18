@@ -1937,6 +1937,12 @@
     "zh_oneliner": "想在手机上清爽地查看应用数据和状态，就做了这个工具，应用评论和 ASO 关键词都能随手追踪。",
     "zh_title": "Show HN：ASO Studio Connect——在 iPhone 上追踪应用评论与 ASO 关键词"
   },
+  "https://asphalt-calculators.org": {
+    "en_oneliner": "Work out hot-mix asphalt tons, truckloads and cost from pavement length, width and compacted depth",
+    "en_title": "Asphalt Calculator for Tons, Truckloads and Cost",
+    "zh_oneliner": "按路面长宽与压实厚度算出要订的热拌沥青吨数、车数和造价",
+    "zh_title": "Asphalt Calculator 沥青用量计算器"
+  },
   "https://assess.poh.org": {
     "en_oneliner": "Point it at your site and a frontier AI agent tries to break in, then shows you what it managed to do and how risky that is.",
     "en_title": "Show HN: Can an AI Agent Bypass Your Website Security?",
@@ -9737,6 +9743,12 @@
     "zh_oneliner": "输入品牌、车型和年份，就能看到该车每个年份的 0 到 100 分避坑评分，评分依据是美国官方的车主投诉、召回与碰撞测试数据。",
     "zh_title": "DriveClue：查二手车哪些年份要避开"
   },
+  "https://dropem.now": {
+    "en_oneliner": "Pick a file or folder in your browser and share it peer-to-peer via link or QR code, no account needed",
+    "en_title": "Dropem.now Browser-to-Browser File Sharing",
+    "zh_oneliner": "在浏览器里选好文件或文件夹生成链接或二维码，点对点直传给对方，无需注册账号",
+    "zh_title": "Dropem.now 浏览器直传文件"
+  },
   "https://drosophila.io": {
     "en_oneliner": "Explore the complete fruit fly brain connectome live in a browser terminal, for anyone curious about neuroscience and wiring data",
     "en_title": "Fruit Fly Connectome in a Browser Terminal",
@@ -17368,6 +17380,12 @@
     "en_title": "MP4toMP3",
     "zh_oneliner": "把视频文件转成 MP3 音频，简单免费，在线就能转。",
     "zh_title": "MP4toMP3：视频转 MP3 音频"
+  },
+  "https://msgdrop.xyz": {
+    "en_oneliner": "Read and post anonymous messages encrypted in your browser with a secret phrase that never leaves your device",
+    "en_title": "MsgDrop.xyz Encrypted Anonymous Dead Drop",
+    "zh_oneliner": "用一句暗号在浏览器里加密读写匿名留言，暗号只留在本机",
+    "zh_title": "MsgDrop.xyz 加密匿名留言板"
   },
   "https://mtvhesaplama.org": {
     "en_oneliner": "Calculate Turkish motor vehicle tax under the 2026 rates — enter your vehicle details and see what you owe.",
@@ -29716,6 +29734,12 @@
     "en_title": "Quick Elf Ideas: Easy Elf Ideas for Tonight",
     "zh_oneliner": "上千个 Elf on the Shelf 摆设点子，按用品数量、房间和活动类型筛选，附带步骤说明，今晚就能照着摆。",
     "zh_title": "Quick Elf Ideas：今晚的精灵藏身点子"
+  },
+  "https://www.quillai.app": {
+    "en_oneliner": "Turn client calls into notes, next steps, and a ready-to-sign SOW and on-brand deck automatically",
+    "en_title": "Quill Turns Client Calls into SOWs and Decks",
+    "zh_oneliner": "把客户通话自动整理成纪要、下一步计划，以及可直接发签的 SOW 和品牌提案",
+    "zh_title": "Quill 客户通话转 SOW 与提案"
   },
   "https://www.realab.blog/p/did-the-spacex-ipo-move-the-south": {
     "en_oneliner": "An analysis of whether the SpaceX IPO actually moved housing prices in the South Bay.",

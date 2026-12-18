@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 02:07 CST 轮新到 4 条人工审补封 1 子域（实测确认）：
+    # city.dubdigger.com 为把音乐数据库渲染成 3D 城市的交互艺术
+    # 可视化页，非浏览器即开即用工具；全库仅命中本条
+    "city.dubdigger.com",
     # 2026-12-19 01:07 CST 轮新到 6 条人工审补封 4 域（实测确认）：
     # Doom in Game of Life 为纯游戏、theBizness.ai 为需接入支付
     # 账号的 B2B 归因分析售卖页、Femto 为 CSS 样式库文档站、
