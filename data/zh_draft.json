@@ -3113,6 +3113,12 @@
     "zh_oneliner": "在浏览器里把 Markdown 转成带标题、表格和代码的可搜索 PDF",
     "zh_title": "BranchPaper Markdown 转 PDF"
   },
+  "https://brasizecalculator.app": {
+    "en_oneliner": "Estimate band and cup size in inches or centimeters across five sizing systems, with sister-size conversions",
+    "en_title": "Bra Size Calculator",
+    "zh_oneliner": "按英寸或厘米估算内衣下围与罩杯，支持五种尺码体系和姐妹尺码换算",
+    "zh_title": "Bra Size Calculator 内衣尺码计算器"
+  },
   "https://breachsweep.com/supabase-rls-scanner": {
     "en_oneliner": "Scan for exposed Supabase RLS tables and leaked bundle keys — read-only, nothing to change or install.",
     "en_title": "Show HN: Read-only scanner for exposed Supabase RLS tables and bundle keys",
@@ -16961,6 +16967,12 @@
     "zh_oneliner": "把照片、视频或 PDF 拖进浏览器，就能无损抹掉 EXIF、GPS、C2PA 与 AI 提示词等元数据，文件不上传、画质不重压。",
     "zh_title": "MetaOut：零上传无损清除文件元数据"
   },
+  "https://metarank.co": {
+    "en_oneliner": "Rank electronics from aggregated expert reviews and search by the criteria you care about",
+    "en_title": "Metarank Electronics Review Rankings",
+    "zh_oneliner": "汇总专家评测给电子产品打分排行，可按自己在意的需求搜索筛选",
+    "zh_title": "Metarank 电子产品评测排行搜索"
+  },
   "https://metarinseai.com": {
     "en_oneliner": "Strip EXIF, GPS, C2PA and AI tags from your photos for free, right in your browser — everything runs locally and files are never uploaded.",
     "en_title": "MetaRinse AI",
@@ -25486,6 +25498,12 @@
     "en_title": "Reglyph",
     "zh_oneliner": "上传扫描版 PDF，它先识别再翻译，还把译文排回原来的位置，表格、图章和数字都留在原地，前 5 页免费。",
     "zh_title": "Reglyph：翻译扫描版 PDF，版式原样不动"
+  },
+  "https://tryrumio.com/assets": {
+    "en_oneliner": "Turn a description, photo or 3D model into an everyday object with interactive physics for simulation",
+    "en_title": "Rumio Assets Physics Layer for Simulation Objects",
+    "zh_oneliner": "从文字描述、照片或 3D 模型出发，为日常物体生成可交互的仿真物理属性",
+    "zh_title": "Rumio Assets 仿真物体物理层"
   },
   "https://trytinydeskai.com": {
     "en_oneliner": "Upload one to five photos and AI turns them into a 15-second vertical Tiny Desk-style band performance, no prompt writing needed.",
