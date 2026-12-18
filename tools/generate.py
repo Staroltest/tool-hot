@@ -4346,6 +4346,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 23:07 CST 轮新到人工审补封 4 条（精确链接）：
+    # Sýndarvík 为 GTA 风格开放世界纯游戏、Coffee Cup Navigation
+    # 为互动说明文、Usable Prices 为艺术价格清单、Petronas Twin
+    # Towers 为 3D 漫游展示页，均非浏览器即开即用工具；
+    # 只拦这 4 条链接，不封各自整域
+    "https://syndarvik.is/index.html?lang=en",
+    "https://syndarvik.is/index.html",
+    "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "https://teika-yen.github.io",
+    "https://petronas-towers-atlas-451.redpencil.chatgpt.site",
     # 2026-12-18 manual repair review: VS Code ext / directory search / MUD game / explainer / template catalog / content index
     "https://glitnir.gimlelabs.com/ide",
     "https://whentools.com/search",

@@ -5201,6 +5201,12 @@
     "zh_oneliner": "给亚马逊、eBay、沃尔玛的商品链接，AI 帮你写好带优惠信息的推广帖，直接发社群。",
     "zh_title": "Deals Copier：亚马逊等平台的 AI 推广帖生成器"
   },
+  "https://dcut.studio": {
+    "en_oneliner": "Expands a simple idea into a cinematic AI video prompt and matches it with a fitting video model, paid per video",
+    "en_title": "dcut.studio: AI Video Prompt Expansion",
+    "zh_oneliner": "把简单想法自动扩写成电影感 AI 视频提示词，并匹配合适的视频模型按条付费生成",
+    "zh_title": "dcut.studio AI 视频提示词扩写"
+  },
   "https://ddecoene.github.io/WebSidTracker": {
     "en_oneliner": "Recreate the Commodore 64 SID chip sound in your browser and compose three-voice retro tunes with a tracker.",
     "en_title": "WebSidTracker: A C64-Style SID Music Tracker in the Browser",
@@ -10174,6 +10180,12 @@
     "en_title": "Polyhedron nets: drag polygons together and see how they fold",
     "zh_oneliner": "把多边形拖到虚线位置拼展开图，指到一条边就能看到它折起来会和哪条边粘合，适合动手理解多面体怎么折。",
     "zh_title": "Polyhedron nets：拖拽拼多面体展开图"
+  },
+  "https://ergaton.com": {
+    "en_oneliner": "Redact PDFs, convert bank statements to Excel, merge PDFs and process images locally in your browser, with no file uploads",
+    "en_title": "Ergaton: Browser-Local PDF and Document Tools",
+    "zh_oneliner": "在浏览器本地给 PDF 打码、把银行流水转成 Excel，还能合并 PDF 与处理图片，文件不上传服务器",
+    "zh_title": "Ergaton 浏览器本地 PDF 与文档工具"
   },
   "https://erl-j.github.io/fun-zone/birds.html": {
     "en_oneliner": "A procedural bird generator where each bird is defined by 46 numbers and 17 colors — drag across the map to blend nearby birds, then open the panel to read the code behind them.",
@@ -19498,6 +19510,12 @@
     "en_title": "PhotoToMeme",
     "zh_oneliner": "用 AI 把照片做成跳舞、宠物等主题的梗视频。",
     "zh_title": "PhotoToMeme 照片变梗视频"
+  },
+  "https://phototosticker.ai": {
+    "en_oneliner": "Turns photos and GIFs into stickers locally in your browser, with white outlines or holographic finishes exported as PNG",
+    "en_title": "Phototosticker.ai: Photo Sticker Maker",
+    "zh_oneliner": "在浏览器本地把照片和 GIF 抠图做成贴纸，可加白边或镭射效果并导出 PNG",
+    "zh_title": "Phototosticker.ai 照片贴纸制作"
   },
   "https://photoview.io": {
     "en_oneliner": "Collect finished photos and video in one library, curate them into portfolios, then publish as your own photography website with responsive templates and your own domain.",
@@ -30304,6 +30322,12 @@
     "en_title": "Rosette: Reporting Cost Calculator",
     "zh_oneliner": "算清团队每月花在常规报表上的工时，以及自动化多久能回本。",
     "zh_title": "Rosette：报表成本计算器"
+  },
+  "https://www.saner.ai": {
+    "en_oneliner": "An AI planning assistant that manages notes, todos and calendar by chat and proactively plans your day",
+    "en_title": "Saner.ai: AI Notes and Schedule Planning Assistant",
+    "zh_oneliner": "用对话管理笔记、待办和日历的 AI 规划助手，会主动帮你排好一天的安排",
+    "zh_title": "Saner.ai AI 笔记与日程规划助手"
   },
   "https://www.science.org/content/article/ai-rivals-tackle-one-physics-deepest-mathematical-challenges": {
     "en_oneliner": "Rival AI labs put their models to the test on one of physics' deepest mathematical challenges — a report on how the contest is unfolding.",
