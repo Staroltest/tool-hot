@@ -25469,6 +25469,12 @@
     "zh_oneliner": "用一句话描述团队的工作方式，AI 就搭出对应的看板、文档和报表，CRM、库存、排班都装进同一个工作台。",
     "zh_title": "Tulvo 自适应 AI 工作台"
   },
+  "https://tunedgift.com": {
+    "en_oneliner": "Generate a personalized song online for birthdays, anniversaries and more, preview it first, and turn it into a named musical gift in minutes.",
+    "en_title": "TunedGift Personalized Song Gift Generator",
+    "zh_oneliner": "为生日、纪念日等场合在线生成专属定制歌曲，先试听预览再决定，几分钟就能做出一份带名字的音乐礼物",
+    "zh_title": "TunedGift 定制歌曲礼物生成"
+  },
   "https://tunefilm.io": {
     "en_oneliner": "Turn a song and a single photo into a full music video with AI, starting with a free short clip.",
     "en_title": "TuneFilm AI Music Video Maker",
@@ -28834,6 +28840,12 @@
     "en_title": "ImagePine",
     "zh_oneliner": "42 个以上免费图片工具全在浏览器里运行，压缩、裁剪、格式转换一站搞定。",
     "zh_title": "ImagePine：免费在线图片工具箱"
+  },
+  "https://www.imessage-wrapped.com": {
+    "en_oneliner": "Import your iMessage history for local in-browser analysis and get a Spotify Wrapped-style recap of your year in texts, with messages never leaving your computer.",
+    "en_title": "iMessage Wrapped: Your Year in Texts",
+    "zh_oneliner": "把 iMessage 记录导入浏览器本地分析，生成一份类似 Spotify Wrapped 的年度聊天回顾，消息不离开自己的电脑",
+    "zh_title": "iMessage Wrapped 年度短信回顾"
   },
   "https://www.imgfreetoolkit.com": {
     "en_oneliner": "Compress, resize, convert, remove backgrounds, and run OCR on images entirely in your browser — no uploads, no sign-up — and save your favorite steps as a reusable pipeline.",

@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 00:07 CST 轮新到 5 条人工审补封 2 子域（实测确认）：
+    # Celeste Classic 多人版为纯游戏、Glengarry 节日灯光秀为
+    # 漫游体验页，均非浏览器即开即用工具；各子域全库仅命中本条
+    "celeste.rugu.dev",
+    "glengarry-xmas.rogerdickey.com",
     # 2026-12-18 16:07 CST 轮二次生成探查 pass 24 条人工审补封 13 域
     # （实测确认）：Heedeo/agentcall/Revternal 为面向企业或智能体的
     # API 与服务落地页，StackBlaze/KADS/Revolte 为需接入账号的
@@ -4346,6 +4351,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 00:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # UTF-8 Crash Course 为五节互动课程/讲解页，非工具本身；
+    # 只拦这一条链接，不封 github.io 整域
+    "https://atheljcarlton.github.io/learn-unicode-site",
+    "https://atheljcarlton.github.io/learn-unicode-site/",
     # 2026-12-18 23:07 CST 轮新到人工审补封 4 条（精确链接）：
     # Sýndarvík 为 GTA 风格开放世界纯游戏、Coffee Cup Navigation
     # 为互动说明文、Usable Prices 为艺术价格清单、Petronas Twin
