@@ -3749,6 +3749,12 @@
     "zh_oneliner": "把照片转成可以打印的十字绣图纸，照着绣就行。",
     "zh_title": "Chart My Stitch：十字绣图纸生成器"
   },
+  "https://chartpatch.com": {
+    "en_oneliner": "Turn scattered notes into a single infographic, handy for quick shareable graphics and report visuals.",
+    "en_title": "ChartPatch Notes to Infographic",
+    "zh_oneliner": "把零散笔记整理成一张信息图，适合快速做分享图和汇报配图。",
+    "zh_title": "ChartPatch 笔记转信息图"
+  },
   "https://chartsenseai.com": {
     "en_oneliner": "Structured chart analysis for crypto markets — breaks price action down into clear, readable signals.",
     "en_title": "Show HN: ChartSense AI, structured chart analysis for crypto markets",
@@ -18862,6 +18868,12 @@
     "en_title": "Paint Color Matcher",
     "zh_oneliner": "从照片、HEX 或 RGB 值匹配油漆颜色，覆盖宣伟、本杰明·摩尔、Behr 等主流品牌，按色差精准对照，不用上传。",
     "zh_title": "油漆颜色匹配"
+  },
+  "https://paintedfate.com": {
+    "en_oneliner": "Turn a Chinese metaphysics reading into an ink painting, so the result is a picture, not just text.",
+    "en_title": "Painted Fate Metaphysics Ink Painting Generator",
+    "zh_oneliner": "把中国玄学解读生成水墨画，命理结果不再只是文字，也能看成一幅画。",
+    "zh_title": "Painted Fate 玄学水墨画生成"
   },
   "https://paleonerdish.wordpress.com/2026/10/30/halloween-special-xiv-the-fossils-that-haunted-lovecraft": {
     "en_oneliner": "A Halloween special on the fossils that haunted H.P. Lovecraft's imagination.",

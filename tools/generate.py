@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-18 12:37 CST 轮新上榜 2 条人工审补封 1 域（实测确认）：
+    # BonZumo 为餐厅 POS 售卖/演示联系落地页，无登录或应用入口，
+    # 访客点开没有能直接用的工具，按售卖页口径拦；离线验全库
+    # 8698 条仅命中本条，0 误伤
+    "bonzumo.com",
     # 2026-12-18 12:07 CST 轮新到 36 条人工审补封 5 域（源站简介确认）：
     # Yujun Cloud 为云服务器/VPS 销售落地页、Sumbreak Answer 为
     # LinkedIn 每日游戏答案/提示站、preme.dev 为观看 AI 模型打
@@ -8698,6 +8703,11 @@ ARTICLE_PATH_SEGMENTS = {
     # 站首页，却进了热点榜；离线验过全库，含 faq 路径段的仅此
     # 1 条，0 误伤）
     "faq",
+    # “forum”论坛帖页（2026-12-18 12:37 CST 轮：sqlite.org/forum/
+    # forumpost/... 是 SQLite WASM 构建里程碑的论坛帖，不是能直接
+    # 用的工具，却进了当日归档；离线验过全库 8701 条，含 forum
+    # 路径段的仅此 1 条，0 误伤）
+    "forum",
 }
 # 文档/API 参考味路径段：链到 API 文档、开发者文档页的不是能直接用的
 # 工具站本身（2026-11-18 18:37 CST 轮：readplace.com/developers 是
