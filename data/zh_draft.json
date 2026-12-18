@@ -4421,6 +4421,12 @@
     "zh_oneliner": "粘贴自己的网址，在真实页面上预览 48 套配色与 19 组字体搭配，挑中了直接交给编程工具落地。",
     "zh_title": "Colorit：给你的网站换 48 套配色实时预览"
   },
+  "https://colorize.photos": {
+    "en_oneliner": "Upload black-and-white photos and AI colorizes them automatically",
+    "en_title": "Colorize.photos",
+    "zh_oneliner": "上传黑白老照片，AI 自动上色还原彩色",
+    "zh_title": "Colorize.photos 黑白照片上色"
+  },
   "https://colorwork.app": {
     "en_oneliner": "Draw colorwork knitting charts in the browser, preview yarn colors, check long floats, and export a printable PDF.",
     "en_title": "Colorwork App: a colorwork knitting chart maker",

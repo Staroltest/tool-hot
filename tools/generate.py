@@ -4346,6 +4346,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 manual repair review: VS Code ext / directory search / MUD game / explainer / template catalog / content index
+    "https://glitnir.gimlelabs.com/ide",
+    "https://whentools.com/search",
+    "https://zelvet.com/World",
+    "https://obsolescence.dev/arpanet_home.html",
+    "https://dielinemaker.com/dielines",
+    "https://enshittification.peng.ly",
     # 2026-12-18 17:37 CST 轮新到人工审补封 2 条（精确链接）：
     # AI Tank Arena 为在线坦克纯游戏、Ashes and Odds 为
     # 卡牌构建 roguelike 纯游戏，按游戏口径一律拦；
