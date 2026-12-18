@@ -1307,6 +1307,12 @@
     "zh_oneliner": "覆盖 10 项运动的免费实时比分站，赛程、赛果、积分榜和射手榜全天滚动更新，免注册就能看。",
     "zh_title": "All Games Live：免费实时比分"
   },
+  "https://allthedamn.tools/its-a-wrap": {
+    "en_oneliner": "Import Plausible or GA4 traffic exports to generate a story-style year in review for sharing a year of growth and highlights.",
+    "en_title": "It's a Wrap: website traffic year in review",
+    "zh_oneliner": "导入 Plausible 或 GA4 导出的流量数据，生成故事式的网站年度回顾，适合分享一整年的增长与高光时刻。",
+    "zh_title": "It's a Wrap 网站流量年度回顾"
+  },
   "https://allutility.net/en/tools/photo-diagram": {
     "en_oneliner": "Draw studio lighting setups in your browser: place subjects, cameras, and lights, tune angles and power, then export a crisp PNG or vector SVG — handy for planning a shoot.",
     "en_title": "Show HN: Photo Diagram – Zero-signup browser tool for studio lighting setups",
@@ -21712,6 +21718,12 @@
     "en_title": "Santa Video Gift",
     "zh_oneliner": "生成一封圣诞老人亲口叫出孩子名字的定制视频，当圣诞礼物很有仪式感。",
     "zh_title": "Santa Video Gift：圣诞老人定制视频"
+  },
+  "https://sapphire-lang.org/playground": {
+    "en_oneliner": "Write, type-check and run Sapphire code right in the browser, with transpilation to Python and Lua and no local setup.",
+    "en_title": "Sapphire Playground: Sapphire language playground online",
+    "zh_oneliner": "在浏览器里直接编写、检查并运行 Sapphire 代码，还能转译到 Python 与 Lua，无需本地安装环境。",
+    "zh_title": "Sapphire Playground：Sapphire 语言在线演练场"
   },
   "https://sarhaangulati.com/squirrel": {
     "en_oneliner": "A capture-the-flag challenge hidden inside the Qwen3-8B model — track down the squirrel with interpretability techniques and claim 32 acorns.",

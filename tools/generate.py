@@ -174,6 +174,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 01:07 CST 轮新到 6 条人工审补封 4 域（实测确认）：
+    # Doom in Game of Life 为纯游戏、theBizness.ai 为需接入支付
+    # 账号的 B2B 归因分析售卖页、Femto 为 CSS 样式库文档站、
+    # Socket Index 为芯片选择研究索引/报告站，均非浏览器
+    # 即开即用工具；各域全库仅命中本条
+    "doom2life.pages.dev",
+    "thebizness.ai",
+    "femto.style",
+    "socketindex.com",
     # 2026-12-19 00:07 CST 轮新到 5 条人工审补封 2 子域（实测确认）：
     # Celeste Classic 多人版为纯游戏、Glengarry 节日灯光秀为
     # 漫游体验页，均非浏览器即开即用工具；各子域全库仅命中本条
