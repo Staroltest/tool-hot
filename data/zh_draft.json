@@ -24059,6 +24059,12 @@
     "zh_oneliner": "用 AI 在线设计定制包装盒并做工程核对，一件起订直接对接工厂。",
     "zh_title": "Tadapack AI Design：AI 包装盒设计"
   },
+  "https://taicu.org/cuddle": {
+    "en_oneliner": "Talk in the browser with a speech model that listens and speaks at once, with memory kept in the audio",
+    "en_title": "Cuddle-1 full-duplex speech model",
+    "zh_oneliner": "在浏览器里直接与能边听边说的语音模型对话，记忆保存在音频之中",
+    "zh_title": "Cuddle-1 全双工语音对话模型"
+  },
   "https://tailcove.dev": {
     "en_oneliner": "Search logs in seconds with a field-aware query language, watch new lines stream in live, and group exceptions into issues.",
     "en_title": "Tailcove: hosted log management",
@@ -26800,6 +26806,12 @@
     "en_title": "VORP: Send Files Straight to Friends",
     "zh_oneliner": "选好文件就能直接发给朋友，不用先上传到云盘再等它转一圈，打开页面即可开始发送。",
     "zh_title": "VORP：把文件直接发给朋友"
+  },
+  "https://vortexzero.com": {
+    "en_oneliner": "Status pages, analytics, live chat and docs for agent products, ready to try in the browser",
+    "en_title": "VortexZero launch-stack apps for agents",
+    "zh_oneliner": "为智能体产品备齐状态页、数据分析、在线聊天与文档等上线常用应用，打开网站即可体验",
+    "zh_title": "VortexZero 智能体上线工具套件"
   },
   "https://votefolio.app": {
     "en_oneliner": "Enter your home address to see every election you're eligible to vote in, from local races to national ones, all in one list.",
