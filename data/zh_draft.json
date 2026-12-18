@@ -9419,6 +9419,12 @@
     "zh_oneliner": "在浏览器里玩每日数独，也能扫描报纸或书上的数独题、或手动输入一道题，扫过的题目都会存下来随时接着玩。",
     "zh_title": "Doku：浏览器里的数独"
   },
+  "https://domaame.com": {
+    "en_oneliner": "Find a domain name that looks good and is easy to remember, without staring at a pile of ugly combinations when naming a new project.",
+    "en_title": "Domaame: Domains You Won't Hate",
+    "zh_oneliner": "帮你找顺眼又好记的域名，给新项目起名时不用对着一堆难看的组合发愁。",
+    "zh_title": "Domaame：找你不会讨厌的域名"
+  },
   "https://domaindock.app": {
     "en_oneliner": "Bring domains scattered across registrars and DNS hosts into one list, group them by client, project or purpose, and keep an eye on every expiry date.",
     "en_title": "DomainDock: domain portfolio manager",

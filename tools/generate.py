@@ -3793,6 +3793,10 @@ BLOCKED_DOMAINS = {
     # gb10.in 是 DGX Spark / GB10 机器租赁托管服务售卖页（按 INR
     # 计价出租硬件），网页上没有能直接用的工具，按硬件租赁服务页拦
     "gb10.in",
+    # playcateno.com 是 Cateno 连锁反应益智游戏（受 2048 与 Threes
+    # 启发），纯游戏没有能完成任务的工具功能，按游戏口径一律拦
+    # （2026-12-18 11:07 CST 轮：热点榜第 3 条混入，实测确认）
+    "playcateno.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -8583,6 +8587,11 @@ BLOCKED_URLS = {
     "https://aiautomationforbeginners.com",
     "https://sofatofu.com",
     "https://lukstei.com/dsh-plugins",
+    # 2026-12-18 11:07 CST 轮自查补封（精确链接，不封域名）——
+    # Praxi-Bot（emreocel.com/projeler/praxi-bot）是个人站上的
+    # Telegram 机器人项目展示页（机器人与代码仓库信号），不是点开
+    # 就能在浏览器里直接用的工具；只拦这一条链接
+    "https://emreocel.com/projeler/praxi-bot",
 }
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
