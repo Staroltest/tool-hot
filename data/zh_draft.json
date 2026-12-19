@@ -1583,6 +1583,12 @@
     "zh_oneliner": "给 AI 智能体的花销设政策防火墙：付款先经托管验证、人工审批，失败自动退款，支出全程可查。",
     "zh_title": "Provably：AI 智能体支付管控台"
   },
+  "https://app.heygen.com/try-avatar?ref=producthunt": {
+    "en_oneliner": "Try an AI avatar in the browser and turn your script into a talking-head video without filming yourself.",
+    "en_title": "HeyGen AI Avatar Video",
+    "zh_oneliner": "在浏览器里试用 AI 数字人形象，输入文案就能生成口播视频，不用自己出镜拍摄。",
+    "zh_title": "HeyGen AI 数字人视频"
+  },
   "https://app.markdownlogic.com/?ref=smollaunch": {
     "en_oneliner": "Write, organize, publish and share Markdown documents, all in the browser.",
     "en_title": "Markdown Logic: write and publish Markdown",
@@ -20111,6 +20117,12 @@
     "zh_oneliner": "在漏洞上线前就把它抓住，面向代码的安全扫描工具。",
     "zh_title": "Polylane 安全版：上线前抓住可利用漏洞"
   },
+  "https://polystatus.dev/?ref=producthunt": {
+    "en_oneliner": "Enter a domain to generate a public status page with uptime checks, incident history, subscribers and badges, no monitoring page to build yourself.",
+    "en_title": "Polystatus Free Status Page Generator",
+    "zh_oneliner": "输入域名就能生成公开状态页，带可用性检查、事件记录、订阅和徽章，不用自己搭监控页。",
+    "zh_title": "Polystatus 免费状态页生成器"
+  },
   "https://popcar2.github.io/Re-SiON": {
     "en_oneliner": "A tiny 40KB software synthesizer library that runs on the web, turning plaintext MML files into music, with an online playground to try it out.",
     "en_title": "Re-SiON: A 40KB Software Synthesizer Library That Plays Plaintext Files",
@@ -21160,6 +21172,12 @@
     "en_title": "Remotely Good: Social-Impact Remote Job Board",
     "zh_oneliner": "专注社会公益领域的远程和混合工作招聘板，1000 多个在招岗位、约 350 家机构，免费注册浏览。",
     "zh_title": "Remotely Good：公益远程工作招聘板"
+  },
+  "https://remoteteamops.com/tools/biweekly-time-card-calculator": {
+    "en_oneliner": "Fill in two weeks of hours spreadsheet-style, with unpaid lunch breaks, weekly overtime and decimal hours calculated for you, plus CSV export.",
+    "en_title": "Biweekly Time Card Calculator",
+    "zh_oneliner": "像电子表格一样填两周工时，自动扣无薪午休、算每周加班和十进制小时，还能导出 CSV。",
+    "zh_title": "双周工时卡计算器"
   },
   "https://remove-text.com": {
     "en_oneliner": "Use AI to erase text and subtitles from images, handy for product shots, screenshots, and manga pages.",
@@ -26968,6 +26986,12 @@
     "en_title": "Voxcribe: Video to Transcript and Subtitles",
     "zh_oneliner": "视频转可编辑、带时间戳的文字稿和字幕，音频在浏览器本地提取，视频不用上传。",
     "zh_title": "Voxcribe：视频转文字稿"
+  },
+  "https://voxelbud.com": {
+    "en_oneliner": "Describe a character in a sentence and AI generates a 64×64 skin, with a 3D preview to inspect before exporting the PNG.",
+    "en_title": "VoxelBud AI Minecraft Skin Generator",
+    "zh_oneliner": "用一句话描述角色，AI 就生成 64×64 皮肤图，还能先在 3D 预览里转着看效果再导出 PNG 使用。",
+    "zh_title": "VoxelBud AI Minecraft 皮肤生成器"
   },
   "https://voximplant.com": {
     "en_oneliner": "Build and launch voice AI agents in minutes, running directly on Voximplant's own global telephony infrastructure — low latency with full call control.",

@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 16:07 CST 轮新到 6 条人工审补封 3 域（实测确认）：
+    # Once UI 为 React/Next.js 设计系统组件库、ML News 为机器学习
+    # 新闻聚合站、CommentOrComplaint 为恶搞投诉表单，均非浏览器
+    # 即开即用工具；全库各仅命中本条
+    "once-ui.com",
+    "mlnews.fyi",
+    "commentorcomplaint.com",
     # 2026-12-19 13:07 CST 轮新到 5 条人工审补封 1 域（实测确认）：
     # OffLearn 为需下载安装引擎的离线问答库，首页无浏览器工具界面，
     # 非浏览器即开即用工具；全库仅命中本条
