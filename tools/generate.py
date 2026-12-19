@@ -4389,6 +4389,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 manual repair: pure car game / social platform, not tools
+    "https://nergal.se",
+    "https://breach.blue",
     # 2026-12-19 14:07 CST 轮新到人工审补封 3 条（精确链接）：
     # Repoweight Context Diff 为静态示例报告页（仅过滤框）、chaOS 为
     # git 仓库页的裸机 LLM 引擎、Nightdrive 为纯驾驶游戏/体验；
