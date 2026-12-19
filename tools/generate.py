@@ -4382,6 +4382,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 14:07 CST 轮新到人工审补封 3 条（精确链接）：
+    # Repoweight Context Diff 为静态示例报告页（仅过滤框）、chaOS 为
+    # git 仓库页的裸机 LLM 引擎、Nightdrive 为纯驾驶游戏/体验；
+    # 均非浏览器里直接用的工具，只拦这三条链接
+    "https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html",
+    "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+    "https://git.exil.es/chaos/chaOS-sn-mc-blackwell/",
+    "https://nightdrive.segfaulte.com",
+    "https://nightdrive.segfaulte.com/",
     # 2026-12-18 manual repair: Elsewhere online city = social community, not a tool (both domains)
     "https://elsewhere.builders",
     "https://elsewhere.atsushi1551.workers.dev",
