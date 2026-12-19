@@ -17099,6 +17099,12 @@
     "zh_oneliner": "用语音、照片或一句话记下刚认识的人，之后按名字、地点或聊过的话题随时翻出来。",
     "zh_title": "Memorable Contact：随身携带的人脉备忘"
   },
+  "https://memorymix.pages.dev": {
+    "en_oneliner": "Turn family photos into temporary slideshows right in your browser, with no account or install, handy for sharing memories at a gathering",
+    "en_title": "Memory Mix Family Photo Slideshows",
+    "zh_oneliner": "不用注册账号也不用安装，就能在浏览器里把家庭照片做成临时幻灯片放映，适合聚会时随手分享回忆",
+    "zh_title": "Memory Mix 家庭照片幻灯片"
+  },
   "https://memoryworks.app/?ref=producthunt": {
     "en_oneliner": "A shared company memory that both your team and your AI agents can draw on anytime.",
     "en_title": "MemoryWorks",
@@ -18580,6 +18586,12 @@
     "en_title": "Show HN: A forkable folk song; each recording holds the code that sang it",
     "zh_oneliner": "一首在人与电脑之间流传的民谣，每个录音文件里都藏着唱出它的代码，可以接着改、接着传。",
     "zh_title": "Now It's by You：会自己唱歌的民谣"
+  },
+  "https://nowaurora.com/en": {
+    "en_oneliner": "Estimates tonight's chance of seeing the aurora from the Kp index, cloud cover, darkness and the Moon, so you can decide whether to head out and wait",
+    "en_title": "NowAurora Aurora Chance Checker",
+    "zh_oneliner": "结合 Kp 指数、云量、天空黑暗程度和月亮情况，估算今晚看到极光的机会，帮你决定要不要出门守候",
+    "zh_title": "NowAurora 极光出现概率查询"
   },
   "https://npcdice.com": {
     "en_oneliner": "A free RPG dice roller with five material styles, sound, quick rolls and flexible dice expressions.",

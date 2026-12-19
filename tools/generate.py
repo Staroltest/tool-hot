@@ -4430,6 +4430,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 03:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # Guess What AI's Think 为派对纯游戏、Bigboard.games 为把
+    # 手机拼成游戏棋盘的纯游戏，均非浏览器工具，只拦这两条链接
+    "https://superdupersays.com",
+    "https://superdupersays.com/",
+    "https://bigboard.games",
+    "https://bigboard.games/",
     # 2026-12-20 02:07 CST 轮新到人工审补封 3 条（精确链接）：
     # 10Tracks 为按国家听热门歌曲的探索页、AI Chess Championship
     # 为 LLM 象棋锦标赛观赛页、Small Mistakes 为答题纯游戏，
