@@ -5069,6 +5069,12 @@
     "zh_oneliner": "免费开源的 SVG 编辑器，离线也能用，画矢量图、改图标直接在浏览器里完成。",
     "zh_title": "Curve：离线可用的免费开源 SVG 编辑器"
   },
+  "https://custom-song.net": {
+    "en_oneliner": "Add the recipient's story and the words you want to say, pick a style, edit the lyrics line by line, and hear a free preview online before unlocking the full song.",
+    "en_title": "Dear Refrain Turns Memories Into a Personal Song",
+    "zh_oneliner": "填入收歌人的故事与想说的话，选好曲风并逐行改歌词，在线先听免费预览，再决定是否解锁完整版。",
+    "zh_title": "Dear Refrain 把回忆写成专属歌曲"
+  },
   "https://customsong.vip": {
     "en_oneliner": "Turn the night you met or an inside joke into a personalized AI song — a gift for anniversaries, birthdays, and weddings.",
     "en_title": "CustomSong: A Personalized Song Gift",
@@ -20470,6 +20476,12 @@
     "en_title": "Postdate – share a link now that opens at a time you choose",
     "zh_oneliner": "现在写好消息或文件、发一个链接，对方只能到你定的时间才能打开，适合发布会、考试答案与生日惊喜。",
     "zh_title": "Postdate：写好链接，定时再打开"
+  },
+  "https://postermaker2000.com": {
+    "en_oneliner": "Describe your event's time and place in one sentence and it pairs open clip art into a 2005-flavored word poster, handy for parties and community notices.",
+    "en_title": "PosterMaker 2000 Retro Clip-Art Poster Generator",
+    "zh_oneliner": "用一句话写清活动的时间地点，它就配上开放剪贴画拼出一张 2005 年风味的文字海报，适合派对和社区通知。",
+    "zh_title": "PosterMaker 2000 复古剪贴画海报生成器"
   },
   "https://posterprinter.app": {
     "en_oneliner": "Drop in an image, set the finished size, and it slices it into a PDF with assembly marks — print at home, trim, and tape from the back for a big poster, with the image never leaving your device.",

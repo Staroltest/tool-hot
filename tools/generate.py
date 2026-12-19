@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-20 04:07 CST 轮新到探查 pass 4 条人工审补封 2 域
+    # （实测确认）：Jazz Report 为纽约爵士演出列表目录、Just
+    # Lock In 为每周创业点子列表，均非浏览器即开即用工具；
+    # 全库各仅命中本条
+    "jazz.report",
+    "justlock.in",
     # 2026-12-19 23:07 CST 轮新到探查 pass 4 条人工审补封 3 域
     # （实测确认）：Smartest Country 为纯国家问答游戏、Elephant
     # 为需本地运行客户端捐赠磁盘空间、Eyro 为机器人数据规格页，
