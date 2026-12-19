@@ -16493,6 +16493,12 @@
     "zh_oneliner": "T.REX Arms 的免费地图服务，可以查看并打印地形图，户外与训练爱好者可能会用得上。",
     "zh_title": "T.REX Arms 地图服务：免费可打印地形图"
   },
+  "https://mapscan.ai": {
+    "en_oneliner": "Automates review replies, posts, local ranking checks and call follow-ups for a Google Business Profile, built for multi-location businesses and agencies.",
+    "en_title": "MapScan.ai Business Profile Assistant",
+    "zh_oneliner": "帮商家自动处理 Google 商家档案的评价回复、帖子、本地排名与来电跟进，适合多门店和代运营团队。",
+    "zh_title": "MapScan.ai 商家档案运营助手"
+  },
   "https://maptools.app": {
     "en_oneliner": "Import the places you saved in Google Maps, then search them by city, type, opening hours or tag, and keep track of your visits.",
     "en_title": "Show HN: Search your Google Maps saved places",
@@ -20171,6 +20177,12 @@
     "zh_oneliner": "输入话题、链接或文字就生成 Instagram、LinkedIn、TikTok 的轮播图和社媒帖子，有免费套餐。",
     "zh_title": "PostNitro：话题一键变社交轮播图"
   },
+  "https://postwing.io": {
+    "en_oneliner": "Write a post once and schedule it across multiple social platforms, with a visual calendar for creators and teams managing several accounts.",
+    "en_title": "PostWing Social Media Scheduler",
+    "zh_oneliner": "写一次帖子就能排期发布到多个社交平台，带可视化日历，适合创作者和运营团队统一管理多账号内容。",
+    "zh_title": "PostWing 社交媒体定时发布"
+  },
   "https://posty.social": {
     "en_oneliner": "Plan a month of social posts on one calendar, get team sign-off, publish to eleven networks, and reply from one inbox.",
     "en_title": "Posty",
@@ -22324,6 +22336,12 @@
     "en_title": "SepticSizeChart",
     "zh_oneliner": "按卧室数量查化粪池该用多大尺寸，还列了各州的最低尺寸规定，建房必备参考。",
     "zh_title": "SepticSizeChart：化粪池尺寸速查表"
+  },
+  "https://serprex.github.io/waxos": {
+    "en_oneliner": "Run a WebAssembly-based Lua implementation right in a browser terminal, a hands-on way for developers to try its self-bootstrapping runtime and JIT.",
+    "en_title": "Waxos In-Browser Lua Runtime",
+    "zh_oneliner": "在浏览器终端里直接运行基于 WebAssembly 的 Lua 实现，适合开发者体验自举式 Lua 运行时与 JIT 的实际表现。",
+    "zh_title": "Waxos 浏览器 Lua 运行时"
   },
   "https://serpup.app": {
     "en_oneliner": "An SEO analytics tool that shows what moved in your search traffic, tests why with evidence, and ranks the next fix — then verifies it worked.",
