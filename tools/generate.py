@@ -4417,6 +4417,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 21:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Demoepos 为读者投票推进的互动故事阅读体验，非浏览器工具
+    "https://www.demoepos.online/welcome",
+    "https://www.demoepos.online/welcome/",
     # 2026-12-19 19:37 CST 轮新到人工审补封 2 条（精确链接）：
     # Plus UI Design 首页为 Figma 插件与扩展集合（域名下有真
     # 网页工具子页，不封整域）、Sprig Desk 为可下载的报价

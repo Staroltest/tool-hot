@@ -25241,6 +25241,12 @@
     "zh_oneliner": "把一张大图拆成多页 A4 或 Letter 纸打印，拼起来就是海报，预览接缝、按实际尺寸出 PDF。",
     "zh_title": "Tiled Printing"
   },
+  "https://tillgrid.app": {
+    "en_oneliner": "Automatically sync Square sales and orders into Google Sheets for reconciliation, reporting, and business analysis in a spreadsheet.",
+    "en_title": "TillGrid Sync Square Sales to Google Sheets",
+    "zh_oneliner": "把 Square 的销售与订单数据自动同步进 Google Sheets，方便在表格里做对账、报表和经营分析。",
+    "zh_title": "TillGrid Square 销售数据同步到 Google Sheets"
+  },
   "https://time.how": {
     "en_oneliner": "Open it and see the live time right now — the most direct way to check the clock.",
     "en_title": "Time.how",
