@@ -4430,6 +4430,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 01:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # The Back Page 为每日谜题纯游戏、Fresh Remote Roles 为远程
+    # 职位聚合目录，均非浏览器里直接用的工具，只拦这两条链接
+    "https://thebackpage.vercel.app",
+    "https://thebackpage.vercel.app/",
+    "https://freshremoteroles.com",
+    "https://freshremoteroles.com/",
     # 2026-12-19 21:37 CST 轮新到人工审补封 1 条（精确链接）：
     # Demoepos 为读者投票推进的互动故事阅读体验，非浏览器工具
     "https://www.demoepos.online/welcome",

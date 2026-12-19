@@ -4259,6 +4259,12 @@
     "zh_oneliner": "自由职业者和小型工作室用的客户管理工具，从接线索、跟进项目到开发票都在一个地方，不用再来回切换表格和邮件。",
     "zh_title": "Clientjoy：从线索到收款的客户工作管理"
   },
+  "https://climagrid-demo.fly.dev": {
+    "en_oneliner": "An open-source demo for analyzing weather risk to power grids, overlaying weather hazards on the network so energy and grid teams can quickly assess extreme-weather impact.",
+    "en_title": "ClimaGrid Power Grid Weather Risk Analysis",
+    "zh_oneliner": "开源的电网天气风险分析演示，把气象风险叠到电力网络上看，适合能源与电网从业者快速评估极端天气影响。",
+    "zh_title": "ClimaGrid 电网天气风险分析"
+  },
   "https://clipalio.com/en/editor": {
     "en_oneliner": "Edit video right in your browser — nothing uploads to a server, just open it and start cutting.",
     "en_title": "Clipalio: Edit Video in Your Browser, No Uploads",
@@ -17795,6 +17801,12 @@
     "zh_oneliner": "124 道鸡尾酒和无酒精饮品配方，输入手头已有的材料就能找出能调的酒，不用注册。",
     "zh_title": "My Drink Guide：按手头材料找鸡尾酒配方"
   },
+  "https://myenhancer.com": {
+    "en_oneliner": "An online AI photo enhancer with daily free credits; upload a photo to boost its sharpness and overall quality.",
+    "en_title": "MyEnhancer AI Photo Enhancer",
+    "zh_oneliner": "在线 AI 照片增强工具，每天有免费额度，上传照片就能提升清晰度与画质。",
+    "zh_title": "MyEnhancer AI 照片增强"
+  },
   "https://myfacelessreels.com": {
     "en_oneliner": "Type in a topic or a script and AI writes the narration, picks the visuals, adds captions and background music, and renders a vertical short ready to post — no camera, no editing timeline.",
     "en_title": "My Faceless Reels",
@@ -19798,6 +19810,12 @@
     "en_title": "Photo to Coloring Page",
     "zh_oneliner": "把照片变成可打印的涂色页，上传图片就能生成线稿，孩子涂色、手工都用得上。",
     "zh_title": "Photo to Coloring Page：照片转涂色页"
+  },
+  "https://photo2video.org": {
+    "en_oneliner": "Turn a set of photos into an MP4 slideshow video right in the browser, no software to install, ready to share when it renders.",
+    "en_title": "PicTempo Photos to MP4 Slideshow",
+    "zh_oneliner": "在浏览器里把一组照片做成 MP4 幻灯片视频，不用装软件，选好照片就能生成可分享的成片。",
+    "zh_title": "PicTempo 照片转 MP4 幻灯片"
   },
   "https://photoblur.app": {
     "en_oneliner": "Blur photo backgrounds with one click and blur every face in a picture before you share photos of kids, strangers or crowds — everything runs locally in your browser, nothing is uploaded.",
@@ -27712,6 +27730,12 @@
     "en_title": "Weebing: Free Web Tools Without an Account",
     "zh_oneliner": "二十二个小工具一次集齐，涵盖 DNS、证书、SEO、图片与文本处理，不用注册。",
     "zh_title": "Weebing：免账号的免费网页工具箱"
+  },
+  "https://weeknights.org": {
+    "en_oneliner": "A meal planner that lines up your weeknight dinners in advance and lets an AI agent help with the planning, so you stop deciding what to cook every day.",
+    "en_title": "Weeknights Weekly Dinner Planner",
+    "zh_oneliner": "帮你把一周晚餐提前排好的餐食计划工具，还能让 AI 助手直接参与安排，省去每天纠结吃什么。",
+    "zh_title": "Weeknights 一周晚餐计划工具"
   },
   "https://wefthours.com": {
     "en_oneliner": "Pay-once time tracking and invoicing that works offline, no account needed.",
