@@ -11153,6 +11153,12 @@
     "zh_oneliner": "挑一张山峰照片飞到拍摄点，标出两个已知山峰就能算出拍摄方位与焦距，在 3D 场景里看清每座山峰的名字和朝向。",
     "zh_title": "Gipfelblick：山峰照片 3D 方位识别"
   },
+  "https://flutestudio.priyavkaneria.com/?song=1": {
+    "en_oneliner": "Play flute in the browser, edit melodies and arrange phrases for quick practice and experimentation",
+    "en_title": "Flute Player, Editor and Studio",
+    "zh_oneliner": "在浏览器里演奏笛子、编辑旋律并编排乐句，适合随手试音和练曲",
+    "zh_title": "Flute Studio 笛子演奏与编辑器"
+  },
   "https://flux3-ai.com": {
     "en_oneliner": "Generate and edit images, then turn them into videos with native audio, all in one workspace powered by the Flux 3 multimodal model.",
     "en_title": "Flux 3 Generator",
@@ -13115,6 +13121,12 @@
     "zh_oneliner": "用 AI 摘要重读 Hacker News 与 Lobste.rs，支持键盘浏览与收藏，刷技术新闻更快。",
     "zh_title": "HackTheNews：AI 驱动的 Hacker News 阅读器"
   },
+  "https://hackwing.domij.info": {
+    "en_oneliner": "Use an MCP agent to organize hackathon briefs, resources and a prep plan so you can get started faster",
+    "en_title": "HackWing – MCP Agent for Hackathon Prep",
+    "zh_oneliner": "用 MCP 智能体梳理黑客松赛题、资料和备赛计划，帮参赛者更快进入状态",
+    "zh_title": "HackWing 黑客松备赛智能体"
+  },
   "https://hailbell.com": {
     "en_oneliner": "In-app support chat and push notifications for iOS, Android, and web.",
     "en_title": "Hailbell",
@@ -14308,6 +14320,12 @@
     "en_title": "DearInside",
     "zh_oneliner": "一个只属于你自己的体内社交网络：发一条今天的日记，大脑、心脏、胃和上百位身体居民就会用各自的口吻评论、争论和八卦，颇有意思的解压玩具。",
     "zh_title": "DearInside 身体内社交网络"
+  },
+  "https://instanamez.com": {
+    "en_oneliner": "Generate batches of Instagram username ideas from keywords to find an available handle",
+    "en_title": "InstaNamez – Instagram Username Generator",
+    "zh_oneliner": "按关键词批量生成 Instagram 用户名灵感，方便挑选还没被占用的账号名",
+    "zh_title": "InstaNamez Instagram 用户名生成器"
   },
   "https://instantcalchub.com": {
     "en_oneliner": "A hub of free calculators you can use instantly in the browser — fast, no sign-up, handy for everyday math.",
@@ -16192,6 +16210,12 @@
     "en_title": "Macadress Vendor Lookup",
     "zh_oneliner": "免费 MAC 地址查询与厂商查找：输入 MAC 地址或 OUI，查注册厂商、分配类型、号段范围与国家。",
     "zh_title": "Macadress：免费 MAC 地址厂商查询"
+  },
+  "https://madethefront.com/hn": {
+    "en_oneliner": "Generate a badge for stories that reached the Hacker News front page to display on your project page",
+    "en_title": "Made the Front – HN Front Page Badge",
+    "zh_oneliner": "为登上 Hacker News 首页的故事生成可展示的徽章，方便贴到项目页面上",
+    "zh_title": "Made the Front HN 首页徽章生成器"
   },
   "https://madgpt1.github.io/prompt-upgrader": {
     "en_oneliner": "Scores your AI prompts and rewrites them better — open and use it right away, no signup needed.",
