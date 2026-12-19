@@ -12269,6 +12269,12 @@
     "zh_oneliner": "做一棵圣诞树形的集体贺卡，朋友们把密封的祝福挂上去一起送出。",
     "zh_title": "WishTree：圣诞许愿树贺卡"
   },
+  "https://ghostless.whitebeach-f6053e4d.centralindia.azurecontainerapps.io": {
+    "en_oneliner": "Search jobs directly in company applicant tracking systems, with listing-age cues to spot roles still actively hiring",
+    "en_title": "Ghostless Direct ATS Job Search",
+    "zh_oneliner": "直接检索企业招聘系统里的职位，并用上架时长判断岗位是否还在认真招人",
+    "zh_title": "Ghostless 直连 ATS 职位搜索"
+  },
   "https://ghostnote.labwork.workers.dev": {
     "en_oneliner": "Create a link and collect anonymous messages with no signup — a Telegram bot can spin up a new link for you.",
     "en_title": "GhostNote Anonymous Feedback",
@@ -14980,6 +14986,12 @@
     "en_title": "How do groups work on Linux? (2017)",
     "zh_oneliner": "Julia Evans 2017 年的一篇经典科普：讲清楚 Linux 用户组到底是怎么回事，至今仍值得新人阅读。",
     "zh_title": "Linux 的用户组是怎么工作的？（2017 年旧文）"
+  },
+  "https://jwaschkau.github.io/music-demo": {
+    "en_oneliner": "Hear and compare nine AI models composing from the same prompts on one synth engine",
+    "en_title": "AI Synth Composition Comparison",
+    "zh_oneliner": "让 9 个 AI 模型用同一套合成引擎按相同提示作曲，在线试听和对比它们的作品",
+    "zh_title": "AI 合成器作曲对比演示"
   },
   "https://jwtsecretkey.com": {
     "en_oneliner": "Generate JWT secrets for HS256, HS384 and HS512 in hex, Base64 or Base64URL, entirely in your browser.",
@@ -19468,6 +19480,12 @@
     "en_title": "PATCH SHELF: Save Synth Patches as Panel Pictures",
     "zh_oneliner": "在网页上照着真实合成器面板拧旋钮、拨开关保存音色，日后照图复原，还能通过 Web MIDI 或 SysEx 把参数发回琴里。",
     "zh_title": "PATCH SHELF：把合成器音色参数存成面板图"
+  },
+  "https://patient-companion-nu.vercel.app": {
+    "en_oneliner": "Turns confusing medical bills into plain language so you can see what each charge is for",
+    "en_title": "Medical Bill Plain-English Explainer",
+    "zh_oneliner": "把看不懂的医疗账单翻成大白话，帮你弄清每一项收费是怎么回事",
+    "zh_title": "医疗账单通俗解读工具"
   },
   "https://patternstitcher.com": {
     "en_oneliner": "Convert a photo, image, or text into a printable cross stitch PDF chart matched to common thread brands.",
