@@ -4440,6 +4440,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 05:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # The Leak Archive 为泄漏邮件/音频/视频的内容档案站、PRPL
+    # 首页为编程语言文档站（工具链须安装，在线 IDE 在 /ide/
+    # 子路径，信源直链 IDE 时仍可收），均非点开直接用的工具，
+    # 只拦这两条链接
+    "https://theleakarchive.vercel.app",
+    "https://theleakarchive.vercel.app/",
+    "https://prpl.sndv.xyz",
+    "https://prpl.sndv.xyz/",
+    "https://prpl.sndv.xyz/index.html",
     # 2026-12-20 03:07 CST 轮新到人工审补封 2 条（精确链接）：
     # Guess What AI's Think 为派对纯游戏、Bigboard.games 为把
     # 手机拼成游戏棋盘的纯游戏，均非浏览器工具，只拦这两条链接
