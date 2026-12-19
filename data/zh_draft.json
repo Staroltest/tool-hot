@@ -22211,6 +22211,12 @@
     "zh_oneliner": "不用学复杂面板，用聊天的方式问它网站怎么获得更多流量，关键词、竞品、行动计划一次给齐。",
     "zh_title": "SemChat：聊天式 SEO 助手"
   },
+  "https://sendaro.email/tools/smtp-bounce-code-decoder": {
+    "en_oneliner": "Paste an SMTP bounce code to decode why mail was rejected and what to do next, entirely in your browser with no signup.",
+    "en_title": "SMTP Bounce Code Decoder",
+    "zh_oneliner": "在浏览器本地粘贴 SMTP 退信代码，即可查清拒收原因和下一步处理办法，无需注册账号。",
+    "zh_title": "SMTP 退信代码解码器"
+  },
   "https://sendloveletter.com": {
     "en_oneliner": "Interactive digital love letters with photos, music and a QR code.",
     "en_title": "Loveletter",
