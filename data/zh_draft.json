@@ -16601,6 +16601,12 @@
     "zh_oneliner": "不用注册就能把 Markdown 转成 PDF，支持手动分页、自动生成目录和页码，适合整理文档直接导出。",
     "zh_title": "Markdown 转 PDF：带分页、目录与页码"
   },
+  "https://market-bakebook.exoticwatermelon32.chatgpt.site/library": {
+    "en_oneliner": "A packing planner for home bakers that works out how many mixed cookie boxes your stock fills, which flavor runs out first, and prints a menu.",
+    "en_title": "Market Bakebook Cookie Box Planner",
+    "zh_oneliner": "给家庭烘焙者的装盒规划工具，算混装饼干盒能装多少盒、哪种口味先见底，还能打印菜单。",
+    "zh_title": "Market Bakebook 饼干礼盒规划"
+  },
   "https://market-day-press.pages.dev": {
     "en_oneliner": "Make a printable sheet of price tags for your next craft fair.",
     "en_title": "Market Day Press: Printable Price Tags",
@@ -17122,6 +17128,12 @@
     "en_title": "Three Linux VMs in One Browser Tab",
     "zh_oneliner": "一个浏览器标签页里同时启动三台 Linux 虚拟机，每台跑不同的浏览器，免安装、打开就能试。",
     "zh_title": "浏览器里并排跑三台 Linux"
+  },
+  "https://micstest.com": {
+    "en_oneliner": "Test your microphone right in the browser with live levels and waveform, plus local record-and-playback to check how you sound.",
+    "en_title": "Micstest Online Microphone Test",
+    "zh_oneliner": "在浏览器里直接测麦克风，实时看音量与波形，还能本地录音回放确认收音效果。",
+    "zh_title": "Micstest 在线麦克风测试"
   },
   "https://mifanai.app": {
     "en_oneliner": "Generate and edit AI images and videos in one workspace, remove backgrounds, and connect ideas on a visual canvas.",
@@ -18460,6 +18472,12 @@
     "en_title": "nullfar: encrypted browser video calls, no sign-up",
     "zh_oneliner": "打开页面把链接发给对方就能一对一视频，画面点对点直连加密传输，不用注册也不用装任何东西。",
     "zh_title": "nullfar：免注册的浏览器加密视频通话"
+  },
+  "https://numavelo.com": {
+    "en_oneliner": "A set of free calculators covering electricity bills, appliance energy costs, battery runtime, solar payback, and EV charging costs.",
+    "en_title": "Numavelo Electricity and EV Calculators",
+    "zh_oneliner": "一组免费计算器，覆盖电费、家电耗电、电池续航、太阳能回本和电动车充电成本。",
+    "zh_title": "Numavelo 电力与电动车计算器"
   },
   "https://numradar.app": {
     "en_oneliner": "Check whether phone numbers are registered on WhatsApp and more.",

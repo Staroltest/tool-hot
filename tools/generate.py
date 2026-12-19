@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 19:37 CST 轮新到人工审补封 4 域（实测确认）：
+    # HairTypes 为发型指南加测验、RNDSOL 为软件外包工作室、
+    # Allot Lines 为音乐发行分发服务、AdSwap 为跨推广广告 SDK
+    # 平台，均非浏览器即开即用工具；全库各仅命中本条
+    "hairtypes.org",
+    "rndsol.com",
+    "allotlines.com",
+    "adswap.dev",
     # 2026-12-19 16:07 CST 轮新到 6 条人工审补封 3 域（实测确认）：
     # Once UI 为 React/Next.js 设计系统组件库、ML News 为机器学习
     # 新闻聚合站、CommentOrComplaint 为恶搞投诉表单，均非浏览器
@@ -4389,6 +4397,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 19:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Plus UI Design 首页为 Figma 插件与扩展集合（域名下有真
+    # 网页工具子页，不封整域）、Sprig Desk 为可下载的报价
+    # CSV 模板与打印清单，非浏览器即开即用工具
+    "https://www.plusuidesign.com",
+    "https://sprigdesk.deed.page",
     # 2026-12-19 manual repair: directory / SaaS / dashboard / people-search / pure game
     "https://annuairevoyance.org/radar",
     "https://sopererp.com",
