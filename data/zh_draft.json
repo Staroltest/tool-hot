@@ -24299,6 +24299,12 @@
     "zh_oneliner": "一句话或一张照片生成纹身图案，12 种风格、14 个身体位置任选，还能把图案试戴到自己皮肤上看看效果再决定。",
     "zh_title": "Tatany：AI 纹身设计工作室"
   },
+  "https://tattoogenerator.ink": {
+    "en_oneliner": "Describe an idea or upload a photo and AI generates tattoo designs in different styles and placements in the browser, with print-ready stencils to export",
+    "en_title": "TattooGenerator",
+    "zh_oneliner": "输入想法或上传照片，AI 就能在浏览器里生成不同风格与部位的纹身设计，还能导出可打印的线稿模板",
+    "zh_title": "TattooGenerator AI 纹身设计生成器"
+  },
   "https://tattooletter.site": {
     "en_oneliner": "Type a name or phrase and preview it live in 20+ tattoo lettering styles, then copy the text or download a transparent PNG to show your artist.",
     "en_title": "Tattoo Lettering Generator",
