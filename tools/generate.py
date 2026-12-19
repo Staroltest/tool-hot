@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-20 04:37 CST 轮新到 1 条人工审补封 1 域（实测确认）：
+    # Brokersocket 为托管 MT4/MT5/cTrader 终端的纯 API 平台，
+    # 非浏览器即开即用工具；全库仅命中本条
+    "brokersocket.com",
     # 2026-12-20 04:07 CST 轮新到探查 pass 4 条人工审补封 2 域
     # （实测确认）：Jazz Report 为纽约爵士演出列表目录、Just
     # Lock In 为每周创业点子列表，均非浏览器即开即用工具；
