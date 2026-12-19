@@ -641,6 +641,12 @@
     "zh_oneliner": "给你的项目表个态：允不允许 AI 参与开发，选 Yes 或 No 就生成一枚徽章，贴到 README 里一目了然。",
     "zh_title": "Agents Please：给项目贴 AI 使用意愿徽章"
   },
+  "https://agentsplit.net": {
+    "en_oneliner": "An open-source, agent-native Splitwise alternative for tracking shared expenses in the browser and settling who owes whom",
+    "en_title": "Agentsplit Open-Source Expense Splitting",
+    "zh_oneliner": "面向智能体的开源 Splitwise 替代品，在浏览器里记录共同开支并算清谁该付谁",
+    "zh_title": "Agentsplit 开源分账工具"
+  },
   "https://agepaws.com": {
     "en_oneliner": "A pet age calculator for dogs, cats and kittens that converts your pet's age into human years in seconds.",
     "en_title": "AgePaws: Pet Age Calculator",
@@ -20200,6 +20206,12 @@
     "en_title": "PrePulsar",
     "zh_oneliner": "用 AI 帮忙打理社交媒体账号，内容排期、发布一站搞定，一个人也能管好几个号。",
     "zh_title": "PrePulsar：AI 社交媒体管理"
+  },
+  "https://presellkit.com": {
+    "en_oneliner": "Use AI to generate advertorial-style pages and listicle pre-sell landing pages that explain why a DTC product is worth buying before the ad click",
+    "en_title": "PresellKit AI Pre-Sell Page Generator",
+    "zh_oneliner": "用 AI 生成软文式广告页和清单型预售落地页，帮 DTC 产品广告先把购买理由讲清楚",
+    "zh_title": "PresellKit AI 预售页生成器"
   },
   "https://present.aitho.app/try": {
     "en_oneliner": "Slides that advance when you say the words — present hands-free, no clicking needed.",
