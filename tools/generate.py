@@ -174,6 +174,26 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 20:07 CST 轮二次生成放行积压与新到共 10 条人工审
+    # 补封 4 域（实测确认）：Yournotify 为营销触达 SaaS 售卖页、
+    # SansHead 为面向 AI agent 的客服系统售卖页、Qtools 为需安装
+    # 的命令行工具、Betta Fish Market 为斗鱼电商商店，均非浏览器
+    # 即开即用工具；全库各仅命中本条
+    "yournotify.com",
+    "sanshead.com",
+    "qtools.sh",
+    "bettafishmarket.co.uk",
+    # 2026-12-19 20:07 CST 轮新上榜 39 条人工审补封 5 域（实测确认）：
+    # Everyday Card Games 为纯纸牌游戏站、iAir Home 为墨西哥房产
+    # 营销管理站、UniFlow WaSaaS 为 WhatsApp Business API SaaS
+    # 售卖页、School Guardian 360 为学校管理 SaaS 落地页、
+    # Outaya 为线下聚会社区服务，均非浏览器即开即用工具；
+    # 全库各仅命中本条
+    "everydaycardgames.com",
+    "iairhome.com",
+    "whatsapp.unimanage.in",
+    "schoolguardian360.com",
+    "outaya.com",
     # 2026-12-19 19:37 CST 轮新到人工审补封 4 域（实测确认）：
     # HairTypes 为发型指南加测验、RNDSOL 为软件外包工作室、
     # Allot Lines 为音乐发行分发服务、AdSwap 为跨推广广告 SDK
