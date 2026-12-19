@@ -18731,6 +18731,12 @@
     "zh_oneliner": "开源滑雪地图编辑器和导航器，在浏览器里画雪道、查路线。",
     "zh_title": "Openski：开源滑雪地图编辑与导航"
   },
+  "https://openvfx.ai": {
+    "en_oneliner": "Search, preview and tweak over two thousand open-source game effects in your browser, then copy the TypeScript code into your own project",
+    "en_title": "OpenVFX Game Visual Effects Library",
+    "zh_oneliner": "在浏览器里按关键词查找、预览和调整两千多个开源游戏特效，调好后直接复制 TypeScript 代码用到自己的项目里",
+    "zh_title": "OpenVFX 游戏视觉特效库"
+  },
   "https://openvireo.com": {
     "en_oneliner": "A free, open-source password manager compatible with KeePass, with web, iOS and CLI clients; your vault is decrypted only in your browser, and you can self-host it.",
     "en_title": "Show HN: OpenVireo, Open Source, KeePass-Based Password Manager",
@@ -28624,6 +28630,12 @@
     "en_title": "Fast SEO Fix",
     "zh_oneliner": "帮开发者做 SEO：AI 分析你的网站、找出优化机会，每天自动发布优化过的博客文章，省去研究、写作与优化的时间。",
     "zh_title": "Fast SEO Fix：AI 每天帮你发优化过的博客文章"
+  },
+  "https://www.fasttrackradar.com": {
+    "en_oneliner": "Check arrival congestion and fast-track advice at a hundred airports, plus seat pitch, delay compensation and airport-to-city transit fares",
+    "en_title": "FastTrack Radar Airport Arrival Congestion Checker",
+    "zh_oneliner": "查一百座机场的到达拥堵程度和快速通道建议，顺带看座位间距、延误赔偿与机场进城交通价格",
+    "zh_title": "FastTrack Radar 机场到达拥堵查询"
   },
   "https://www.fbvideodown.net": {
     "en_oneliner": "Save public Facebook videos and Reels as HD MP4, with no login or watermark.",

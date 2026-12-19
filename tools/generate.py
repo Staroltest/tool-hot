@@ -3886,6 +3886,11 @@ BLOCKED_DOMAINS = {
     # 是全球人力外包/劳动力解决方案公司的服务落地页，网页上没有
     # 能直接用的工具，按服务公司落地页口径封整个域名
     "layamgroup.com",
+    # 2026-12-19 11:07 CST 轮自查补封（实测确认，离线验全库 8658 条
+    # 仅命中本条，0 误伤）：playoctet.com 是每日八轮答题纯游戏，
+    # 没有能完成任务的工具功能，按游戏口径一律拦；标题门同步加
+    # daily quiz 规则（全库命中 3 条全是每日答题纯游戏）
+    "playoctet.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -9592,6 +9597,12 @@ def title_gate(*titles):
         # 拦（2026-12-18 02:37 CST 轮：Deep Cut 已进热点榜；离线验过
         # 全库 8658 条，命中 3 条全是每日答题纯游戏，0 误伤）
         if re.search(r"\bdaily\s+trivia\b", low):
+            return False, "game_title"
+        # “daily quiz”（如“Octet – a daily quiz where each of the
+        # eight rounds works differently”）：每日答题类纯游戏，按游戏
+        # 口径一律拦（2026-12-19 11:07 CST 轮：Octet 已进热点榜；
+        # 离线验过全库 8658 条，命中 3 条全是每日答题纯游戏，0 误伤）
+        if re.search(r"\bdaily\s+quiz\b", low):
             return False, "game_title"
         # “-style game”（如“SimCity-style game on real OpenStreetMap
         # cities”“Wordle-style game”“GTA-style game”）：以某游戏为
