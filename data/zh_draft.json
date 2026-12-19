@@ -16769,6 +16769,12 @@
     "zh_oneliner": "8 款免注册的理财与商业计算器，数据只在本地计算不存储",
     "zh_title": "MasterKey Tools 免费财务计算器合集"
   },
+  "https://match-lens.netlify.app": {
+    "en_oneliner": "Filter by league and competition to explore goals and comeback stats for top-league teams and spot how a side tends to turn matches around.",
+    "en_title": "MatchLens Football Analytics",
+    "zh_oneliner": "按联赛与赛事筛选，查看热门联赛球队的进球与逆转数据，适合快速摸清一支球队的比赛走势。",
+    "zh_title": "MatchLens 足球数据分析"
+  },
   "https://matchdayfeed.com": {
     "en_oneliner": "Pick your teams and subscribe once — every match of the whole season lands on your calendar and updates itself when fixtures move.",
     "en_title": "Show HN: Matchday – your team's whole season in one auto-updating calendar",

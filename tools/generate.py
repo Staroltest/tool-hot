@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 23:07 CST 轮新到探查 pass 4 条人工审补封 3 域
+    # （实测确认）：Smartest Country 为纯国家问答游戏、Elephant
+    # 为需本地运行客户端捐赠磁盘空间、Eyro 为机器人数据规格页，
+    # 均非浏览器即开即用工具；全库各仅命中本条
+    "smartestcountry.org",
+    "elephant.stavros.io",
+    "eyro.si",
     # 2026-12-19 22:37 CST 轮新到 2 条人工审补封 2 域（实测确认）：
     # Pageford Library 为虚拟社交图书馆漫游/阅读空间、OpenGame
     # 上的胰岛建造为纯游戏，均非浏览器即开即用工具；全库各仅
