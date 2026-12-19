@@ -15446,6 +15446,17 @@ def main():
         _add_sitemap(_p, today_iso)
     for _l, slug, _n in tag_counts:
         _add_sitemap("topics/" + slug + ".html", today_iso)
+    # 英文枢纽页紧跟中文枢纽页（2026-12-19 每日流量改进）：此前英文枢纽页排在
+    # 全部中文详情页之后（sitemap 第 ~3900 行），Bing 只收英文详情页、枢纽页
+    # 至今未收录；不删任何 URL，只把双语枢纽页都提到详情页之前。
+    for _p in ["en/", "en/all.html", "en/hot.html", "en/daily.html", "en/weekly.html",
+               "en/monthly.html", "en/starred.html", "en/more.html",
+               "en/changelog.html", "en/about.html", "en/terms.html",
+               "en/privacy.html", "en/topics.html", "en/daily/archive.html",
+               "en/feed.xml"]:
+        _add_sitemap(_p, today_iso)
+    for _l, slug, _n in tag_counts_en:
+        _add_sitemap("en/topics/" + slug + ".html", today_iso)
     _pub_dates = {}
     for _it in live:
         _pub_dates[_it["id"]] = _it["_pub"].astimezone(CST).date().isoformat()
@@ -15465,15 +15476,8 @@ def main():
         for _fn in sorted(os.listdir(_items_dir)):
             if _fn.endswith(".html"):
                 _add_sitemap("items/" + _fn, _pub_dates.get(_fn[:-5], today_iso))
-    # 英文树 sitemap：中文条目之后追加，顺序与中文一致；英文首页以 en/ 入站
-    for _p in ["en/", "en/all.html", "en/hot.html", "en/daily.html", "en/weekly.html",
-               "en/monthly.html", "en/starred.html", "en/more.html",
-               "en/changelog.html", "en/about.html", "en/terms.html",
-               "en/privacy.html", "en/topics.html", "en/daily/archive.html",
-               "en/feed.xml"]:
-        _add_sitemap(_p, today_iso)
-    for _l, slug, _n in tag_counts_en:
-        _add_sitemap("en/topics/" + slug + ".html", today_iso)
+    # 英文树 sitemap：枢纽页已在中文枢纽页后提前入站（见上），这里只追加
+    # 英文详情页与存档页。
     for _it_id in [_it["id"] for _it in live]:
         _add_sitemap("en/items/" + _it_id + ".html", _pub_dates.get(_it_id, today_iso))
     for _sub in ("daily", "weekly", "monthly"):
