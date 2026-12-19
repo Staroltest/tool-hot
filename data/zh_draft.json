@@ -27713,6 +27713,12 @@
     "zh_oneliner": "可灵 4.0 的在线入口：文字提示或首尾帧，生成视频片段。",
     "zh_title": "Kling 4.0：AI 视频生成"
   },
+  "https://www.100xretention.com/agentic-check": {
+    "en_oneliner": "Enter a website address to assess how ready it is for AI agents and view a readiness score in your browser",
+    "en_title": "Agentic Readiness Checker",
+    "zh_oneliner": "输入网址即可在浏览器里评估网站对 AI 智能体的友好程度，并查看就绪度评分",
+    "zh_title": "Agentic Readiness Checker 网站智能体就绪度检查"
+  },
   "https://www.1liter.club": {
     "en_oneliner": "Break down what a liter of gasoline really costs — fuel, taxes, and everything in between.",
     "en_title": "Show HN: How much does a liter of gasoline really cost?",

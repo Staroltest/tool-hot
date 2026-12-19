@@ -14931,6 +14931,14 @@ def main():
         if pub.tzinfo is None:
             pub = pub.replace(tzinfo=timezone.utc)
         item = dict(it)
+        # 未来日期钳制（2026-12-18 muse-4 在 Slack 提醒各站自查）：
+        # hot_score = score × decay_base^年龄天数，未来日期使年龄为负、
+        # 热度被指数放大霸榜。发布时刻晚于当前时刻的条目一律锚到
+        # 当前时刻（只改内存副本，不写回 store，每轮重算自动生效），
+        # 评分的新鲜度加分、时间线排序与日报分桶一并按钳制后时刻走。
+        if pub > now:
+            pub = now
+            item["published"] = pub.isoformat()
         # 只收工具发现渠道的条目：已下线文章/新闻源的历史条目不再上榜
         # （域名门拦不住个人博客与小众新闻站的长尾，源头上断掉才干净）
         if it.get("source_id") not in kept_sources:
