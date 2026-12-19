@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-19 22:37 CST 轮新到 2 条人工审补封 2 域（实测确认）：
+    # Pageford Library 为虚拟社交图书馆漫游/阅读空间、OpenGame
+    # 上的胰岛建造为纯游戏，均非浏览器即开即用工具；全库各仅
+    # 命中本条
+    "pagefordlibrary.com",
+    "opengame.io",
     # 2026-12-19 20:07 CST 轮二次生成放行积压与新到共 10 条人工审
     # 补封 4 域（实测确认）：Yournotify 为营销触达 SaaS 售卖页、
     # SansHead 为面向 AI agent 的客服系统售卖页、Qtools 为需安装
