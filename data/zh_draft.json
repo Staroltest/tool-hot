@@ -3215,6 +3215,12 @@
     "zh_oneliner": "Bluesky 背后的 ATProto 协议正在接近一个拐点，作者认为去中心化社交的下一波变化已经在路上了，值得提前关注。",
     "zh_title": "ATProto 即将迎来拐点"
   },
+  "https://btob-gogo.com/charges": {
+    "en_oneliner": "Look up ocean freight benchmarks, THC charges across 30 ports and demurrage data with no signup, for quick rate checks by forwarders and traders.",
+    "en_title": "Ocean Freight Rates and Demurrage Lookup",
+    "zh_oneliner": "免注册查询海运基准费率、30 个港口的 THC 费用与滞期费数据，方便货代和进出口商快速核价。",
+    "zh_title": "海运费率与滞期费查询"
+  },
   "https://bubblemaker.app/?ref=producthunt": {
     "en_oneliner": "Add speech bubbles, captions and comic SFX to your pages in the browser, then export PNG, SVG or PDF — free, no account needed.",
     "en_title": "Bubble Maker",
