@@ -4446,6 +4446,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 06:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Infinite Christmas Tree Zoom 为圣诞树无限缩放的纯娱乐
+    # 观赏页，无创建、编辑或导出等工具功能，只拦这一条链接
+    "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+    "https://antoinemopa.github.io/tree-2026",
     # 2026-12-20 05:07 CST 轮新到人工审补封 2 条（精确链接）：
     # The Leak Archive 为泄漏邮件/音频/视频的内容档案站、PRPL
     # 首页为编程语言文档站（工具链须安装，在线 IDE 在 /ide/

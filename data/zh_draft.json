@@ -15923,6 +15923,12 @@
     "zh_oneliner": "用 AI 角色扮演练口语：在酒店入住、面试、咖啡馆等真实情景里开口说外语，还能收到母语讲解的语法纠错。",
     "zh_title": "LingoNibble：开口说外语的情景口语教练"
   },
+  "https://linjal.app/template/spectrum": {
+    "en_oneliner": "Draw vector graphics and create animations right in your browser, starting from ready-made templates",
+    "en_title": "Linjal – Vector Drawing and Animation Editor in the Browser",
+    "zh_oneliner": "在浏览器里绘制向量图形并制作动画，打开现成模板就能上手编辑",
+    "zh_title": "Linjal 浏览器向量绘图与动画编辑器"
+  },
   "https://link.bio/?ref=producthunt": {
     "en_oneliner": "One page for your videos, shop, bookings, music and socials — build it in seconds or let AI build it for you, free to start.",
     "en_title": "Link.bio",
