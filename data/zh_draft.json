@@ -16811,6 +16811,12 @@
     "zh_oneliner": "和邻里一起打理一块菜园，种菜的同时也把社区的交情种出来了。",
     "zh_title": "Megumi Planner：一起种菜的社区花园"
   },
+  "https://meigenai.co": {
+    "en_oneliner": "Edit photos with text prompts and generate high-resolution images in your browser",
+    "en_title": "MeiGen AI Prompt Photo Editor and Image Generator",
+    "zh_oneliner": "在浏览器里用文字提示词编辑照片，并生成高分辨率图片",
+    "zh_title": "MeiGen AI 提示词修图与生图"
+  },
   "https://meisan.no": {
     "en_oneliner": "Connect your accounting system to your Google profile so every finished job automatically triggers a review request, with no manual chasing.",
     "en_title": "Show HN: Meisan – Automatic Google review requests from invoices",
