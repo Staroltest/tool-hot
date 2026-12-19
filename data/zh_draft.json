@@ -1307,6 +1307,12 @@
     "zh_oneliner": "在浏览器里给坦克写行驶与开火算法，和别人的坦克同场对战，比拼谁的算法更聪明，边玩边练编程思维。",
     "zh_title": "AlgoTank：写算法指挥坦克打赢战斗"
   },
+  "https://alifeai.ru/fast/en.html": {
+    "en_oneliner": "Turn audio and video into text and find relevant moments with AI",
+    "en_title": "AlifeAI",
+    "zh_oneliner": "把音频和视频转成文字并用 AI 定位相关片段",
+    "zh_title": "AlifeAI 音视频转文字"
+  },
   "https://allgameslive.com": {
     "en_oneliner": "Free live scores, fixtures, results and standings across 10 sports, updating all day with no sign-up needed.",
     "en_title": "All Games Live: Free Live Scores",
@@ -2207,6 +2213,12 @@
     "zh_oneliner": "意大利语的免费计算器合集，电费、汽车充电、瓷砖、油漆用量都能算，打开就用、不用注册。",
     "zh_title": "AV FREE TOOLS：意大利免费计算器合集"
   },
+  "https://avifjpeg.com": {
+    "en_oneliner": "Free AVIF to JPG converter in your browser",
+    "en_title": "Avifjpeg",
+    "zh_oneliner": "在浏览器里免费把 AVIF 转成 JPG",
+    "zh_title": "Avifjpeg 格式转换"
+  },
   "https://avva.chat": {
     "en_oneliner": "Turns your past decisions and expertise into an MCP server any AI can consult.",
     "en_title": "Show HN: Avva – Compress your expertise available to AI agent via MCP",
@@ -2926,6 +2938,12 @@
     "en_title": "BluePostr",
     "zh_oneliner": "专为公证员做的社媒排期工具，写一次就能同步发到九个平台，还能让 AI 帮你写帖、定时发布。",
     "zh_title": "BluePostr"
+  },
+  "https://blumevo.com": {
+    "en_oneliner": "Family habit tracker for kids and teens",
+    "en_title": "Blumevo",
+    "zh_oneliner": "为孩子和青少年设计的家庭习惯追踪",
+    "zh_title": "Blumevo 家庭习惯追踪"
   },
   "https://blurcast.com/tools/video-privacy-check": {
     "en_oneliner": "Blur faces and sensitive details in videos right in your browser, and scan what metadata your MP4 files carry — all processed locally.",
@@ -11429,6 +11447,12 @@
     "zh_oneliner": "在浏览器里给录屏加缩放、标注和字幕，60 秒做出可直接发布的产品演示，全程不上传文件。",
     "zh_title": "FrameGloss：浏览器录屏工作室"
   },
+  "https://framegrab.io": {
+    "en_oneliner": "Extract frames from videos",
+    "en_title": "framegrab.io Video Frame Extractor",
+    "zh_oneliner": "从视频中提取画面帧",
+    "zh_title": "framegrab.io 视频帧提取器"
+  },
   "https://framemux.com": {
     "en_oneliner": "Generate video, images and audio in one studio with multiple models to switch between — no hopping across sites.",
     "en_title": "FrameMux – multi-model AI video, image and audio studio",
@@ -14771,6 +14795,12 @@
     "zh_oneliner": "作者把 Emacs 当浏览器用，聊聊这种有点极客的工作方式到底怎么运转。",
     "zh_title": "Emacs 就是我的浏览器"
   },
+  "https://jp-digital-creator-studio.imaginativelace256.chatgpt.site/whop-fee-calculator": {
+    "en_oneliner": "Estimate net proceeds on Whop card payments",
+    "en_title": "Whop Fee Calculator",
+    "zh_oneliner": "估算 Whop 刷卡收款的净到账",
+    "zh_title": "Whop 手续费计算器"
+  },
   "https://jpegbatchlab.com": {
     "en_oneliner": "Check JPEG, PNG and WebP files in one batch and convert them to progressive or baseline JPEG.",
     "en_title": "Batch Progressive JPEG Converter",
@@ -15094,6 +15124,24 @@
     "en_title": "Show HN: Kineviz, AI powered link analysis for investigations",
     "zh_oneliner": "把人名、邮箱或电话钉在画布上，顺着关联一路追到整起案件，时间线、地图与可核查的结案图一次成型。",
     "zh_title": "Show HN：Kineviz，AI 驱动的调查线索关联分析"
+  },
+  "https://kingssecure.fr/devis": {
+    "en_oneliner": "Turn job-site photos and spoken notes into a French PDF quote",
+    "en_title": "Devis Poche",
+    "zh_oneliner": "把工地照片和语音笔记变成法语 PDF 报价单",
+    "zh_title": "Devis Poche 报价单生成"
+  },
+  "https://kingssecure.fr/pay-transparency": {
+    "en_oneliner": "Review seven gender pay gap indicators in your browser",
+    "en_title": "Pay Transparency Check by Kings Secure",
+    "zh_oneliner": "在浏览器里查看七项性别薪酬差距指标",
+    "zh_title": "Kings Secure 薪酬透明度检查"
+  },
+  "https://kingssecure.fr/registro-jornada-mexico": {
+    "en_oneliner": "Calculate weekly hours from your Mexico team schedules",
+    "en_title": "Jornada 2027 México",
+    "zh_oneliner": "按墨西哥团队排班计算每周工时",
+    "zh_title": "Jornada 2027 México 工时计算"
   },
   "https://kinlorai.com": {
     "en_oneliner": "Make AI images and videos in your browser with templates and free media tools, no app-switching needed.",
@@ -16433,6 +16481,12 @@
     "zh_oneliner": "在浏览器里画像素画、做角色动画、拼地图图块，导出直接进 Godot、Unity 或 Tiled，不用装任何东西。",
     "zh_title": "MakePixel：浏览器像素画编辑器"
   },
+  "https://makercost.apps.grok.bot": {
+    "en_oneliner": "Costing, pricing and stock tracking for handmade sellers",
+    "en_title": "MakerCost",
+    "zh_oneliner": "为手作卖家算成本、定价并跟踪库存",
+    "zh_title": "MakerCost 手作成本计算"
+  },
   "https://makeweddingseasy.com": {
     "en_oneliner": "An AI wedding studio for custom songs, videos and photos — a first-dance track, couple videos and travel wedding portraits, previewed before you export.",
     "en_title": "Make Weddings Easy",
@@ -17332,6 +17386,12 @@
     "en_title": "Monstro X",
     "zh_oneliner": "帮武术馆打理会员、积分奖励和续费留存，带游戏化玩法，在浏览器里就能用。",
     "zh_title": "Monstro X：武术馆会员管理工具"
+  },
+  "https://monthlymath.com/compare-move-dates": {
+    "en_oneliner": "Compare two move-in dates against rent, fees and payday",
+    "en_title": "MonthlyMath Compare Move-in Dates",
+    "zh_oneliner": "结合租金、费用和发薪日比较两个入住日期",
+    "zh_title": "MonthlyMath 入住日期比较"
   },
   "https://moodchurch.com": {
     "en_oneliner": "Pick a church setting in your browser to light a virtual candle, write a prayer card, or open the Bible and read a passage.",
@@ -19025,6 +19085,12 @@
     "zh_oneliner": "帮养生、理疗类工作室管理服务预约，项目、员工与空闲时间一页排开。",
     "zh_title": "Pactora：养生工作室预约管理"
   },
+  "https://pactorastro-freelancer-kit.flowingmanatee16.chatgpt.site": {
+    "en_oneliner": "Draft a freelance project scope and track change requests locally",
+    "en_title": "PactoRastro Scope Calculator",
+    "zh_oneliner": "起草自由职业项目范围并在本地跟踪变更请求",
+    "zh_title": "PactoRastro 自由职业范围计算器"
+  },
   "https://padluv.com": {
     "en_oneliner": "Play desensitization sound sessions for your pet in the browser, with volume and difficulty rising slowly as it stays calm, for thunder, fireworks, doorbells and more.",
     "en_title": "PadLuv: Gradual Sound Training to Help Pets Fear Everyday Noise Less",
@@ -19715,6 +19781,12 @@
     "zh_oneliner": "输入想法就能做出完整视频，还能在 Pictory、Claude 或 ChatGPT 里接着改。",
     "zh_title": "Pictory 视频制作"
   },
+  "https://pictotext.store": {
+    "en_oneliner": "Free private image-to-text OCR",
+    "en_title": "PicToText",
+    "zh_oneliner": "免费私密的图片 OCR 转文字",
+    "zh_title": "PicToText 图片转文字"
+  },
   "https://pictureqrcode.com": {
     "en_oneliner": "Turn a picture into a QR code, with the image itself filling the code.",
     "en_title": "Picture as a QR Code",
@@ -19846,6 +19918,12 @@
     "en_title": "Plane Deals",
     "zh_oneliner": "选好出发机场，机票一降价就发邮件提醒，每条特价都标明行李额度。",
     "zh_title": "Plane Deals"
+  },
+  "https://planfig.weedyknot9.chatgpt.site": {
+    "en_oneliner": "See the true cost of a phone deal before you sign",
+    "en_title": "PlanFig Canadian Phone Plan Calculator",
+    "zh_oneliner": "签约前算清手机套餐的真实总成本",
+    "zh_title": "PlanFig 加拿大手机套餐计算器"
   },
   "https://planmytriphere.com": {
     "en_oneliner": "Search flights and hotels in one place, see the full price including taxes and fees, and organize transport, stays, and daily plans into a complete itinerary.",
@@ -20314,6 +20392,12 @@
     "en_title": "Priceweft: Shopify Margin Checker",
     "zh_oneliner": "在浏览器里把 Shopify 目录与多份供应商 CSV 对照，标出缺成本和低毛利商品。",
     "zh_title": "Priceweft：Shopify 毛利检查"
+  },
+  "https://printableway.com": {
+    "en_oneliner": "Free monthly printable calendar PDF in your browser",
+    "en_title": "Printableway",
+    "zh_oneliner": "在浏览器里生成免费月历 PDF",
+    "zh_title": "Printableway 可打印日历"
   },
   "https://printableworld.org": {
     "en_oneliner": "Pick calendars, maps, graph paper and worksheets to print from your browser or download as PDF, with makers for calendars and word searches too.",
@@ -21329,6 +21413,12 @@
     "zh_oneliner": "在本地重定向、拦截或修改浏览器请求，调试接口不用动服务器。",
     "zh_title": "RequestOrbit：本地改浏览器请求"
   },
+  "https://resale-offers-e8439ba43a.netlify.app": {
+    "en_oneliner": "Compare resale offers and see what a live sale paid per hour",
+    "en_title": "Resale Calculator",
+    "zh_oneliner": "比较转售报价并看实时成交的时薪",
+    "zh_title": "转售报价计算器"
+  },
   "https://resicalc.com": {
     "en_oneliner": "Free electronics calculators and converters for circuits and components, ready whenever you need a quick number.",
     "en_title": "ResiCalc",
@@ -21760,6 +21850,12 @@
     "en_title": "Safe Outreach",
     "zh_oneliner": "一键查查你的 Chrome 插件会不会被 LinkedIn 发现，免得账号还没发消息就先被盯上。",
     "zh_title": "Safe Outreach：LinkedIn 插件检测查询"
+  },
+  "https://safetolaunch.dev": {
+    "en_oneliner": "Pre-launch security check for AI-built apps",
+    "en_title": "Safe to Launch",
+    "zh_oneliner": "AI 构建应用上线前的安全检查",
+    "zh_title": "Safe to Launch 上线安全检查"
   },
   "https://salars.net/survival/freedom/a-home-that-can-say-no": {
     "en_oneliner": "An essay on building a home that can say no — self-reliance, boundaries, and designing a life with real freedom.",
@@ -23105,6 +23201,12 @@
     "zh_oneliner": "给 AI 智能体配上自己的电脑、账号和预算，你只管用一句话交代任务，剩下的搭建、干活和验收都由它来。",
     "zh_title": "Solid"
   },
+  "https://sollecitofacile.uppercrust32.chatgpt.site": {
+    "en_oneliner": "Draft Italian supplier follow-ups from overdue purchase orders",
+    "en_title": "SollecitoFacile",
+    "zh_oneliner": "根据 Excel 逾期采购单起草意大利语供应商跟进信",
+    "zh_title": "SollecitoFacile 催单信起草"
+  },
   "https://soloriff.com/?ref=producthunt": {
     "en_oneliner": "Drop in your URL and the AI finds leads, demos your product and follows up to convert them — you can watch it run on the page with no signup.",
     "en_title": "SoloRiff: An AI sales agent that only writes to likely buyers",
@@ -23632,6 +23734,12 @@
     "en_title": "Steel Grating Calculator",
     "zh_oneliner": "算钢格栅每平方米与每块的重量、跨度承重和开孔率，无需注册",
     "zh_title": "钢格栅计算器"
+  },
+  "https://stego.tools": {
+    "en_oneliner": "Free browser steganography encoder and decoder",
+    "en_title": "Stego Tools",
+    "zh_oneliner": "免费浏览器隐写编码与解码",
+    "zh_title": "Stego Tools 隐写工具"
   },
   "https://stencil-maker.net": {
     "en_oneliner": "Upload a photo or sketch and AI turns it into a clean tattoo stencil you can print at true size on transfer paper.",
@@ -26422,6 +26530,12 @@
     "en_title": "Show HN: Real-time audio converter on the web",
     "zh_oneliner": "在网页上实时试听音频压缩效果的工具，改参数立刻能听到变化，文件不出本机，还支持批量导出。",
     "zh_title": "Variation：浏览器里的实时音频压缩工具"
+  },
+  "https://variationkit.neoncanal64.chatgpt.site": {
+    "en_oneliner": "Price extra construction work and request approval in 43 languages",
+    "en_title": "VariationKit",
+    "zh_oneliner": "为额外施工计价并以 43 种语言请求批准",
+    "zh_title": "VariationKit 工程变更计价"
   },
   "https://vatbnb.com": {
     "en_oneliner": "A Spanish tool for holiday-rental hosts to invoice guests with 10% VAT, prepare the quarterly Modelo 303, and deduct VAT on expenses.",
@@ -29302,6 +29416,12 @@
     "en_title": "Lunaar: describe an app, launch it today",
     "zh_oneliner": "用大白话描述想要的应用，它直接在浏览器里把应用搭出来，可接 Supabase 数据库、推送到自己的 GitHub 仓库，新账号有免费额度可先试。",
     "zh_title": "Lunaar：一句话描述生成应用"
+  },
+  "https://www.lunacrane.com/chinese-zodiac-calculator": {
+    "en_oneliner": "Find your Chinese zodiac sign by birthday",
+    "en_title": "LunaCrane Chinese Zodiac Calculator",
+    "zh_oneliner": "按生日查生肖并核对农历新年分界",
+    "zh_title": "LunaCrane 生肖计算器"
   },
   "https://www.madiroom.com/?ref=producthunt": {
     "en_oneliner": "Generate multitrack MIDI music online",

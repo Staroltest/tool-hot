@@ -4389,6 +4389,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-19 manual repair: directory / SaaS / dashboard / people-search / pure game
+    "https://annuairevoyance.org/radar",
+    "https://sopererp.com",
+    "https://getfaultline.live",
+    "https://www.findoldneighbors.com",
+    "https://usdot411.com",
+    "https://dimsumshuffle.com/en",
     # 2026-12-19 manual repair: pure car game / social platform, not tools
     "https://nergal.se",
     "https://breach.blue",
