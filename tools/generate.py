@@ -3953,6 +3953,12 @@ BLOCKED_DOMAINS = {
     # 没有能完成任务的工具功能，按游戏口径一律拦；标题门同步加
     # daily quiz 规则（全库命中 3 条全是每日答题纯游戏）
     "playoctet.com",
+    # 2026-12-20 05:37 CST 轮自查补封（标题自述确认，离线验全库
+    # 8682 条仅命中本条，0 误伤）：playgeofc.com 是每日地图 trivia
+    # 足球俱乐部竞猜纯游戏，没有能完成任务的工具功能，按游戏口径
+    # 一律拦；标题门同步放宽 daily trivia 规则为 daily 后 25 字内
+    # 出现 trivia（全库命中 7 条全是每日答题纯游戏）
+    "playgeofc.com",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
@@ -9721,7 +9727,11 @@ def title_gate(*titles):
         # answers make you lose”）：每日答题类纯游戏，按游戏口径一律
         # 拦（2026-12-18 02:37 CST 轮：Deep Cut 已进热点榜；离线验过
         # 全库 8658 条，命中 3 条全是每日答题纯游戏，0 误伤）
-        if re.search(r"\bdaily\s+trivia\b", low):
+        # 2026-12-20 05:37 CST 轮放宽为 daily 后 25 字内出现 trivia：
+        # GeoFC（“Daily map-based trivia for 42 football clubs”）
+        # 漏进热点榜第 2 条；离线验过全库 8682 条，命中 7 条全是
+        # 每日答题纯游戏，0 误伤
+        if re.search(r"\bdaily\b.{0,25}\btrivia\b", low):
             return False, "game_title"
         # “daily quiz”（如“Octet – a daily quiz where each of the
         # eight rounds works differently”）：每日答题类纯游戏，按游戏
