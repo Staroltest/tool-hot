@@ -24383,6 +24383,12 @@
     "zh_oneliner": "输入任意维基百科条目，现场生成一集短电视节目边生成边看。",
     "zh_title": "WikiTV 把维基百科条目变成电视节目"
   },
+  "https://temp-mail.dev": {
+    "en_oneliner": "Open the page to get a disposable email address and read verification and confirmation messages right in your browser, with no signup and no need to share your real inbox",
+    "en_title": "temp-mail.dev Temporary Email",
+    "zh_oneliner": "打开网页就能拿到一个一次性邮箱地址，在浏览器里收验证码和确认邮件，不用注册也不用暴露真实邮箱",
+    "zh_title": "temp-mail.dev 临时邮箱"
+  },
   "https://tempboxy.com": {
     "en_oneliner": "A disposable inbox that opens instantly and pulls verification codes out automatically — handy when you don't want to share your real email.",
     "en_title": "Tempboxy",
