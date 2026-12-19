@@ -4373,6 +4373,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-18 manual repair: Elsewhere online city = social community, not a tool (both domains)
+    "https://elsewhere.builders",
+    "https://elsewhere.atsushi1551.workers.dev",
     # 2026-12-19 07:37 CST 轮新到人工审补封 1 条（精确链接）：
     # Distribution Factory 为给 Claude Code/Codex 编程代理用的
     # 开源营销产品页，工具不在浏览器里直接用；只拦这一条链接

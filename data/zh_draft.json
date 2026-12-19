@@ -11045,6 +11045,12 @@
     "zh_oneliner": "接进你的 AI 智能体后，遇到开放问题先递上几条来自别的领域的真人真事，帮它跳出千篇一律的答案。",
     "zh_title": "Show HN：Fizzler：给 AI 智能体喂点题外灵感，别总答标准答案"
   },
+  "https://flag-maker.org": {
+    "en_oneliner": "Design a flag online and export SVG, PNG or HOI4 formats",
+    "en_title": "Flag Maker",
+    "zh_oneliner": "在线设计旗帜，导出 SVG、PNG 或 HOI4 格式",
+    "zh_title": "Flag Maker 旗帜设计器"
+  },
   "https://flagsdownload.com": {
     "en_oneliner": "Flag images for countries, regions, and organizations worldwide as SVG or PNG — grab one whenever a design needs it.",
     "en_title": "FlagsDownload",
