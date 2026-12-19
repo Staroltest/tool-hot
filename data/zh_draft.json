@@ -1751,6 +1751,12 @@
     "zh_oneliner": "在浏览器本地运行的 0.4B 决策模型，输入选项即可打分并判断是否有合适答案",
     "zh_title": "arc-decide 浏览器决策模型"
   },
+  "https://arcglass.io/review": {
+    "en_oneliner": "Enter a URL to review a website from a potential buyer’s perspective and see why visitors may feel the product is not for them",
+    "en_title": "ArcGlass: Free Website Review Through a Buyer’s Eyes",
+    "zh_oneliner": "输入网址即可从潜在买家的角度审查网站，看看访客为什么觉得产品不适合自己",
+    "zh_title": "ArcGlass：以买家视角免费审查你的网站"
+  },
   "https://archive.org/details/manual_20260914": {
     "en_oneliner": "An old manual preserved on Internet Archive, documenting a multitasking operating system for Atari ST computers — a treat for retro computing fans.",
     "en_title": "A Multitasking Universal Operating System for Atari ST Computers",
