@@ -27533,6 +27533,12 @@
     "zh_oneliner": "汇总美国各州按 WARN 法案提交的裁员预警通知，看看哪些公司最近提交了大规模裁员计划。",
     "zh_title": "Warn the Canary：追踪美国各州 WARN 法案裁员预警"
   },
+  "https://warpdesk.app/console": {
+    "en_oneliner": "Stream and play your own PlayStation and Xbox games remotely in the browser, with no client to install",
+    "en_title": "WarpDesk Browser Remote Gaming Tool",
+    "zh_oneliner": "在浏览器里远程串流游玩自己的 PlayStation 与 Xbox 游戏，无需安装客户端",
+    "zh_title": "WarpDesk 浏览器远程游戏串流工具"
+  },
   "https://warsaw.hapstown.com/en/map/explore": {
     "en_oneliner": "A 3D map of Warsaw rendered in the browser from Poland's free LoD2 building data — zoom and explore the whole city.",
     "en_title": "Warsaw in 3D in the Browser",
@@ -28384,6 +28390,12 @@
     "en_title": "Aure AI",
     "zh_oneliner": "想法说得含糊也没关系，它帮你把零散念头整理成结构清晰的 AI 提示词，提问一次到位。",
     "zh_title": "Aure AI：把粗糙想法打磨成清晰提示词"
+  },
+  "https://www.aurumapp.org/payday-calculator": {
+    "en_oneliner": "Check whether your balance will last until the next payday based on income and spending, so you can adjust your budget early",
+    "en_title": "Aurum Payday Budget Calculator",
+    "zh_oneliner": "按收入与支出测算余额能否撑到下一个发薪日，帮你提前调整预算",
+    "zh_title": "Aurum 发薪日预算计算器"
   },
   "https://www.autostrum.com": {
     "en_oneliner": "Turns guitar tabs into a tempo-adjustable play-along so you can practice at your own pace until it clicks.",
