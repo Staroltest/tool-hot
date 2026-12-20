@@ -16019,6 +16019,12 @@
     "zh_oneliner": "粘贴音视频链接或上传录音，就能得到可复制下载的文字稿，支持 50 多种语言转写，还能顺手翻译成别的语言。",
     "zh_title": "LinkToText：链接或录音一键转文字"
   },
+  "https://lipreading.app": {
+    "en_oneliner": "Decode what lips are saying in muted video without uploading the full file, handy for recovering dialogue clues from silent clips.",
+    "en_title": "LipReading.app: Decode Lips in Muted Video",
+    "zh_oneliner": "解读静音视频里人物的唇语内容，无需把整个视频文件上传，适合给无声片段补上台词线索。",
+    "zh_title": "LipReading.app 静音视频唇语解读"
+  },
   "https://liquid.shelia.me": {
     "en_oneliner": "A WebGPU recreation of the iOS 27 liquid-glass interface that runs entirely in your browser — open it and play, nothing to install.",
     "en_title": "iOS 27 on the Web",
@@ -25654,6 +25660,12 @@
     "en_title": "Atik Tools — Free Online Calculators",
     "zh_oneliner": "免费在线计算器合集，每个公式都配了通俗易懂的说明，不用注册。",
     "zh_title": "Atik Tools 免费在线计算器"
+  },
+  "https://tools.spbasic.com/lip-sync-studio": {
+    "en_oneliner": "Make cartoon avatars lip-sync to audio right in the browser, with no AI model and no file upload, generating the animation locally.",
+    "en_title": "Lip-sync Studio: Cartoon Avatar Lip-Sync in the Browser",
+    "zh_oneliner": "在浏览器里让卡通头像跟着音频对口型，不用 AI 模型也不用上传文件，本地就能生成动画效果。",
+    "zh_title": "Lip-sync Studio 卡通头像口型同步工具"
   },
   "https://tools.stellartechlabs.xyz": {
     "en_oneliner": "Compresses images to the exact size you want right in the browser — nothing is uploaded, just download the result.",
