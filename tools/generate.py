@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 06:07 CST 轮新到 2 条人工审补封 2 域（实测确认）：
+    # AI Understanding /agents 为一键命令安装的 AI 代理技能页、
+    # HN Readings 为 Hacker News 提及书籍的内容目录，均非
+    # 浏览器即开即用工具；全库各仅命中本条
+    "aiunderstanding.org",
+    "hn-readings.pages.dev",
     # 2026-12-21 03:07 CST 轮新到 2 条人工审补封 1 域（实测确认）：
     # Piano Jazz 为广播节目集归档检索收听站，属内容目录，
     # 非浏览器即开即用工具；全库仅命中本条

@@ -5,8 +5,8 @@
  "date": "December 21, 2026",
  "date_iso": "2026-12-21",
  "issue": 6,
- "generated_at": "2026-12-20T17:29:17.402675+00:00",
- "summary": "870 items collected in the past 7 days, 10 picks (AI Tools 4, Open Source Tools 4, Design Tools 2). Headline: Medical Bill Plain-English Explainer.",
+ "generated_at": "2026-12-20T22:11:14.695216+00:00",
+ "summary": "868 items collected in the past 7 days, 10 picks (AI Tools 4, Open Source Tools 4, Design Tools 2). Headline: Medical Bill Plain-English Explainer.",
  "items": [
   {
    "id": "0b6d07336d1636f41eb2e1afc1e28bbfd6e3b215",
@@ -28,34 +28,34 @@
    "score": 85,
    "reason": "Covers Tools and AI · Published within 24 hours",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 71.4,
-   "prev_rank": 15,
-   "prev_hot_score": 71.6
+   "trend": "up",
+   "hot_score": 68.3,
+   "prev_rank": 18,
+   "prev_hot_score": 68.3
   },
   {
-   "id": "3eaf2c7d6d0599006e27f38e530de5ee32daded6",
-   "title": "NanoCorp",
-   "link": "https://www.nanocorp.so/?ref=producthunt",
-   "source": "Product Hunt",
-   "source_id": "producthunt",
-   "published": "2026-12-17T18:31:26+00:00",
-   "en_title": "NanoCorp AI Online Business Builder",
-   "en_oneliner": "Describe your business idea and let AI agents build, launch and run your online business from the browser.",
+   "id": "de701e275e06293d62b437cf0d01cc3d121bce3a",
+   "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+   "link": "https://motionscript.dev",
+   "source": "Hacker News Show",
+   "source_id": "hn-show",
+   "published": "2026-12-20T19:30:58+00:00",
+   "en_title": "Motionscript Open-Source Motion Graphics Editor",
+   "en_oneliner": "An open-source editor for making motion graphics in the browser, where people and AI agents can arrange animations and export finished work.",
    "category": "ai",
    "category_label": "AI Tools",
-   "tier": "T1",
+   "tier": "T2",
    "tags": [
     "AI",
-    "Launch"
+    "Open Source"
    ],
-   "score": 80,
-   "reason": "Official source · Covers AI and Launch",
-   "is_new": false,
+   "score": 85,
+   "reason": "Covers AI and Open Source · Published within 6 hours",
+   "is_new": true,
    "trend": "same",
-   "hot_score": 41.4,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "hot_score": 82.9,
+   "prev_rank": 2,
+   "prev_hot_score": 83.0
   },
   {
    "id": "ecb960bbecb029d33bb6934e758f3bf4403d69de",
@@ -77,7 +77,7 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.1,
+   "hot_score": 65.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -101,79 +101,7 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 67.5,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "924a9831d916af4b2d04cc736d23525625c3180a",
-   "title": "USCIS Case Tracker",
-   "link": "https://uscistracking.com",
-   "source": "Ignlab",
-   "source_id": "ignlab",
-   "published": "2026-12-19T21:23:16+00:00",
-   "en_title": "USCIS Case Tracker status decoder",
-   "en_oneliner": "Decode your USCIS case status and wait time, free and private",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T2",
-   "tags": [
-    "AI",
-    "Free"
-   ],
-   "score": 80,
-   "reason": "Covers AI and Free · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 66.4,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "d9366516bb20da2e43a798297ec95c3d1f7163b3",
-   "title": "Hilal 360",
-   "link": "https://hilal360.pages.dev",
-   "source": "Ignlab",
-   "source_id": "ignlab",
-   "published": "2026-12-19T21:15:10+00:00",
-   "en_title": "Hilal 360 Quran and prayer times",
-   "en_oneliner": "A free multilingual web app for Quran reading, prayer times, and daily remembrance",
-   "category": "ai",
-   "category_label": "AI Tools",
-   "tier": "T2",
-   "tags": [
-    "AI",
-    "Free"
-   ],
-   "score": 80,
-   "reason": "Covers AI and Free · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 66.3,
-   "prev_rank": null,
-   "prev_hot_score": null
-  },
-  {
-   "id": "ca22ff7e6544c17923b86c9d09bf5b6690292c59",
-   "title": "Salt Print Label Tools",
-   "link": "https://tools.saltprint.studio",
-   "source": "Ignlab",
-   "source_id": "ignlab",
-   "published": "2026-12-19T21:00:27+00:00",
-   "en_title": "Salt Print Label Tools",
-   "en_oneliner": "Free coffee bag and GS1 carton label builders that run in the browser",
-   "category": "design",
-   "category_label": "Design Tools",
-   "tier": "T2",
-   "tags": [
-    "Tools",
-    "Free"
-   ],
-   "score": 80,
-   "reason": "Covers Tools and Free · Published within 24 hours",
-   "is_new": false,
-   "trend": "same",
-   "hot_score": 66.1,
+   "hot_score": 64.6,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -196,10 +124,10 @@
    "score": 80,
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 74.7,
-   "prev_rank": 4,
-   "prev_hot_score": 74.9
+   "trend": "up",
+   "hot_score": 71.5,
+   "prev_rank": 7,
+   "prev_hot_score": 71.5
   },
   {
    "id": "3cf25329c961aac08bbee14e22f8913e361fa782",
@@ -220,10 +148,10 @@
    "score": 80,
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 74.6,
-   "prev_rank": 5,
-   "prev_hot_score": 74.8
+   "trend": "up",
+   "hot_score": 71.4,
+   "prev_rank": 8,
+   "prev_hot_score": 71.4
   },
   {
    "id": "a53e8dc069ebcc923a9d258fa7ae212f613ab78a",
@@ -244,10 +172,82 @@
    "score": 80,
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
-   "trend": "same",
-   "hot_score": 74.5,
-   "prev_rank": 6,
-   "prev_hot_score": 74.7
+   "trend": "up",
+   "hot_score": 71.4,
+   "prev_rank": 9,
+   "prev_hot_score": 71.4
+  },
+  {
+   "id": "cc8cc2b31cbab970a5cabf2d219c6775cf6993d3",
+   "title": "PixBori",
+   "link": "https://pixbori.com/en",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-20T08:48:46+00:00",
+   "en_title": "PixBori PDF, Image, and Video Tools",
+   "en_oneliner": "Free PDF conversion, image compression, and video tools including JPG to PDF and image resizing, with no sign-up.",
+   "category": "design",
+   "category_label": "Design Tools",
+   "tier": "T2",
+   "tags": [
+    "Tools",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers Tools and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 70.6,
+   "prev_rank": 12,
+   "prev_hot_score": 70.7
+  },
+  {
+   "id": "f7274b3f18457bb58cdd3ccd13deace5a0a725a9",
+   "title": "Wavy Bali eSIM Data Calculator",
+   "link": "https://wavybali.com/tools/bali-esim-data-calculator",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-20T08:44:53+00:00",
+   "en_title": "Wavy Bali eSIM Data Calculator",
+   "en_oneliner": "Estimate how much data you need per day and for a whole Bali trip, and compare fixed and daily eSIM prices.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "Data"
+   ],
+   "score": 80,
+   "reason": "Covers AI and Data · Published within 24 hours",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 70.6,
+   "prev_rank": 13,
+   "prev_hot_score": 70.6
+  },
+  {
+   "id": "8d3e3daab9a39714b838aa007f206b945eb282fc",
+   "title": "AI Summarizer",
+   "link": "https://aisummarizer.net",
+   "source": "Ignlab",
+   "source_id": "ignlab",
+   "published": "2026-12-20T08:25:29+00:00",
+   "en_title": "AI Summarizer Text Summary Tool",
+   "en_oneliner": "Paste English text and get a shorter summary instantly for free with no sign-up and nothing leaving your browser, with a paid cloud option.",
+   "category": "ai",
+   "category_label": "AI Tools",
+   "tier": "T2",
+   "tags": [
+    "AI",
+    "Free"
+   ],
+   "score": 80,
+   "reason": "Covers AI and Free · Published within 24 hours",
+   "is_new": false,
+   "trend": "up",
+   "hot_score": 70.4,
+   "prev_rank": 14,
+   "prev_hot_score": 70.4
   }
  ]
 }
