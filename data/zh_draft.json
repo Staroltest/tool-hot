@@ -3893,6 +3893,12 @@
     "zh_oneliner": "用文字描述想要的图标，AI 按不同风格生成并转成矢量图，缺哪个图标补哪个，还能分享给别人用。",
     "zh_title": "Chameleon Icons：AI 图标生成器"
   },
+  "https://changegate.us.ci": {
+    "en_oneliner": "Lets contractors send extra-work change orders to a client's phone for one-tap approval with a record, cutting disputes over verbal agreements",
+    "en_title": "ChangeGate Mobile Change-Order Approvals for Contractors",
+    "zh_oneliner": "让承包商把额外工程变更单发到客户手机上，客户点一下即可批准并留痕，减少口头约定带来的纠纷",
+    "zh_title": "ChangeGate 承包商变更单手机审批"
+  },
   "https://changetextinimage.org": {
     "en_oneliner": "Upload an image, box the words to change and type the replacement — AI matches the original font, color and style, so the edit looks like it was always there.",
     "en_title": "Change Text in Image",

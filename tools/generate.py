@@ -4518,6 +4518,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 06:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Billet 为 macOS/Windows/Linux 三平台桌面应用下载页；
+    # Barry 为条码解码库静态落地页，无浏览器内交互演示，
+    # 均非浏览器即开即用工具，只拦这两条链接
+    "https://mktwsk.com/billet",
+    "https://mktwsk.com/billet/",
+    "https://s1artie.github.io/barry",
+    "https://s1artie.github.io/barry/",
     # 2026-12-21 05:07 CST 轮新到人工审补封 3 条（精确链接）：
     # SF Rush 2049 为多人在线纯游戏、Tendling 为 AI 聊天电子宠物、
     # Two browser games 为两款儿童浏览器纯游戏，均无工具属性，
