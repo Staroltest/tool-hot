@@ -4512,6 +4512,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 05:07 CST 轮新到人工审补封 3 条（精确链接）：
+    # SF Rush 2049 为多人在线纯游戏、Tendling 为 AI 聊天电子宠物、
+    # Two browser games 为两款儿童浏览器纯游戏，均无工具属性，
+    # 只拦这三条链接，不封 gross.is / claude.ai 整个域名
+    "https://rush.gross.is",
+    "https://rush.gross.is/",
+    "https://tendling.pet",
+    "https://tendling.pet/",
+    "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi",
+    "https://claude.ai/artifact/DHLucgDb1KKTTTkHSwoYLi/",
     # 2026-12-21 04:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Aleph 页面无浏览器内编辑信号、带下载路径，为大纲应用
     # 下载落地页，非浏览器即开即用工具，只拦这一条链接，

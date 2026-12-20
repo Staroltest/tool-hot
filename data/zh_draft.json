@@ -23555,6 +23555,12 @@
     "zh_oneliner": "把 SketchUp 的 SKP 模型转成自包含的 GLB 文件，方便网页预览。",
     "zh_title": "SKPConvert 模型转换"
   },
+  "https://skydip.app": {
+    "en_oneliner": "Watch the fare on a flight you already booked and spot price drops worth rebooking for",
+    "en_title": "Sky Dip – Booked Flight Fare Watch",
+    "zh_oneliner": "盯住已预订航班的票价变化，降价时及时发现值得改签或重订的机会",
+    "zh_title": "Sky Dip 已订航班票价监控"
+  },
   "https://skyofsound.com": {
     "en_oneliner": "A zoomable star map of 6,291 music genres — nearby genres sound alike, so you can wander the map and stumble into new sounds.",
     "en_title": "Show HN: Skyofsound – A star map of 6,291 music genres",
