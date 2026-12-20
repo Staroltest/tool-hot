@@ -174,6 +174,29 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-20 16:07 CST 轮四轮生成新到 2 条人工审补封 1 域：
+    # AIMiracle 为面向 AI 代理的 MCP 愿望墙与点对点支付服务，
+    # 非浏览器即开即用工具；全库仅命中本条
+    "aimiracle.lushha21.workers.dev",
+    # 2026-12-20 16:07 CST 轮三轮生成积压释放 31 条人工审补封
+    # 7 域：Excel 模板下载售卖、薪资指南内容站、Lovable 产品
+    # 线索目录、泰国营地活动目录、爱达荷商家目录、每日拼图
+    # 纯游戏、浏览器建城纯游戏，均非浏览器即开即用工具
+    "excelworkstable.com",
+    "salarysouq.com",
+    "vibecodedindex.com",
+    "dekport.com",
+    "idahocards.com",
+    "mergesaw.com",
+    "smallopolis.com",
+    # 2026-12-20 16:07 CST 轮二轮生成新到 6 条人工审补封 1 域：
+    # Tarry 需在自有 PC 上本地运行 AI 助手，属自托管/本地安装，
+    # 非浏览器即开即用工具；全库仅命中本条
+    "tarry.here",
+    # 2026-12-20 16:07 CST 轮新到 5 条人工审补封 1 域：Hue 为面向
+    # AI 代理的模拟环境 API/MCP/SDK 平台，无自助注册、需预约演示，
+    # 非浏览器即开即用工具；全库仅命中本条
+    "hue.run",
     # 2026-12-20 15:07 CST 轮新到 3 条人工审补封 1 域（浏览器实测
     # 确认）：Perch 为 iPhone/Mac 阅读应用的下载落地页，网页只有
     # 样本文本演示、不能粘贴或上传自有内容朗读，非浏览器即开
@@ -4477,6 +4500,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 16:07 CST 轮三轮生成积压释放人工审补封 2 条
+    # （精确链接）：PlaySync 规划器为付费下载、Perler 图案页为
+    # 可打印图案目录，均非浏览器即开即用工具，只拦这两条链接
+    "https://playsync.club/products/playsync-court-night-planner",
+    "https://perlerbeads.pics/patterns",
+    # 2026-12-20 16:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # 物理小人抛掷与 Torus Puzzle 均为纯游戏/玩具，无工具属性，
+    # 只拦这两条链接
+    "https://mapuchu.com",
+    "https://pj-corridor.net/side-six/torus.html?type=Colors",
+    "https://pj-corridor.net/side-six/torus.html",
     # 2026-12-20 15:37 CST 轮新到人工审补封 2 条（精确链接）：
     # Money Starter Workbook 为需下载的 Excel 工作簿、XI League
     # 为梦幻足球纯游戏，均非浏览器工具，只拦这两条链接
