@@ -9767,6 +9767,12 @@
     "zh_oneliner": "在浏览器里写 SQL、浏览数据库并直接做数据分析，查询和图表不用在多个工具之间来回切换。",
     "zh_title": "Dotplane：内置数据分析的 SQL 编辑器"
   },
+  "https://douwe.com/projects/llm_mapping": {
+    "en_oneliner": "Eight LLMs judge land versus ocean from latitude and longitude alone, with their world maps compared side by side against the real geographic grid",
+    "en_title": "LLM Mapping: How Models Picture the World Map",
+    "zh_oneliner": "让 8 个大模型仅凭经纬度逐点判断陆地与海洋，再把它们画出的世界地图和真实地理网格并排对比",
+    "zh_title": "LLM Mapping 大模型世界地图认知对比"
+  },
   "https://dovirtualstaging.com": {
     "en_oneliner": "Virtual staging for $9 once — six photos staged and yours forever, a cheap way to make empty rooms look lived-in.",
     "en_title": "DoVirtualStaging: Virtual Staging for $9",
