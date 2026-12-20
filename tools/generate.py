@@ -4504,6 +4504,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 00:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Playing Mozart with Claude 为音乐实验随笔加音频试听，
+    # 非浏览器即开即用工具，只拦这一条链接，不封 github.io
+    "https://kennygrant.github.io/mozart/index.html",
+    "https://kennygrant.github.io/mozart/index.html/",
     # 2026-12-20 23:37 CST 轮新到人工审补封 1 条（精确链接）：
     # Diffective 为找 bug 的纯调试游戏，非浏览器即开即用工具，
     # 只拦这一条链接，不封 softdev23.com 整个域名
