@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-20 23:37 CST 轮新到 2 条人工审补封 1 域：Spellion
+    # 为找稀有词写书的纯游戏，非浏览器即开即用工具；标题门同步
+    # 加 "cozy game" 与 "debugging game" 规则，全库各仅命中本条
+    "spellion.org",
     # 2026-12-20 16:07 CST 轮四轮生成新到 2 条人工审补封 1 域：
     # AIMiracle 为面向 AI 代理的 MCP 愿望墙与点对点支付服务，
     # 非浏览器即开即用工具；全库仅命中本条
@@ -4500,6 +4504,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 23:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Diffective 为找 bug 的纯调试游戏，非浏览器即开即用工具，
+    # 只拦这一条链接，不封 softdev23.com 整个域名
+    "https://softdev23.com/diffective",
+    "https://softdev23.com/diffective/",
     # 2026-12-20 22:37 CST 轮新到人工审补封 4 条（精确链接）：
     # Kinetic 为公司资料模板演示页、Colleaf 为桌面版下载的办公
     # 套件、Baran 为本地 CLI 工具目录、Timber Peel 3D 为纯
@@ -9916,6 +9925,14 @@ def title_gate(*titles):
         # 混入热点榜第 4 名；离线验过全库 9739 条，标题含 RTS 共
         # 3 条全是纯游戏，0 误伤；链接门同步封 stormcrown.in）
         if re.search(r"\brts\b", low):
+            return False, "game_title"
+        # “debugging game”/“cozy game”（如“Spot the Bug, a Free
+        # Debugging Game”“A cozy game where you write books by
+        # finding rare words”）：纯游戏类型自述，按游戏口径一律
+        # 拦；须在豁免之前拦（2026-12-20 23:37 CST 轮：Diffective
+        # 与 Spellion 两条纯游戏混入热点榜；离线验过全库，两条
+        # 写法各仅命中本条，0 误伤）
+        if re.search(r"\b(?:debugging|cozy)\s+game\b", low):
             return False, "game_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
