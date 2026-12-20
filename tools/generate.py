@@ -4500,6 +4500,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 22:37 CST 轮新到人工审补封 4 条（精确链接）：
+    # Kinetic 为公司资料模板演示页、Colleaf 为桌面版下载的办公
+    # 套件、Baran 为本地 CLI 工具目录、Timber Peel 3D 为纯
+    # 解谜游戏，均非浏览器即开即用工具，只拦这四条链接
+    "https://kinetic-profile-web-kohl.vercel.app",
+    "https://kinetic-profile-web-kohl.vercel.app/",
+    "https://colleaf.com",
+    "https://colleaf.com/",
+    "https://aoodiakdiro0001-ops.github.io/baran-cli-tools",
+    "https://aoodiakdiro0001-ops.github.io/baran-cli-tools/",
+    "https://kiteotter.com/games/timber-peel-3d",
+    "https://kiteotter.com/games/timber-peel-3d/",
+    # 同轮 Cinaeva 经浏览器实测为互动影视与游戏内容平台，
+    # 非实用工具，只拦这一条链接
+    "https://cinaeva.xyz",
+    "https://cinaeva.xyz/",
     # 2026-12-20 16:07 CST 轮三轮生成积压释放人工审补封 2 条
     # （精确链接）：PlaySync 规划器为付费下载、Perler 图案页为
     # 可打印图案目录，均非浏览器即开即用工具，只拦这两条链接

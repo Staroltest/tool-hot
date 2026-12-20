@@ -16481,6 +16481,12 @@
     "zh_oneliner": "在 AI 设计画布上布置房间，画里的家具都是真实可买的，看中就能下单。",
     "zh_title": "Lovspark：AI 设计画布，家具能直接买"
   },
+  "https://lucagennaro.com/rls-policy-checker": {
+    "en_oneliner": "Paste your Supabase RLS policies to spot overly permissive rules, tables missing RLS, and other common mistakes, checked locally in your browser.",
+    "en_title": "Supabase RLS Policy Checker",
+    "zh_oneliner": "把 Supabase 的 RLS 策略粘贴进来，就能在浏览器本地查出过宽权限、漏开 RLS 等常见配置错误。",
+    "zh_title": "Supabase RLS 策略检查器"
+  },
   "https://lumber-jack.koenvangilst.nl": {
     "en_oneliner": "Play as an engineer who lost his job to AI and chop wood in the browser — a small game about being replaced.",
     "en_title": "Show HN: Lumberjack – a browser game about an engineer who lost his job to AI",
