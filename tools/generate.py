@@ -3975,6 +3975,24 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-20 15:37 CST 轮新到人工审补封 4 域：Serve and Pour
+    # 为餐饮招聘与人才目录、LundProxy 为住宅代理服务、VeriCore
+    # 与 Delynith x402 为纯 API/MCP 平台，均非点开直接用的
+    # 浏览器工具，整域拦
+    "serveandpour.com",
+    "www.serveandpour.com",
+    "lundproxy.com",
+    "www.lundproxy.com",
+    "vericoreapi.com",
+    "www.vericoreapi.com",
+    "x402.delynith.com",
+    # 同轮二轮生成新到人工审补封 2 域：Conlavo 为自由职业
+    # 交易市场、ZeroEquity 为补助与云额度目录，均非浏览器
+    # 工具，整域拦
+    "conlavo.com",
+    "www.conlavo.com",
+    "zeroequity.fund",
+    "www.zeroequity.fund",
     # 2026-12-16 13:37 CST 轮人工审补封：All UGC Creators
     # （allugccreators.com）是 UGC 创作者/机构目录与雇佣市场页，
     # 点开是浏览筛选名单、不是能直接用的工具，按“不收目录页”整域拦
@@ -4459,6 +4477,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 15:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Money Starter Workbook 为需下载的 Excel 工作簿、XI League
+    # 为梦幻足球纯游戏，均非浏览器工具，只拦这两条链接
+    "https://money-01a28d.campzilo.com/money-starter-workbook.html",
+    "https://xileague.com/football/premier-league-fantasy",
+    "https://xileague.com/football/premier-league-fantasy/",
+    # 同轮二轮生成新到人工审补封 1 条（精确链接）：DevPossible
+    # 产品页为需下载安装的软件目录，只拦这一条链接
+    "https://devpossible.com/products",
+    "https://devpossible.com/products/",
     # 2026-12-20 12:07 CST 轮新到人工审补封 1 条（精确链接）：
     # DeckLab 为 roguelike 卡牌对战纯游戏（脚本信号以对战、敌人、
     # 回合为主，无编辑或模拟工具功能），只拦这一条链接
