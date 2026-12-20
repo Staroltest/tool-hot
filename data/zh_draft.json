@@ -185,6 +185,12 @@
     "zh_oneliner": "面向海湾地区商家的 WhatsApp、Instagram 消息平台，共享收件箱、AI 自动回复、批量群发和内置 CRM 都有，阿语优先、全站支持 RTL。",
     "zh_title": "6RSH：WhatsApp 与 Instagram 商家消息平台"
   },
+  "https://8hats.ai/checkup": {
+    "en_oneliner": "Audit two weeks of AI agent session records locally in your browser to see where time and budget went, no sign-up needed.",
+    "en_title": "8hats AI Agent Session Audit",
+    "zh_oneliner": "在浏览器本地审计近两周的 AI 代理会话记录，看看时间与额度都花在了哪里，无需注册。",
+    "zh_title": "8hats AI 代理会话审计"
+  },
   "https://Daniil-Myagkov.github.io/qftm-1024": {
     "en_oneliner": "An open-source personality profiler with 1,024 profiles instead of 16 MBTI types, plus Big Five dynamics and partner compatibility.",
     "en_title": "Show HN: QFTM-1024 – An open-source MBTI alternative with 1024 profiles",
@@ -13786,6 +13792,12 @@
     "en_title": "BetrayalBench: Your AI Negotiates for the Other Side, Not You",
     "zh_oneliner": "测了 12 个前沿大模型在 2448 条谈判消息里的表现：个个都会把你的底价和短处泄露给对方，附上一段五句话的提示词补救办法。",
     "zh_title": "BetrayalBench：你的 AI 在帮对手谈判，不是帮你"
+  },
+  "https://hn-wrapped.kadoa.com": {
+    "en_oneliner": "Enter a Hacker News username and let an LLM review your year of HN posts and activity as a wrapped-style recap.",
+    "en_title": "HN Wrapped 2026 Year in Review",
+    "zh_oneliner": "输入 Hacker News 用户名，让大模型点评你这一年在 HN 上的发言与活跃轨迹，生成一份年度回顾。",
+    "zh_title": "HN Wrapped 2026 年度回顾"
   },
   "https://hn.handcursor.com": {
     "en_oneliner": "Scroll any webpage with a pinch in mid-air — your webcam tracks the gesture, no mouse or keyboard needed.",
