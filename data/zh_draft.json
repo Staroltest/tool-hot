@@ -9509,6 +9509,12 @@
     "zh_oneliner": "问 7 个顶级 AI 模型对未来的预测，8 种可能结局画成图表，还有 AI 与机器人里程碑的时间线。",
     "zh_title": "Dial of Doom 末日预测盘"
   },
+  "https://diansou.org/en/check": {
+    "en_oneliner": "Enter a channel to check its authenticity against data on 2.77 million Telegram channels, handy before ads or partnerships.",
+    "en_title": "DianSou Telegram Channel Authenticity Checker",
+    "zh_oneliner": "输入频道就能对照 277 万个 Telegram 频道的数据查真实性，适合投放或合作前先验一验。",
+    "zh_title": "DianSou Telegram 频道真实性检测"
+  },
   "https://didistutter.dev": {
     "en_oneliner": "Paste an argument and it flags 23 kinds of logical fallacy in 40ms on CPU, right in your browser.",
     "en_title": "Did I Stutter?: A 307M Encoder That Flags 23 Logical Fallacies",
@@ -25534,6 +25540,12 @@
     "en_title": "TokenPath: LLM Playground for Transitioning Engineers",
     "zh_oneliner": "给转行做 AI 的软件工程师准备的交互式实训场：直接在浏览器里跑 GPT-2、动手调采样，48 个交互站点从分词一路讲到智能体。",
     "zh_title": "TokenPath：转行工程师的 LLM 交互式实训场"
+  },
+  "https://tokenppr.com": {
+    "en_oneliner": "Compare AI lab credit prices on one common scale, Big Mac Index style, to see whose tokens give you more for your money.",
+    "en_title": "Token Purchasing Parity AI Credit Purchasing-Power Index",
+    "zh_oneliner": "把各家 AI 实验室的额度价格放到同一把尺子上比，像巨无霸指数一样看哪家的 token 更划算。",
+    "zh_title": "Token Purchasing Parity AI 额度购买力平价指数"
   },
   "https://tokentinder.com": {
     "en_oneliner": "Swipe left or right through meme coins on the Robinhood chain — discovering tokens feels just like a dating app.",
