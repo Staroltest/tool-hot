@@ -13057,8 +13057,9 @@ def page_open(site, active, title, description, prefix="", base="", canonical=""
               extra_head="", lang="zh", rel_path=None):
     """rel_path：本页在语言树内的相对路径（'' 为树首页）；传了才挂三件套 hreflang
     与语言切换/自动跳转（geo-audit 等无对应页的页面不传，走旧的两件套）。
-    canonical 默认值保持旧行为：中文页无 canonical 参数时指向站根（all.html 的
-    旧 canonical 仍指向站根，不在此次改动里修）；英文页默认指向 en/ 树内同路径。"""
+    canonical 默认值保持旧行为：中文页无 canonical 参数时指向站根（枢纽页都应
+    显式传自指 canonical，all.html 已于 2026-12-20 补上）；英文页默认指向
+    en/ 树内同路径。"""
     site_url = site.get("url", "")
     if canonical:
         canon = canonical
@@ -13544,7 +13545,13 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
                       '每条都实测过能在浏览器里直接用，不收文章、新闻和需要下载安装的工具。'
                       '可用上方分类筛选，也可以按<a href="topics.html">主题浏览</a>，或直接看'
                       '<a href="hot.html">热点榜</a>。</p>')
-    return (page_open(site, "all", title, description, lang=lang, rel_path="all.html")
+    # canonical 必须自指 all.html：此前中文版走 page_open 默认值指向站根，
+    # 等于告诉搜索引擎本页是首页副本、不要单独收录（2026-12-20 流量轮修复）；
+    # 同时补 ItemList（最新 10 条），与首页/热点榜/日报口径一致。
+    site_url = site.get("url", "")
+    return (page_open(site, "all", title, description, lang=lang, rel_path="all.html",
+                      canonical=site_url + ("/en/all.html" if lang == "en" else "/all.html"),
+                      ld_items=pool)
             + f'<div class="m-title">{_L(lang, "全部动态", "All Items")}</div>'
             + f'<h1>{_L(lang, "全部动态", "All Items")}</h1>'
             + f'<p class="lede">{lede}</p>'
@@ -14039,9 +14046,16 @@ def render_topics_index(site, tag_counts, lang="zh"):
                       '——AI、开发、设计、效率、数据、开源等方向，进榜前都实测过能在浏览器'
                       '里直接用，不收文章和需要下载安装的工具。不知道从哪看起，先看'
                       '<a href="hot.html">热点榜</a>或<a href="daily.html">今日日报</a>。</p>')
+    # ItemList 列全部主题页（2026-12-20 流量轮补，与其他枢纽页口径一致）
+    topics_ld = {"@context": "https://schema.org", "@type": "ItemList",
+                 "itemListElement": [
+                     {"@type": "ListItem", "position": i + 1, "name": label,
+                      "url": site_url + ("/en/topics/" if lang == "en" else "/topics/")
+                      + slug + ".html"}
+                     for i, (label, slug, _n) in enumerate(tag_counts)]}
     return (page_open(site, "topics", title, description, prefix="index.html",
                       canonical=site_url + ("/en/topics.html" if lang == "en" else "/topics.html"),
-                      lang=lang, rel_path="topics.html")
+                      lang=lang, rel_path="topics.html", ld_blocks=[topics_ld])
             + f'<div class="m-title">{_L(lang, "主题", "Topics")}</div>'
             + f'<h1>{_L(lang, "主题", "Topics")}</h1>'
             + f'<p class="lede">{_L(lang, "按标签浏览：点一个标签，看它下面最近 30 天的动态。", "Browse by tag: pick one to see its items from the past 30 days.")}</p>'
