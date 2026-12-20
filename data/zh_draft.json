@@ -9959,6 +9959,12 @@
     "zh_oneliner": "设好截止时间、调好样式，就能得到一块在任何邮箱里都准确倒计时的图片，把托管链接粘进邮件工具即可，不用写代码。",
     "zh_title": "邮件倒计时生成器：给促销邮件加一块会走的时钟"
   },
+  "https://dyz.io/en/singularity": {
+    "en_oneliner": "A dashboard tracking how close the AI singularity may be with a two-track index focused on key CES bottlenecks.",
+    "en_title": "AI Singularity Dashboard: A Two-Track CES Bottleneck Index",
+    "zh_oneliner": "用双轨指数追踪 AI 奇点临近程度的看板，聚焦 CES 视角下的关键瓶颈变化。",
+    "zh_title": "AI Singularity Dashboard 奇点瓶颈指数看板"
+  },
   "https://earthchasers.com": {
     "en_oneliner": "A geography game that has you guess a real place from a 3D aerial view, with daily hunts and city, landmark, and wonder modes to play in the browser.",
     "en_title": "Show HN: EarthChasers – guess a real place from a 3D aerial view",
@@ -32116,6 +32122,12 @@
     "en_title": "The AI-Box Experiment (2002)",
     "zh_oneliner": "Yudkowsky 在 2002 年做的 AI 盒子实验，探讨被关在盒子里的人工智能能否说服看守放它出来。",
     "zh_title": "AI 盒子实验（2002）"
+  },
+  "https://www.z5code.com": {
+    "en_oneliner": "A collection of UI components and page templates for front-end developers to browse, filter and reuse ready-made interface code online.",
+    "en_title": "Z5 CODE UI Components and Templates for Front-End Developers",
+    "zh_oneliner": "给前端开发者准备的 UI 组件和页面模板集合，可以在线浏览、筛选并直接取用现成界面代码。",
+    "zh_title": "Z5 CODE 前端 UI 组件与模板库"
   },
   "https://www.zeniscan.net/?ref=producthunt": {
     "en_oneliner": "Scan a website for accessibility risks and AI-agent readiness in five minutes.",

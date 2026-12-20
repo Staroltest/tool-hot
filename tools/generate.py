@@ -4454,6 +4454,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-20 12:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # DeckLab 为 roguelike 卡牌对战纯游戏（脚本信号以对战、敌人、
+    # 回合为主，无编辑或模拟工具功能），只拦这一条链接
+    "https://decklab-2vs2.onrender.com",
+    "https://decklab-2vs2.onrender.com/",
     # 2026-12-20 06:37 CST 轮新到人工审补封 1 条（精确链接）：
     # Infinite Christmas Tree Zoom 为圣诞树无限缩放的纯娱乐
     # 观赏页，无创建、编辑或导出等工具功能，只拦这一条链接
