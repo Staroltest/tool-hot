@@ -5171,6 +5171,12 @@
     "zh_oneliner": "在浏览器里把视频压到指定大小，比如正好 8MB，方便上传分享。",
     "zh_title": "CutUtils 视频压缩"
   },
+  "https://cvburst.com": {
+    "en_oneliner": "Fill in your experience, format it and export a CV right in the browser with no sign-up, handy when you need a clean resume fast.",
+    "en_title": "CVBurst Free CV Builder",
+    "zh_oneliner": "不用注册就能在浏览器里填写经历、排版并导出简历，适合快速赶出一份干净的求职简历。",
+    "zh_title": "CVBurst 免费简历生成器"
+  },
   "https://cvobjective.com": {
     "en_oneliner": "Build and edit a targeted resume, compare it with a job description, and draft a matching cover letter in one workspace.",
     "en_title": "CV Objective",
