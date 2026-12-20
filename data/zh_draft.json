@@ -17873,6 +17873,12 @@
     "zh_oneliner": "粘贴产品网址，AI 用真实界面截图和品牌配色生成演示视频或广告片，免费版可在浏览器里预览带水印的 10 秒成片。",
     "zh_title": "Motionflare：粘贴网址就能生成产品宣传视频"
   },
+  "https://motionscript.dev": {
+    "en_oneliner": "An open-source editor for making motion graphics in the browser, where people and AI agents can arrange animations and export finished work.",
+    "en_title": "Motionscript Open-Source Motion Graphics Editor",
+    "zh_oneliner": "在浏览器里制作动态图形的开源编辑器，人和 AI 代理都能用它编排动画并导出成品。",
+    "zh_title": "Motionscript 开源动态图形编辑器"
+  },
   "https://motionuikit.io": {
     "en_oneliner": "Ready-made animated components, sections, backgrounds and templates you can copy, install via CLI, or recreate from AI website prompts.",
     "en_title": "MotionUIKit: animated React components and page sections",
@@ -27628,6 +27634,12 @@
     "en_title": "Words per Microraptor – mandatory typing training",
     "zh_oneliner": "直接在浏览器里练打字的训练工具，按下 F 和 J 即可开始强制打字练习。",
     "zh_title": "Words per Microraptor：强制打字训练"
+  },
+  "https://virtua.city/united-states/san-francisco": {
+    "en_oneliner": "Roam San Francisco in 3D in your browser, search for places and view the city layout from different angles.",
+    "en_title": "Virtua City: Explore San Francisco in 3D",
+    "zh_oneliner": "在浏览器里以 3D 方式漫游旧金山，可以搜索地点并从不同视角查看城市街景布局。",
+    "zh_title": "Virtua City 旧金山 3D 城市探索"
   },
   "https://visittally.grainyclove.chatgpt.site/?src=ignlab": {
     "en_oneliner": "Check the margin on a commercial cleaning job before sending the quote.",

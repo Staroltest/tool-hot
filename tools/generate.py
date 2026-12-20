@@ -4512,6 +4512,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 04:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Aleph 页面无浏览器内编辑信号、带下载路径，为大纲应用
+    # 下载落地页，非浏览器即开即用工具，只拦这一条链接，
+    # 不封 github.io
+    "https://macedotavares.github.io/aleph",
+    "https://macedotavares.github.io/aleph/",
     # 2026-12-21 00:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Playing Mozart with Claude 为音乐实验随笔加音频试听，
     # 非浏览器即开即用工具，只拦这一条链接，不封 github.io
