@@ -23945,6 +23945,12 @@
     "zh_oneliner": "在浏览器里拆解一台真车：32 节带动画的 3D 课程覆盖发动机到刹车，前三节免费，油门、换挡、差速锁都能亲手操作。",
     "zh_title": "Show HN：Spark to Wheels，用交互式 3D 课程讲清汽车怎么工作"
   },
+  "https://sparkyniner.github.io/skiplight": {
+    "en_oneliner": "An online tool for experimenting with non-line-of-sight optical communication using camera and screen light signals in the browser",
+    "en_title": "Skiplight Browser Non-Line-of-Sight Optical Communication",
+    "zh_oneliner": "在浏览器里用摄像头与屏幕光信号做非视距光通信实验的在线工具",
+    "zh_title": "Skiplight 浏览器非视距光通信"
+  },
   "https://sparkyniner.github.io/undertone": {
     "en_oneliner": "Send encrypted messages between two devices over near-ultrasonic sound, right in the browser with no network or app install needed",
     "en_title": "Undertone: Encrypted Messaging over Ultrasound",
@@ -30676,6 +30682,12 @@
     "en_title": "PoE2 Price Check",
     "zh_oneliner": "查流放之路 2 通货的实时价格、七日走势和供应量，掉落值不值一眼看清。",
     "zh_title": "PoE2 物价查询"
+  },
+  "https://www.pokesuite.com": {
+    "en_oneliner": "A free collection of Pokémon randomizer, 3D pack simulator and spin wheel tools that run right in the browser",
+    "en_title": "PokeSuite Pokémon Randomizer Tool Suite",
+    "zh_oneliner": "免费的宝可梦随机生成、3D 卡包模拟与转盘工具合集，打开网页即可使用",
+    "zh_title": "PokeSuite 宝可梦随机工具套件"
   },
   "https://www.pollenatlas.com": {
     "en_oneliner": "Free pollen counts, air quality and weather for 247,279 towns.",
