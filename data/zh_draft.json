@@ -14675,6 +14675,12 @@
     "zh_oneliner": "实时检测网站是否宕机，并持续监控在线状态",
     "zh_title": "IsDownNow 网站宕机检测工具"
   },
+  "https://iseebc.vercel.app": {
+    "en_oneliner": "ICBC driving manual as a one-page study tool with a practice quiz, flashcards, and key numbers",
+    "en_title": "ISeeBC BC Driving Test Study Tool",
+    "zh_oneliner": "把 ICBC 驾驶手册做成一页备考工具，含笔试模拟题、闪卡和关键数字速查",
+    "zh_title": "ISeeBC BC 驾照笔试备考工具"
+  },
   "https://ishtar.page/wikipedle": {
     "en_oneliner": "Wordle meets Wikigolf: guess the shortest link path between two Wikipedia articles, one puzzle a day.",
     "en_title": "Show HN: Wikipedle (Wordle for Wikigolf)",
