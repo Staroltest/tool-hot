@@ -9136,7 +9136,46 @@ BLOCKED_URLS = {
     "https://www.thetribunl.com",
     "https://valuationvertigo.com",
     "https://www.valuationvertigo.com",
+    # 2026-12-21 00:37 PST 轮新到人工审补封 4 条（精确链接，
+    # 不封域名）：OpenWaka 为开源 AI 员工平台（自托管/MCP/
+    # 安装信号）、AgentWeb 为面向智能体的 API/MCP 行动层、
+    # Tembo Bots 为自托管信号强的 AI 队友服务页、SEO MCP
+    # by Screpy 靠 MCP 接入 ChatGPT/Claude 等客户端使用，
+    # 均非点开就能在浏览器里直接用的工具，只拦这四条链接
+    "https://openwaka.com/?ref=producthunt",
+    "https://openwaka.com",
+    "https://www.openwaka.com",
+    "https://www.agentweb.us/?ref=producthunt",
+    "https://www.agentweb.us",
+    "https://agentweb.us",
+    "https://www.tembo.io/bots?ref=producthunt",
+    "https://www.tembo.io/bots",
+    "https://screpy.com/feature/seo-mcp/?ref=producthunt",
+    "https://screpy.com/feature/seo-mcp",
+    "https://screpy.com/feature/seo-mcp/",
+    # 同轮二轮生成积压释放 34 条人工审补封 4 条（精确链接，
+    # 不封域名）：Stanillion 为 K-pop 每日问答纯游戏、
+    # AlfaCareers 为海外招聘门户目录、Scavi 靠浏览器扩展
+    # 保存检索（扩展信号）、Tidebell 为经济数据发布日历
+    # 资讯页，均非点开就能用的工具，只拦这四条链接
+    "https://stanilliongame.com",
+    "https://www.stanilliongame.com",
+    "https://alfacareers.com",
+    "https://www.alfacareers.com",
+    "https://scavi.app",
+    "https://www.scavi.app",
+    "https://marketcalendarhub.com/en",
+    "https://marketcalendarhub.com",
+    # 2026-12-21 18:07 CST 轮自查补封 2 条（精确链接，不封
+    # 域名）：Sparcero 欧股行情为纯 API 平台，访客点开没有能
+    # 直接用的工具；VisibleGen 的 /partners 是合作伙伴招募
+    # 落地页，只有登录与定价信号、无可用工具
+    "https://sparcero.com/apis/eu-uk-exchanges",
+    "https://sparcero.com/apis/eu-uk-exchanges/",
+    "https://visiblegen.com/partners",
+    "https://visiblegen.com/partners/",
 }
+
 # 文章味路径段（按段全等匹配）
 ARTICLE_PATH_SEGMENTS = {
     "blog", "blogs", "news", "posts", "post", "article", "articles",
