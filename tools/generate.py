@@ -174,6 +174,20 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 15:07 CST 轮积压释放新到 33 条人工审补封 9 域
+    # （信号实测）：桌面应用下载站、每日诊断猜测纯游戏、脚手架
+    # 交易市场、户外活动票务目录、诊所订阅系统落地页、位置
+    # 情报软件宣传页、体型问卷测评、巴黎餐厅酒吧目录、AI
+    # 角色聊天娱乐站，均非浏览器即开即用工具；全库各仅命中本条
+    "pythongreatagain.com",
+    "dsmdle.net",
+    "scaffoldexchange.com",
+    "add-venture.co",
+    "pulseclin.com.br",
+    "wanderland.earth",
+    "kibbereport.com",
+    "privaspot.com",
+    "memia.chat",
     # 2026-12-21 14:07 CST 轮新到 3 条人工审补封 3 域（信号实测）：
     # Cozy Rock 为每日打卡挑战分享/主持门户、NanoSimulations 为
     # 分子制造提案宣传页、Kotha 为匿名随机聊天服务，均非浏览器
