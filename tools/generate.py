@@ -4578,6 +4578,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 01:37 CST 轮人工补封 8 条（精确链接）：SaaS 落地页、
+    # 票务服务、交易机器人服务、目录站、戒酒应用、纸箱公司、
+    # 闹钟应用、产品发布目录
+    "https://olyvanta.com/?ref=smollaunch", "https://olyvanta.com/?ref=smollaunch/",
+    "https://reelcognito.com?ref=smollaunch", "https://reelcognito.com/?ref=smollaunch",
+    "https://drivbots.com?ref=smollaunch", "https://drivbots.com/?ref=smollaunch",
+    "https://happyhourhawk.com?ref=smollaunch", "https://happyhourhawk.com/?ref=smollaunch",
+    "https://oriznsober.com?ref=smollaunch", "https://oriznsober.com/?ref=smollaunch",
+    "https://intepacs.com?ref=smollaunch", "https://intepacs.com/?ref=smollaunch",
+    "https://dopaminesafari.com?ref=smollaunch", "https://dopaminesafari.com/?ref=smollaunch",
+    "https://launchroulette.io?ref=smollaunch", "https://launchroulette.io/?ref=smollaunch",
     # 2026-12-22 00:37 CST 轮新到人工审补封 4 条（精确链接）：
     # First Day on the Internet 为识别诈骗/AI 假货的测验式体验、
     # Virtual Walk the Stanford Campus 为虚拟漫步体验、Native
@@ -13521,6 +13532,11 @@ def en_view(it):
 # more/changelog/archive/about/terms/privacy 共用同一条站点描述，搜索结果里
 # 无法区分页面；每页给一条贴合自身内容的双语描述（英文版零中文）。
 PAGE_DESCRIPTIONS = {
+    # 首页专属描述（2026-12-21 流量改进）：此前直接用 config 的站点长描述，
+    # 英文 365 字、中文 123 字，搜索结果里必然截断；压到英文 152 字、
+    # 中文 63 字，关键词（online tools / 在线工具网站）放句首。
+    "index": ("每天发现能直接用的在线工具网站：转换器、计算器、图片与代码工具，点开就在浏览器里用，每半小时更新。不收文章、新闻和下载类应用。",
+              "New online tools you can use right in your browser — converters, calculators, image and code tools, updated every 30 minutes. No downloads, no articles."),
     "hot": ("今日最热的 20 个能直接用的工具网站，按热度排名，每半小时更新——只收点开就能用的工具，不收文章、新闻和下载类应用。",
             "The 20 hottest tool websites you can use right now, ranked by heat and updated every 30 minutes — only tools that work in the browser, no articles, news or downloads."),
     "all": ("最近 30 天收录的全部工具网站，按时间倒序，可按 AI、开发、设计、效率、数据、开源分类筛选与搜索，点开就能用。",
@@ -13625,7 +13641,7 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
         '</div></div>')
     title = (f'{site.get("title_en") or site["title"]} · Featured & Hot List' if lang == "en"
              else f'{site["title"]} · 今日精选与热点榜')
-    description = site.get("description_en") or site["description"] if lang == "en" else site["description"]
+    description = _page_desc(site, lang, "index")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
             f'Featured {counts["selected"]} · Only titles and summaries are shown; click a title for details and the outbound link.</span>'
             if lang == "en" else

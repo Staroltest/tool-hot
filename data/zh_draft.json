@@ -1343,6 +1343,12 @@
     "zh_oneliner": "上传自己的照片和衣服照片，AI 直接把衣服穿到你身上，买前先看上身效果。",
     "zh_title": "AI 虚拟试穿"
   },
+  "https://aivisibilitytool.com/?ref=smollaunch": {
+    "en_oneliner": "Track your brand mentions in ChatGPT, Gemini and Perplexity",
+    "en_title": "AI Visibility Tool Brand Tracking",
+    "zh_oneliner": "追踪品牌在 ChatGPT、Gemini、Perplexity 中的提及情况",
+    "zh_title": "AI Visibility Tool 品牌可见度追踪"
+  },
   "https://aivizreport.com": {
     "en_oneliner": "Check whether ChatGPT, Perplexity and Gemini recommend your business: one free scan across 10 buyer questions, no account or card.",
     "en_title": "AI Viz Report",
@@ -1702,6 +1708,12 @@
     "en_title": "Taxonomap: An interactive map of biodiversity data from around the world",
     "zh_oneliner": "在世界地图上探索各地的物种记录，点开任意区域就能查看当地的生物多样性数据。",
     "zh_title": "Taxonomap：可交互的全球生物多样性地图"
+  },
+  "https://app.tbx.ai/debug-detective": {
+    "en_oneliner": "Build SRE troubleshooting intuition through simulated production incidents",
+    "en_title": "Debug Detective Incident Practice",
+    "zh_oneliner": "通过模拟生产故障场景练 SRE 排障直觉",
+    "zh_title": "Debug Detective 故障排查练习"
   },
   "https://app.texter.website": {
     "en_oneliner": "Write LaTeX online with incremental compilation — edit a line and only that part rebuilds, so the preview keeps up with your typing.",
@@ -15791,6 +15803,12 @@
     "zh_oneliner": "算一算自己动手修老车能比送修省下多少钱，修车预算先做到心里有数。",
     "zh_title": "Klassikerschrauber DIY 省钱计算器"
   },
+  "https://kling4-5.si/?ref=smollaunch": {
+    "en_oneliner": "Generate videos online with the Kling model",
+    "en_title": "Kling 4.5 AI Video Generator",
+    "zh_oneliner": "在线用 Kling 模型生成视频",
+    "zh_title": "Kling 4.5 AI 视频生成"
+  },
   "https://klingvideo.app": {
     "en_oneliner": "A free Kling AI video generator that turns text or images into cinematic clips.",
     "en_title": "KlingVideo",
@@ -18353,6 +18371,12 @@
     "zh_oneliner": "写下场景和台词，就能生成会开口说话的短视频片段",
     "zh_title": "MuseVideo2 AI 说话视频生成器"
   },
+  "https://musevideo2.tv/?ref=smollaunch": {
+    "en_oneliner": "Generate video clips with AI online",
+    "en_title": "Muse Video 2 AI Video Generator",
+    "zh_oneliner": "在线用 AI 生成视频片段",
+    "zh_title": "Muse Video 2 AI 视频生成"
+  },
   "https://music.rorz.io/stretch": {
     "en_oneliner": "Drop in an audio file and stretch it with the PaulStretch algorithm into ethereal soundscapes — tweak a few knobs and export production-ready WAV.",
     "en_title": "Show HN: PaulStretch Editor",
@@ -20356,6 +20380,12 @@
     "en_title": "Show HN: PercentPoint – Free calculators that show their formula and work",
     "zh_oneliner": "70 多个免费计算器覆盖成绩、工资和定价，每个都亮出公式和推导过程，答案怎么来的全看得见。",
     "zh_title": "PercentPoint：免费计算器，每一步都给你算明白"
+  },
+  "https://percivalhq.dev": {
+    "en_oneliner": "Free security scanning for AI-built web apps",
+    "en_title": "Percival AI App Security Scanner",
+    "zh_oneliner": "为 AI 生成的 Web 应用做免费安全扫描",
+    "zh_title": "Percival AI 应用安全扫描"
   },
   "https://periodicium.com/en": {
     "en_oneliner": "A free, ad-free interactive periodic table packed with element data, every fact traceable to its source — handy for study and lesson prep.",
@@ -24832,6 +24862,12 @@
     "en_title": "Standup Tools: Standup and Retrospective Board",
     "zh_oneliner": "给线上站会和复盘准备的共享发言看板，能排清发言顺序、看清当前谁在讲，让会议节奏更紧凑。",
     "zh_title": "Standup Tools：站会与复盘协作工具"
+  },
+  "https://standup.tools?ref=smollaunch": {
+    "en_oneliner": "Daily standup tool with a shared task board",
+    "en_title": "Standup Tools Daily Standup",
+    "zh_oneliner": "带共享任务板的每日站会工具",
+    "zh_title": "Standup Tools 每日站会工具"
   },
   "https://staple.horse": {
     "en_oneliner": "An xkcd-inspired pastebin — paste text and get a short link made of three memorable words.",
