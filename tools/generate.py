@@ -4578,6 +4578,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 23:37 CST 轮新到人工审补封 4 条（精确链接）：
+    # Olivares AI 为自托管 Linux 服务器软件（实测 download/install
+    # 信号）、奥地利 3D 驾驶为纯游戏体验、Winter Post 为多人派对
+    # 纯游戏、Color Mixing 为配色纯游戏，均非工具
+    "https://olivares.ai", "https://olivares.ai/",
+    "https://run.httpd.app/bin/gtv7", "https://run.httpd.app/bin/gtv7/",
+    "https://playwinterpost.com", "https://playwinterpost.com/",
+    "https://playcolormixing.com/play", "https://playcolormixing.com/play/",
     # 2026-12-21 22:37 CST 轮人工补封 7 条（精确链接）：纯游戏 3 条
     # （Glyphfall、Daily Pop、Alibi）、圣诞小屋新奇页、自托管构建
     # 缓存 FosterStack、基准索引 Harness Index、RSS 索引搜索
@@ -10131,6 +10139,24 @@ def title_gate(*titles):
         # 写法各仅命中本条，0 误伤）
         if re.search(r"\b(?:debugging|cozy)\s+game\b", low):
             return False, "game_title"
+        # “party game”/“multiplayer … game”/“matching game”（如
+        # “We built a multiplayer party game”、“Oil-paint color
+        # matching game”）：纯游戏类型自述，按游戏口径一律拦；须在
+        # 豁免之前拦（2026-12-21 23:37 CST 轮：Winter Post 与
+        # Color Mixing 两条纯游戏混入热点榜；离线验过全库 8846
+        # 条，三种写法命中 5+2 条全是纯游戏，0 误伤）
+        if re.search(r"\bparty\s+game\b", low) or re.search(
+                r"\bmultiplayer\b.{0,30}\bgame\b", low) or re.search(
+                r"\bmatching\s+game\b", low):
+            return False, "game_title"
+        # “Linux server”（如“Olivares AI, a Linux server for all the
+        # AI and local models”）：装在自己服务器上跑的自托管软件，
+        # 不是点开就能用的浏览器工具，按需安装拦；须在豁免之前拦
+        # （2026-12-21 23:37 CST 轮：Olivares AI 混入热点榜，实测
+        # 页上有 download/install 信号；离线验过全库 8846 条，仅
+        # 命中本条，0 误伤）
+        if re.search(r"\blinux\s+server\b", low):
+            return False, "installable_title"
         if any(e in low for e in _TITLE_EXEMPT):
             continue
         # “离线 + 本地”同时出现 = 在本机上跑的工具（如本地大模型桌面应用）；
