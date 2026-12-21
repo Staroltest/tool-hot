@@ -233,6 +233,12 @@
     "zh_oneliner": "轻量网站统计工具，把人类访客、AI 爬虫和 AI 助手带来的流量分开算，还能在编辑器里直接问数据。",
     "zh_title": "A7s：面向 AI 助手时代的网站统计"
   },
+  "https://abixb.github.io/hindsight": {
+    "en_oneliner": "Decode a Hacker News comment history in your browser to see what an account talks about and how its views shift over time",
+    "en_title": "Hindsight HN Comment History Decoder",
+    "zh_oneliner": "在浏览器里解析 Hacker News 评论历史，帮你看清一个账号长期聊了什么、观点怎么变",
+    "zh_title": "Hindsight HN 评论历史解析"
+  },
   "https://abster121.github.io/agora": {
     "en_oneliner": "Log what you see, think and feel while scrolling social media, and spot how it shapes your mood and judgment — your notes stay private on your device.",
     "en_title": "Agora – A Notebook for Reflecting on What Social Media Does to You",
@@ -1846,6 +1852,12 @@
     "en_title": "Do House members' stock trades beat the market? A test of 8,900 trades",
     "zh_oneliner": "美国众议员的股票交易跑赢大盘了吗？这项研究用 8900 笔交易数据给出了答案。",
     "zh_title": "众议员的股票交易跑赢大盘了吗？8900 笔交易实测"
+  },
+  "https://arkaung.github.io/interactive-msa": {
+    "en_oneliner": "An interactive walkthrough of metric similarity analysis that lets you explore how closely different metrics track each other",
+    "en_title": "Interactive Explainer for Metric Similarity Analysis",
+    "zh_oneliner": "用可交互的页面讲解指标相似度分析，边操作边理解不同指标之间有多接近",
+    "zh_title": "Metric Similarity Analysis 交互式讲解"
   },
   "https://arkea-tech.com/3d-rendering-cost-calculator": {
     "en_oneliner": "Estimate a 3D rendering budget by camera angles, scene setup and finish variants before you quote.",
