@@ -4623,6 +4623,15 @@ BLOCKED_URLS = {
     "https://fosterstack.com", "https://fosterstack.com/",
     "https://harnessindex.dev", "https://harnessindex.dev/",
     "https://feedrule.github.io/indexer", "https://feedrule.github.io/indexer/",
+    # 2026-12-22 04:07 CST 轮新到人工审补封 3 条（精确链接）：
+    # Deducle 为每日推理问答纯游戏、Panopticon 为全球直播
+    # 摄像头聚合观看站、Aloud Library 为朗读内容库，均非工具
+    "https://deducle.com",
+    "https://deducle.com/",
+    "https://panopticon-sand.vercel.app",
+    "https://panopticon-sand.vercel.app/",
+    "https://www.aloudlibrary.com",
+    "https://www.aloudlibrary.com/",
     # 2026-12-21 20:37 CST 轮新到人工审补封 3 条（精确链接）：
     # Camisapedia 为足球球衣百科内容站、Smartest Country 与
     # Krillion Compass 均为纯 trivia 游戏，均非工具

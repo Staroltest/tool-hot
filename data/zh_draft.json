@@ -16199,6 +16199,12 @@
     "zh_oneliner": "把 Xero Payroll UK 里每位员工的假期余额汇总到一页",
     "zh_title": "Leave Balance 员工假期余额看板"
   },
+  "https://ledger.gladiatorbench.com": {
+    "en_oneliner": "Pit two models against the same workflow task with identical configs and compare completion and token usage to see which does better.",
+    "en_title": "Gladiator Bench: Race Two AI Models on the Same Workflow Test",
+    "zh_oneliner": "让两个模型在相同配置下跑同一工作流任务，对比完成情况与 token 用量，分出高下。",
+    "zh_title": "Gladiator Bench：两个 AI 模型同题对决评测"
+  },
   "https://ledgerbridge.delynith.com": {
     "en_oneliner": "Reconcile Hyperliquid and Polymarket trades into Form 1099-DA locally in your browser",
     "en_title": "LedgerBridge Tax Reconciliation",
@@ -21191,6 +21197,12 @@
     "zh_oneliner": "AI 全家福生成器：上传每个人的单独照片，合成一张自然的全家福，还能把缺席的人加进合影，验证邮箱可免费试用",
     "zh_title": "Polomu"
   },
+  "https://polycheck.1yc.dev": {
+    "en_oneliner": "Estimate Polymarket fees, slippage, and UMA dispute risk before you trade, so you do not enter a position blind.",
+    "en_title": "PolyCheck: Polymarket Pre-Trade Fee and Risk Check",
+    "zh_oneliner": "下单前先估算 Polymarket 的手续费、滑点与 UMA 争议风险，避免盲目进场。",
+    "zh_title": "PolyCheck：Polymarket 交易前费用与风险检查"
+  },
   "https://polylane.com": {
     "en_oneliner": "Connect your cloud, observability tools, and GitHub to build a context graph of your services; when something breaks it investigates with cited evidence and can fix the issue.",
     "en_title": "Polylane: find the root cause in production and fix it",
@@ -24382,6 +24394,12 @@
     "en_title": "Show HN: Snowglobe.ski – A Ski and Snowboarding Trip Planner",
     "zh_oneliner": "按时间、雪况、预算和滑雪场规模挑出最适合的雪山和出行周，行程怎么排最划算一目了然。",
     "zh_title": "Snowglobe.ski：滑雪旅行规划器"
+  },
+  "https://socialbrilliance.ai/agent-view": {
+    "en_oneliner": "Enter a URL to see the page content AI crawlers actually read, so you can check how readable your site is to agents.",
+    "en_title": "Agent View: See Your Homepage the Way AI Crawlers Read It",
+    "zh_oneliner": "输入网址就能看到 AI 爬虫实际读到的页面内容，方便检查站点对智能体的可读性。",
+    "zh_title": "Agent View：以 AI 爬虫的视角看你的主页"
   },
   "https://socialcharm.io": {
     "en_oneliner": "Upload a webinar or podcast recording and let AI pick the best moments, add captions and post copy, and cut them into ready-to-publish short clips — 60 free minutes a month.",
@@ -29038,6 +29056,12 @@
     "en_title": "Whats360",
     "zh_oneliner": "WhatsApp 商务管理平台，团队共享收件箱、AI 客服机器人、群发营销和内置 CRM 都在一个网页里搞定",
     "zh_title": "Whats360"
+  },
+  "https://whatsinmydb.com": {
+    "en_oneliner": "Run a database right in the browser and probe its underlying structure, a hands-on way to learn how databases work inside.",
+    "en_title": "Whats in My DB: Explore Database Internals in the Browser",
+    "zh_oneliner": "在浏览器中直接运行数据库并探查其底层结构，适合想搞懂数据库内部原理的人动手实验。",
+    "zh_title": "Whats in My DB：浏览器里拆看数据库内部结构"
   },
   "https://whattime-n2lm.onrender.com": {
     "en_oneliner": "See the current time in more than sixty cities on one page and convert between time zones for any date, with daylight saving handled for you.",
