@@ -4271,6 +4271,12 @@
     "zh_oneliner": "上传两张照片，生成一段 17 秒的圣诞主题照片亭视频，节日气氛直接拉满。",
     "zh_title": "Christmas Photo Booth AI：圣诞照片亭视频生成器"
   },
+  "https://christmasquarrel.com": {
+    "en_oneliner": "Hand a family holiday argument to an AI mediator — enter both sides and get suggestions for making peace.",
+    "en_title": "The Christmas Quarrel: An AI Mediator for Family Holiday Fights",
+    "zh_oneliner": "把节日饭桌上的家庭争执交给 AI 来调解，输入双方说法就能拿到劝和建议。",
+    "zh_title": "The Christmas Quarrel 节日家庭争吵 AI 调解员"
+  },
   "https://christophertonetti.com/files/papers/JonesTonetti_WeakLinksRisk.pdf": {
     "en_oneliner": "A paper on the 'weak-link asymmetry' of the AI era: how a system's most fragile link shapes its overall risk and promise.",
     "en_title": "The Weak-Link Asymmetry: AI's Peril and Promise [pdf]",
@@ -18737,6 +18743,12 @@
     "zh_oneliner": "揭秘一款盗版应用把视频伪装成图片文件传输的手法，技术细节相当有意思。",
     "zh_title": "盗版“免费 Netflix”如何把视频藏进 .jpg 文件"
   },
+  "https://neuromyth.netlify.app": {
+    "en_oneliner": "Explore widely repeated claims about the brain one by one and see which hold up as fact and which are just myths.",
+    "en_title": "NeuroMyth: An Interactive Guide to Neuroscience Myths",
+    "zh_oneliner": "逐条拆解流传甚广的神经科学说法，点开就能探索哪些是事实、哪些只是迷思。",
+    "zh_title": "NeuroMyth 神经科学迷思互动站"
+  },
   "https://neuronform.com/en": {
     "en_oneliner": "Turns real geodata into 3D-printable map models: pick a place, add texts and shapes, then export it to print, or give your studio its own configurator.",
     "en_title": "NeuronForm – Turn any place on Earth into a 3D-printable map",
@@ -21214,6 +21226,12 @@
     "en_title": "PopFestive",
     "zh_oneliner": "一张照片就能生成 AI 圣诞照片和视频，节日氛围直接拉满。",
     "zh_title": "PopFestive：AI 圣诞照片与视频"
+  },
+  "https://poros-mcp.vercel.app": {
+    "en_oneliner": "An open-source job search engine that lets AI agents look up openings over MCP, with a web interface for searching roles directly.",
+    "en_title": "Poros: An Open-Source Job Search Engine for AI Agents via MCP",
+    "zh_oneliner": "通过 MCP 为 AI 代理提供职位检索的开源搜索引擎，也能在网页上直接查岗位。",
+    "zh_title": "Poros 面向 AI 代理的职位搜索引擎"
   },
   "https://port.fm": {
     "en_oneliner": "Internet radio tuned by decade, energy, or location — open it and listen, no sign-up needed.",
@@ -27298,6 +27316,12 @@
     "en_title": "Tutti",
     "zh_oneliner": "在线打开 PDF 乐谱直接演奏、移调，还能分享给别人，练琴不用再打印一堆谱子。",
     "zh_title": "Tutti：在线演奏与移调乐谱"
+  },
+  "https://tv.ope.cool": {
+    "en_oneliner": "Turns the songs from your Spotify into YouTube videos, so you can play music like a TV channel right in the browser.",
+    "en_title": "ope.tv: Watch Your Spotify Tracks as YouTube Videos",
+    "zh_oneliner": "把 Spotify 的歌曲换成 YouTube 视频来播放，点开网页就能像看电视一样放歌。",
+    "zh_title": "ope.tv 用 YouTube 视频听 Spotify 歌单"
   },
   "https://tweenery.com": {
     "en_oneliner": "Give it an idea or a link to a post you like, and the AI agent plans, writes, and designs Instagram carousels, TikTok slideshows, or LinkedIn image posts ready to publish.",

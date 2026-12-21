@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-22 03:07 CST 轮新到 5 条人工审补封 1 域（信号
+    # 实测）：Market Microstructure Toy Problem 链到 Box 文件
+    # 共享下载页（download/install 信号、无工具界面），非浏览
+    # 器即开即用工具；全库 app.box.com 仅命中本条
+    "app.box.com",
     # 2026-12-21 21:37 CST 轮新到 4 条人工审补封 4 域（信号
     # 实测）：Artificial Deficiency 为 AI 讽刺新闻站、ScaleCraft
     # 为系统设计面试备考内容站、DeployWatchers 为录制演示页
