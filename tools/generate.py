@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 14:07 CST 轮新到 3 条人工审补封 3 域（信号实测）：
+    # Cozy Rock 为每日打卡挑战分享/主持门户、NanoSimulations 为
+    # 分子制造提案宣传页、Kotha 为匿名随机聊天服务，均非浏览器
+    # 即开即用工具；全库各仅命中本条
+    "cozyrocks.com",
+    "nanosimulations.com",
+    "kotha.dpdns.org",
     # 2026-12-21 12:37 CST 轮新到 1 条人工审补封 1 域：
     # Reside 23 为可变衣柜的实体托运行李箱产品落地页，
     # 非浏览器即开即用工具；全库仅命中本条
