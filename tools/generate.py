@@ -4569,6 +4569,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 20:37 CST 轮新到人工审补封 3 条（精确链接）：
+    # Camisapedia 为足球球衣百科内容站、Smartest Country 与
+    # Krillion Compass 均为纯 trivia 游戏，均非工具
+    "https://www.camisapedia.com",
+    "https://www.camisapedia.com/",
+    "https://smartest-country.org",
+    "https://smartest-country.org/",
+    "https://krillionunlimited.co/compass",
+    "https://krillionunlimited.co/compass/",
     # 2026-12-21 19:37 CST 轮新到人工审补封 1 条（精确链接）：
     # civ.one 为浏览器版 Civilization 克隆纯游戏，非工具
     "https://civ.one",

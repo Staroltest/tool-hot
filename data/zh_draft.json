@@ -14555,6 +14555,12 @@
     "zh_oneliner": "一个工作台里调用 GPT Image、Nano Banana、Kling、Veo 等 24 个模型，生图生视频都能比着来。",
     "zh_title": "image.cooking：AI 图片视频生成"
   },
+  "https://image2ai.cloud": {
+    "en_oneliner": "Switch between several AI image models in one workspace to generate posters, product shots and thumbnails from prompts or reference photos, and edit backgrounds or remove people right in the browser.",
+    "en_title": "image2ai AI Image Generator & Editor",
+    "zh_oneliner": "在一个工作台里切换多种 AI 图像模型，用提示词或参考图生成海报、商品图和缩略图，也能直接在浏览器里改背景、去路人。",
+    "zh_title": "image2ai AI 图片生成与编辑"
+  },
   "https://image2image.app": {
     "en_oneliner": "Restyle photos, transform visuals, and generate consistent variations with AI, right in the browser.",
     "en_title": "Image2Image: AI Image Restyling",
@@ -22001,6 +22007,12 @@
     "zh_oneliner": "自由职业者填几个选项就能生成合同里的审批与变更条款，写清楚改稿怎么算钱、客户拖着不批怎么办。",
     "zh_title": "Ratisfy：自由职业合同审批条款生成器"
   },
+  "https://rattle.hasanyahsi.com/?lang=en": {
+    "en_oneliner": "Probe the integer overflow boundary of a piece of Rust code in the browser and see exactly how large a value it can take before it breaks.",
+    "en_title": "Rattle-kit: Find the Overflow Limit in Your Rust Code",
+    "zh_oneliner": "在浏览器里试探一段 Rust 代码的整数溢出边界，帮你摸清它到底能扛到多大的数值才翻车。",
+    "zh_title": "Rattle-kit：找出 Rust 代码的溢出上限"
+  },
   "https://raymii.org/s/blog/Placeholder.html": {
     "en_oneliner": "A brief update from Raymii's personal site noting its recent changes, short in length and worth a quick look if you pass by.",
     "en_title": "Site Changes",
@@ -24520,6 +24532,12 @@
     "en_title": "Skiplight Browser Non-Line-of-Sight Optical Communication",
     "zh_oneliner": "在浏览器里用摄像头与屏幕光信号做非视距光通信实验的在线工具",
     "zh_title": "Skiplight 浏览器非视距光通信"
+  },
+  "https://sparkyniner.github.io/skiplight/demo": {
+    "en_oneliner": "A browser demo that bounces screen light off a wall to pass a message between devices with no network involved — a delightfully geeky trick.",
+    "en_title": "Skiplight: Send Messages by Bouncing Screen Light off a Wall",
+    "zh_oneliner": "把屏幕的光打到墙面上反射传信的浏览器演示，不用联网也能让两台设备隔空递一句话，玩法很极客。",
+    "zh_title": "Skiplight：用屏幕光反射传消息"
   },
   "https://sparkyniner.github.io/undertone": {
     "en_oneliner": "Send encrypted messages between two devices over near-ultrasonic sound, right in the browser with no network or app install needed",
