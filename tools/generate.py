@@ -4532,6 +4532,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 11:37 CST 轮人工补封 1 条（精确链接）：
+    # AI Risk Repository 为 AI 网络风险到控制框架的映射资料库，
+    # 属参考/索引页，无浏览器内可直接用的工具
+    "https://airiskrepo.com",
+    "https://airiskrepo.com/",
     # 2026-12-21 09:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Lead Rescue 为询盘处理 SaaS 的定价/试用落地页，页面上
     # 无可直接使用的工具，只拦这一条链接，不封 pages.dev
