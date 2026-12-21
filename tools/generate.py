@@ -4578,6 +4578,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 00:37 CST 轮新到人工审补封 4 条（精确链接）：
+    # First Day on the Internet 为识别诈骗/AI 假货的测验式体验、
+    # Virtual Walk the Stanford Campus 为虚拟漫步体验、Native
+    # C++ Games 为纯游戏集合、ApexHierarchy 为付费高管时间线
+    # 索引/数据库服务，均非浏览器即开即用工具
+    "https://firstdayontheinternet.com",
+    "https://firstdayontheinternet.com/",
+    "https://walkstanford.com", "https://walkstanford.com/",
+    "https://sx.meltingpotgames.com",
+    "https://sx.meltingpotgames.com/",
+    "https://apexhierarchy.com", "https://apexhierarchy.com/",
     # 2026-12-21 23:37 CST 轮新到人工审补封 4 条（精确链接）：
     # Olivares AI 为自托管 Linux 服务器软件（实测 download/install
     # 信号）、奥地利 3D 驾驶为纯游戏体验、Winter Post 为多人派对

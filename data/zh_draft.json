@@ -3371,6 +3371,12 @@
     "zh_oneliner": "免费在线 PDF 工具箱，编辑、签名、转换、压缩都能在浏览器里直接完成，不用注册、没有水印。",
     "zh_title": "Brodlin PDF：免费在线 PDF 工具箱"
   },
+  "https://brownstoneatlas.com": {
+    "en_oneliner": "Over four thousand 1901-1919 New York Sanborn maps stitched into one searchable giant historical map for exploring old buildings and neighborhoods",
+    "en_title": "Brownstone Atlas: New York Historical Maps, 1901-1919",
+    "zh_oneliner": "把四千多张 1901 至 1919 年的纽约 Sanborn 地图拼成一幅可搜索浏览的巨型历史地图，查老建筑和街区变迁很方便",
+    "zh_title": "Brownstone Atlas：1901–1919 年纽约历史地图图集"
+  },
   "https://browsercode.io/github": {
     "en_oneliner": "Paste any public GitHub link and the repo clones into this tab, installs dependencies and starts a preview beside an editor, with nothing installed on your machine.",
     "en_title": "BrowserCode: clone a GitHub repo and run it in your browser",
@@ -15275,6 +15281,12 @@
     "zh_oneliner": "每小时直接从雇主招聘系统里抓最新职位，关掉的岗位立刻下架，点申请就跳到雇主自己的页面。",
     "zh_title": "Jobs Every Hour：每小时更新的招聘搜索"
   },
+  "https://joescanlin.github.io/birdmodem": {
+    "en_oneliner": "Encode data as two-voice birdsong and pass it between devices right in the browser, a playful experiment in sound-based encoding",
+    "en_title": "BirdModem: Send Data Between Devices as Two-Voice Birdsong",
+    "zh_oneliner": "把数据编码成两声部鸟鸣声在设备之间传递，打开网页就能发送和接收，适合喜欢声音编码实验的人把玩",
+    "zh_title": "BirdModem：用双声部鸟鸣在设备间传数据"
+  },
   "https://johnnywon.github.io/palmOS.css/duo": {
     "en_oneliner": "A faithful recreation of the Palm OS interface in pure CSS — open the page and experience the classic handheld UI right in your browser.",
     "en_title": "Show HN: PalmOS.css – a faithful CSS recreation of the Palm OS for web",
@@ -17428,6 +17440,12 @@
     "en_title": "Show HN: Maxanti – A Logic Puzzle",
     "zh_oneliner": "一款在浏览器里直接玩的逻辑解谜游戏，根据线索数字在棋盘上布子，规则简单但越往后越烧脑。",
     "zh_title": "Maxanti：数石子的逻辑解谜游戏"
+  },
+  "https://maximilianmews.com/time-machine": {
+    "en_oneliner": "Search and browse map content by time and place in the browser to see how geography looked in different eras",
+    "en_title": "Time Machine Map Explorer",
+    "zh_oneliner": "在浏览器里按时间和地点检索浏览地图内容，像坐时光机一样查看不同年代的地理面貌",
+    "zh_title": "Time Machine 地图时光机"
   },
   "https://maxvideo.si": {
     "en_oneliner": "Create AI videos from text or photos, with image and music tools built in.",
@@ -20206,6 +20224,12 @@
     "en_title": "PCDIY: free online tools that run locally",
     "zh_oneliner": "文件转换、代码格式化等常用小工具都在浏览器本地运行，文件不用上传到服务器。",
     "zh_title": "PCDIY：本地运行的免费在线工具集"
+  },
+  "https://pdf.balgyeon.kr": {
+    "en_oneliner": "Merge, split, sign and compress PDFs entirely in the browser with no upload, handy for sensitive documents",
+    "en_title": "Zero-Upload PDF Tools: Merge, Split, Sign, Compress",
+    "zh_oneliner": "文件不离开本机就能在浏览器里合并、拆分、签名和压缩 PDF，处理敏感文档时更安心",
+    "zh_title": "零上传 PDF 工具箱：合并、拆分、签名、压缩"
   },
   "https://pdf.fan/ocr-pdf": {
     "en_oneliner": "Make scanned PDFs searchable in your browser — OCR runs locally, no account needed.",
