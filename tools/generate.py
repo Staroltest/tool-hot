@@ -4518,6 +4518,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 08:37 CST 轮新到人工审补封 3 条（精确链接）：
+    # Astra's virtual pet 为虚拟宠物娱乐体验、108-Lecture ML
+    # Book 为机器学习教材内容页、cylindrical x hexmap sliding
+    # puzzle 为纯滑块拼图游戏，均非浏览器即开即用工具，
+    # 只拦这三条链接，不封 github.io 等整个域名
+    "https://westoncb.github.io/pip_virtual_pet",
+    "https://westoncb.github.io/pip_virtual_pet/",
+    "https://kestreldevtools.site/ml108.html",
+    "https://kestreldevtools.site/ml108.html/",
+    "https://pj-corridor.net/side-six/side-six.html?type=normal",
+    "https://pj-corridor.net/side-six/side-six.html",
     # 2026-12-21 06:37 CST 轮新到人工审补封 2 条（精确链接）：
     # Billet 为 macOS/Windows/Linux 三平台桌面应用下载页；
     # Barry 为条码解码库静态落地页，无浏览器内交互演示，
