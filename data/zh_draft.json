@@ -10379,6 +10379,12 @@
     "zh_oneliner": "网站、邮箱、团队聊天、通话和文件共用一个登录，数据放在德国服务器，前两人免费，注册后由站方搭好就能在浏览器里用。",
     "zh_title": "eigenEnterprise：邮箱、聊天、文件装进一个欧洲托管工作台"
   },
+  "https://eise.app": {
+    "en_oneliner": "Stack planetary images right in your browser with WebGPU to pull sharper detail out of your telescope captures.",
+    "en_title": "Eise Planetary Image Stacking",
+    "zh_oneliner": "用 WebGPU 在浏览器里叠加行星照片，从望远镜原片里压出更清晰的细节。",
+    "zh_title": "Eise 行星图像叠加"
+  },
   "https://elak.app": {
     "en_oneliner": "Negotiate a better deal when you buy, lease, or finance a car.",
     "en_title": "Show HN: Elak – helps you buy/lease/finance a car with better negotiation",
@@ -22222,6 +22228,12 @@
     "en_title": "RecommendGap: See if AI shopping answers leave out your brand",
     "zh_oneliner": "输入你的品牌，免费检查 AI 购物问答在推荐同类产品时会不会把你漏掉，适合做 GEO 可见度自查。",
     "zh_title": "RecommendGap：查 AI 购物推荐漏了谁"
+  },
+  "https://record-book.com/watch": {
+    "en_oneliner": "See which upcoming NBA games are most likely to feature a career milestone, so you know which ones are worth watching live.",
+    "en_title": "NBA Milestone Game Calendar",
+    "zh_oneliner": "按生涯里程碑达成的可能性排接下来的 NBA 比赛，帮你挑出最值得蹲直播的场次。",
+    "zh_title": "NBA 里程碑场次日历"
   },
   "https://recordful.app": {
     "en_oneliner": "Record your screen in the browser, then turn it into a polished video with smart zooms, camera moves and transitions.",
