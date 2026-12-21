@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 12:37 CST 轮新到 1 条人工审补封 1 域：
+    # Reside 23 为可变衣柜的实体托运行李箱产品落地页，
+    # 非浏览器即开即用工具；全库仅命中本条
+    "usefulls.com",
     # 2026-12-21 09:07 CST 轮新到 9 条人工审补封 3 域（信号实测）：
     # AI Services Index 为 AI 服务目录比价索引、Qiklaunch 为
     # 产品发布目录、Bizmanualz 为 Word 格式 SOP 模板售卖，
