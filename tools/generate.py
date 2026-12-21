@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 09:07 CST 轮新到 9 条人工审补封 3 域（信号实测）：
+    # AI Services Index 为 AI 服务目录比价索引、Qiklaunch 为
+    # 产品发布目录、Bizmanualz 为 Word 格式 SOP 模板售卖，
+    # 均非浏览器即开即用工具；全库各仅命中本条
+    "aiservicesindex.com",
+    "qiklaunch.com",
+    "bizmanualz.com",
     # 2026-12-21 06:07 CST 轮新到 2 条人工审补封 2 域（实测确认）：
     # AI Understanding /agents 为一键命令安装的 AI 代理技能页、
     # HN Readings 为 Hacker News 提及书籍的内容目录，均非
@@ -4518,6 +4525,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 09:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Lead Rescue 为询盘处理 SaaS 的定价/试用落地页，页面上
+    # 无可直接使用的工具，只拦这一条链接，不封 pages.dev
+    "https://xargaar-tools.pages.dev/lead-rescue",
+    "https://xargaar-tools.pages.dev/lead-rescue/",
     # 2026-12-21 08:37 CST 轮新到人工审补封 3 条（精确链接）：
     # Astra's virtual pet 为虚拟宠物娱乐体验、108-Lecture ML
     # Book 为机器学习教材内容页、cylindrical x hexmap sliding

@@ -1199,6 +1199,12 @@
     "zh_oneliner": "查你的品牌在 ChatGPT、Gemini 和 Perplexity 等 AI 回答里排第几、被引用了哪些来源，顺便看看和竞品差在哪。",
     "zh_title": "AI SEO Tracker：AI 搜索可见度追踪"
   },
+  "https://aishortdrama.io": {
+    "en_oneliner": "Generate short drama videos with AI online, from idea to finished clip right in the browser",
+    "en_title": "AI Short Drama Generator",
+    "zh_oneliner": "用 AI 在线生成短剧视频，从创意到成片都在浏览器里完成",
+    "zh_title": "AI Short Drama 短剧生成器"
+  },
   "https://aishouldercarry.com": {
     "en_oneliner": "Make the TikTok shoulder-carry trend video from two photos with AI.",
     "en_title": "AI Shoulder Carry",
@@ -18863,6 +18869,12 @@
     "zh_oneliner": "用中文读 npm 包的 README，还能对照看原文文档，查包的用法不用再翻英文。",
     "zh_title": "npmcn：中文读 npm 包文档"
   },
+  "https://npogrant.com": {
+    "en_oneliner": "Search and filter grant opportunities for nonprofits without hunting through listings one by one",
+    "en_title": "NPO Grant Finder",
+    "zh_oneliner": "帮非营利组织检索和筛选可申请的资助机会，省去逐个翻找的功夫",
+    "zh_title": "NPO Grant 资助检索"
+  },
   "https://npx.tools": {
     "en_oneliner": "An index of everyday developer tools you can navigate entirely by keyboard to find what you need fast.",
     "en_title": "Npx.tools, a keyboard-friendly index of developer tools",
@@ -21250,6 +21262,12 @@
     "en_title": "QRAnalytica",
     "zh_oneliner": "查看谁扫了你的二维码，内容改了也不用重新打印。",
     "zh_title": "QRAnalytica 二维码分析"
+  },
+  "https://qrcodeblurry.com": {
+    "en_oneliner": "Upload a blurred QR code image and try to restore it to a scannable state online",
+    "en_title": "QR Code Blurry Fixer",
+    "zh_oneliner": "上传模糊的二维码图片，在线尝试修复到可扫描的状态",
+    "zh_title": "QR Code Blurry 二维码修复"
   },
   "https://qrzen.co": {
     "en_oneliner": "Free QR codes with no signup, no watermark and no expiry timer.",
@@ -32639,6 +32657,12 @@
     "zh_oneliner": "一页集合了写帖、数字数、算互动率、起名字等十来个免费小工具，全部在浏览器里直接用，不用注册。",
     "zh_title": "XFast 免费工具箱：帮你的 X 帖子获得更多曝光"
   },
+  "https://xfiles.tech": {
+    "en_oneliner": "A free in-browser toolbox for PDF, image, audio and video files, with no uploads to a server",
+    "en_title": "Xfiles File Tools",
+    "zh_oneliner": "在浏览器里处理 PDF、图片、音频和视频的免费工具集，文件不用上传到服务器",
+    "zh_title": "Xfiles 文件工具箱"
+  },
   "https://xgraph.app": {
     "en_oneliner": "Type in any X account and see its followers mapped on an interactive 3D globe — a fun data-visualization toy.",
     "en_title": "Show HN: Xgraph – Map any X account's followers on an interactive 3D globe",
@@ -32878,6 +32902,12 @@
     "en_title": "Zapmatte",
     "zh_oneliner": "浏览器里一键去掉视频绿幕，发丝和动态模糊都保留干净，还能直接导出带透明通道的 ProRes 或 WebM。",
     "zh_title": "Zapmatte：在线 AI 绿幕抠像"
+  },
+  "https://zcord.in": {
+    "en_oneliner": "Turn Instagram comments into automated DM follow-ups and track link click performance",
+    "en_title": "Zcord Comment-to-DM Automation",
+    "zh_oneliner": "把 Instagram 评论自动转成私信跟进，并追踪链接点击效果",
+    "zh_title": "Zcord 评论转私信自动化"
   },
   "https://zeen.zpower.dev.br": {
     "en_oneliner": "A personal diary for the films and shows you watch, with browsing and search that work without signing in.",
