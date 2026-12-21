@@ -18983,6 +18983,12 @@
     "zh_oneliner": "把不同机器、不同工具里的智能体经 MCP 接进来，开个话题线程就能让它们互相发消息、朝着同一个目标分工，朋友也能带着自己的智能体加入。",
     "zh_title": "N-fold：让多个 AI 智能体进同一个群聊协作"
   },
+  "https://nftech.github.io/Atelier-primordial/joueur": {
+    "en_oneliner": "Run a Flow Lenia artificial-life simulation in the browser and watch self-emerging glider patterns",
+    "en_title": "Flow Lenia Artificial Life Simulator",
+    "zh_oneliner": "在浏览器里运行 Flow Lenia 人工生命模拟，观察自发涌现的滑翔体图案",
+    "zh_title": "Flow Lenia 人工生命模拟播放器"
+  },
   "https://nhn.alexvd.dev": {
     "en_oneliner": "A place-indexed search for Show HN projects — see what people near you are building.",
     "en_title": "Find HN projects near you",
@@ -26098,6 +26104,12 @@
     "en_title": "Thastock: Bull Case, Bear Case and an AI Verdict for US Stocks",
     "zh_oneliner": "查任意美股的多头与空头论据和 AI 裁决，附 RSI、均线与分析师评级等关键指标",
     "zh_title": "Thastock：美股多空论据与 AI 裁决"
+  },
+  "https://the2050capsule.com/map": {
+    "en_oneliner": "Leave a time-capsule message for 2050 on a world map and browse capsules others have buried",
+    "en_title": "The 2050 Capsule: Map Time Capsule",
+    "zh_oneliner": "在世界地图上留下写给 2050 年的时间胶囊留言，并浏览他人埋下的胶囊",
+    "zh_title": "The 2050 Capsule 地图时间胶囊"
   },
   "https://theagentdoctor.com": {
     "en_oneliner": "A debugging console for AI agents: domain experts can rewrite prompts, tweak parameters, and re-run the pipeline from the dashboard, no code changes needed.",
