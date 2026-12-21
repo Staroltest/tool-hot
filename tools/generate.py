@@ -4023,6 +4023,13 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-21 10:37 CST 轮新到人工审补封 2 域：SillyBench
+    # 为板球 AI 战术基准/排行（游戏化评测内容）、The Daily
+    # Room 为每日密室逃脱纯游戏，均非浏览器工具，整域拦
+    "sillybench.com",
+    "www.sillybench.com",
+    "thedailyroom.io",
+    "www.thedailyroom.io",
     # 2026-12-20 15:37 CST 轮新到人工审补封 4 域：Serve and Pour
     # 为餐饮招聘与人才目录、LundProxy 为住宅代理服务、VeriCore
     # 与 Delynith x402 为纯 API/MCP 平台，均非点开直接用的

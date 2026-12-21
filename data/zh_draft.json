@@ -2549,6 +2549,12 @@
     "zh_oneliner": "集合各类 AI 美妆与颜值工具，还能直接测颜值，找到适合自己的那一款。",
     "zh_title": "BeautyLove AI：AI 颜值工具箱"
   },
+  "https://befaithfultoday.com/bible-study-planner": {
+    "en_oneliner": "An online planner that breaks long-term Bible study into a small, doable reading for each day",
+    "en_title": "Daily Bible Study Planner",
+    "zh_oneliner": "帮你安排每日圣经研读进度的在线计划工具，把长期读经拆成每天可完成的一小段",
+    "zh_title": "Daily Bible Study Planner 每日读经计划"
+  },
   "https://behavly.io/?ref=producthunt": {
     "en_oneliner": "An agentic analytics and lifecycle email platform for SaaS teams, bringing user-behavior insight and automated outreach into one web workspace.",
     "en_title": "Behavly: Agentic Analytics and Lifecycle Email for SaaS",
@@ -11662,6 +11668,12 @@
     "en_title": "freddy: One Home for All Your Health Data",
     "zh_oneliner": "把手表、手环、健身 App 里的健康数据汇到一处，接上 Claude 或 ChatGPT 直接问，换设备也不丢历史。",
     "zh_title": "freddy：把全部健康数据收进一个家"
+  },
+  "https://free-online-tools.org": {
+    "en_oneliner": "A set of free small tools that run locally in your browser, so files never need to be uploaded to a server",
+    "en_title": "Free Online Tools Local Browser Toolbox",
+    "zh_oneliner": "一组在浏览器本地运行的免费小工具，处理文件不用上传到服务器，适合在意隐私的日常转换与编辑",
+    "zh_title": "Free Online Tools 本地运行工具箱"
   },
   "https://free-tier-control-plane-production.up.railway.app": {
     "en_oneliner": "Try FusionAuth's experimental agent sandbox directly in your browser.",
@@ -26272,6 +26284,12 @@
     "en_title": "TrazaLab",
     "zh_oneliner": "牙科诊所和技工所之间传病例、对进度都在这个站上走，病例流转不用再靠电话和表格。",
     "zh_title": "TrazaLab：牙科诊所与技工所协作"
+  },
+  "https://tree.learntosolveit.com": {
+    "en_oneliner": "A searchable, filterable visualization of the tree of life, from archaea to hominoids, for exploring how species are related",
+    "en_title": "Tree of Life Explorer",
+    "zh_oneliner": "可搜索筛选的生命演化树可视化，从古菌一路探索到人科物种，适合直观理解物种之间的亲缘关系",
+    "zh_title": "Tree of Life 生命之树探索"
   },
   "https://treestamp.reponomics.org": {
     "en_oneliner": "Edit your project's directory tree in the browser and drop it straight into your README — no more hand-drawing ASCII trees.",
