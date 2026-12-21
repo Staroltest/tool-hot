@@ -26603,6 +26603,12 @@
     "zh_oneliner": "免费在线计算器合集，每个公式都配了通俗易懂的说明，不用注册。",
     "zh_title": "Atik Tools 免费在线计算器"
   },
+  "https://tools.prompterrapacks.com/anonymizer": {
+    "en_oneliner": "Anonymize sensitive details in B2B CRM notes locally in a single file",
+    "en_title": "CRM Note Anonymizer",
+    "zh_oneliner": "在本地把 B2B CRM 笔记里的敏感信息匿名化，零服务器单文件运行",
+    "zh_title": "CRM 笔记匿名化工具"
+  },
   "https://tools.saltprint.studio": {
     "en_oneliner": "Free coffee bag and GS1 carton label builders that run in the browser",
     "en_title": "Salt Print Label Tools",
@@ -33358,6 +33364,12 @@
     "en_title": "XHS Downloader",
     "zh_oneliner": "粘贴小红书笔记链接，无水印下载公开视频和图片，免注册直接在浏览器里用。",
     "zh_title": "小红书视频图片下载器"
+  },
+  "https://xjyeditor.com/en": {
+    "en_oneliner": "Edit XML, JSON, YAML, CSV, SQLite and Parquet files in the browser",
+    "en_title": "XJY Editor Browser Data Editor",
+    "zh_oneliner": "在浏览器里编辑 XML、JSON、YAML、CSV、SQLite 与 Parquet 文件",
+    "zh_title": "XJY Editor 浏览器数据编辑器"
   },
   "https://xlist.tv": {
     "en_oneliner": "Save videos from YouTube, TikTok, Instagram and more in one place — organize into playlists and actually find them again.",

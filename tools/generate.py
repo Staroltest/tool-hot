@@ -4578,6 +4578,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 22:37 CST 轮人工补封 7 条（精确链接）：纯游戏 3 条
+    # （Glyphfall、Daily Pop、Alibi）、圣诞小屋新奇页、自托管构建
+    # 缓存 FosterStack、基准索引 Harness Index、RSS 索引搜索
+    "https://glyphfallthegame.com", "https://glyphfallthegame.com/",
+    "https://playdailypop.com", "https://playdailypop.com/",
+    "https://alibidesk.com/en/daily-case", "https://alibidesk.com/en/daily-case/",
+    "https://xmas.maxcgames.org", "https://xmas.maxcgames.org/",
+    "https://fosterstack.com", "https://fosterstack.com/",
+    "https://harnessindex.dev", "https://harnessindex.dev/",
+    "https://feedrule.github.io/indexer", "https://feedrule.github.io/indexer/",
     # 2026-12-21 20:37 CST 轮新到人工审补封 3 条（精确链接）：
     # Camisapedia 为足球球衣百科内容站、Smartest Country 与
     # Krillion Compass 均为纯 trivia 游戏，均非工具
