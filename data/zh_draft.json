@@ -16181,6 +16181,12 @@
     "zh_oneliner": "想学哪门语言、学到什么程度都由你定，Rust、Zig、Nim、Go、TypeScript 等 15 种以上语言都能按自己的路线学。",
     "zh_title": "Learnmap：按自己的路线学编程"
   },
+  "https://learnsubs.dreamshrine.org": {
+    "en_oneliner": "Watch videos with animated subtitles in the browser, where words flash as they are spoken in your first language so you can match sound to spelling.",
+    "en_title": "Learnsubs Animated Subtitles for Language Learning",
+    "zh_oneliner": "在浏览器里看带动态字幕的视频，单词随母语发音逐个闪现，帮你把听力和词形对上号。",
+    "zh_title": "Learnsubs 动态字幕语言学习"
+  },
   "https://leavebalance.redfordlabs.com": {
     "en_oneliner": "See every employee's leave balance from Xero Payroll UK on one page",
     "en_title": "Leave Balance Employee Leave Dashboard",
@@ -17392,6 +17398,12 @@
     "en_title": "Math AI Math Solver",
     "zh_oneliner": "在浏览器里输入或拍照上传数学题，Math AI 会给出带步骤的解答，不用注册就能直接算。",
     "zh_title": "Math AI 数学求解器"
+  },
+  "https://mathatlas.app": {
+    "en_oneliner": "An interactive math museum you can explore in the browser, turning abstract concepts into visual exhibits you can play with.",
+    "en_title": "MathAtlas Interactive Math Museum",
+    "zh_oneliner": "一座能在浏览器里逛的交互式数学博物馆，用可视化和动手探索把抽象概念变成看得见的展品。",
+    "zh_title": "MathAtlas 交互式数学博物馆"
   },
   "https://mathfell.com": {
     "en_oneliner": "A running ledger of math problems AI systems claim to have solved, each marked claimed, disputed, already known, reviewed, or verified in Lean, with sources and status history.",
