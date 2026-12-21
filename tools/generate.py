@@ -4583,6 +4583,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 07:44 CST 轮新到人工审补封 2 条（精确链接）：
+    # Anticapitalism Christmas 为 0 元神秘礼物交换体验、非工具；
+    # STVN 为强类型值表示法规范/文档站，无浏览器可用工具
+    "https://anticapitalism.christmas/en", "https://anticapitalism.christmas/en/",
+    "https://stvnadore.org", "https://stvnadore.org/",
     # 2026-12-22 01:37 CST 轮人工补封 8 条（精确链接）：SaaS 落地页、
     # 票务服务、交易机器人服务、目录站、戒酒应用、纸箱公司、
     # 闹钟应用、产品发布目录
