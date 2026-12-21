@@ -18185,6 +18185,12 @@
     "zh_oneliner": "输入疾病名称，就能查到已获批的药物、正在进行的临床试验和最新研究线索，仅供学习参考，不能代替医嘱。",
     "zh_title": "Show HN：Moonlight：查疾病的获批药物与临床试验"
   },
+  "https://moonshi.ink": {
+    "en_oneliner": "Generate and polish text in the browser with a model trained specifically for writing, for writers trying different styles.",
+    "en_title": "Moonshi: A Model Trained for Writing",
+    "zh_oneliner": "在浏览器里用专为写作训练的模型生成与打磨文本，适合想试不同文风的写作者。",
+    "zh_title": "Moonshi 专为写作训练的 AI 模型"
+  },
   "https://moontoolshub.com": {
     "en_oneliner": "Fourteen free browser tools for images, PDFs and productivity — everything runs locally, nothing is uploaded.",
     "en_title": "Moon Tools Hub",
