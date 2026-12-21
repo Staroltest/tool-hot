@@ -4569,6 +4569,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 19:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # civ.one 为浏览器版 Civilization 克隆纯游戏，非工具
+    "https://civ.one",
+    "https://civ.one/",
     # 2026-12-21 15:37 CST 轮二轮生成新到人工审补封 1 条
     # （精确链接）：TechFlex Toolkit 为 Windows IT 工具包
     # 下载页，需下载安装，只拦这一条链接，不封 github.io

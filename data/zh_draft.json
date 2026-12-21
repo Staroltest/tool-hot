@@ -2633,6 +2633,12 @@
     "zh_oneliner": "填上对方名字、挑个卡片样式就生成表白链接，「No」按钮会到处躲，你还能回来查看对方答没答应。",
     "zh_title": "BeMyValentine.day：做一张会躲的情人节表白页"
   },
+  "https://bench-ghost.yonkshi.com": {
+    "en_oneliner": "Lays out which benchmarks each LLM launch reported and which it quietly skipped, so claims are easy to compare side by side.",
+    "en_title": "Bench Ghost: Tracking Which Benchmarks LLM Launches Leave Out",
+    "zh_oneliner": "把各家大模型发布时报了哪些基准、又悄悄略过了哪些并排摊开，方便横向核对宣传口径。",
+    "zh_title": "Bench Ghost：追踪大模型发布时被略过的基准测试"
+  },
   "https://benchline.fabwaseem.com": {
     "en_oneliner": "61 free dev tools that run right in your browser — JSON, PDF, images, crypto, network debugging and more, no install or sign-up needed.",
     "en_title": "Benchline: 61 Free Dev Tools That Run in Your Browser",
@@ -13324,6 +13330,12 @@
     "en_title": "GreenWedge: Platform for Crowdfunding Forest Restoration",
     "zh_oneliner": "为森林修复项目众筹的平台，在网页上选一份植树计划、支持种出一整片森林，还能实时看到自己的正向影响。",
     "zh_title": "GreenWedge：众筹森林修复平台"
+  },
+  "https://gridfinity3d.com": {
+    "en_oneliner": "Generates Gridfinity storage bin 3D models locally in your browser with WASM; set the dimensions and export for printing.",
+    "en_title": "Gridfinity 3D Generator (Runs Locally in Your Browser)",
+    "zh_oneliner": "在浏览器本地用 WASM 生成 Gridfinity 收纳盒的 3D 模型，调好尺寸就能导出打印。",
+    "zh_title": "Gridfinity 3D 生成器（浏览器本地运行）"
   },
   "https://gridfinitygenerator.net/gridfinity-drawer-layout": {
     "en_oneliner": "Plan Gridfinity drawer layouts in the browser, with automatic print-bed splitting and STL/3MF export",
