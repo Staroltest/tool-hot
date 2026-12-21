@@ -13625,6 +13625,12 @@
     "zh_oneliner": "致敬 90 年代中期跳舞宝宝梗的音乐可视化小玩具，放上音乐就能看宝宝跟着节奏跳舞。",
     "zh_title": "BPM：跳舞宝宝音乐可视化小工具"
   },
+  "https://hcrb.in/shield": {
+    "en_oneliner": "Batch-check IBAN, VAT and LEI numbers in a CSV before payment, with zero data retention and XDR-1 receipts",
+    "en_title": "HCRB Shield Pre-Payment IBAN/VAT/LEI Checker",
+    "zh_oneliner": "付款前批量校验 CSV 中的 IBAN、VAT 与 LEI 编号，不留存数据并生成 XDR-1 回执",
+    "zh_title": "HCRB Shield 付款前 IBAN/VAT/LEI 校验"
+  },
   "https://headbob.org": {
     "en_oneliner": "Turn one photo into a bobbing-head animation and download a watermark-free GIF or MP4.",
     "en_title": "Headbob: one photo into a bobbing-head animation",
