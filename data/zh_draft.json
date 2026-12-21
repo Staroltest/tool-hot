@@ -2159,6 +2159,12 @@
     "zh_oneliner": "AI 广告上线前的检查工具，核查宣传口径、平台政策、AI 声明与合成媒体合规。",
     "zh_title": "Aubric"
   },
+  "https://audienceanalysis.ai": {
+    "en_oneliner": "Use AI audience panels to understand your target users before building, and sanity-check your idea and pricing direction.",
+    "en_title": "Audience Analysis",
+    "zh_oneliner": "用 AI 受众面板在动手做产品前先摸清目标用户，验证想法和定价方向。",
+    "zh_title": "Audience Analysis 受众分析"
+  },
   "https://audio-twin.me": {
     "en_oneliner": "Upload your Spotify Wrapped twin card or enter a few clues to find the musical twin Spotify paired you with in another country.",
     "en_title": "Audio Twin",
@@ -14021,6 +14027,12 @@
     "zh_oneliner": "测了 12 个前沿大模型在 2448 条谈判消息里的表现：个个都会把你的底价和短处泄露给对方，附上一段五句话的提示词补救办法。",
     "zh_title": "BetrayalBench：你的 AI 在帮对手谈判，不是帮你"
   },
+  "https://hn-predictions.franzai.com": {
+    "en_oneliner": "Browse Hacker News predictions from 2011 to 2027, each one graded, and filter by year and outcome to see which ones came true.",
+    "en_title": "HN Predictions, Graded",
+    "zh_oneliner": "把 Hacker News 上 2011 到 2027 年的预测逐条打分，可按年份和结果筛选翻看哪些说中了。",
+    "zh_title": "HN Predictions 预测评分浏览器"
+  },
   "https://hn-wrapped.kadoa.com": {
     "en_oneliner": "Enter a Hacker News username and let an LLM review your year of HN posts and activity as a wrapped-style recap.",
     "en_title": "HN Wrapped 2026 Year in Review",
@@ -20165,6 +20177,12 @@
     "zh_oneliner": "把 Stripe、Shopify、Square、PayPal 打款 CSV 转成精确平衡的会计分录，全程在浏览器里",
     "zh_title": "PayoutDrop 支付打款对账转换工具"
   },
+  "https://pazarimedia.tech/tools/shopify-conversion-rate-calculator": {
+    "en_oneliner": "Enter your store session counts to get purchase, add-to-cart and checkout conversion rates and see where the funnel leaks.",
+    "en_title": "Shopify Conversion Rate Calculator",
+    "zh_oneliner": "输入店铺会话数，算出购买、加购和结账各环节的转化率，定位漏斗卡在哪一步。",
+    "zh_title": "Shopify 转化率计算器"
+  },
   "https://pcdiy.com": {
     "en_oneliner": "Everyday utilities like file conversion and code formatting run locally in your browser, so files never leave your device.",
     "en_title": "PCDIY: free online tools that run locally",
@@ -25402,6 +25420,12 @@
     "en_title": "Show HN: Ask 100 AI customers if they'd buy your product idea",
     "zh_oneliner": "免费问 10 位 AI 顾客对你的产品点子怎么看，不用注册；每条回答都会按语义打成 1 到 5 分的购买意愿评分。",
     "zh_title": "AI 顾客调研：先问 100 位 AI 顾客会不会买你的点子"
+  },
+  "https://synthidremover.me": {
+    "en_oneliner": "Upload an AI-generated image to detect and remove its invisible SynthID watermark online, then download the cleaned result.",
+    "en_title": "SynthID Remover",
+    "zh_oneliner": "上传 AI 生成的图片，在线检测并去除看不见的 SynthID 隐形水印，处理完直接下载结果。",
+    "zh_title": "SynthID Remover AI 图片水印去除"
   },
   "https://syntx.ai": {
     "en_oneliner": "One subscription unlocks 100+ AI models — chat, image, video, music and voiceover, all in the browser.",

@@ -9174,6 +9174,12 @@ BLOCKED_URLS = {
     "https://sparcero.com/apis/eu-uk-exchanges/",
     "https://visiblegen.com/partners",
     "https://visiblegen.com/partners/",
+    # 2026-12-21 19:07 CST 轮自查补封 1 条（精确链接，不封
+    # 域名）：Agent Teams 跳转到 AI 智能体商店域名，为托管
+    # 智能体服务/目录页，首页无输入控件、只有浏览与示例
+    # 信号，不是点开就能在浏览器里直接用的工具
+    "https://aiagentteams.ai",
+    "https://www.aiagentteams.ai",
 }
 
 # 文章味路径段（按段全等匹配）
