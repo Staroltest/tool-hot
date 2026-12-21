@@ -174,6 +174,18 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 15:37 CST 轮积压释放新到 35 条人工审补封 7 域
+    # （信号实测）：照片滑动画廊、餐厅扫码点餐服务、编码代理
+    # 建站平台、生日关系配对测评、催款落地页（无交互信号）、
+    # 迁移工具包售卖页、购房清单内容页，均非浏览器即开即用
+    # 工具；全库各仅命中本条
+    "shutterographer.com",
+    "solartrade.co.kr",
+    "spronta.com",
+    "checkmytype.com",
+    "tahsilpay.pages.dev",
+    "migratepack.com",
+    "propbrief.nz",
     # 2026-12-21 15:07 CST 轮积压释放新到 33 条人工审补封 9 域
     # （信号实测）：桌面应用下载站、每日诊断猜测纯游戏、脚手架
     # 交易市场、户外活动票务目录、诊所订阅系统落地页、位置
@@ -4557,6 +4569,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-21 15:37 CST 轮二轮生成新到人工审补封 1 条
+    # （精确链接）：TechFlex Toolkit 为 Windows IT 工具包
+    # 下载页，需下载安装，只拦这一条链接，不封 github.io
+    "https://dor2500.github.io/TechFlex-Toolkit",
+    "https://dor2500.github.io/TechFlex-Toolkit/",
     # 2026-12-21 11:37 CST 轮人工补封 1 条（精确链接）：
     # AI Risk Repository 为 AI 网络风险到控制框架的映射资料库，
     # 属参考/索引页，无浏览器内可直接用的工具
