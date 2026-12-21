@@ -174,6 +174,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-21 21:37 CST 轮新到 4 条人工审补封 4 域（信号
+    # 实测）：Artificial Deficiency 为 AI 讽刺新闻站、ScaleCraft
+    # 为系统设计面试备考内容站、DeployWatchers 为录制演示页
+    # （真工具须接入自家部署）、I Am Alive 为短篇小说内容站，
+    # 均非浏览器即开即用工具；全库各仅命中本条
+    "artificialdeficiency.com",
+    "scalecraft.opendev.co.in",
+    "hn.deploywatchers.com",
+    "i-am-alive.pages.dev",
     # 2026-12-21 15:37 CST 轮积压释放新到 35 条人工审补封 7 域
     # （信号实测）：照片滑动画廊、餐厅扫码点餐服务、编码代理
     # 建站平台、生日关系配对测评、催款落地页（无交互信号）、
