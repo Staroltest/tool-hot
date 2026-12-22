@@ -10229,6 +10229,12 @@
     "zh_oneliner": "在浏览器里打开的白板，又快又能扩展，人和 AI 可以一起在上面画、一起协作。",
     "zh_title": "Drawdy：给人和 AI 用的免费在线白板"
   },
+  "https://drawingpro.app": {
+    "en_oneliner": "Free open-source whiteboard with Google Drive integration",
+    "en_title": "DrawingPro Free Online Whiteboard",
+    "zh_oneliner": "免费开源白板，可与 Google Drive 集成保存",
+    "zh_title": "DrawingPro 免费在线白板"
+  },
   "https://drawingtoanimation.app": {
     "en_oneliner": "Turn a photo of a child's drawing into an eight-second animation, no prompt needed.",
     "en_title": "Drawing to Animation: Turn a Drawing into an Animation",

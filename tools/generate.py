@@ -4639,6 +4639,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 07:37 CST 轮人工补封 1 条（精确链接）：赛事观看
+    # 信息只读查询
+    "https://gamedayscope.com", "https://gamedayscope.com/",
     # 2026-12-23 06:07 CST 轮新到 3 条人工审补封 2 条（精确链接）：
     # Summer Challenge 为 1992 年夏季运动游戏复刻纯游戏；Truediff
     # 为需安装接入 AI agent 的依赖 diff 工具（页面以安装信号为主，
