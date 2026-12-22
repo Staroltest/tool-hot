@@ -14993,6 +14993,12 @@
     "zh_oneliner": "上传一张照片，用一句话说清想要的效果，AI 直接在线改图，不用下载安装。",
     "zh_title": "Image to Image AI 图生图工具"
   },
+  "https://imagetolayers.org": {
+    "en_oneliner": "Upload an image and split it into editable layers right in your browser for further editing",
+    "en_title": "Image to Layers Image Layer Splitter",
+    "zh_oneliner": "上传图片即可在浏览器里拆分成可编辑图层，方便继续加工处理",
+    "zh_title": "Image to Layers 图片分层工具"
+  },
   "https://imagetovideoai.pro": {
     "en_oneliner": "Turn a still image into a short cinematic clip: multiple AI models, first- and last-frame control, voiceover and camera moves.",
     "en_title": "Image to Video AI",
@@ -21328,6 +21334,12 @@
     "en_title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
     "zh_oneliner": "输入披萨个数、面团重量和发酵时长，自动算出水、盐、油和酵母的用量，还能记烘焙日记。",
     "zh_title": "PizzaPad：按你的烤法算披萨面团"
+  },
+  "https://pkaeding.github.io/somnium": {
+    "en_oneliner": "Wander an interactive night sky right in your browser and watch the stars fill the heavens",
+    "en_title": "Somnium Interactive Night Sky",
+    "zh_oneliner": "打开就能在浏览器里漫游一片交互式夜空，看星辰缓缓铺满天幕",
+    "zh_title": "Somnium 交互式夜空探索"
   },
   "https://plan2sell.com": {
     "en_oneliner": "A simple route planner for outside sales reps",

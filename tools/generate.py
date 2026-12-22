@@ -4639,6 +4639,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 06:07 CST 轮新到 3 条人工审补封 2 条（精确链接）：
+    # Summer Challenge 为 1992 年夏季运动游戏复刻纯游戏；Truediff
+    # 为需安装接入 AI agent 的依赖 diff 工具（页面以安装信号为主，
+    # 无浏览器即开即用界面），均非浏览器即开即用工具
+    "https://summer.janjongboom.com", "https://summer.janjongboom.com/",
+    "https://truediff.onetothousand.com", "https://truediff.onetothousand.com/",
     # 2026-12-23 03:37 CST 轮新到 2 条人工审补封 1 条（精确链接）：
     # Amazon 电子书商品页为购物/书籍页，非浏览器即开即用工具
     "https://www.amazon.com/Windsurfer-Walt-Lincoln-ebook/dp/B0HTS6H8JT",
