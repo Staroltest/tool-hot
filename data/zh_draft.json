@@ -20171,6 +20171,12 @@
     "zh_oneliner": "双栏写作工作台：左边是 AI 润色好的成品帖，右边同步展示原始草稿、随手笔记和思维导图，让读者看到文字背后的真实思考，内容存在你自己的 GitHub 仓库里。",
     "zh_title": "Original Thinking：留住 AI 润色，也晒出原始思考"
   },
+  "https://origintracer.app/static/intelli": {
+    "en_oneliner": "A construction project intelligence tool for professionals to search and review project information right in the browser.",
+    "en_title": "IntelliOrigin Construction Project Intelligence",
+    "zh_oneliner": "面向建筑从业者的项目情报工具，在浏览器里检索和查看建筑项目信息，帮你更快摸清项目背景。",
+    "zh_title": "IntelliOrigin 建筑项目情报"
+  },
   "https://orthosetter.com": {
     "en_oneliner": "A typesetting tool built for Orthodox church music that turns your scores into consistently formatted sheet music pages.",
     "en_title": "Orthosetter: A Deterministic Typesetting Tool for Orthodox Music",

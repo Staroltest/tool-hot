@@ -4633,6 +4633,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 19:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # VibeEval 为需注册/付费并接入代理的安全监控 SaaS 服务、
+    # Smartest Chess Country 为按国家排名的纯国际象棋游戏，
+    # 均非浏览器即开即用工具
+    "https://vibe-eval.com", "https://vibe-eval.com/",
+    "https://smartestchesscountry.vercel.app",
+    "https://smartestchesscountry.vercel.app/",
     # 2026-12-22 16:37 CST 轮新到人工审补封 2 条（精确链接）：
     # Flowhow 为企业知识上下文层 SaaS（候补名单型落地页）、
     # Prohostings 为 Airbnb AI 联合房东 SaaS 服务（注册/付费型），
