@@ -5081,6 +5081,12 @@
     "zh_oneliner": "免费即开即用的西班牙语临时邮箱，不用注册，收完信不用暴露真实邮箱。",
     "zh_title": "Correo Desechable：临时邮箱"
   },
+  "https://cosmescan.com/observatory-2026": {
+    "en_oneliner": "Look up cloned perfume batch codes and cosmetic recalls",
+    "en_title": "CosmeScan Cosmetic Batch Checker",
+    "zh_oneliner": "查询克隆香水批次码与化妆品召回记录",
+    "zh_title": "CosmeScan 化妆品批次码检查"
+  },
   "https://cosmonautmag.com/2026/07/a-thesis-on-the-history-of-the-21st-century-technocracy-ai-and-the-end-of-the-world/?hl=en-US": {
     "en_oneliner": "A long essay from July 2026 that starts from the history of the 21st century to examine how technocracy and AI are pushing the world toward its end, best read slowly over a weekend.",
     "en_title": "Technocracy, AI, and the End of the World",
@@ -10865,6 +10871,12 @@
     "zh_oneliner": "把产品编号或货架编码变成可打印的条形码。",
     "zh_title": "Etiket Gross 条码生成器"
   },
+  "https://eu.arif.sh": {
+    "en_oneliner": "Local-first browser validators and TypeScript kits for EU compliance",
+    "en_title": "EU Compliance Browser Validators",
+    "zh_oneliner": "本地优先的欧盟合规验证工具与 TypeScript 工具包",
+    "zh_title": "EU 合规浏览器验证器"
+  },
   "https://eu261kit.com": {
     "en_oneliner": "Check for free whether your delayed or cancelled flight qualifies, then claim up to €600 yourself with ready-made rules and letter templates.",
     "en_title": "EU261 Kit – claim up to €600 flight compensation yourself",
@@ -13372,6 +13384,12 @@
     "en_title": "MotorLab: a rotatable, cutaway 3D car-engine explorer",
     "zh_oneliner": "在浏览器里拖动旋转、剖切一台 3D 发动机，按燃烧、冷却、电气等系统逐个零件看懂它怎么工作。",
     "zh_title": "MotorLab：可旋转剖切的 3D 汽车发动机探索实验室"
+  },
+  "https://go.withwest.net/shipcheck": {
+    "en_oneliner": "An AI first-time user that tests your web app",
+    "en_title": "ShipCheck AI First-Time User Test",
+    "zh_oneliner": "让 AI 以首次用户身份测试你的 Web 应用",
+    "zh_title": "ShipCheck AI 首访用户测试"
   },
   "https://goaler.net/?src=hn": {
     "en_oneliner": "A daily football guessing grid you can play and send to a friend to see who solves it faster.",

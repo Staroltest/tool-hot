@@ -4633,6 +4633,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 22:37 CST 轮人工补封 5 条（精确链接）：虚拟骑行、
+    # 冥想场景、只读仪表盘、新闻站、餐厅目录
+    "https://bike-around-mumbai.netlify.app", "https://bike-around-mumbai.netlify.app/",
+    "https://aquiettemple.org/?site=banff-lake&room=med&mins=2",
+    "https://chrisbeach.co.uk/printer-dashboard", "https://chrisbeach.co.uk/printer-dashboard/",
+    "https://fpc.news", "https://fpc.news/",
+    "https://logeateries.com", "https://logeateries.com/",
     # 2026-12-22 20:07 CST 轮新到人工审补封 1 条（精确链接）：
     # PulseDiff 首页为定价/登录型落地页、无浏览器内可直接用的
     # 交互工具，非即开即用工具
