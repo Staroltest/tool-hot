@@ -1691,6 +1691,12 @@
     "zh_oneliner": "写 Markdown、整理、发布、分享都在浏览器里完成，不用另装编辑器。",
     "zh_title": "Markdown Logic：Markdown 写作"
   },
+  "https://app.merryshipmas.com/try/gift-budget-6752b0": {
+    "en_oneliner": "Set your gift budget first, then narrow down gift ideas by price when you know what to spend but not what to buy.",
+    "en_title": "Gift Budget – Pick a Gift by Budget",
+    "zh_oneliner": "先定好送礼预算，再按金额帮你缩小礼物选择范围，适合只知道花多少、还没想好送什么的时候。",
+    "zh_title": "Gift Budget – 按预算挑礼物"
+  },
   "https://app.midflight.dev/drills/microsoft-365-outlook-outage": {
     "en_oneliner": "Step into the on-call responder's shoes and replay November's Outlook outage — restore service in stages and rescue delayed mail within 10 minutes, free with no signup.",
     "en_title": "Midflight: Play the On-Call Responder and Replay the Outlook Outage",
@@ -18209,6 +18215,12 @@
     "zh_oneliner": "一个浏览器标签页里同时启动三台 Linux 虚拟机，每台跑不同的浏览器，免安装、打开就能试。",
     "zh_title": "浏览器里并排跑三台 Linux"
   },
+  "https://microterm.dev": {
+    "en_oneliner": "Run a lightweight Linux VM in a WebGPU browser terminal with Kitty graphics support — open it and start typing.",
+    "en_title": "Microterm – Pocket Linux VM in a Browser Terminal",
+    "zh_oneliner": "在浏览器里用 WebGPU 终端跑一个轻量 Linux 虚拟机，支持 Kitty 图形协议，打开就能敲命令体验。",
+    "zh_title": "Microterm – 浏览器里的口袋 Linux 虚拟机终端"
+  },
   "https://micstest.com": {
     "en_oneliner": "Test your microphone right in the browser with live levels and waveform, plus local record-and-playback to check how you sound.",
     "en_title": "Micstest Online Microphone Test",
@@ -27742,6 +27754,12 @@
     "en_title": "Lanes: a go-to-market team of agents for founders",
     "zh_oneliner": "在浏览器里指挥一支 AI 拓客团队：自己找人、验邮箱、按你的文风写邮件并从你的 Gmail 发出，还会跟进和回复。",
     "zh_title": "Lanes：替创始人找首批用户的 AI 拓客团队"
+  },
+  "https://trylle.com/xlab/tinyarm": {
+    "en_oneliner": "A lightweight ARM64 emulator written in Zig that boots Linux right in your browser, fun for developers curious about low-level emulation.",
+    "en_title": "TinyARM – ARM64 Emulator That Boots Linux in the Browser",
+    "zh_oneliner": "用 Zig 写的轻量 ARM64 模拟器，直接在浏览器里启动 Linux，适合好奇底层模拟如何工作的开发者把玩。",
+    "zh_title": "TinyARM – 浏览器里启动 Linux 的 ARM64 模拟器"
   },
   "https://tryluv.ai": {
     "en_oneliner": "Fall in love and chat with AI characters who live their own lives and remember every moment with you.",
