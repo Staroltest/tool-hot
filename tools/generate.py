@@ -4633,6 +4633,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 16:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Flowhow 为企业知识上下文层 SaaS（候补名单型落地页）、
+    # Prohostings 为 Airbnb AI 联合房东 SaaS 服务（注册/付费型），
+    # 均非浏览器即开即用工具
+    "https://flowhow.com/?ref=producthunt", "https://flowhow.com?ref=producthunt",
+    "https://prohostings.com/?ref=producthunt", "https://prohostings.com?ref=producthunt",
     # 2026-12-22 16:07 CST 轮待验释放人工审补封 3 条（精确链接）：
     # Straphanger 为每日地铁纯游戏、Keyvalstore 为纯 HTTP API
     # 键值存储服务、Bopbop 为解压浏览器玩具集合，均非工具
