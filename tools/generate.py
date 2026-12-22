@@ -174,6 +174,37 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-22 08:07 CST 轮第二批释放 16 条人工审补封 9 域
+    # （简介信号）：Risklytics、Loopthink 为 MCP 服务/网关，
+    # TwexAPI 为纯 REST API，Kaiva Cloud 为后端 API 平台，
+    # madOps 为可自托管 CRM 平台，AIsubOne 为 AI 订阅转售
+    # 服务，HypeProxies 为代理 IP 售卖，Renderit、Lionrapid
+    # 为需接入的边缘代理服务，均非浏览器即开即用工具
+    "risklytics.com",
+    "madops.ai",
+    "aisubone.com",
+    "kaiv.ai",
+    "hypeproxies.com",
+    "loopthink.ai",
+    "renderit.now",
+    "lionrapid.com",
+    "twexapi.io",
+    # 同轮第三批释放 2 条补封 1 域：Architect Inference 为
+    # LLM 推理算力竞价交易平台，非浏览器即开即用工具
+    "architect.co",
+    # 2026-12-22 08:07 CST 轮新到 15 条人工审补封 7 域（信号
+    # 实测）：AgentAPIGate、ZENITH Code、Xora 为纯 API/MCP
+    # 平台，Low Code No Code 为工具目录站，PrivateByte 为
+    # VPS 托管服务，Hronika 为代理检查点接入服务（无输入
+    # 界面、文档/GitHub 信号为主），Deadair 为定时任务监控
+    # 接入服务（无输入/按钮界面），均非浏览器即开即用工具
+    "agentapigate.ai",
+    "zenithcode.net",
+    "lowcodenocode.org",
+    "privatebyte.com",
+    "xora.sh",
+    "hronika.io",
+    "deadair.dev",
     # 2026-12-22 03:07 CST 轮新到 5 条人工审补封 1 域（信号
     # 实测）：Market Microstructure Toy Problem 链到 Box 文件
     # 共享下载页（download/install 信号、无工具界面），非浏览

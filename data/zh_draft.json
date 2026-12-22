@@ -797,6 +797,12 @@
     "zh_oneliner": "用文字描述或照片生成 AI 艺术作品，也能对图片做 AI 编辑",
     "zh_title": "AI Art Generator AI 绘画生成器"
   },
+  "https://aibanana3.com": {
+    "en_oneliner": "Type a prompt or upload photos to create and edit images online, with readable text and consistent characters.",
+    "en_title": "Nano Banana 3 AI Image Generator",
+    "zh_oneliner": "输入提示词或上传照片，在线生成和编辑图片，文字清晰、角色一致。",
+    "zh_title": "Nano Banana 3 AI 图片生成器"
+  },
   "https://aibirthdayvideogenerator.com": {
     "en_oneliner": "Turn a single photo into a short birthday video, with champagne pops, cakes and candles brought to life.",
     "en_title": "AI Birthday Video Generator",
@@ -4684,6 +4690,12 @@
     "en_title": "coemic",
     "zh_oneliner": "给漫画配上声优演绎的有声漫画播放器，可切换音轨、逐格放大阅读。",
     "zh_title": "coemic：有声漫画播放器"
+  },
+  "https://cognya.ai": {
+    "en_oneliner": "Build software with AI agents, analyse data with Python and SQL, and automate recurring tasks.",
+    "en_title": "Cognya: AI Agent Workspace",
+    "zh_oneliner": "和 AI 代理一起写代码、用 Python 和 SQL 分析数据，并把重复任务自动化。",
+    "zh_title": "Cognya AI 代理协作工作台"
   },
   "https://cohesive-colors.com": {
     "en_oneliner": "Generate cohesive colour palettes of 3 to 10 swatches, all blended around one shared key colour in OKLab, ready to paste into CSS or Tailwind.",
@@ -10673,6 +10685,12 @@
     "zh_oneliner": "免费生成隐形文字和空白字符，复制了就能用。",
     "zh_title": "隐形空白字符生成器"
   },
+  "https://essaypay.com/writing-tools/essay-checker": {
+    "en_oneliner": "Paste an English essay to check it online and fix the issues before you submit.",
+    "en_title": "EssayPay Essay Checker",
+    "zh_oneliner": "粘贴英文作文即可在线检查，提交前先把问题挑出来改掉。",
+    "zh_title": "EssayPay 英文作文检查器"
+  },
   "https://estockes.com/rules/scoreboard": {
     "en_oneliner": "49 popular trading rules backtested across 30 US stocks and ETFs over ten years after costs, ranked against simply holding — and you can run your own test for free.",
     "en_title": "estockes: 49 trading rules backtested over 10 years",
@@ -11279,6 +11297,12 @@
     "zh_oneliner": "43 个免费图片处理工具全在浏览器里跑，格式转换、缩放压缩、PDF 转图片都不用上传，免注册也没费用。",
     "zh_title": "FileShiftly：免费在线图片转换器"
   },
+  "https://filesokay.com/en": {
+    "en_oneliner": "Process all kinds of files right in the browser, no software to install, just open the page and start.",
+    "en_title": "FilesOkay: File Tools in Your Browser",
+    "zh_oneliner": "直接在浏览器里处理各类文件，不用装软件，打开页面就能开工。",
+    "zh_title": "FilesOkay 浏览器文件处理工具"
+  },
   "https://fileswiss.app": {
     "en_oneliner": "A suite of file tools that runs entirely in your browser — nothing is uploaded, free and private.",
     "en_title": "FileSwiss: Free, Private File Tools That Run 100% in Your Browser",
@@ -11518,6 +11542,12 @@
     "en_title": "FlashEdit AI",
     "zh_oneliner": "在浏览器里把提示词或图片变成视频、配图、音乐和配音，汇聚多家主流模型，剪完直接导出发短视频平台。",
     "zh_title": "FlashEdit AI：一站式 AI 视频创作工作室"
+  },
+  "https://flashloop.ai": {
+    "en_oneliner": "Use several leading AI video and image models under one account on the web, for ads, films and more.",
+    "en_title": "Flashloop: AI Video and Image Studios",
+    "zh_oneliner": "一个账号用上多款主流 AI 视频与图片模型，在网页上做广告、短片等创作。",
+    "zh_title": "Flashloop AI 视频与图片工作室"
   },
   "https://flashvmm.com": {
     "en_oneliner": "A tool that jails your AI agent in a MicroVM that boots in 18 ms — for developers who want agent isolation without the slowdown.",
@@ -15923,6 +15953,12 @@
     "zh_oneliner": "一条连接南部非洲东西两岸的铁路如果建成，会改写整个地区的货运路线，这篇分析了它为什么重要。",
     "zh_title": "南部非洲双洋铁路可能改变格局"
   },
+  "https://kotohiko.com": {
+    "en_oneliner": "Post once on X and have it copied to Bluesky automatically, so followers on both networks see it.",
+    "en_title": "Kotohiko: Sync X Posts to Bluesky",
+    "zh_oneliner": "在 X 发一次帖，自动同步到 Bluesky，两个平台的粉丝都能看到。",
+    "zh_title": "Kotohiko X 到 Bluesky 自动同步"
+  },
   "https://kovejournal.com": {
     "en_oneliner": "A health journal your AI assistant writes for you over MCP — your readings and notes land in one place to look back on.",
     "en_title": "Show HN: Kove, a health journal your assistant writes to over MCP",
@@ -16132,6 +16168,12 @@
     "en_title": "AI Gateway",
     "zh_oneliner": "公司用的 AI 模型、接口和用量都收进一个地方管，不再各处散落。",
     "zh_title": "AI Gateway：公司 AI 统一管理入口"
+  },
+  "https://lazybooks.com": {
+    "en_oneliner": "Connects bank and card feeds and uses AI to categorise transactions, saving small businesses and freelancers bookkeeping time.",
+    "en_title": "LazyBooks: Bookkeeping for Small Businesses",
+    "zh_oneliner": "连接银行与信用卡流水，用 AI 自动归类，帮小企业和自由职业者省下记账时间。",
+    "zh_title": "LazyBooks 小企业记账工具"
   },
   "https://lead-explosion.vercel.app/map": {
     "en_oneliner": "Simulate on a map how far lead dust would spread after an explosion at the Iowa Army Ammunition Plant — an unofficial estimate.",
@@ -17524,6 +17566,12 @@
     "en_title": "Show HN: MCP Station – daily checks of every remote server in the MCP Registry",
     "zh_oneliner": "把 MCP 官方注册表里的远程服务器每天都测一遍，能不能连上、提供哪些工具都列得清清楚楚，还能筛选排序。",
     "zh_title": "MCP Station：MCP 官方注册表远程服务器每日巡检"
+  },
+  "https://mcucraft.com": {
+    "en_oneliner": "Describe an electronic device in one chat and get the architecture, a parts list with live prices, and the circuit design.",
+    "en_title": "MCUcraft: Electronics Project Generator",
+    "zh_oneliner": "用一句话描述想做的电子设备，生成架构、带实时价格的物料清单和电路方案。",
+    "zh_title": "MCUcraft 电子项目生成器"
   },
   "https://mcurtismccoy.com/website-analyzer": {
     "en_oneliner": "A free SEO checker and website grader covering both Google and AI search.",
@@ -21455,6 +21503,12 @@
     "zh_oneliner": "在浏览器里把 Shopify 目录与多份供应商 CSV 对照，标出缺成本和低毛利商品。",
     "zh_title": "Priceweft：Shopify 毛利检查"
   },
+  "https://primeveil.com": {
+    "en_oneliner": "Protect the JavaScript you ship with virtualization-based obfuscation that makes code harder to read and reverse.",
+    "en_title": "PrimeVeil: JavaScript Obfuscation Protection",
+    "zh_oneliner": "用虚拟化混淆保护交付的 JavaScript，让别人更难读懂和逆向你的代码。",
+    "zh_title": "PrimeVeil JavaScript 混淆保护"
+  },
   "https://printableway.com": {
     "en_oneliner": "Free monthly printable calendar PDF in your browser",
     "en_title": "Printableway",
@@ -24803,6 +24857,12 @@
     "zh_oneliner": "把电子表格直接当成数据库，不用写后端就能把它变成可用的应用。",
     "zh_title": "Spreadsheet to App：表格即数据库"
   },
+  "https://springprompt.com/?ref=devhunt": {
+    "en_oneliner": "Scores sales-email prompts check by check, finds what failed, and rewrites the prompt from those failures.",
+    "en_title": "Spring Prompt: Score and Rewrite Your Prompts",
+    "zh_oneliner": "给销售邮件提示词逐项打分，找出没通过的检查点并据此改写提示词。",
+    "zh_title": "Spring Prompt 提示词评分与改写"
+  },
   "https://sprite32.com": {
     "en_oneliner": "Type a sentence and get four 32x32 pixel sprites, or hit Surprise me and see what comes up — an open-source model you can play with right in your browser.",
     "en_title": "Sprite32 – 32×32 sprites from text",
@@ -25522,6 +25582,12 @@
     "en_title": "SVGDraft",
     "zh_oneliner": "写一句提示词就能起草一个 SVG 徽章或图标，矢量图随手改、随处贴，做标识不用再找设计师。",
     "zh_title": "SVGDraft：提示词画 SVG 徽章图标"
+  },
+  "https://swaggerpulse.com": {
+    "en_oneliner": "Monitors Swagger and OpenAPI endpoints for uptime, response times and spec changes, with email alerts when one goes down.",
+    "en_title": "SwaggerPulse: API Endpoint Monitoring",
+    "zh_oneliner": "监控 Swagger 与 OpenAPI 接口的可用性、响应时间和规格变化，宕机时发邮件提醒。",
+    "zh_title": "SwaggerPulse API 接口监控"
   },
   "https://swarkentin.github.io/synth-patch-hero": {
     "en_oneliner": "A bite-size game that trains your ear for synth patch design, teaching you as you build patches.",
@@ -26273,6 +26339,12 @@
     "zh_oneliner": "免费生成一份职业可见度报告，看看 AI 是如何向别人介绍你的。",
     "zh_title": "Career Visibility Report by Trove：查查 AI 怎么评价你"
   },
+  "https://thetrustsearch.com": {
+    "en_oneliner": "Look up human-audited, authentic business reviews to check a company's reputation before you buy.",
+    "en_title": "The Trust Search: Verified Business Reviews",
+    "zh_oneliner": "查询企业的人工审核真实评价，选服务商前先看看口碑。",
+    "zh_title": "The Trust Search 企业评价平台"
+  },
   "https://thewebtools.vercel.app": {
     "en_oneliner": "A set of offline web tools for PDFs, images and QR codes — install it as a PWA and it works without a connection.",
     "en_title": "Webtools (PWA) – Offline Tools for PDFs, Images, and QR Codes",
@@ -26722,6 +26794,12 @@
     "en_title": "ToolPilot SaaS Cost Calculator: beyond the quote, renewal and staff time",
     "zh_oneliner": "把软件报价的首年、续费和三年总花费算清楚，连员工上手耗掉的时间也计入成本。",
     "zh_title": "ToolPilot SaaS 总成本计算器：报价之外还有续费和人力"
+  },
+  "https://toolquix.com": {
+    "en_oneliner": "Everyday tools in one place, from PDF converters and text cleaners to color pickers and calculators, no signup needed.",
+    "en_title": "Toolquix: Free Online Tools Hub",
+    "zh_oneliner": "PDF 转换、文本清理、取色、计算器等常用小工具一站集齐，无需注册。",
+    "zh_title": "Toolquix 免费在线工具箱"
   },
   "https://toolrush.org": {
     "en_oneliner": "200+ free online tools — calculators, converters, PDF, image and text tools — all in the browser, no sign-up.",
@@ -28072,6 +28150,12 @@
     "en_title": "VAT Calculator X",
     "zh_oneliner": "增值税计算器，含税价、不含税价一键互算，还能按国家对照不同税率。",
     "zh_title": "VAT Calculator X"
+  },
+  "https://vectord.ai": {
+    "en_oneliner": "Turns company documents into a knowledge base AI assistants can search, without building ingestion pipelines yourself.",
+    "en_title": "Vectord: Knowledge Layer for AI Assistants",
+    "zh_oneliner": "把公司文档变成 AI 助手可检索的知识库，省去自己搭建数据摄取流水线。",
+    "zh_title": "Vectord 企业知识检索层"
   },
   "https://vectordose.com": {
     "en_oneliner": "Search 14,800+ brand logos and download them free as SVG or transparent PNG, with official brand colors — ready to drop into designs and decks.",
@@ -30725,6 +30809,12 @@
     "zh_oneliner": "通过朋友喜欢的瞬间发现新音乐，音乐发现也可以一起分享。",
     "zh_title": "Drops：跟着朋友的品味发现新音乐"
   },
+  "https://www.greywatch.ai/early-warnings": {
+    "en_oneliner": "Watches the source repos behind your dependencies to spot supply-chain risk signals before a CVE drops.",
+    "en_title": "Greywatch Early Warnings for Dependencies",
+    "zh_oneliner": "盯着依赖包的源仓库，在 CVE 公开前就发现供应链风险信号。",
+    "zh_title": "Greywatch 依赖早期预警"
+  },
   "https://www.guessrgames.com": {
     "en_oneliner": "A free browser game site with daily country guessing, geography quizzes, memory and observation games, trivia and logic puzzles — no app install, with English and Chinese pages.",
     "en_title": "Guessr Games: Free Browser Guessing Games",
@@ -31426,6 +31516,12 @@
     "en_title": "Orbyte Labs",
     "zh_oneliner": "帮团队把 AI 产品用量变现：按功能定价、经 Stripe 卖点数，自动跟踪用量与利润、管理余额与账目。",
     "zh_title": "Orbyte Labs：AI 产品用量变现工具"
+  },
+  "https://www.oreonit.com/deprecated-api-checker-for-kubernetes": {
+    "en_oneliner": "Scan your manifests before a cluster upgrade to find removed apiVersions before they break a deploy.",
+    "en_title": "Kubernetes Deprecated API Checker",
+    "zh_oneliner": "升级集群前先扫一遍清单文件，找出已被移除的 apiVersion，免得部署时才报错。",
+    "zh_title": "Kubernetes 废弃 API 检查器"
   },
   "https://www.outflo.io": {
     "en_oneliner": "AI-powered LinkedIn outreach for sales teams: manage multiple accounts in one place, send personalised messages, and handle all replies from a unified inbox to book more meetings.",
