@@ -24431,6 +24431,12 @@
     "zh_oneliner": "查 IP、测网速、生成密码和静态二维码，一站搞定还不用注册。",
     "zh_title": "Show Me My IP：测速、密码与二维码合集"
   },
+  "https://showtrackerweb.com": {
+    "en_oneliner": "Track the TV shows and movies you watch right in the browser, ad-free, so you can pick up where you left off.",
+    "en_title": "Show Tracker Web TV and movie tracker",
+    "zh_oneliner": "在浏览器里记录看过的电视剧和电影进度，无广告，方便接着上次继续追。",
+    "zh_title": "Show Tracker Web 追剧与观影记录"
+  },
   "https://showupai.live": {
     "en_oneliner": "AI reminders that get webinar registrants to actually show up.",
     "en_title": "ShowUpAI",
@@ -27179,6 +27185,12 @@
     "zh_oneliner": "左右滑动浏览 Robinhood 链上的 Meme 币，找币也能像刷交友软件一样上瘾。",
     "zh_title": "TokenTinder：像刷 Tinder 一样刷 Meme 币"
   },
+  "https://toklurk.com": {
+    "en_oneliner": "Search and browse TikTok in your browser without signing up, handy for quick video lookups.",
+    "en_title": "Toklurk watch TikTok without an account",
+    "zh_oneliner": "不用注册账号就能在浏览器里搜索和浏览 TikTok 内容，适合临时查视频。",
+    "zh_title": "Toklurk 免登录看 TikTok"
+  },
   "https://tolehub.com": {
     "en_oneliner": "Invoices, ROI math, and data format conversions all run online — no install, just open and use.",
     "en_title": "ToleHub",
@@ -28258,6 +28270,12 @@
     "en_title": "Unrust",
     "zh_oneliner": "不靠提示的代码诊断与练习，测测你的 JS、TS、Python 真本事。",
     "zh_title": "Unrust"
+  },
+  "https://unz47.github.io/hozo": {
+    "en_oneliner": "Snap AWS components together and generate CloudFormation, CDK and Terraform configuration in one go.",
+    "en_title": "Hozo AWS builder and IaC generator",
+    "zh_oneliner": "把 AWS 组件像积木一样拼起来，一键生成 CloudFormation、CDK 和 Terraform 配置。",
+    "zh_title": "Hozo AWS 架构拼搭与 IaC 生成"
   },
   "https://upatch.dev": {
     "en_oneliner": "A registry of vetted mitigations for 101 CVEs, each showing which attack path it blocks and how it held up in testing.",
@@ -30994,6 +31012,12 @@
     "en_title": "EditTextInImages: Edit Text in Images Online",
     "zh_oneliner": "在线 AI 改图文字工具，菜单、海报、广告图里的文字选中就能换词，选区外像素保持不动，改完先看效果再发布。",
     "zh_title": "EditTextInImages：图片文字在线改字"
+  },
+  "https://www.educatum.com/tools/mcp-context-analyzer": {
+    "en_oneliner": "Measure how many context tokens MCP tool schemas use in your browser, with a BPE benchmark across 21 servers.",
+    "en_title": "MCP Context Analyzer schema token measurement",
+    "zh_oneliner": "在浏览器里测算 MCP 工具 schema 占用的上下文令牌，附 21 个服务器的 BPE 基准对比。",
+    "zh_title": "MCP Context Analyzer 工具模式令牌测算"
   },
   "https://www.eeveey.com/?ref=producthunt": {
     "en_oneliner": "Turn events into communities where guests bring more guests, so each event grows the next.",

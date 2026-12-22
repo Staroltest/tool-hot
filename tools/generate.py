@@ -4633,6 +4633,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 00:37 CST 轮新到 6 条人工审补封 2 条（精确链接）：
+    # Mind Maze 为 Encarta '95 迷宫纯游戏移植、Chess with Me
+    # 欢迎页为国际象棋对弈/学习游戏（无分析工具输入界面），
+    # 均非浏览器即开即用工具
+    "https://encarta95.online/mindmaze", "https://encarta95.online/mindmaze/",
+    "https://chess-with-me.com/welcome", "https://chess-with-me.com/welcome/",
     # 2026-12-22 23:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
     # Seiko 7009 为机械表交互模拟展示、SlideshowReader 为扩展型
     # 阅读产品落地页（无网页输入界面）、Deltify 为需注册接入的
