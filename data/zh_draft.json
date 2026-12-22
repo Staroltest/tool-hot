@@ -18545,6 +18545,12 @@
     "zh_oneliner": "现成的动画组件、页面区块、背景和模板，复制代码或用 CLI 就能装进项目，还有 AI 建站提示词可抄。",
     "zh_title": "MotionUIKit：带动画的 React 组件与页面区块库"
   },
+  "https://motionuikit.io/?ref=producthunt": {
+    "en_oneliner": "Browse ready-made animated components, sections, backgrounds and templates in the browser and copy the code into your own site.",
+    "en_title": "MotionUIKit Animated React Components and Page Sections",
+    "zh_oneliner": "在浏览器里浏览现成的动画组件、页面区块、背景和模板，挑中即可复制代码用到自己的网站里。",
+    "zh_title": "MotionUIKit 带动画的 React 组件与页面区块库"
+  },
   "https://motoconfig.com": {
     "en_oneliner": "A 3D motorcycle configurator in the browser: pick a bike, swap paint, wheels and exhausts, toggle lights and preview engine sounds, no sign-up needed.",
     "en_title": "MotoConfig – 3D Motorcycle Configurator",
@@ -27663,6 +27669,12 @@
     "en_oneliner": "Turn a description, photo or 3D model into an everyday object with interactive physics for simulation",
     "en_title": "Rumio Assets Physics Layer for Simulation Objects",
     "zh_oneliner": "从文字描述、照片或 3D 模型出发，为日常物体生成可交互的仿真物理属性",
+    "zh_title": "Rumio Assets 仿真物体物理层"
+  },
+  "https://tryrumio.com/assets?ref=producthunt": {
+    "en_oneliner": "Turn a description, photo or 3D model into an everyday object with interactive physics for simulation.",
+    "en_title": "Rumio Assets Physics Layer for Simulation Objects",
+    "zh_oneliner": "从文字描述、照片或 3D 模型出发，为日常物体生成可交互的仿真物理属性。",
     "zh_title": "Rumio Assets 仿真物体物理层"
   },
   "https://trytinydeskai.com": {

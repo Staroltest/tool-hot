@@ -4633,6 +4633,19 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 16:07 CST 轮待验释放人工审补封 3 条（精确链接）：
+    # Straphanger 为每日地铁纯游戏、Keyvalstore 为纯 HTTP API
+    # 键值存储服务、Bopbop 为解压浏览器玩具集合，均非工具
+    "https://playstraphanger.com/?ref=producthunt", "https://playstraphanger.com?ref=producthunt",
+    "https://keyvalstore.com", "https://keyvalstore.com/",
+    "https://www.bopbop.toys", "https://www.bopbop.toys/",
+    # 2026-12-22 16:07 CST 轮新到人工审补封 3 条（精确链接）：
+    # Recupra 为诊所空档填补 SaaS 服务、Ample Computer 为编码
+    # 代理云服务器/数据库基础设施服务、String 为 AI 代理交易
+    # 市场，均非浏览器即开即用工具
+    "https://recupra.com/?ref=producthunt", "https://recupra.com?ref=producthunt",
+    "https://ample.computer/?ref=producthunt", "https://ample.computer?ref=producthunt",
+    "https://string.tech/?ref=producthunt", "https://string.tech?ref=producthunt",
     # 2026-12-22 11:37 CST 轮人工补封 1 条（精确链接）：模型代币
     # 汇率只读看板
     "https://tokenrate.shiptiffin.app", "https://tokenrate.shiptiffin.app/",
