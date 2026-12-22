@@ -4031,6 +4031,12 @@
     "zh_oneliner": "不用训练、直接由 Claude 写下 115 个非零权重的神经元胞自动机，在浏览器里画墙、挪终点，它能找出每条最短路径。",
     "zh_title": "115 个权重解迷宫：Claude 手写神经元网络，零训练"
   },
+  "https://celpix.app": {
+    "en_oneliner": "Local-only browser tools for sprite sheets, with an FNF XML converter.",
+    "en_title": "Celpix Sprite Sheet Tools",
+    "zh_oneliner": "纯本地运行的浏览器精灵图工具，还能转换 FNF 的 XML 文件",
+    "zh_title": "Celpix 精灵图工具"
+  },
   "https://centaur.video/?ref=producthunt": {
     "en_oneliner": "A short-video workbench where you appear on camera and AI handles the rest, from script and teleprompter to edited video in ten minutes.",
     "en_title": "Centaur Video",
@@ -14182,6 +14188,12 @@
     "en_title": "Hide and Seek – Find Out Why AI Isn't Recommending You",
     "zh_oneliner": "检测你的品牌或网站在 AI 回答里的曝光情况，找出不被推荐的原因。",
     "zh_title": "Hide and Seek：查查 AI 为什么不推荐你"
+  },
+  "https://higgsfield.ai/anime-studio-intro?ref=producthunt": {
+    "en_oneliner": "An AI studio that turns scripts and manga into original anime series.",
+    "en_title": "Higgsfield Anime Studio",
+    "zh_oneliner": "把剧本和漫画做成原创动漫剧集的 AI 创作工作室",
+    "zh_title": "Higgsfield Anime Studio 动漫工作室"
   },
   "https://highworth.ai": {
     "en_oneliner": "Community reviews and worth-it scores for AI models — check whether a model is worth paying for before you subscribe.",
@@ -26056,6 +26068,12 @@
     "en_title": "Selfig: Turn Your Photo into a LEGO Minifig Parts List",
     "zh_oneliner": "上传一张照片，AI 会帮你拼出对应的 LEGO 人仔并列出可下单的零件清单，把自己做成积木小人。",
     "zh_title": "Selfig：照片生成 LEGO 人仔零件清单"
+  },
+  "https://t3-air.pages.dev/?ref=producthunt": {
+    "en_oneliner": "Free cloud agents for T3 Code that handle coding tasks in the cloud.",
+    "en_title": "T3 Air Cloud Agents",
+    "zh_oneliner": "为 T3 Code 提供免费云端智能体，帮你把编码任务交给云端处理",
+    "zh_title": "T3 Air 云端智能体"
   },
   "https://t9xt.com": {
     "en_oneliner": "Paste text or upload a PDF or DOCX to tell human writing from AI-assisted and AI-generated work, with an eye on humanized rewrites too; 5,000 words are free.",
