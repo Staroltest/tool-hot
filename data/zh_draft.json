@@ -19409,6 +19409,12 @@
     "zh_oneliner": "浏览器里玩的多人凯恩斯选美竞赛，比的不是猜数字，而是猜别人会猜什么数字。",
     "zh_title": "NumWit：多人凯恩斯选美竞猜游戏"
   },
+  "https://nycwikipedia.greg.technology": {
+    "en_oneliner": "Browse Wikipedia articles that mention specific New York City addresses on a map, exploring the buildings and blocks written into the encyclopedia by place",
+    "en_title": "NYC Wikipedia Map: Find Articles by New York Address",
+    "zh_oneliner": "在地图上浏览提及纽约市具体地址的维基百科条目，按地点探索城市里被写进百科的建筑与街区",
+    "zh_title": "NYC Wikipedia 地图：按纽约地址找维基条目"
+  },
   "https://obdlens.com": {
     "en_oneliner": "Look up what an OBD2 fault code means and inspect recorded scan data — understand the problem before heading to the shop.",
     "en_title": "OBD Lens",
