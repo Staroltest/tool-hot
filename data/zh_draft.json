@@ -24545,6 +24545,12 @@
     "zh_oneliner": "一篇讲 Rust 声明宏的文章，覆盖怎么写、怎么组织、作用域怎么算，以及常见的用法，写 Rust 的可以系统过一遍。",
     "zh_title": "Rust 声明宏：组织、作用域与常见用法"
   },
+  "https://silicon.explananda.org": {
+    "en_oneliner": "Explore a semiconductor supply chain map in your browser, search it, and see how the stages connect",
+    "en_title": "Silicon Interactive Semiconductor Supply Chain Map",
+    "zh_oneliner": "在浏览器里探索半导体供应链地图，搜索并查看各环节的关联关系",
+    "zh_title": "Silicon 半导体供应链交互地图"
+  },
   "https://silixon.io/?ref=producthunt": {
     "en_oneliner": "Design circuit boards by chatting with ChatGPT or Claude, then order them made.",
     "en_title": "siliXon",

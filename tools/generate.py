@@ -4633,6 +4633,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 03:37 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # Amazon 电子书商品页为购物/书籍页，非浏览器即开即用工具
+    "https://www.amazon.com/Windsurfer-Walt-Lincoln-ebook/dp/B0HTS6H8JT",
+    "https://www.amazon.com/Windsurfer-Walt-Lincoln-ebook/dp/B0HTS6H8JT/",
     # 2026-12-23 00:37 CST 轮新到 6 条人工审补封 2 条（精确链接）：
     # Mind Maze 为 Encarta '95 迷宫纯游戏移植、Chess with Me
     # 欢迎页为国际象棋对弈/学习游戏（无分析工具输入界面），
