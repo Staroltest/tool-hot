@@ -10679,6 +10679,12 @@
     "zh_oneliner": "浏览器里免费玩的冷门答案问答游戏，每轮七道题，答案越冷门潜得越深，没有每日次数限制。",
     "zh_title": "Endlessle：冷门答案问答游戏"
   },
+  "https://enesunal.github.io/19states": {
+    "en_oneliner": "Interactively count how many rotation states a tree has without actually rotating it — a hands-on way for algorithm fans to test their combinatorial intuition",
+    "en_title": "19 States: Counting Tree Rotations Without Rotating the Tree",
+    "zh_oneliner": "交互式地数清一棵树有多少种旋转状态，不用真的把树转来转去，适合算法爱好者动手验证组合直觉",
+    "zh_title": "19 States 树旋转状态可视化探索"
+  },
   "https://enform.co/?ref=producthunt": {
     "en_oneliner": "Say what you want to ask and it writes the survey, sends it out, then reads and counts every reply into a briefing.",
     "en_title": "Enform",
@@ -22084,6 +22090,12 @@
     "en_title": "Show HN: Push.tg – Email aliases and one-curl alerts, delivered to Telegram",
     "zh_oneliner": "生成邮箱别名收邮件，一条 curl 命令就能把提醒推送到 Telegram。",
     "zh_title": "Push.tg：邮箱别名与一键推送提醒"
+  },
+  "https://putcall.nl": {
+    "en_oneliner": "Puts WallStreetBets retail sentiment side by side with SEC Form 4 insider trades, so you can see at a glance whether executives are buying or selling the stocks everyone is talking about",
+    "en_title": "Putcall.nl: WallStreetBets Sentiment Next to SEC Form 4 Insider Trades",
+    "zh_oneliner": "把 WallStreetBets 的散户情绪和 SEC Form 4 内部人交易摆在同一屏对照，帮你一眼看出热议股票背后高管在买还是在卖",
+    "zh_title": "Putcall.nl 散户情绪与内部人交易对照面板"
   },
   "https://puzzle.cloudish.app": {
     "en_oneliner": "Scan your jigsaw pieces with your phone and it shows exactly where each piece belongs — built for the hard puzzles.",

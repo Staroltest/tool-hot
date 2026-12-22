@@ -9401,6 +9401,15 @@ BLOCKED_URLS = {
     # 不封域名）：Kinged 为土耳其跳棋在线对弈，纯游戏，
     # 按游戏口径一律拦，只拦这一条链接
     "https://kinged.jointops.dev",
+    # 2026-12-23 01:37 CST 轮新到人工审补封 4 条（精确链接，不封域名）：
+    # Office Kit 为 SDK 落地页（可用 playground 在站外链接上，本页不是
+    # 能直接用的工具）；whichspecialty 为专科匹配问卷测评；
+    # developersx3 为画布游戏（计分/关卡信号）；AI Chess 资格赛页为
+    # 赛果展示页。均非点开就能用的工具，只拦这四条链接
+    "https://www.extend.ai/officekit",
+    "https://whichspecialty.com",
+    "https://developersx3.f-office.org",
+    "https://aichesschampionship.com/qualifiers",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -13798,8 +13807,11 @@ def render_index(site, cats, cfg, src_by_id, selected, hot, timeline, generated_
         f'<button type="button" class="empty-btn" data-empty-action="clear">{_L(lang, "清除筛选", "Clear filters")}</button>'
         f'<button type="button" class="empty-btn primary" data-empty-action="featured">{_L(lang, "去看精选", "See featured")}</button>'
         '</div></div>')
-    title = (f'{site.get("title_en") or site["title"]} · Featured & Hot List' if lang == "en"
-             else f'{site["title"]} · 今日精选与热点榜')
+    # 枢纽页标题关键词前置（2026-12-22 流量改进）：此前品牌在前、无
+    # online tools / 在线工具 关键词，搜索结果里与查询词不沾边；
+    # 关键词放句首、品牌退到句尾，首页/热点/全部/主题四页同口径。
+    title = (f'New Online Tools You Can Use in Your Browser · {site.get("title_en") or site["title"]}' if lang == "en"
+             else f'在线工具网站发现 · 今日精选与热点榜 · {site["title"]}')
     description = _page_desc(site, lang, "index")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
             f'Featured {counts["selected"]} · Only titles and summaries are shown; click a title for details and the outbound link.</span>'
@@ -13923,8 +13935,8 @@ def render_all(site, cats, cfg, src_by_id, selected, hot, pool, generated_at, la
         f'<button type="button" class="empty-btn" data-empty-action="clear">{_L(lang, "清除筛选", "Clear filters")}</button>'
         f'<button type="button" class="empty-btn primary" data-empty-action="featured">{_L(lang, "去看精选", "See featured")}</button>'
         '</div></div>')
-    title = (f'{site.get("title_en") or site["title"]} · All Items' if lang == "en"
-             else f'{site["title"]} · 全部动态')
+    title = (f'All New Online Tools, Past 30 Days · {site.get("title_en") or site["title"]}' if lang == "en"
+             else f'全部在线工具网站 · 最近 30 天收录 · {site["title"]}')
     description = _page_desc(site, lang, "all")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {len(pool)} items in the past 30 days · '
             f'Only titles and summaries are shown; click a title for details and the outbound link.</span>'
@@ -14427,8 +14439,8 @@ def render_topics_index(site, tag_counts, lang="zh"):
         f'<span class="m-label">#{esc(label)}</span>'
         f'<span class="m-val">{n} {_L(lang, "条", "items")}</span><span class="m-arrow">›</span></a>'
         for label, slug, n in tag_counts)
-    title = (f'{site.get("title_en") or site["title"]} · Topics' if lang == "en"
-             else f'{site["title"]} · 主题')
+    title = (f'Online Tools by Topic · {site.get("title_en") or site["title"]}' if lang == "en"
+             else f'按主题浏览在线工具网站 · {site["title"]}')
     description = _page_desc(site, lang, "topics")
     # 主题索引介绍（枢纽页真实内容，2026-12-14 每日流量改进）：此前本页只有
     # 标签列表、正文不足 700 字；补中英介绍段说明收录口径并内链热点榜/日报，
@@ -14771,8 +14783,8 @@ def render_hot(site, hot, generated_at, counts, cfg, lang="zh"):
             f'下限 {sc["noise_keyword_floor"]}；总分封顶 100 分。热度 = 评分 × {sc["decay_base"]}'
             f'^天数（每天衰减），只看最近 {sc["hot_days"]} 天。趋势对照上一轮榜单：名次上升 2 名以上为上升，'
             f'下降 2 名以上为回落，只挪 1 名算持平；首次上榜标“新”。</p></section>')
-    title = (f'{site.get("title_en") or site["title"]} · Hot List' if lang == "en"
-             else f'{site["title"]} · 热点榜')
+    title = (f'Hottest Online Tools Right Now · {site.get("title_en") or site["title"]}' if lang == "en"
+             else f'今日最热在线工具 · 热点榜 · {site["title"]}')
     description = _page_desc(site, lang, "hot")
     lede = (f'Updated {esc(generated_at)} (Beijing time)<span class="lede-rest"> · {counts["total_7d"]} items in the past 7 days · '
             f'Heat decays with the score over time; trends compare with the previous list.</span>'
