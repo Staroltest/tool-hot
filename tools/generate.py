@@ -174,6 +174,20 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-22 15:37 CST 轮新到 30 条人工审补封 4 域
+    # （简介+信号实测）：Road Mates 为教练社区、The
+    # Chivalry Test 为纯问答测验、MentionBird 为 AI 可见度
+    # SaaS 服务落地页（定价信号为主、无可用工具界面）、
+    # SpicaCMS 为 CMS 运行时平台，均非浏览器即开即用工具
+    "roadmates.co",
+    "thechivalrytest.online",
+    "mentionbird.ai",
+    "spicacms.com",
+    # 同轮第二次生成释放 7 条补封 2 域：Shot Planner 为
+    # 付费离线 HTML 模板商品页、Sheela by QurHealth 为
+    # 企业医疗语音 AI 服务落地页，均非即开即用工具
+    "nie-studio-tools-shop.fourthwall.com",
+    "qurhealth.com",
     # 2026-12-22 09:07 CST 轮新到 4 条人工审补封 2 域：
     # Resumaine、Productaine 均为须装到自有服务器的授权
     # 自托管软件，非浏览器即开即用工具
