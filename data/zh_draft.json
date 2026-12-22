@@ -3839,6 +3839,12 @@
     "zh_oneliner": "打开就是一块画布，拖入 Figma、网页或文档文件，接上 Claude 等智能体，让它们直接在画布上帮你改设计。",
     "zh_title": "Canvas：让 AI 智能体在画布上协作做设计"
   },
+  "https://canvonce.com/?from=hn": {
+    "en_oneliner": "A single shared online canvas you can draw on right in your browser, with every stroke recorded",
+    "en_title": "Canvonce: One Shared Canvas Where Every Stroke Is Recorded",
+    "zh_oneliner": "一块所有人共用的在线画布，在浏览器里直接作画，每一笔都会被完整记录下来",
+    "zh_title": "Canvonce 共享画布：每一笔都被记录"
+  },
   "https://canvus.ai": {
     "en_oneliner": "Describe what you want and get finished artwork in seconds — no brushes, no canvas, no learning curve.",
     "en_title": "Canvus: Free AI Image Generator",
@@ -10246,6 +10252,12 @@
     "en_title": "AI Singularity Dashboard: A Two-Track CES Bottleneck Index",
     "zh_oneliner": "用双轨指数追踪 AI 奇点临近程度的看板，聚焦 CES 视角下的关键瓶颈变化。",
     "zh_title": "AI Singularity Dashboard 奇点瓶颈指数看板"
+  },
+  "https://eagleclaw0075.github.io/hn-oracle": {
+    "en_oneliner": "Search and filter 17 years of prediction posts from Hacker News in your browser and see which calls came true, year by year",
+    "en_title": "HN Oracle: Search 17 Years of Hacker News Predictions",
+    "zh_oneliner": "在浏览器里搜索和筛选 Hacker News 上 17 年来的预测帖子，按年份回看哪些判断应验了",
+    "zh_title": "HN Oracle：17 年 Hacker News 预测回顾检索"
   },
   "https://earthchasers.com": {
     "en_oneliner": "A geography game that has you guess a real place from a 3D aerial view, with daily hunts and city, landmark, and wonder modes to play in the browser.",
