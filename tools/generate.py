@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-23 05:07 CST 轮新到 3 条人工审补封 2 域：
+    # SkillRabbit 为接入外部 AI 客户端的连接器教练服务，
+    # 网站本身只是落地页；Daily Fix 为每日谜题纯游戏合集，
+    # 均非浏览器即开即用工具
+    "skillrabbit.ai",
+    "dailyfix.lol",
     # 2026-12-22 15:37 CST 轮新到 30 条人工审补封 4 域
     # （简介+信号实测）：Road Mates 为教练社区、The
     # Chivalry Test 为纯问答测验、MentionBird 为 AI 可见度

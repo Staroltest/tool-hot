@@ -27719,6 +27719,12 @@
     "zh_oneliner": "Jane Street 做的苏格拉底式 AI 家教演示，不直接给答案，而是用一连串提问带你自己想明白。",
     "zh_title": "Show HN：Jane Street 的苏格拉底式 AI 家教演示"
   },
+  "https://try.haxy.net": {
+    "en_oneliner": "A Git forge preview you can browse right in the browser, with issues and other metadata stored in a repository branch and a plain-text interface",
+    "en_title": "Haxy — Local-First, Text-Based Git Forge",
+    "zh_oneliner": "在浏览器里就能逛的 Git 托管预览站，议题等元数据直接存在仓库分支里，界面走纯文本风格",
+    "zh_title": "Haxy 本地优先文本式 Git 托管"
+  },
   "https://trybotzero.com/bot-bill-check": {
     "en_oneliner": "Paste your access log and see how much bandwidth and server cost AI crawlers are eating.",
     "en_title": "Show HN: Paste your access log and see what AI crawlers cost you",
