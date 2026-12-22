@@ -4619,6 +4619,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 11:37 CST 轮人工补封 1 条（精确链接）：模型代币
+    # 汇率只读看板
+    "https://tokenrate.shiptiffin.app", "https://tokenrate.shiptiffin.app/",
     # 2026-12-22 09:07 CST 轮新到人工审补封 1 条（精确链接）：
     # Pokemon Gameplay Simulator 为纯游戏模拟，非工具；
     # 只拦这一条链接，不封整个域名
