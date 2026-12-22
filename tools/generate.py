@@ -4633,6 +4633,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 23:37 CST 轮新到 6 条人工审补封 4 条（精确链接）：
+    # Seiko 7009 为机械表交互模拟展示、SlideshowReader 为扩展型
+    # 阅读产品落地页（无网页输入界面）、Deltify 为需注册接入的
+    # 文档生成 SaaS 平台、MomentLanes 该链接为 HN 预测数据
+    # 时间线示例页，均非浏览器即开即用工具
+    "https://arkham.github.io/seiko-7009",
+    "https://arkham.github.io/seiko-7009/",
+    "https://slideshowreader.com", "https://slideshowreader.com/",
+    "https://deltify.net", "https://deltify.net/",
+    "https://momentlanes.app/?example=hn-predictions-history",
     # 2026-12-22 22:37 CST 轮人工补封 5 条（精确链接）：虚拟骑行、
     # 冥想场景、只读仪表盘、新闻站、餐厅目录
     "https://bike-around-mumbai.netlify.app", "https://bike-around-mumbai.netlify.app/",
