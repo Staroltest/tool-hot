@@ -1955,6 +1955,12 @@
     "zh_oneliner": "Vulcan 火箭发射失利的最新报道，聊聊这次失败对 ULA 与商业发射竞争格局意味着什么。",
     "zh_title": "Vulcan 火箭发射失败，给 SpaceX 的竞争对手沉重一击"
   },
+  "https://art50-badge.art50badge.workers.dev": {
+    "en_oneliner": "Free EU AI Act Article 50 disclosure checker with hash-chained log",
+    "en_title": "Art. 50 Badge EU AI Act Checker",
+    "zh_oneliner": "免费检查 AI 内容披露是否符合欧盟 AI 法案第 50 条，带哈希链日志",
+    "zh_title": "Art. 50 Badge 欧盟 AI 法案披露检查"
+  },
   "https://art50-scan.ak10082247.workers.dev": {
     "en_oneliner": "Check in one click whether your CDN silently strips C2PA provenance metadata from your images, before the Dec 2 deadline.",
     "en_title": "Art50Scan: Check If Your CDN Strips C2PA Metadata",
@@ -23381,6 +23387,12 @@
     "zh_oneliner": "一个可以照抄的 RSP 风格 AI 修图提示词库，还带浏览器里的提示词生成器，帮你调出想要的照片效果。",
     "zh_title": "RSP Editing AI：修图提示词库与生成器"
   },
+  "https://rsvp.namymoney.workers.dev": {
+    "en_oneliner": "Paste in text to hear it read aloud or speed-read it word by word, handy for getting through long passages fast",
+    "en_title": "Paradee TTS and RSVP Reader",
+    "zh_oneliner": "把文本贴进来用语音朗读或逐词闪现速读，适合快速过一遍长文",
+    "zh_title": "Paradee TTS 与 RSVP 速读器"
+  },
   "https://rthyms.com": {
     "en_oneliner": "An online distribution service for independent musicians that sends releases to streaming platforms and handles marketing and royalty payouts, claiming artists keep all royalties.",
     "en_title": "Rthyms: Automated Music Label and Distribution Platform",
@@ -23404,6 +23416,12 @@
     "en_title": "RuntimeGuardrails.ai",
     "zh_oneliner": "给 AI 智能体做运行时安全体检：十道题对照 OWASP 清单打分找缺口，还能算出加一道防护要多花多少延迟。",
     "zh_title": "RuntimeGuardrails.ai"
+  },
+  "https://rustforge.xyz": {
+    "en_oneliner": "Learn Rust a different way, reading and practicing in the browser with code you can run directly to grasp each concept",
+    "en_title": "RustForge Interactive Rust Learning",
+    "zh_oneliner": "换一种方式学 Rust，在浏览器里边读边练、直接运行代码理解概念",
+    "zh_title": "RustForge Rust 交互学习"
   },
   "https://rvucalculator.org": {
     "en_oneliner": "Free CY 2026 CMS wRVU and GPCI calculator with CPT lookup.",

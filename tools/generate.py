@@ -4633,6 +4633,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 20:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # PulseDiff 首页为定价/登录型落地页、无浏览器内可直接用的
+    # 交互工具，非即开即用工具
+    "https://pulsediff.com", "https://pulsediff.com/",
     # 2026-12-22 19:07 CST 轮新到人工审补封 2 条（精确链接）：
     # VibeEval 为需注册/付费并接入代理的安全监控 SaaS 服务、
     # Smartest Chess Country 为按国家排名的纯国际象棋游戏，
