@@ -4967,6 +4967,12 @@
     "zh_oneliner": "上传一张角色图，就能生成同一张脸不同场景的图片和视频，做连载漫画和短视频不用再怕换脸",
     "zh_title": "Consistent Character AI：同脸角色生成器"
   },
+  "https://console.scaledynamics.com/playground": {
+    "en_oneliner": "Measure true real-time concurrency in the browser and calibrate compute estimates to see how much load you can really handle.",
+    "en_title": "ScaleDynamics Concurrency and Compute Calibration Playground",
+    "zh_oneliner": "在浏览器里实测真实的实时并发量并校准算力估算，帮你看清负载到底能扛多少。",
+    "zh_title": "ScaleDynamics 并发与算力校准 Playground"
+  },
   "https://contentawarescale.com": {
     "en_oneliner": "A free online alternative to Photoshop's Content-Aware Scale, resizing photos while keeping the subject intact.",
     "en_title": "Content Aware Scale: Content-Aware Scaling Online",

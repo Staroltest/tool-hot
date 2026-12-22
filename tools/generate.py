@@ -9363,6 +9363,10 @@ BLOCKED_URLS = {
     "https://ghostreports.com/pharma-events/",
     "https://permitscout.com",
     "https://www.permitscout.com",
+    # 2026-12-22 17:07 CST 轮新到人工审补封 1 条（精确链接，
+    # 不封域名）：Kinged 为土耳其跳棋在线对弈，纯游戏，
+    # 按游戏口径一律拦，只拦这一条链接
+    "https://kinged.jointops.dev",
 }
 
 # 文章味路径段（按段全等匹配）
