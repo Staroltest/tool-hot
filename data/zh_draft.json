@@ -155,6 +155,12 @@
     "zh_oneliner": "在浏览器里免费算清一次 3D 打印到底要花多少钱。",
     "zh_title": "3D 打印报价计算器"
   },
+  "https://3dtz.world": {
+    "en_oneliner": "See current times around the world on a rotatable 3D globe, so cross-time-zone scheduling lines up at a glance.",
+    "en_title": "3D Time Zones: 3D Globe Time Zone Viewer",
+    "zh_oneliner": "在可旋转的三维地球上查看各地当前时间，跨时区约会和排班时一眼对齐时差。",
+    "zh_title": "3D Time Zones：三维地球时区查看器"
+  },
   "https://4dev.net": {
     "en_oneliner": "A free online converter for images, video, audio, and data, plus 100+ everyday utilities for developers and QA engineers — nothing to install, just open a page.",
     "en_title": "4Dev",
