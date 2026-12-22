@@ -20231,6 +20231,12 @@
     "zh_oneliner": "在网页上照着真实合成器面板拧旋钮、拨开关保存音色，日后照图复原，还能通过 Web MIDI 或 SysEx 把参数发回琴里。",
     "zh_title": "PATCH SHELF：把合成器音色参数存成面板图"
   },
+  "https://patchtoday.dev": {
+    "en_oneliner": "Brings CISA KEV, EPSS and exploitation signals together to help you decide which vulnerabilities to patch first today.",
+    "en_title": "Patch Today: Daily CVE Triage",
+    "zh_oneliner": "把 CISA KEV、EPSS 和在野利用信号汇到一处，帮你判断今天该先修哪些漏洞。",
+    "zh_title": "Patch Today：每日 CVE 漏洞分诊"
+  },
   "https://patient-companion-nu.vercel.app": {
     "en_oneliner": "Turns confusing medical bills into plain language so you can see what each charge is for",
     "en_title": "Medical Bill Plain-English Explainer",

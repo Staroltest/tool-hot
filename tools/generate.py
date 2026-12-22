@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-22 09:07 CST 轮新到 4 条人工审补封 2 域：
+    # Resumaine、Productaine 均为须装到自有服务器的授权
+    # 自托管软件，非浏览器即开即用工具
+    "resumaine.com",
+    "productaine.com",
     # 2026-12-22 08:07 CST 轮第二批释放 16 条人工审补封 9 域
     # （简介信号）：Risklytics、Loopthink 为 MCP 服务/网关，
     # TwexAPI 为纯 REST API，Kaiva Cloud 为后端 API 平台，
@@ -4614,6 +4619,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-22 09:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Pokemon Gameplay Simulator 为纯游戏模拟，非工具；
+    # 只拦这一条链接，不封整个域名
+    "https://eskibars.github.io/visualizations/retro/pokemon.html",
     # 2026-12-22 07:44 CST 轮新到人工审补封 2 条（精确链接）：
     # Anticapitalism Christmas 为 0 元神秘礼物交换体验、非工具；
     # STVN 为强类型值表示法规范/文档站，无浏览器可用工具
