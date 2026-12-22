@@ -9304,6 +9304,32 @@ BLOCKED_URLS = {
     # 信号，不是点开就能在浏览器里直接用的工具
     "https://aiagentteams.ai",
     "https://www.aiagentteams.ai",
+    # 2026-12-22 14:37 CST 轮新到人工审补封 6 条（精确链接，
+    # 不封域名）：ctee 为商店商品页、Merge Game Tools 为游戏
+    # 合成攻略计算器、Rowsafe 为需接入安装的数据库备份服务页、
+    # Independence Hub 为 WordPress 插件/报告服务页（下载安装
+    # 信号）、BackYourWord 为承诺押金服务落地页、Intaque 为
+    # 共享收件箱 SaaS 营销页，均非点开就能在浏览器里直接用
+    # 的工具，只拦这六条链接
+    "https://ctee.kr/item/store/133057",
+    "https://mergegametools.club",
+    "https://www.mergegametools.club",
+    "https://rowsafe.sh",
+    "https://www.rowsafe.sh",
+    "https://independence-hub.com",
+    "https://www.independence-hub.com",
+    "https://backyourword.com",
+    "https://www.backyourword.com",
+    "https://intaque.com",
+    "https://www.intaque.com",
+    # 同轮二轮生成积压释放 5 条人工审补封 2 条（精确链接）：
+    # Pharma Event Tape 为 FDA/专利事件数据资讯页（无输入控件）、
+    # PermitScout 为建筑许可商机数据服务营销页（安装与定价信号
+    # 强），均非点开就能用的工具，只拦这两条链接
+    "https://ghostreports.com/pharma-events",
+    "https://ghostreports.com/pharma-events/",
+    "https://permitscout.com",
+    "https://www.permitscout.com",
 }
 
 # 文章味路径段（按段全等匹配）
