@@ -27365,6 +27365,12 @@
     "zh_oneliner": "免费在线计算器合集，每个公式都配了通俗易懂的说明，不用注册。",
     "zh_title": "Atik Tools 免费在线计算器"
   },
+  "https://tools.imuxuan.com/agent-leak-scan": {
+    "en_oneliner": "Scan Cursor and Claude Code logs locally in your browser to spot secrets and tokens accidentally written into them, without files leaving your machine.",
+    "en_title": "Agent Secret Leak Scanner",
+    "zh_oneliner": "在浏览器本地快速扫描 Cursor 与 Claude Code 日志，揪出误写进去的密钥与令牌，文件不离开本机。",
+    "zh_title": "Agent 密钥泄漏扫描器"
+  },
   "https://tools.prompterrapacks.com/anonymizer": {
     "en_oneliner": "Anonymize sensitive details in B2B CRM notes locally in a single file",
     "en_title": "CRM Note Anonymizer",

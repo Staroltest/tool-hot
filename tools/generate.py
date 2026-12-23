@@ -4639,6 +4639,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 10:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # Galactic Frontier 为多人太空沙盒纯游戏，非浏览器即开即用工具
+    "https://galacticfrontier.pages.dev",
+    "https://galacticfrontier.pages.dev/",
     # 2026-12-23 09:07 CST 轮新到 3 条人工审补封 2 条（精确链接）：
     # codeosx.dev 为面向旧 Mac OS X 的桌面编程代理（需在本地电脑
     # 运行，非浏览器工具）；arena.salihy.com 为经 MCP 让 AI 代理
