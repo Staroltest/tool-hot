@@ -19805,6 +19805,12 @@
     "zh_oneliner": "收藏的网页自动存副本、查死链，还能用 AI 搜出来，攒下的资料再也不会找不着。",
     "zh_title": "not24get.me：会记住的书签库"
   },
+  "https://notarise.pixoria.net": {
+    "en_oneliner": "Sign a public message or file using passkeys",
+    "en_title": "Notarise Passkey File Signing",
+    "zh_oneliner": "用 Passkey 为公开消息或文件签名存证",
+    "zh_title": "Notarise Passkey 文件签名"
+  },
   "https://notarity.com/en/?ref=producthunt": {
     "en_oneliner": "Book a notary online, verify your identity by video and sign, then download the notarised document and apostille within minutes without leaving your desk.",
     "en_title": "notarity: online notarisation and apostille",

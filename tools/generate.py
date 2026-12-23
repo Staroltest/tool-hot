@@ -4678,6 +4678,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 19:37 CST 轮人工补封 3 条（精确链接）：交易机器人
+    # 服务、本地商家数据 API、落地页
+    "https://tooribot.netlify.app", "https://tooribot.netlify.app/",
+    "https://placefeed.io", "https://placefeed.io/",
+    "https://www.rowsurf.com", "https://www.rowsurf.com/",
     # 2026-12-23 16:37 CST 轮积压释放人工审补封 1 条
     # （精确链接）：WriterAPP 为 DOCX 编辑器的信息介绍页
     # （下载/安装信号、无编辑器界面），非即开即用工具页
