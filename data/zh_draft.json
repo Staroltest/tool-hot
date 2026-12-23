@@ -16493,6 +16493,12 @@
     "zh_oneliner": "不用在本地搭开发环境，在浏览器里就能部署 EVM 智能合约的工作台。",
     "zh_title": "Krionex：浏览器里部署 EVM 智能合约的工作台"
   },
+  "https://krshs90.github.io/rattle-guard": {
+    "en_oneliner": "Catch hidden shortcuts in Anthropic's Rattle",
+    "en_title": "Rattle-guard Hidden Shortcut Checker",
+    "zh_oneliner": "检测 Anthropic Rattle 里的隐藏捷径",
+    "zh_title": "Rattle-guard 隐藏捷径检测"
+  },
   "https://kryptos.space": {
     "en_oneliner": "File encryption with a simpler workflow.",
     "en_title": "Kryptos",
@@ -18310,6 +18316,12 @@
     "en_title": "MeloLetter",
     "zh_oneliner": "把名字、回忆和想说的话填进去，AI 做成一首专属歌曲当礼物送人，先免费听 30 秒试听再决定。",
     "zh_title": "MeloLetter：把故事写成一首歌"
+  },
+  "https://melomtn.com": {
+    "en_oneliner": "Sound synthesis and music theory playground",
+    "en_title": "MeloMtn Sound Synthesis Playground",
+    "zh_oneliner": "在浏览器里玩声音合成并学乐理",
+    "zh_title": "MeloMtn 声音合成与乐理乐园"
   },
   "https://meloop.brainer.one": {
     "en_oneliner": "Clear makeup credits and family booking for independent music teachers.",
@@ -30394,6 +30406,12 @@
     "en_title": "Instagram Unfollower Checker Using Your Official Data Export",
     "zh_oneliner": "不用登录账号，把 Instagram 官方导出的数据包交给它，就能比对出哪些人已经不再关注你。",
     "zh_title": "Instagram 取关检查：用官方导出数据查谁取关了你"
+  },
+  "https://whymove.app": {
+    "en_oneliner": "Plain-English explanations for chess engine analysis",
+    "en_title": "WhyMove Chess Analysis Explainer",
+    "zh_oneliner": "用通俗语言解释棋类引擎的分析",
+    "zh_title": "WhyMove 棋局分析讲解"
   },
   "https://whywontai.com": {
     "en_oneliner": "See what AI crawlers get from your site, then fix it.",

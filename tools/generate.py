@@ -4702,6 +4702,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 01:37 CST 轮人工补封 3 条（精确链接）：滑雪模拟
+    # 游戏、用户样式页、只读记录站
+    "https://games.appbrain.com/game/ski",
+    "https://userstyles.world/style/32238/minimal-hacker-news-dark-mode",
+    "https://singularityrecord.com", "https://singularityrecord.com/",
     # 2026-12-24 00:37 CST 轮新到 8 条人工审补封 3 条（精确链接）：
     # Dejapew 为射击计分纯游戏，Ruvix 为 Tangled 仓库页上的
     # 终端编辑器，DocuQueue /slack 为须 Add to Slack 安装到
