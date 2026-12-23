@@ -4181,6 +4181,11 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-24 04:37 CST 轮新到 5 条人工审补封 1 域：
+    # The Adult Science Fair 为线下创意作品科学展活动站，
+    # 无工具交互界面，非点开直接用的浏览器工具，整域拦
+    "adultsciencefair.org",
+    "www.adultsciencefair.org",
     # 2026-12-23 22:07 CST 轮新到 11 条人工审补封 4 域：
     # GentleMail 为需部署到自有账号的自托管邮件平台、Pinnacle OS
     # 为手机操作系统、WordBlok 为类俄罗斯方块纯游戏、Twitch 为

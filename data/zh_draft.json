@@ -779,6 +779,12 @@
     "zh_oneliner": "看着 AI 现场搭一个独一无二的迷宫，搭完就能直接玩。",
     "zh_title": "AI Maze Generator：AI 迷宫生成器"
   },
+  "https://ai-model-frontier.pages.dev": {
+    "en_oneliner": "An interactive 3D chart plotting AI models by cost, task completion time and intelligence, so you can filter and compare value at a glance.",
+    "en_title": "3D Frontier Chart of AI Model Cost, Task Time and Intelligence",
+    "zh_oneliner": "把各 AI 模型的成本、完成任务耗时和智能水平放进一张可交互的 3D 图里，拖动筛选就能直观比较谁更划算。",
+    "zh_title": "AI 模型成本、耗时与智能的 3D 前沿图"
+  },
   "https://ai-music.video": {
     "en_oneliner": "Drop in your song and AI generates a matching music video.",
     "en_title": "AI Music.Video",
@@ -12113,6 +12119,12 @@
     "zh_oneliner": "三个独立模型分别读每一份 diff，多个模型都发现的问题钉到具体行上，只有一位提出的问题折进摘要，减少误报噪音。",
     "zh_title": "ForgeRouter：给 PR 请三位 AI 复审员"
   },
+  "https://formalbit.pinchuk.kz": {
+    "en_oneliner": "An online binary analysis tool offering static deobfuscation, decompilation across eight architectures and formal analysis with Z3.",
+    "en_title": "FormalBit: Static Deobfuscation, 8-Architecture Decompilation and Z3 Analysis",
+    "zh_oneliner": "面向二进制分析的在线工具，支持静态反混淆、八种架构反编译，并用 Z3 做形式化分析。",
+    "zh_title": "FormalBit：静态反混淆、八架构反编译与 Z3 分析"
+  },
   "https://formatstudio.site": {
     "en_oneliner": "Fancy text fonts, caption formatting, image conversion, hashtag generation, and character counting, all running locally in your browser.",
     "en_title": "Format Studio Creator Tools",
@@ -12754,6 +12766,12 @@
     "en_title": "GenPin: Pinterest pin designs",
     "zh_oneliner": "粘个链接，马上拿到 11 款 Pinterest 封面设计，挑一张就能发。",
     "zh_title": "GenPin：Pinterest 封面生成"
+  },
+  "https://genppt.com": {
+    "en_oneliner": "Enter a topic or upload material and generate a presentation with AI right in your browser, no install needed.",
+    "en_title": "GenPPT: Generate Presentations with AI in Your Browser",
+    "zh_oneliner": "输入主题或上传材料，就能在浏览器里用 AI 生成一份演示文稿，免安装、打开即用。",
+    "zh_title": "GenPPT：用 AI 在浏览器里生成演示文稿"
   },
   "https://gentulclips.com": {
     "en_oneliner": "Create fancy Unicode text, brainstorm nicknames and bios, and grab symbols and hashtags in one place.",
@@ -25097,6 +25115,12 @@
     "zh_oneliner": "租一个真实美国手机号收 Instagram 或 TikTok 的验证码，一条 0.99 美元起，验证码直接显示在浏览器里。",
     "zh_title": "Simsoda：Instagram 与 TikTok 验证码接码"
   },
+  "https://sin-music.netlify.app": {
+    "en_oneliner": "A browser-based music editor with built-in music theory assistance to help check harmony and structure as you compose.",
+    "en_title": "Sin: An Agentic Music Editor with Music Theory Support",
+    "zh_oneliner": "在浏览器里编辑音乐的智能编辑器，内置乐理辅助功能，帮你边写边检查和声与结构。",
+    "zh_title": "Sin：带乐理支持的智能音乐编辑器"
+  },
   "https://singlecalendar.com": {
     "en_oneliner": "Merge multiple Google Calendars into a single synced view, so you stop switching back and forth.",
     "en_title": "Single Calendar – Sync Multiple Google Calendars",
@@ -33028,6 +33052,12 @@
     "en_title": "Prompt Puncher – The AI CEO Fighting Game",
     "zh_oneliner": "扮演 AI 公司 CEO 上台互殴的网页格斗游戏，可以随机匹配对手、约朋友对战，或者跟 AI 版马斯克、奥特曼练手。",
     "zh_title": "Prompt Puncher：AI CEO 格斗游戏"
+  },
+  "https://www.proof-of-thought.com": {
+    "en_oneliner": "Hash a raw idea locally with SHA-256 and timestamp the fingerprint, so you can later prove when it existed without revealing the idea itself.",
+    "en_title": "Proof of Thought: Private SHA-256 Timestamps for Raw Ideas",
+    "zh_oneliner": "把你的原始想法在本地算成 SHA-256 指纹并打上时间戳，日后能证明想法何时存在，又不暴露内容本身。",
+    "zh_title": "Proof of Thought：为原始想法生成私密 SHA-256 时间戳"
   },
   "https://www.propublica.org/article/draftkings-investigation-closed-account": {
     "en_oneliner": "A reporter investigated the online sports betting industry — and then DraftKings closed his account. This is what the investigation found.",
