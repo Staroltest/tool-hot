@@ -174,6 +174,17 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-23 16:37 CST 轮新到 22 条人工审补封 2 域
+    # （简介+信号实测）：WikiDrive 为团队消息服务预发布
+    # 落地页（下载信号、无输入/按钮交互），AIVI Campus
+    # OS 为 AI 模拟面试服务落地页（无输入/按钮、仅应用
+    # 入口链接），均无浏览器即开即用工具界面
+    "wikidrive.app",
+    "aivicampus.com",
+    # 同轮二次生成释放积压 21 条人工审补封 1 域：2026
+    # Self-Employed Tax Command Center 为付费 Excel
+    # 工作簿下载商品（下载信号），非浏览器即开即用工具
+    "tax-command-center-2026.deed.page",
     # 2026-12-23 16:07 CST 轮积压释放 5 条人工审补封 3 域
     # （标题/简介+信号实测）：Axiom MCP 为可观测平台的
     # MCP/API 集成页，YoLearn 为真人/AI 辅导服务落地页
@@ -4661,6 +4672,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 16:37 CST 轮积压释放人工审补封 1 条
+    # （精确链接）：WriterAPP 为 DOCX 编辑器的信息介绍页
+    # （下载/安装信号、无编辑器界面），非即开即用工具页
+    "https://roversia.it/writerapp-info-en.html",
     # 2026-12-23 15:37 CST 轮新到 28 条人工审补封 1 条
     # （精确链接）：The_vission 为 AI 新闻聚合站，非工具
     "https://jayaragul.github.io/THE_VISSION",

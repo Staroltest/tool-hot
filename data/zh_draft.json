@@ -245,6 +245,12 @@
     "zh_oneliner": "轻量网站统计工具，把人类访客、AI 爬虫和 AI 助手带来的流量分开算，还能在编辑器里直接问数据。",
     "zh_title": "A7s：面向 AI 助手时代的网站统计"
   },
+  "https://abhinavverma0907.github.io/dayplanet": {
+    "en_oneliner": "A futuristic daily planner page that lays out your day clearly.",
+    "en_title": "Dayplanet Daily Planner",
+    "zh_oneliner": "一个带未来感的每日计划页面，把一天的安排排得清清楚楚。",
+    "zh_title": "Dayplanet 每日计划工具"
+  },
   "https://abixb.github.io/hindsight": {
     "en_oneliner": "Decode a Hacker News comment history in your browser to see what an account talks about and how its views shift over time",
     "en_title": "Hindsight HN Comment History Decoder",
@@ -695,6 +701,12 @@
     "zh_oneliner": "给狗狗、猫咪和小猫算人类等效年龄的小工具，点开输年龄就出结果。",
     "zh_title": "AgePaws：宠物年龄换算器"
   },
+  "https://agewhat.com": {
+    "en_oneliner": "Upload a photo to estimate the age of a person, pet, car or even a house, fun and surprisingly plausible.",
+    "en_title": "AgeWhat Photo Age Estimator",
+    "zh_oneliner": "上传照片估算人、宠物、车子甚至房子的年龄，图个乐也挺准。",
+    "zh_title": "AgeWhat 照片测年龄"
+  },
   "https://aggiii.com/ai-image-editor": {
     "en_oneliner": "Upload a photo, describe the edit in plain words, and get the finished image in seconds — swap backgrounds, remove clutter, and retouch portraits, all in the browser.",
     "en_title": "Aggiii AI Image Editor",
@@ -748,6 +760,12 @@
     "en_title": "AI Call",
     "zh_oneliner": "替企业接听和拨打电话的 AI 助手，来电、预约都交给它处理。",
     "zh_title": "AI Call：AI 电话助手"
+  },
+  "https://ai-culling.papersafeai.com": {
+    "en_oneliner": "Compare similar shots side by side so photographers can shortlist the best frames fast.",
+    "en_title": "AI Photo Culling",
+    "zh_oneliner": "把连拍的相似照片并排比较，帮摄影师快速挑出最好的那几张。",
+    "zh_title": "AI 选片助手"
   },
   "https://ai-image-editor.com": {
     "en_oneliner": "Upload a photo and describe the edit in plain words to retouch it in the browser, no sign-up needed.",
@@ -3263,6 +3281,12 @@
     "zh_oneliner": "给手艺人和小型服务商用的报价开票应用，在手机上写好报价发给客户，对方一点就确认，做完活再补发票。",
     "zh_title": "Bojit：给水电工的免费报价开票应用"
   },
+  "https://bokeping.com": {
+    "en_oneliner": "Online invoicing and bookkeeping for US small businesses, keeping invoices and accounts in one place.",
+    "en_title": "Bokeping Invoicing and Bookkeeping",
+    "zh_oneliner": "给美国小企业用的在线开票与记账工具，发票和账目放在一处管理。",
+    "zh_title": "Bokeping 小企业记账开票"
+  },
   "https://bolanguage.github.io/bo/playground": {
     "en_oneliner": "Run Bo, a stack-based experimental language, right in your browser — with examples and puzzles that show the stack changing as you type.",
     "en_title": "Show HN: Playground the explore – data is code where language postfix purely A",
@@ -5015,6 +5039,12 @@
     "zh_oneliner": "在浏览器里实测真实的实时并发量并校准算力估算，帮你看清负载到底能扛多少。",
     "zh_title": "ScaleDynamics 并发与算力校准 Playground"
   },
+  "https://contactsheetnow.com": {
+    "en_oneliner": "Lay out up to 120 photos as a numbered PDF contact sheet you can print for selecting shots.",
+    "en_title": "Contact Sheet Generator",
+    "zh_oneliner": "最多 120 张照片排成带编号的 PDF 联系表，打印出来方便选片。",
+    "zh_title": "Contact Sheet Now 照片联系表生成器"
+  },
   "https://contentawarescale.com": {
     "en_oneliner": "A free online alternative to Photoshop's Content-Aware Scale, resizing photos while keeping the subject intact.",
     "en_title": "Content Aware Scale: Content-Aware Scaling Online",
@@ -5026,6 +5056,12 @@
     "en_title": "ContentIn for Agents",
     "zh_oneliner": "让 AI 智能体直接在 LinkedIn 上发内容、做互动，面向用 AI 运营账号的团队。",
     "zh_title": "ContentIn for Agents：AI 智能体的 LinkedIn 内容工具"
+  },
+  "https://contentplane.app": {
+    "en_oneliner": "Turn rough notes into clean, on-brand, editable decks and skip the slide-formatting grind.",
+    "en_title": "contentPlane AI Deck Maker",
+    "zh_oneliner": "把粗糙笔记变成排版统一、可继续编辑的演示稿，省掉做 PPT 的排版时间。",
+    "zh_title": "contentPlane AI 演示稿生成器"
   },
   "https://contextpropagation.io": {
     "en_oneliner": "A test harness that measures how well AI coding agents pass context to each other, and publishes the results for comparison.",
@@ -5243,6 +5279,12 @@
     "zh_oneliner": "算免费视频额度并对比各家 AI 订阅的实际成本",
     "zh_title": "AI Creator Deal Radar 订阅比价"
   },
+  "https://creatorstackpricing.com": {
+    "en_oneliner": "Compare creator platform fees and work out how much switching could save you in a year.",
+    "en_title": "Creator Platform Pricing Calculator",
+    "zh_oneliner": "对比各创作者平台的抽成与费用，算换平台一年能省多少。",
+    "zh_title": "CreatorStackPricing 创作者平台比价"
+  },
   "https://creatune.ai/instrumental-music-maker": {
     "en_oneliner": "Describe the mood, genre and instruments you have in mind and get an original vocal-free track in about a minute — free to start, no credit card required.",
     "en_title": "Creatune",
@@ -5350,6 +5392,12 @@
     "en_title": "CryptoShep",
     "zh_oneliner": "以卢布计价，模拟比特币买入金额与持仓价值，算算这笔投资现在值多少。",
     "zh_title": "CryptoShep：卢布计价比特币模拟"
+  },
+  "https://cscsmock.co.uk": {
+    "en_oneliner": "Free practice tests for the UK construction CSCS health and safety exam in 18 languages.",
+    "en_title": "CSCS Mock Test",
+    "zh_oneliner": "英国建筑业 CSCS 健康安全考试的免费模拟题，支持 18 种语言练习。",
+    "zh_title": "CSCSMock CSCS 模拟考试"
   },
   "https://csvtoqbo.cc": {
     "en_oneliner": "Convert bank CSV files to QBO format for QuickBooks import.",
@@ -5488,6 +5536,12 @@
     "en_title": "CutPair: compare two video exports without uploading",
     "zh_oneliner": "把两版视频导出放在本地对比，画面和声音哪里变了一目了然，文件不用上传到任何服务器。",
     "zh_title": "CutPair：不用上传，对比两版视频导出改了哪"
+  },
+  "https://cutpixtools.store": {
+    "en_oneliner": "Remove backgrounds and retouch photos right in the browser without uploading originals to a server.",
+    "en_title": "CutPix Photo Tools",
+    "zh_oneliner": "在浏览器里抠图去背景、修照片，不用把原图上传到服务器。",
+    "zh_title": "CutPix 照片工具"
   },
   "https://cutune.com": {
     "en_oneliner": "Generate 4–30s 1080p videos with synced audio from text or images in the browser, powered by MAGI-2; first sign-in includes one free clip.",
@@ -10067,6 +10121,12 @@
     "zh_oneliner": "查 458 款软件和服务的后量子加密支持情况，一搜就知道它用没用上后量子密钥交换。",
     "zh_title": "Show HN：Does It Quantum：后量子支持查询"
   },
+  "https://dogcatcalorie.com/puppy-weight-calculator": {
+    "en_oneliner": "Work out daily calories for dogs and cats by weight, with wet-dry food mixes and a seven-day transition plan.",
+    "en_title": "Dog and Cat Calorie Calculator",
+    "zh_oneliner": "按体重算狗狗和猫咪每天该摄入多少热量，还能搭配干湿粮比例与七天换粮计划。",
+    "zh_title": "犬猫热量计算器"
+  },
   "https://dohodnuto.com/en": {
     "en_oneliner": "Agree the scope and pay for extra project work up front, so no additional work ends up done for free.",
     "en_title": "Show HN: Dohodnuto.com (Agreed) – Don't do additional work for free",
@@ -10312,6 +10372,12 @@
     "en_title": "Show HN: Used-car years to avoid, from 960k NHTSA complaints, with open data",
     "zh_oneliner": "输入品牌、车型和年份，就能看到该车每个年份的 0 到 100 分避坑评分，评分依据是美国官方的车主投诉、召回与碰撞测试数据。",
     "zh_title": "DriveClue：查二手车哪些年份要避开"
+  },
+  "https://drop.papersafeai.com/hosts": {
+    "en_oneliner": "Collect original event photos and videos through one QR code that guests simply scan to upload.",
+    "en_title": "PaperSafeAI Drop Event Photo Collection",
+    "zh_oneliner": "一个二维码收齐活动现场的原图和视频，宾客扫码就能上传。",
+    "zh_title": "PaperSafeAI Drop 活动照片收集"
   },
   "https://dropem.now": {
     "en_oneliner": "Pick a file or folder in your browser and share it peer-to-peer via link or QR code, no account needed",
@@ -10582,6 +10648,12 @@
     "en_title": "Show HN: Elak – helps you buy/lease/finance a car with better negotiation",
     "zh_oneliner": "买车、租车或贷款时帮你谈判，争取更划算的价格和条款。",
     "zh_title": "Elak：帮你砍价买车"
+  },
+  "https://eldenringcalculator.com": {
+    "en_oneliner": "An Elden Ring build planner with rune and equip-load calculators to plan a character before you start.",
+    "en_title": "Elden Ring Build Calculator",
+    "zh_oneliner": "艾尔登法环的配装规划、卢恩与负重计算工具，开新档前先配好。",
+    "zh_title": "Elden Ring 配装计算器"
   },
   "https://electricianaptitude.com": {
     "en_oneliner": "Timed practice tests for electrical apprenticeship applicants.",
@@ -11261,6 +11333,12 @@
     "zh_oneliner": "上传 PDF 发票，AI 提取开票信息并人工核对后，下载符合西班牙新规的 Facturae 与 EN 16931 电子发票，无需注册，按张付费。",
     "zh_title": "FacturaWiz：PDF 发票转西班牙电子发票"
   },
+  "https://fair-day-ledger-demo.smalldormouse32.chatgpt.site": {
+    "en_oneliner": "Free market-day calculators for makers and small vendors to work out the day's numbers.",
+    "en_title": "Fair Day Ledger Market Calculators",
+    "zh_oneliner": "给市集摊主和手作卖家的免费计算器，算清出摊一天的账。",
+    "zh_title": "Fair Day Ledger 市集摊位计算器"
+  },
   "https://fairwheel.app": {
     "en_oneliner": "Spin a wheel to pick names or settle choices on the spot.",
     "en_title": "FairWheel: spin a wheel to pick names or choices",
@@ -11824,6 +11902,12 @@
     "en_title": "FloofVid: Turn Pet Photos into Videos",
     "zh_oneliner": "传一张宠物照片就能生成它动起来的小视频，给自家猫狗做表情包和短片很方便",
     "zh_title": "FloofVid：宠物照片变视频"
+  },
+  "https://floorplandesk.com/floor-plan-to-3d": {
+    "en_oneliner": "Check a measured room layout in 3D before you start moving the furniture.",
+    "en_title": "FloorPlanDesk 3D Floor Plan Preview",
+    "zh_oneliner": "把实测的房间布局搬进 3D 里检查，挪家具之前先看效果。",
+    "zh_title": "FloorPlanDesk 户型 3D 预览"
   },
   "https://floss-fit-shop.fourthwall.com/pages/free-cross-stitch-gift-tag-maker": {
     "en_oneliner": "Check whether a name fits a Christmas gift tag before cutting the fabric.",
@@ -12773,6 +12857,12 @@
     "zh_oneliner": "记账、做预算、导入银行对账单都能做，用一句话告诉 AI 助手花了什么钱，它帮你记下来、随时能问自己的账。",
     "zh_title": "FinTrack：带 AI 助手的记账管钱应用"
   },
+  "https://getfoldout.com/free/invoice-generator": {
+    "en_oneliner": "Fill in the details online to produce a PDF invoice with your logo and the deposit already deducted.",
+    "en_title": "Foldout Invoice Generator",
+    "zh_oneliner": "在线填好明细生成带 Logo 的 PDF 发票，定金自动从总额里扣掉。",
+    "zh_title": "Foldout 发票生成器"
+  },
   "https://getformproof.com": {
     "en_oneliner": "Every 48 hours it sends one labeled test through your HubSpot form, confirms the contact really landed in the CRM, deletes it, and files a dated report.",
     "en_title": "Show HN: FormProof – checks that a HubSpot form still creates a CRM contact",
@@ -13415,6 +13505,12 @@
     "zh_oneliner": "在浏览器里玩一台 1200 波特率的 Minitel 终端，还能把照片和摄像头画面转成复古马赛克字画，顺带一套能自己搭 Videotex 服务的 React 组件。",
     "zh_title": "Minitel 1B 模拟器与 React 界面套件"
   },
+  "https://gleeful-halva-53005f.netlify.app": {
+    "en_oneliner": "Spot hidden unit-price increases when case pack sizes change by working out the true per-unit cost.",
+    "en_title": "PriceDelta Case Pack Cost Calculator",
+    "zh_oneliner": "整箱规格变化时算出单件真实成本，揪出藏在包装里的变相涨价。",
+    "zh_title": "PriceDelta 整箱成本计算器"
+  },
   "https://glideworth.com/?ref=smollaunch": {
     "en_oneliner": "A retirement and FIRE planner that maps your money year by year, estimates tax in every year, and shows when you can retire and how much you can spend.",
     "en_title": "Glideworth",
@@ -13450,6 +13546,12 @@
     "en_title": "GLM 5.4",
     "zh_oneliner": "智谱最新旗舰 GLM 5.4 的在线聊天入口，支持图文和文件输入，100 万 token 上下文，同样提供 OpenAI 兼容的 API 调用方式。",
     "zh_title": "GLM 5.4 聊天入口"
+  },
+  "https://globalhiringcost.com": {
+    "en_oneliner": "Estimate the total cost of hiring through an EOR across 20 countries before you recruit remotely.",
+    "en_title": "Global Hiring Cost Calculator",
+    "zh_oneliner": "估算在 20 个国家通过 EOR 雇人的总成本，招远程员工前先算账。",
+    "zh_title": "GlobalHiringCost 全球雇佣成本计算器"
   },
   "https://globatics.live": {
     "en_oneliner": "Real-time web analytics on a live globe — every visitor, click and sale, under a second after it happens.",
@@ -13798,6 +13900,12 @@
     "en_title": "Guitar Practice Studio: Stem Extraction and Amp Sims",
     "zh_oneliner": "浏览器里的开源吉他练习室，能把歌曲分轨拆开、换音色练琴，还支持 NAM 音箱模拟，练琴不用再装软件。",
     "zh_title": "吉他练习室：分轨提取与音箱模拟"
+  },
+  "https://guitartuningtools.com": {
+    "en_oneliner": "Tune a guitar online with microphone pitch detection and reference tones to match against.",
+    "en_title": "Guitar Tuning Tools",
+    "zh_oneliner": "用麦克风检测音高在线调吉他，还有参考音可对照。",
+    "zh_title": "Guitar Tuning Tools 吉他调音器"
   },
   "https://gummytype.com": {
     "en_oneliner": "Turn any short phrase into glossy 3D bubble letters with six shapes and nine finishes, and export a transparent PNG — free, no sign-up, everything stays in your browser.",
@@ -15641,6 +15749,12 @@
     "zh_oneliner": "输入 GitHub 用户名，仓库就变成一座 3D 小镇，每栋楼都是一个仓库，用 WASD 在里面走走逛逛。",
     "zh_title": "GitHub Town：把你的 GitHub 仓库变成一座能逛的 3D 小镇"
   },
+  "https://jinxtext.com": {
+    "en_oneliner": "Generate cursed, glitch and Zalgo Unicode text for posts that need a little chaos.",
+    "en_title": "JinxText Glitch Text Generator",
+    "zh_oneliner": "生成诅咒风、故障风和 Zalgo 叠字效果的 Unicode 文字，发帖整活专用。",
+    "zh_title": "JinxText 故障风文字生成器"
+  },
   "https://jiviq.com": {
     "en_oneliner": "Feed it your product docs and it answers customer questions from that content only, sparing your team the same support questions on repeat.",
     "en_title": "Jiviq: AI support that answers from your own docs",
@@ -17069,6 +17183,12 @@
     "zh_oneliner": "覆盖 45 个模型、算上提示词缓存，帮你算清一次智能体任务到底要花多少 Token 钱。",
     "zh_title": "LLM Cost Calculator：算清智能体跑一次要花多少钱"
   },
+  "https://llmcutover.com": {
+    "en_oneliner": "Test a model upgrade against your own outputs to see what breaks before you switch.",
+    "en_title": "LLM Cutover Upgrade Tester",
+    "zh_oneliner": "拿自己的真实输出测新模型升级后哪里会变、哪里会崩，再决定切不切。",
+    "zh_title": "LLM Cutover 模型升级测试"
+  },
   "https://lo.glebbash.dev": {
     "en_oneliner": "A small language that compiles to WASM with a web IDE built in, so you can hack on the compiler or build a little game right in the browser.",
     "en_title": "LO: A WASM Language — Hack the Compiler or Make a Game in a Web IDE",
@@ -17285,6 +17405,12 @@
     "zh_oneliner": "把 Supabase 的 RLS 策略粘贴进来，就能在浏览器本地查出过宽权限、漏开 RLS 等常见配置错误。",
     "zh_title": "Supabase RLS 策略检查器"
   },
+  "https://lucidvector.tech/innovation-lab/january-challenge-studio": {
+    "en_oneliner": "Generate a full set of dated graphics for a January group challenge, one for every day.",
+    "en_title": "January Challenge Graphics Studio",
+    "zh_oneliner": "给一月挑战活动批量生成带日期的整套宣传图，一次出齐每天一张。",
+    "zh_title": "January Challenge Studio 挑战活动图组生成器"
+  },
   "https://lumber-jack.koenvangilst.nl": {
     "en_oneliner": "Play as an engineer who lost his job to AI and chop wood in the browser — a small game about being replaced.",
     "en_title": "Show HN: Lumberjack – a browser game about an engineer who lost his job to AI",
@@ -17404,6 +17530,12 @@
     "en_title": "Macadress Vendor Lookup",
     "zh_oneliner": "免费 MAC 地址查询与厂商查找：输入 MAC 地址或 OUI，查注册厂商、分配类型、号段范围与国家。",
     "zh_title": "Macadress：免费 MAC 地址厂商查询"
+  },
+  "https://machiningdesk.com": {
+    "en_oneliner": "Free online CNC machining calculators and thread reference charts for quick checks at the machine.",
+    "en_title": "Machining Desk CNC Calculators",
+    "zh_oneliner": "免费的 CNC 加工在线计算器和螺纹参考表，车间里随手查。",
+    "zh_title": "Machining Desk CNC 计算器"
   },
   "https://madethefront.com/hn": {
     "en_oneliner": "Generate a badge for stories that reached the Hacker News front page to display on your project page",
@@ -17729,6 +17861,12 @@
     "zh_oneliner": "和朋友进同一个线上房间即兴玩音乐，边弹边聊的共享音乐工作室。",
     "zh_title": "Show HN：Temporaland：多人在线即兴音乐空间"
   },
+  "https://marginpayout.com": {
+    "en_oneliner": "Factor in marketplace commissions and fees to see how much profit each order really leaves.",
+    "en_title": "Marketplace Margin Calculator",
+    "zh_oneliner": "把各电商平台的佣金和费用算进去，看每单到底还剩多少利润。",
+    "zh_title": "MarginPayout 卖家利润计算器"
+  },
   "https://marginshield.noisysong20.chatgpt.site": {
     "en_oneliner": "A free margin calculator per client and project.",
     "en_title": "MarginShield: Margin Calculator",
@@ -17974,6 +18112,12 @@
     "en_title": "Bone-Marrow transplants offer surprising way to treat mitochondrial diseases",
     "zh_oneliner": "斯坦福的研究发现，骨髓移植可能成为治疗线粒体疾病的新办法，效果出人意料。",
     "zh_title": "骨髓移植有望治疗线粒体疾病"
+  },
+  "https://mediaprdatabase.com": {
+    "en_oneliner": "Search media outlets and journalist contacts by country to build a target list before overseas PR outreach.",
+    "en_title": "Media PR Database",
+    "zh_oneliner": "按国家检索媒体机构与记者联系方式的数据库，做海外 PR 前先圈定目标名单。",
+    "zh_title": "媒体 PR 数据库"
   },
   "https://mediatourl.com": {
     "en_oneliner": "Prepare a media file in your browser and share it as a single link, no cloud drive round-trip needed.",
@@ -20039,6 +20183,12 @@
     "zh_oneliner": "给网站加一个聊天入口，访客不用自己找按钮，靠对话就能完成站内操作。",
     "zh_title": "Onepard：让访客用聊天操作你的网站"
   },
+  "https://onepersonai.co/en/tools": {
+    "en_oneliner": "Fix CSV, PDF and subtitle files locally in the browser with zero uploads.",
+    "en_title": "Plycove Browser Tools",
+    "zh_oneliner": "CSV、PDF、字幕等文件都在本地浏览器里处理，不上传、不留痕。",
+    "zh_title": "Plycove 浏览器小工具集"
+  },
   "https://oneplatformcareers.com": {
     "en_oneliner": "Check a resume against a role and track your applications in one place",
     "en_title": "One Platform Careers resume checker",
@@ -20308,6 +20458,12 @@
     "en_title": "Orderleaf Wholesale Order Form Maker",
     "zh_oneliner": "免费制作批发订货表和产品价目单",
     "zh_title": "Orderleaf 批发订货单制作"
+  },
+  "https://orefindertools.com": {
+    "en_oneliner": "Eighteen free Minecraft Java Edition seed map, ore, biome and structure finders.",
+    "en_title": "Ore Finder Tools for Minecraft",
+    "zh_oneliner": "18 个免费的 Minecraft Java 版种子地图、矿石与结构查找工具。",
+    "zh_title": "Ore Finder Tools Minecraft 种子工具"
   },
   "https://orelon.ai": {
     "en_oneliner": "Turn text or images into cinematic videos with director-style camera control and style presets, ready for social and marketing use.",
@@ -20596,6 +20752,12 @@
     "en_title": "PaperAnimationLab: A paper-style video animation editor",
     "zh_oneliner": "在浏览器里把照片抠图、报纸文字特写和剪贴字母标题做成纸艺风动画，调好版式与动效后导出图片、GIF 或视频，给剪辑加一层手工拼贴感。",
     "zh_title": "PaperAnimationLab：纸艺风格视频动画编辑器"
+  },
+  "https://papercraftmaker.com": {
+    "en_oneliner": "Turn 3D models, photos and ideas into printable paper patterns you can cut and fold.",
+    "en_title": "Papercraft Maker",
+    "zh_oneliner": "把 3D 模型、照片或想法变成可打印折叠的纸模图纸。",
+    "zh_title": "Papercraft Maker 纸模生成器"
   },
   "https://paperkin-print-studio.greatslug16.chatgpt.site": {
     "en_oneliner": "Resize printable wall art for five frame ratios and generate a buyer guide",
@@ -21899,6 +22061,12 @@
     "zh_oneliner": "每人带 5 个精选推荐上桌，看看朋友都带来了什么，顺便发现彼此的品味。",
     "zh_title": "Potluck：和朋友互晒 5 个心头好"
   },
+  "https://potteryprice.pages.dev": {
+    "en_oneliner": "Price pottery by comparing the clay-weight rule of thumb against real costs, no signup and no ads.",
+    "en_title": "PotteryPrice Pricing Calculator",
+    "zh_oneliner": "把陶土重量经验法则和真实成本摆在一起算陶器售价，无需注册、无广告。",
+    "zh_title": "PotteryPrice 陶器定价计算器"
+  },
   "https://poundsum.co.uk": {
     "en_oneliner": "52 free UK calculators for pay, tax, mortgages and pensions, using the latest GOV.UK figures and running entirely in your browser.",
     "en_title": "Poundsum",
@@ -22985,6 +23153,12 @@
     "zh_oneliner": "把热门视频剪开，再把自己贴进去。",
     "zh_title": "Remix the Trend"
   },
+  "https://remodeling.serviceintro.com/remodeling/compare-estimates": {
+    "en_oneliner": "Compare two remodeling quotes after accounting for omitted work and material allowances to see which is truly cheaper.",
+    "en_title": "Remodeling Bid Calculator",
+    "zh_oneliner": "把漏项和材料预留都算进去，再对比两份装修报价哪份更实在。",
+    "zh_title": "RemodelerIntro 装修报价对比"
+  },
   "https://remotedevwork.com": {
     "en_oneliner": "A job search tool for remote developer roles, filterable by skill and location.",
     "en_title": "RemoteDevWork – a remote dev job search tool",
@@ -23170,6 +23344,12 @@
     "en_title": "Resale Calculator",
     "zh_oneliner": "比较转售报价并看实时成交的时薪",
     "zh_title": "转售报价计算器"
+  },
+  "https://reshapekit.com": {
+    "en_oneliner": "Free browser tools for JSON, CSV and everyday developer data wrangling.",
+    "en_title": "ReshapeKit Data Tools",
+    "zh_oneliner": "在浏览器里处理 JSON、CSV 等日常开发数据的免费小工具集合。",
+    "zh_title": "ReshapeKit 数据工具集"
   },
   "https://resicalc.com": {
     "en_oneliner": "Free electronics calculators and converters for circuits and components, ready whenever you need a quick number.",
@@ -24070,6 +24250,12 @@
     "en_title": "Show HN: Sealpaste – browser dev tools that flag API keys in what you paste",
     "zh_oneliner": "80 个开发者小工具都在浏览器里跑：格式化 JSON、解码 JWT、比对文本，粘贴内容里的密钥还会自动标出来。",
     "zh_title": "Sealpaste：浏览器里的开发者工具箱，还能标记密钥"
+  },
+  "https://seampack.com": {
+    "en_oneliner": "Build apparel tech packs online, organizing measurements, fabrics and construction notes into a proper spec.",
+    "en_title": "SeamPack Tech Pack Builder",
+    "zh_oneliner": "在线制作服装技术工艺包，把尺寸、面料和工艺要求整理成规范文档。",
+    "zh_title": "SeamPack 服装工艺包生成器"
   },
   "https://search-term-review.exoticflounder.chatgpt.site": {
     "en_oneliner": "Compare Google Ads search terms and build client reports offline.",
@@ -25024,6 +25210,12 @@
     "en_title": "Small Batch Profit Calculator",
     "zh_oneliner": "卖一炉饼干或一批转售货之前，先扣掉平台费算清到底赚多少。",
     "zh_title": "Small Batch Profit 小批量利润计算器"
+  },
+  "https://smallbizcosts.com": {
+    "en_oneliner": "A US small-business startup-cost database with calculators to see what opening up really costs.",
+    "en_title": "Small Biz Costs Startup Cost Library",
+    "zh_oneliner": "美国小企业创业成本数据库加计算器，开店前先摸清要花多少钱。",
+    "zh_title": "Small Biz Costs 创业成本库"
   },
   "https://smew.ai": {
     "en_oneliner": "Pick a trending TikTok or Reels template, upload your photo, and get a short video with sound, no prompt needed.",
@@ -26549,6 +26741,12 @@
     "zh_oneliner": "把模糊的老视频传上去，AI 直接在网页里把它放大到 4K 清晰度，不用装软件。",
     "zh_title": "Tapirupscale：在线 AI 视频超分，免费放大到 4K"
   },
+  "https://tapslot.apps.grok.bot": {
+    "en_oneliner": "Generate a WhatsApp booking link for solo service pros so clients can book a slot in one tap.",
+    "en_title": "TapSlot WhatsApp Booking Link",
+    "zh_oneliner": "给个体服务者生成 WhatsApp 预约链接，客户点开就能约时间。",
+    "zh_title": "TapSlot WhatsApp 预约链接"
+  },
   "https://tarotpause.shop/en": {
     "en_oneliner": "Draw cards without signing in — pick three or six tarot cards and let AI interpret them against your question, free up to three readings a day.",
     "en_title": "TarotPause",
@@ -27173,6 +27371,12 @@
     "zh_oneliner": "用 Rust 与 WebGPU 在网页里回放逐笔成交和 L2 订单簿，调试回测与执行细节，无需安装。",
     "zh_title": "TickScope：浏览器里的高频订单簿回测调试器"
   },
+  "https://tidycadence.soaringnectarine1024.chatgpt.site": {
+    "en_oneliner": "Check your margin before discounting a recurring house-cleaning service so the discount does not eat the profit.",
+    "en_title": "TidyCadence Cleaning Margin Calculator",
+    "zh_oneliner": "给定期保洁服务打折前先算利润，别把毛利折没了。",
+    "zh_title": "TidyCadence 清洁服务利润计算"
+  },
   "https://tidyuse.com": {
     "en_oneliner": "A set of DIY and carpentry calculators that run entirely in the browser, with live SVG diagrams that update as you work — no install, your data never leaves your device.",
     "en_title": "Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs",
@@ -27268,6 +27472,12 @@
     "en_title": "TimeWitness: Timestamps That State Their Uncertainty",
     "zh_oneliner": "给时间戳附上误差范围和第三方签名，任何人都能验证这份记录何时存在，不用注册也不用信任发布方。",
     "zh_title": "TimeWitness：自带误差范围的可验证时间戳"
+  },
+  "https://timezonego.com/meeting-planner": {
+    "en_oneliner": "Find a meeting time that works across time zones and preview how daylight saving changes shift it.",
+    "en_title": "TimeZoneGo Meeting Planner",
+    "zh_oneliner": "找一个各时区都方便的开会时间，还能预览夏令时切换的影响。",
+    "zh_title": "TimeZoneGo 跨时区会议规划"
   },
   "https://tintola.io": {
     "en_oneliner": "Generate images from text without signing up, handy for quick visual ideas.",
@@ -27586,6 +27796,12 @@
     "en_title": "Image Squeeze – Compress Images to a Target Size, No Upload",
     "zh_oneliner": "在浏览器里把图片压缩到你想要的大小，文件不出本地，压完直接下载。",
     "zh_title": "Image Squeeze：把图片压到指定大小，全程不上传"
+  },
+  "https://tools.upthos.com": {
+    "en_oneliner": "Free tools to check US LLC addresses, banking options and state fees, handy for remote founders costing things out first.",
+    "en_title": "UPTHOS US LLC Tools",
+    "zh_oneliner": "查美国 LLC 注册地址、银行与各州费用的免费工具集合，适合远程创业者先算清成本。",
+    "zh_title": "UPTHOS 美国 LLC 工具集"
   },
   "https://tools.zweideveloper.com": {
     "en_oneliner": "A collection of practical, browser-based utilities for developers, QA engineers, and students — daily tasks without jumping between a dozen sites.",
@@ -30779,6 +30995,12 @@
     "zh_oneliner": "行业动荡、方向常变，文章从创新与师徒传承的角度聊聊，今天的职场人该怎么在不确定里找到自己的立足点。",
     "zh_title": "在动荡的工作环境中前行"
   },
+  "https://www.browsable.app": {
+    "en_oneliner": "Turn web pages into structured data without writing and maintaining your own scraper.",
+    "en_title": "Browsable Web Page to Data",
+    "zh_oneliner": "不用自己写爬虫，把网页内容转成结构化数据拿来用。",
+    "zh_title": "Browsable 网页转结构化数据"
+  },
   "https://www.btcmox.com": {
     "en_oneliner": "Free crypto research, fee and portfolio-risk tools to check before you trade.",
     "en_title": "BTCMox",
@@ -31391,6 +31613,12 @@
     "zh_oneliner": "把团队常用的应用连起来：表格新请求自动推到 Slack，表单、邮件、CRM 之间自己跑流程。",
     "zh_title": "FastHook：工作流自动化"
   },
+  "https://www.fastpaste.info": {
+    "en_oneliner": "Paste text and fix it up locally in the browser, with nothing uploaded anywhere.",
+    "en_title": "FastPaste Text Fixer",
+    "zh_oneliner": "粘贴文本在本地浏览器里修复整理，内容不上传到任何服务器。",
+    "zh_title": "FastPaste 文本修复工具"
+  },
   "https://www.fastseofix.com": {
     "en_oneliner": "Helps developers with SEO: AI analyzes your website, finds SEO opportunities, and automatically publishes optimized blog posts to your site every day.",
     "en_title": "Fast SEO Fix",
@@ -31882,6 +32110,12 @@
     "en_title": "KDPBook: AI Book Creator for KDP",
     "zh_oneliner": "从策划、写稿、配图到排版一站式生成能上架 KDP 的书，还附填字、迷宫、数独等免费小工具。",
     "zh_title": "KDPBook：AI 出书工具，写完直接能上 KDP"
+  },
+  "https://www.kinnytools.com": {
+    "en_oneliner": "Nearly two hundred free, ad-free browser calculators, AI utilities and 3D visualizers that work on open.",
+    "en_title": "KinnyTools Free Tool Collection",
+    "zh_oneliner": "近两百个免费无广告的浏览器计算器、AI 小工具和 3D 可视化，打开就能用。",
+    "zh_title": "KinnyTools 免费工具集"
   },
   "https://www.kitsuneai.co": {
     "en_oneliner": "An agentic AI foundry for building AI agents that get work done — check the site to see what it can spin up for you.",
