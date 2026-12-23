@@ -10331,6 +10331,12 @@ def title_gate(*titles):
         # 离线验过全库 8658 条，命中 3 条全是每日答题纯游戏，0 误伤）
         if re.search(r"\bdaily\s+quiz\b", low):
             return False, "game_title"
+        # “trivia game”（如“Trivian – a fun trivia game to play with
+        # the family”）：答题类纯游戏，按游戏口径一律拦；须在豁免之前
+        # 拦（2026-12-23 04:07 PST 轮：Trivian 进当日归档；离线验过
+        # 全库 9100 条，命中 4 条全是答题纯游戏，0 误伤）
+        if re.search(r"\btrivia\s+game\b", low):
+            return False, "game_title"
         # “-style game”（如“SimCity-style game on real OpenStreetMap
         # cities”“Wordle-style game”“GTA-style game”）：以某游戏为
         # 模板的纯游戏自述，按游戏口径一律拦；须在豁免之前拦

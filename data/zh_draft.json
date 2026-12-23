@@ -23039,6 +23039,12 @@
     "zh_oneliner": "测试 AI 应用和 API 的点数包与按量计费逻辑",
     "zh_title": "Recvd AI 应用计费测试工具"
   },
+  "https://red-tty.bounded.cc": {
+    "en_oneliner": "An offensive security lab terminal that runs right in the browser, no local setup needed to practice hands-on",
+    "en_title": "Red TTY Browser Security Lab",
+    "zh_oneliner": "在浏览器里直接打开的进攻性安全实验终端，无需本地搭建环境即可动手练攻防操作",
+    "zh_title": "Red TTY 浏览器攻防实验终端"
+  },
   "https://redactlocal.site": {
     "en_oneliner": "Redact PDFs and screenshots in your browser with nothing uploaded",
     "en_title": "RedactLocal in-browser redaction",
