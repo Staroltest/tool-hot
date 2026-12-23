@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 00:07 CST 轮新到 7 条人工审补封 2 域：
+    # Omacloud 为需装客户端的加密备份同步服务（安装/下载
+    # 信号），Wildcatter Black Gold 为钻井计分纯游戏
+    # （分数/排行榜信号），均非浏览器即开即用工具
+    "omacloud.computer",
+    "wildcatter-black-gold.pages.dev",
     # 2026-12-23 17:37 CST 轮新到 2 条人工审补封 2 域：
     # PortOS 为智能家居 API/MCP 平台（需连接设备与外部
     # AI 客户端，无浏览器即开即用工具界面），Rarewords
@@ -4690,6 +4696,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 00:07 CST 轮新到 7 条人工审补封 1 条（精确链接）：
+    # Dosirun 为地铁追逐纯游戏，只拦这一条链接，不封整个
+    # select1.app；标题门同步加 chase game 规则（离线验
+    # 全库 9114 条仅命中本条）
+    "https://dosirun.select1.app/nyc",
+    "https://dosirun.select1.app/nyc/",
     # 2026-12-23 23:07 CST 轮新到 4 条人工审补封 1 条（精确链接）：
     # 27 LEFT 为 747 着陆纯游戏，只拦这一条链接，不封整个个人域名；
     # 标题门同步加 landing game 规则（离线验全库 9109 条仅命中本条）
@@ -10335,6 +10347,12 @@ def title_gate(*titles):
         # 纯游戏，按游戏口径一律拦（2026-12-23 23:07 CST 轮：
         # 27 LEFT 已进热点榜；离线验过全库 9109 条，只命中本条，0 误伤）
         if re.search(r"\blanding\s+game\b", low):
+            return False, "game_title"
+        # “chase game”（如“Chase game on the live subways”）：
+        # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
+        # CST 轮：Dosirun 新到；离线验过全库 9114 条，只命中
+        # 本条，0 误伤）
+        if re.search(r"\bchase\s+game\b", low):
             return False, "game_title"
         # “daily game”（如“Calibrated – a daily game with no words or
         # trivia, just your senses”）：每日游戏类纯游戏，按游戏口径一

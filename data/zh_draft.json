@@ -1601,6 +1601,12 @@
     "zh_oneliner": "实时查 Google Antigravity 今天有没有全局重置额度，顺手估算你的剩余额度能不能撑到下次刷新。",
     "zh_title": "Antigravity Reset：额度重置追踪器"
   },
+  "https://antoinemopa.github.io/lunarsolve": {
+    "en_oneliner": "A calculator that runs right in your browser, built for the kind of calculations university work throws at you.",
+    "en_title": "LunarSolve: The Dream Calculator for University",
+    "zh_oneliner": "一款在浏览器里直接用的计算器，专为大学阶段的计算需求打造，打开就能算。",
+    "zh_title": "LunarSolve：作者梦想中的大学计算器"
+  },
   "https://anvaka.github.io/mars": {
     "en_oneliner": "Explore the Martian surface like a map app, with a Streets-style view for place names and terrain.",
     "en_title": "Show HN: Interactive map of Mars with \"Streets\" view",
@@ -15455,6 +15461,12 @@
     "zh_oneliner": "GTA 6 粉丝做的 Leonida 互动地图，在浏览器里平移缩放，查看 20 个赌场、赛车场和销赃点的标注与说明，不用下载也不用注册。",
     "zh_title": "GTA 6 互动地图：赌场、赛道与销赃点"
   },
+  "https://interleavings.com": {
+    "en_oneliner": "Work through concurrency exercises in your browser and use a DPOR checker to find the thread orderings that break your Java, Go or C++ code.",
+    "en_title": "Interleave: Practice Java, Go and C++ Concurrency with a DPOR Checker",
+    "zh_oneliner": "在浏览器里做并发练习题，用 DPOR 检查器找出会让代码出错的线程执行顺序，Java、Go、C++ 都能练。",
+    "zh_title": "Interleave：用 DPOR 检查器练 Java、Go 与 C++ 并发"
+  },
   "https://internetaesthetics.com": {
     "en_oneliner": "Drop in an image to see which internet aesthetic styles it matches, then browse each style's palette, type and references for design inspiration.",
     "en_title": "Internet Aesthetics: identify which internet style an image matches",
@@ -20488,6 +20500,12 @@
     "en_title": "Orbit AI Course Tutor",
     "zh_oneliner": "讲解课程难点并记住你的学习方式，把课表、截止日和阅读放一处",
     "zh_title": "Orbit AI 课程辅导助手"
+  },
+  "https://orbital-neighborhoods.spandan7724.workers.dev": {
+    "en_oneliner": "Watch satellites and space stations passing overhead in real time, with pass times and orbital history for the objects above you.",
+    "en_title": "Orbital Neighborhoods: See Everything Orbiting Earth",
+    "zh_oneliner": "实时查看头顶正在经过的卫星与空间站，还能查过境时间和在轨物体的历史轨迹。",
+    "zh_title": "Orbital Neighborhoods：看看地球上空都飘着什么"
   },
   "https://orbitlet.com": {
     "en_oneliner": "A browser-based logic puzzle collection with Nonogram, Hashi, Shikaku, Nurikabe and Numberlink — daily puzzles free, ad-free and account-free, with tutorials and explained hints.",
@@ -30694,6 +30712,12 @@
     "en_title": "Wplace Image",
     "zh_oneliner": "把任意图片转成 Wplace 官方配色的像素画，全程在浏览器本地处理，可调像素大小、实时预览，还能导出高清图。",
     "zh_title": "Wplace Image：图片一键转 Wplace 像素画"
+  },
+  "https://wrackets.com": {
+    "en_oneliner": "Run a tournament right in your browser, building the bracket and advancing rounds with no signup and no server to set up.",
+    "en_title": "Wrackets: Run a Tournament with No Signup and No Server",
+    "zh_oneliner": "在浏览器里直接办一场比赛，生成对阵表并推进赛程，不用注册账号，也不用搭服务器。",
+    "zh_title": "Wrackets：免注册、免服务器的赛事对阵工具"
   },
   "https://wreg.com/news/chemical-spills-into-drainage-ditch-at-spacexai-in-southaven": {
     "en_oneliner": "A chemical spill at the SpaceXAI facility in Southaven flowed into a drainage ditch, according to local news coverage.",
