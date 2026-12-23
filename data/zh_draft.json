@@ -25529,6 +25529,12 @@
     "zh_oneliner": "看看你的 Drupal 模块哪些已经有 Drupal 11 版本，免费免账号",
     "zh_title": "Drupal 11 就绪检查"
   },
+  "https://starlink.bowmaps.com": {
+    "en_oneliner": "View Starlink BEAD broadband coverage on an interactive map, ready to query in the browser",
+    "en_title": "Starlink BEAD Coverage Map",
+    "zh_oneliner": "在交互地图上查看 Starlink 的 BEAD 宽带覆盖范围，点开即可查询",
+    "zh_title": "Starlink BEAD 覆盖地图"
+  },
   "https://starlitletter.com": {
     "en_oneliner": "Make free animated Christmas cards with a magical 3D tree",
     "en_title": "Starlit Letter Christmas Cards",
