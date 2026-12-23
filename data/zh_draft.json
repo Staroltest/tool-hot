@@ -14825,6 +14825,12 @@
     "zh_oneliner": "浏览器里的 AI 创作工作台，图片视频都能生成，还能让静态照片动起来，每天也有免费小工具可以试用。",
     "zh_title": "HubVanta：AI 图片与视频生成工作台"
   },
+  "https://huddloop.com": {
+    "en_oneliner": "High-quality browser video calls with a whiteboard and RTMP streaming",
+    "en_title": "Huddloop Browser Video Calls",
+    "zh_oneliner": "在浏览器里开高音质视频会议，带白板并支持 RTMP 推流",
+    "zh_title": "Huddloop 浏览器视频会议"
+  },
   "https://hudsentech.com/tools/website-cost-calculator": {
     "en_oneliner": "Answer four questions for a ballpark price range for a website or web app project.",
     "en_title": "Hudsen Website Cost Calculator",
@@ -27544,6 +27550,12 @@
     "en_title": "TillGrid Sync Square Sales to Google Sheets",
     "zh_oneliner": "把 Square 的销售与订单数据自动同步进 Google Sheets，方便在表格里做对账、报表和经营分析。",
     "zh_title": "TillGrid Square 销售数据同步到 Google Sheets"
+  },
+  "https://tillpad.dev": {
+    "en_oneliner": "Ephemeral workspaces for AI agents with hard caps on spending",
+    "en_title": "Tillpad AI Agent Workspaces",
+    "zh_oneliner": "为 AI 智能体提供临时工作区，并用硬性上限管住花费",
+    "zh_title": "Tillpad AI 智能体工作区"
   },
   "https://time.how": {
     "en_oneliner": "Open it and see the live time right now — the most direct way to check the clock.",
