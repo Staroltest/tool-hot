@@ -14546,8 +14546,14 @@ def render_topic(site, label, slug, items, lang="zh", all_topics=None):
         items = [en_view(it) for it in items]
     items_html = "".join(feed_item(it, base="../", lang=lang) for it in items) \
         or _L(lang, "<p>这个标签下暂时没有条目。</p>", "<p>No items under this topic yet.</p>")
-    title = (f'{site.get("title_en") or site["title"]} · #{label}' if lang == "en"
-             else f'{site["title"]} · #{label}')
+    # 专题页标题/H1 关键词前置（2026-12-23 流量改进）：此前标题品牌在前
+    # （"Tool Site HOT · #AI"）、H1 只有 "#AI"，与 12-22 枢纽页同口径
+    # 补齐——主题词 + online tools / 在线工具网站 放句首，品牌退句尾。
+    title = (f'{label} Tools You Can Use in Your Browser · {site.get("title_en") or site["title"]}'
+             if lang == "en"
+             else f'{label} 在线工具网站 · {site["title"]}')
+    h1 = (f'{label} tools you can use in your browser' if lang == "en"
+          else f'{label} 在线工具网站')
     # 主题页描述：每主题唯一，含条目数与头名工具；不用 News/新闻口径
     # （主题页是工具列表，不是新闻聚合）。
     def _disp_title(it):
@@ -14583,7 +14589,7 @@ def render_topic(site, label, slug, items, lang="zh", all_topics=None):
                       canonical=site_url + ("/en/topics/" if lang == "en" else "/topics/") + slug + ".html",
                       ld_items=items, lang=lang, rel_path="topics/" + slug + ".html")
             + f'<div class="m-title">#{esc(label)}</div>'
-            + f'<h1>#{esc(label)}</h1>'
+            + f'<h1>{esc(h1)}</h1>'
             + (f'<p class="lede">{len(items)} items · <a href="../topics.html">All topics →</a></p>'
                if lang == "en" else
                f'<p class="lede">共 {len(items)} 条 · <a href="../topics.html">全部主题 →</a></p>')
