@@ -174,6 +174,19 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-23 15:37 CST 轮新到 28 条人工审补封 7 域
+    # （简介+信号实测）：Zangeki Tofu 为纯 3D 浏览器动作
+    # 游戏，Thiqa 为承包商目录/清单平台，TranscriptFetch
+    # 为纯转录 API 平台，Yirla、Pairloom、ActaPack、
+    # Jolted 均为定价/服务型落地页、无浏览器即开即用工具
+    # 界面，均非浏览器即开即用工具
+    "zangekitofu.net",
+    "thiqabatin.com",
+    "transcriptfetch.com",
+    "yirla.com",
+    "pairloomai.com",
+    "actapack.com",
+    "jolted.io",
     # 2026-12-23 05:07 CST 轮新到 3 条人工审补封 2 域：
     # SkillRabbit 为接入外部 AI 客户端的连接器教练服务，
     # 网站本身只是落地页；Daily Fix 为每日谜题纯游戏合集，
@@ -4639,6 +4652,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 15:37 CST 轮新到 28 条人工审补封 1 条
+    # （精确链接）：The_vission 为 AI 新闻聚合站，非工具
+    "https://jayaragul.github.io/THE_VISSION",
+    "https://jayaragul.github.io/THE_VISSION/",
     # 2026-12-23 13:37 CST 轮人工补封 1 条（精确链接）：活动平台服务
     "https://meetify.sh", "https://meetify.sh/",
     # 2026-12-23 11:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
