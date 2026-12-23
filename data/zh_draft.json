@@ -26945,6 +26945,12 @@
     "zh_oneliner": "把 Discord 服务器变成每周一份站立简报：0–100 健康分、一句白话结论与最值得做的 2–3 个行动，每条都有消息出处。",
     "zh_title": "Throngwatch：Discord 服务器每周健康简报"
   },
+  "https://thumbblox.com": {
+    "en_oneliner": "Describe your Roblox game in one sentence and AI generates a 16:9 thumbnail for its page, handy for quick cover tests.",
+    "en_title": "ThumbBlox Roblox Thumbnail Generator",
+    "zh_oneliner": "用一句话描述你的 Roblox 游戏，AI 就能生成一张 16:9 的游戏页面缩略图，适合快速做封面测试。",
+    "zh_title": "ThumbBlox Roblox 游戏缩略图生成器"
+  },
   "https://thumbhd.com": {
     "en_oneliner": "Paste a YouTube video link and download its thumbnail in full HD, with a safe-zone checker, click-potential analysis and other creator tools alongside.",
     "en_title": "ThumbHD",
