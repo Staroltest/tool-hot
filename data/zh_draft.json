@@ -24131,6 +24131,12 @@
     "zh_oneliner": "把 WhatsApp、Instagram 和 Messenger 的客户对话收进一个工作台，团队可分工回复、跟进销售与售后，不用来回切换应用。",
     "zh_title": "Sayls：WhatsApp、Instagram 与 Messenger 客服 CRM"
   },
+  "https://saypace-english.github.io/american-english-ipa-chart": {
+    "en_oneliner": "An in-browser audio lab for tapping through 45 American English IPA symbols to hear and practice each sound, made for learners who want cleaner pronunciation.",
+    "en_title": "Saypace American English IPA Audio Lab",
+    "zh_oneliner": "在浏览器里点开 45 个美式英语 IPA 音标逐个听发音、练辨音的音频实验室，适合想把发音练准的英语学习者。",
+    "zh_title": "Saypace 美式英语 IPA 音标音频实验室"
+  },
   "https://saypix.io": {
     "en_oneliner": "An AI image editor in plain English: upload a photo, say what to change, and refine step by step — no sign-up needed.",
     "en_title": "Saypix",
@@ -26170,6 +26176,12 @@
     "en_title": "Stillroom Copy Gift Card Writer",
     "zh_oneliner": "用自家水疗菜单生成节日礼品卡邮件文案，开店卖卡更省事。",
     "zh_title": "Stillroom Copy 礼品卡文案"
+  },
+  "https://stillsafe.galgrodetzki.workers.dev": {
+    "en_oneliner": "Checks whether an AI-built app ships exposed keys or source maps in its frontend bundle, a quick scan before launch.",
+    "en_title": "StillSafe Frontend Key and Source Map Checker",
+    "zh_oneliner": "检查 AI 搭建的应用在前端包里有没有泄露密钥和 source map，上线前扫一遍更安心。",
+    "zh_title": "StillSafe 前端密钥与 Source Map 检查"
   },
   "https://stillvarsity.app": {
     "en_oneliner": "Personalized training plans, coaching and community for athletes, with workout and nutrition tracking.",
@@ -30850,6 +30862,12 @@
     "en_title": "Adject 3.0",
     "zh_oneliner": "AI 智能体帮你补全商品信息、写好各渠道的 Listing、拍好卖货图，确认后才上架。",
     "zh_title": "Adject 3.0：商品资料、Listing 与图片交给 AI 搞定"
+  },
+  "https://www.adriankrebs.ch/hn-lab-sentiment": {
+    "en_oneliner": "Tracks how Hacker News sentiment toward AI labs and their models shifts over time, with filters by lab and model.",
+    "en_title": "HN AI Lab Sentiment Tracker",
+    "zh_oneliner": "追踪 Hacker News 讨论里对各家 AI 实验室及其模型的情绪变化，可按实验室和模型筛选查看趋势。",
+    "zh_title": "HN AI 实验室情绪追踪"
   },
   "https://www.adside.ai/?ref=producthunt": {
     "en_oneliner": "A team of specialized AI agents manages your paid ads for you, from launch to optimization, without you watching over them.",
