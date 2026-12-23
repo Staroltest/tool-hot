@@ -4639,6 +4639,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 11:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # AI Chicken 为带每日挑战、评分与评判的纯游戏，非浏览器
+    # 即开即用工具
+    "https://chicken.fluphies.dev", "https://chicken.fluphies.dev/",
     # 2026-12-23 10:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
     # Galactic Frontier 为多人太空沙盒纯游戏，非浏览器即开即用工具
     "https://galacticfrontier.pages.dev",

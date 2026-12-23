@@ -5435,6 +5435,12 @@
     "zh_oneliner": "上传自己的照片，在浏览器里试穿衣服、搭配造型，出门前先看效果，买衣服前先比一比。",
     "zh_title": "Cute Outfits AI：AI 穿搭试衣间"
   },
+  "https://cutlistkit.com": {
+    "en_oneliner": "Plan 2D sheet and 1D linear cuts in the browser with automatic layout that reduces offcuts, handy before woodworking or renovation cuts",
+    "en_title": "CutListKit: 2D Sheet and 1D Linear Cut List Optimizer",
+    "zh_oneliner": "在浏览器里规划二维板材和一维线材的切割方案，自动排布减少边角料，木工和装修下料前先算一遍更省料",
+    "zh_title": "CutListKit 板材与线材切割优化"
+  },
   "https://cutlistmap.com": {
     "en_oneliner": "A free 2D and 1D woodworking cut list optimizer that helps you waste less board material.",
     "en_title": "CutListMap Woodworking Cut List Optimizer",
