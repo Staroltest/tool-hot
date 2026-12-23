@@ -3425,6 +3425,12 @@
     "zh_oneliner": "查铣削转速进给不用凭经验猜，每个参数都附上来源，加工前对一下数字，心里更有底。",
     "zh_title": "BreakingChips：每个数字都标出处的机械加工速查"
   },
+  "https://breezeroads.com/?lang=en": {
+    "en_oneliner": "Record the exact road you just drove and share it with friends to revisit a road trip route and its scenery.",
+    "en_title": "Evening Breeze Road Route Sharing",
+    "zh_oneliner": "把刚开过的那条路原样记录下来分享给朋友，适合复盘自驾路线和沿途风景。",
+    "zh_title": "Evening Breeze Road 行车路线分享"
+  },
   "https://briefcase.app": {
     "en_oneliner": "Free quoting and payment tools for contractors and home service businesses.",
     "en_title": "Briefcase: Quotes and Payments for Contractors",
@@ -16265,6 +16271,12 @@
     "zh_oneliner": "把闲置设备变成 Home Assistant 的自助展示终端，智能家居玩家可以试试。",
     "zh_title": "Kiosk Satellite：给 Home Assistant 用的自助终端"
   },
+  "https://kitchenlayoutplanner.com": {
+    "en_oneliner": "Draw a kitchen layout in 2D and 3D in your browser and compare demo variants before you renovate.",
+    "en_title": "KitchenLayoutPlanner Kitchen Layout Planner",
+    "zh_oneliner": "在浏览器里用 2D 和 3D 画厨房布局，还能对比演示方案的差异，装修前先把动线摆明白。",
+    "zh_title": "KitchenLayoutPlanner 厨房布局规划器"
+  },
   "https://kitforgedev.github.io/copilot-instructions-check": {
     "en_oneliner": "Paste in your Copilot instructions and quickly check them for mistakes, gaps, or contradictions.",
     "en_title": "Show HN: Copilot Instructions Sanity Check",
@@ -17224,6 +17236,12 @@
     "en_title": "Localena",
     "zh_oneliner": "帮本地小店自动邀评、AI 回复各平台评价，还能盯着 Google 地图排名和口碑舆情，免注册可先点开演示版仪表盘试试。",
     "zh_title": "Localena：本地商家评价与口碑全自动管理"
+  },
+  "https://localleaf.online": {
+    "en_oneliner": "Handle PDFs, resumes, images and short videos locally in your browser without uploading files to a server.",
+    "en_title": "LocalLeaf In-Browser Local Toolbox",
+    "zh_oneliner": "PDF、简历、图片和短视频都在浏览器本地处理，不用把文件上传到服务器。",
+    "zh_title": "LocalLeaf 浏览器本地工具箱"
   },
   "https://localremove.com": {
     "en_oneliner": "Remove watermarks and backgrounds entirely in your browser — nothing is uploaded, so your images stay private.",
@@ -18407,6 +18425,12 @@
     "zh_oneliner": "在浏览器里查看和编辑图片、文档的元数据，不用装软件，改完直接下载。",
     "zh_title": "Metadata Editor：在线改文件元数据"
   },
+  "https://metaaudit.opendev.co.in": {
+    "en_oneliner": "Enter a URL to check a page for SEO and metadata issues and quickly spot the tags that need fixing.",
+    "en_title": "MetaAudit SEO and Metadata Analyzer",
+    "zh_oneliner": "输入网址就能检查页面的 SEO 与元数据问题，帮站长快速定位需要修正的标签。",
+    "zh_title": "MetaAudit SEO 与元数据分析器"
+  },
   "https://metaclean.sivepro.com": {
     "en_oneliner": "Scrub metadata and personal info from files entirely in memory — zero retention, nothing uploaded.",
     "en_title": "Show HN: MetaClean – Zero-retention in-memory metadata and PII scrubber",
@@ -19582,6 +19606,12 @@
     "en_title": "Nextrays",
     "zh_oneliner": "文本、图片、视频、PDF、计算器、开发工具全收在一个站里，319 个免费小工具打开就能用，不用注册也不用下载。",
     "zh_title": "Nextrays：319 个免费在线工具合集"
+  },
+  "https://nextstartup.site/ask": {
+    "en_oneliner": "Enter the apps and resources you already have and ask in the browser what startup you could build next.",
+    "en_title": "NextStartup Startup Idea Advisor",
+    "zh_oneliner": "输入你已经有的应用和资源，看看下一步能做成什么创业项目，在网页里直接提问就能得到建议。",
+    "zh_title": "NextStartup 创业点子顾问"
   },
   "https://nexuroai.com/?ref=producthunt": {
     "en_oneliner": "Build an AI chatbot from your own content in minutes, and it answers visitors using your material.",

@@ -4169,6 +4169,18 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-23 22:07 CST 轮新到 11 条人工审补封 4 域：
+    # GentleMail 为需部署到自有账号的自托管邮件平台、Pinnacle OS
+    # 为手机操作系统、WordBlok 为类俄罗斯方块纯游戏、Twitch 为
+    # 直播平台，均非点开直接用的浏览器工具，整域拦
+    "gentlemail.dev",
+    "www.gentlemail.dev",
+    "pinnacle-os.eu",
+    "www.pinnacle-os.eu",
+    "wordblok.com",
+    "www.wordblok.com",
+    "twitch.tv",
+    "www.twitch.tv",
     # 2026-12-21 10:37 CST 轮新到人工审补封 2 域：SillyBench
     # 为板球 AI 战术基准/排行（游戏化评测内容）、The Daily
     # Room 为每日密室逃脱纯游戏，均非浏览器工具，整域拦
@@ -4678,6 +4690,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 22:07 CST 轮新到 11 条人工审补封 2 条（精确链接）：
+    # dopje-dashboard 为 Codeberg 仓库页、Santa Clause in Trouble
+    # 为纯游戏，只拦这两条链接，不封整个域名
+    "https://codeberg.org/ilpv/dopje-dashboard",
+    "https://codeberg.org/ilpv/dopje-dashboard/",
+    "https://diyanbogdanov.com/santa",
+    "https://diyanbogdanov.com/santa/",
     # 2026-12-23 21:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
     # Cubicles 为作者自述的网页小游戏（纯游戏，非即开即用工具），
     # 只拦这一条链接，不封整个个人域名
