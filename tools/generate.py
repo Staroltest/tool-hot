@@ -4639,6 +4639,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 09:07 CST 轮新到 3 条人工审补封 2 条（精确链接）：
+    # codeosx.dev 为面向旧 Mac OS X 的桌面编程代理（需在本地电脑
+    # 运行，非浏览器工具）；arena.salihy.com 为经 MCP 让 AI 代理
+    # 对弈的游戏竞技场（纯游戏/评测，非即开即用工具）
+    "https://codeosx.dev", "https://codeosx.dev/",
+    "https://arena.salihy.com", "https://arena.salihy.com/",
     # 2026-12-23 07:37 CST 轮人工补封 1 条（精确链接）：赛事观看
     # 信息只读查询
     "https://gamedayscope.com", "https://gamedayscope.com/",

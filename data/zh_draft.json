@@ -16697,6 +16697,12 @@
     "zh_oneliner": "一次搜索同时比价 eBay、澳洲亚马逊、JB Hi-Fi 等多个商城，找东西不用一个个网站轮着翻。",
     "zh_title": "Lianex：一次搜遍 eBay、澳洲亚马逊等多家商城"
   },
+  "https://libraries.ink": {
+    "en_oneliner": "Build a home in your browser for the books you own, cataloguing your collection on shelves you can browse and manage anytime.",
+    "en_title": "Libraries.ink Personal Book Collection Manager",
+    "zh_oneliner": "在浏览器里为自己拥有的书建一个家，把藏书编目上架，随时查看和管理自己的书架。",
+    "zh_title": "Libraries.ink 个人藏书管理"
+  },
   "https://licensecheckusa.com": {
     "en_oneliner": "Look up any contractor's license for free using state open data — check credentials without digging through government sites.",
     "en_title": "LicenseCheckUSA: Free contractor license lookup built on state open data",
