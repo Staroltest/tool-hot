@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-23 17:37 CST 轮新到 2 条人工审补封 2 域：
+    # PortOS 为智能家居 API/MCP 平台（需连接设备与外部
+    # AI 客户端，无浏览器即开即用工具界面），Rarewords
+    # 为每日生词纯游戏，均非浏览器即开即用工具
+    "portoperatingsystem.com",
+    "pzlgames.com",
     # 2026-12-23 16:37 CST 轮新到 22 条人工审补封 2 域
     # （简介+信号实测）：WikiDrive 为团队消息服务预发布
     # 落地页（下载信号、无输入/按钮交互），AIVI Campus
