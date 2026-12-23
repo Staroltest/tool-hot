@@ -4707,6 +4707,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 07:07 CST 轮人工补封 2 条（精确链接）：浏览器策略
+    # 游戏、圣诞互动贺卡
+    "https://halflight.zindex.co.uk/?from=hn", "https://halflight.zindex.co.uk/",
+    "https://wv.band/xmas/?c=hn", "https://wv.band/xmas/",
     # 2026-12-24 05:37 CST 轮人工补封 2 条（精确链接）：DianSou
     # 英文变体（已报过）、巴塞罗那骑行模拟
     "https://diansou.org/en", "https://diansou.org/en/",
