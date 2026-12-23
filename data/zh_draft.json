@@ -2411,6 +2411,12 @@
     "zh_oneliner": "把你过去的决策和经验做成一个 MCP，让别人的 AI 也能随时向它请教。",
     "zh_title": "Show HN：Avva——把你的专业经验打包成 AI 能查的 MCP"
   },
+  "https://awesome-blood.pages.dev": {
+    "en_oneliner": "Check CI build status for Blood repositories in the browser, searching and filtering by repo to see which projects pass verified builds",
+    "en_title": "Blood Verified: CI Build Tracker for Blood Repos",
+    "zh_oneliner": "在浏览器里查看 Blood 仓库的 CI 构建状态，按仓库搜索和筛选，一眼确认哪些项目通过了验证构建",
+    "zh_title": "Blood Verified CI 构建追踪"
+  },
   "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents": {
     "en_oneliner": "Amazon's threat intelligence team observed attackers running cybercrime campaigns with ARTEX AI agents — a look at how AI is being wired into the attack chain.",
     "en_title": "Amazon Threat Intelligence observes threat actor campaigns with ARTEX AI agents",

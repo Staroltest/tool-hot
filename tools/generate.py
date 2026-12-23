@@ -4678,6 +4678,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 21:07 CST 轮新到 2 条人工审补封 1 条（精确链接）：
+    # Cubicles 为作者自述的网页小游戏（纯游戏，非即开即用工具），
+    # 只拦这一条链接，不封整个个人域名
+    "https://karimmaassen.com/cubicles",
+    "https://karimmaassen.com/cubicles/",
     # 2026-12-23 19:37 CST 轮人工补封 3 条（精确链接）：交易机器人
     # 服务、本地商家数据 API、落地页
     "https://tooribot.netlify.app", "https://tooribot.netlify.app/",
