@@ -4690,6 +4690,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-23 23:07 CST 轮新到 4 条人工审补封 1 条（精确链接）：
+    # 27 LEFT 为 747 着陆纯游戏，只拦这一条链接，不封整个个人域名；
+    # 标题门同步加 landing game 规则（离线验全库 9109 条仅命中本条）
+    "https://wudwerd.github.io/27-left/touchdown",
+    "https://wudwerd.github.io/27-left/touchdown/",
     # 2026-12-23 22:07 CST 轮新到 11 条人工审补封 2 条（精确链接）：
     # dopje-dashboard 为 Codeberg 仓库页、Santa Clause in Trouble
     # 为纯游戏，只拦这两条链接，不封整个域名
@@ -10325,6 +10330,11 @@ def title_gate(*titles):
         # （2026-12-10 00:07 CST 轮：Rarest Place 已进热点榜；离线验过
         # 全库 8699 条，只多拦这一条，0 误伤）
         if re.search(r"\bgeography\s+game\b", low):
+            return False, "game_title"
+        # “landing game”（如“Free 747 landing game”）：飞机着陆类
+        # 纯游戏，按游戏口径一律拦（2026-12-23 23:07 CST 轮：
+        # 27 LEFT 已进热点榜；离线验过全库 9109 条，只命中本条，0 误伤）
+        if re.search(r"\blanding\s+game\b", low):
             return False, "game_title"
         # “daily game”（如“Calibrated – a daily game with no words or
         # trivia, just your senses”）：每日游戏类纯游戏，按游戏口径一

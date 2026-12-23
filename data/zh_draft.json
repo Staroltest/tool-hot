@@ -1547,6 +1547,12 @@
     "zh_oneliner": "上传一张老照片，生成一段几秒钟的短视频，照片里的人会轻轻眨眼、微笑，还能顺手修复和上色。",
     "zh_title": "让老照片动起来"
   },
+  "https://animcut.com": {
+    "en_oneliner": "Make explainer videos in the browser with built-in 3D map, bar race, and Canvas 2D animation templates, ready to edit as soon as you open it.",
+    "en_title": "AnimCut Browser Explainer Video Maker",
+    "zh_oneliner": "在浏览器里做讲解视频，内置 3D 地图、条形图竞速和 Canvas 2D 等动画模板，打开就能剪。",
+    "zh_title": "AnimCut 浏览器讲解视频制作"
+  },
   "https://anonimostories.com": {
     "en_oneliner": "View and download public Instagram stories, highlights, posts and reels anonymously, no login needed.",
     "en_title": "AnonimoStories: View Instagram Stories Anonymously",
@@ -5734,6 +5740,12 @@
     "en_title": "Despres AI Connect – Public Assistant",
     "zh_oneliner": "免费双语聊天机器人，聊聊 Despres AI Connect 这家咨询公司能帮你做什么。",
     "zh_title": "Despres AI Connect：免费双语 AI 助手"
+  },
+  "https://davidlee1115.github.io/price-radar": {
+    "en_oneliner": "Compare SaaS pricing pages from different dates side by side to spot price hikes, cuts, and plan changes at a glance.",
+    "en_title": "PriceRadar SaaS Pricing Comparison",
+    "zh_oneliner": "把不同日期的 SaaS 定价页并排放在一起比，涨价降价和套餐变化一眼看清。",
+    "zh_title": "PriceRadar SaaS 定价对比"
   },
   "https://daw.onlychan.xyz": {
     "en_oneliner": "A DAW in the browser where everyone on the internet edits the same song, with notes, mixing and markers synced live.",
@@ -23710,6 +23722,12 @@
     "en_title": "Rocky AI Code Review",
     "zh_oneliner": "连接 GitHub 仓库后用 AI 评审、测试并验证拉取请求，可自带模型与云基础设施控制成本，评审结论附浏览器实测证据。",
     "zh_title": "Rocky AI 代码评审"
+  },
+  "https://rocm-matrix.veribulletin.com": {
+    "en_oneliner": "Check ROCm and TheRock compatibility across GPUs, and see whether PyTorch, vLLM, and Ollama will run before you set anything up.",
+    "en_title": "ROCm Compatibility Tracker Matrix",
+    "zh_oneliner": "查 ROCm 与 TheRock 在不同显卡上的兼容情况，PyTorch、vLLM、Ollama 能不能跑先来这里对一遍。",
+    "zh_title": "ROCm 兼容性追踪矩阵"
   },
   "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does": {
     "en_oneliner": "A Rodney Brooks essay on the strange way things work until they don't — and don't until they do.",
