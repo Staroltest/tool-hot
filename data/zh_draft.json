@@ -10439,6 +10439,12 @@
     "zh_oneliner": "输入墙面尺寸就算出要买多少张石膏板、大概要花多少钱，装修算料不用再心算。",
     "zh_title": "Drywall Calculator Pro：石膏板用量计算器"
   },
+  "https://dtcshield.com": {
+    "en_oneliner": "Paste copy to check Meta health-claim and FDA 21 CFR compliance risks before your DTC brand publishes it",
+    "en_title": "DTCShield Compliance Scanner",
+    "zh_oneliner": "输入文案检查 Meta 健康宣称与 FDA 21 CFR 合规风险，帮直面消费者品牌提前发现问题表述",
+    "zh_title": "DTCShield 合规扫描器"
+  },
   "https://dtdigest.com": {
     "en_oneliner": "Collects updates from the YouTube channels, X accounts and Reddit communities you follow into one daily digest, so you don't have to check every feed all day.",
     "en_title": "DailyTube Digest: a daily digest of your YouTube, X and Reddit feeds",
@@ -15934,6 +15940,12 @@
     "en_title": "Show HN: JTorrent - Download and stream torrents in the browser",
     "zh_oneliner": "一个完全跑在浏览器里的种子客户端，不用装软件就能下载种子、在线边下边播。",
     "zh_title": "JTorrent：不用安装，在浏览器里下载、在线看种子"
+  },
+  "https://judge.pics": {
+    "en_oneliner": "Turn a few images into a poll page and let friends vote for the better picture",
+    "en_title": "Judge.pics Image Polls",
+    "zh_oneliner": "用几张图片建一个投票页，发给朋友一起选出更好看的那一张",
+    "zh_title": "Judge.pics 图片投票"
   },
   "https://jujubit.ai": {
     "en_oneliner": "Turn photos, characters, and ideas into 3D models and full-color physical figures.",
@@ -30088,6 +30100,12 @@
     "en_title": "Wavelength",
     "zh_oneliner": "把口述流程、电话录音或会议记录转成可编辑的流程图，销售工程师做方案图的好帮手。",
     "zh_title": "Wavelength：说一段流程，得一张流程图"
+  },
+  "https://wavespace.mondobe.com": {
+    "en_oneliner": "Arrange sounds and rhythms to make music right in your browser, with nothing to install",
+    "en_title": "Wavespace Web Music-Making Platform",
+    "zh_oneliner": "在浏览器里编排声音与节奏做音乐，无需安装软件，打开页面就能开始创作",
+    "zh_title": "Wavespace 网页音乐制作平台"
   },
   "https://wavetinker.com": {
     "en_oneliner": "Drop an audio file into your browser and start tinkering — 39 effects to chain, from slowed reverb and nightcore to bass boost, 8D audio, and pitch and speed shifts, all processed locally with nothing uploaded.",

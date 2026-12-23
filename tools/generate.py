@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 00:37 CST 轮新到 8 条人工审补封 2 域：
+    # Community Cloud 为需自建节点的 Kubernetes 自托管云
+    # 平台（安装/下载信号），Bureau 为需集成进自有 C++
+    # 工程的游戏 UI 库文档/演示页，均非浏览器即开即用工具
+    "community-cloud.technology",
+    "bureau.tubatuba.net",
     # 2026-12-24 00:07 CST 轮新到 7 条人工审补封 2 域：
     # Omacloud 为需装客户端的加密备份同步服务（安装/下载
     # 信号），Wildcatter Black Gold 为钻井计分纯游戏
@@ -4696,6 +4702,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 00:37 CST 轮新到 8 条人工审补封 3 条（精确链接）：
+    # Dejapew 为射击计分纯游戏，Ruvix 为 Tangled 仓库页上的
+    # 终端编辑器，DocuQueue /slack 为须 Add to Slack 安装到
+    # 工作区才能用的 Slack 应用落地页，均非浏览器即开即用
+    # 工具，只拦这三条链接，不封整个域名
+    "https://allexsen.dev/dejapew",
+    "https://allexsen.dev/dejapew/",
+    "https://tangled.org/codewithzaqar.tngl.sh/ruvix",
+    "https://tangled.org/codewithzaqar.tngl.sh/ruvix/",
+    "https://docuqueue.com/slack",
+    "https://docuqueue.com/slack/",
     # 2026-12-24 00:07 CST 轮新到 7 条人工审补封 1 条（精确链接）：
     # Dosirun 为地铁追逐纯游戏，只拦这一条链接，不封整个
     # select1.app；标题门同步加 chase game 规则（离线验
