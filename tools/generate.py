@@ -4707,6 +4707,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 05:37 CST 轮人工补封 2 条（精确链接）：DianSou
+    # 英文变体（已报过）、巴塞罗那骑行模拟
+    "https://diansou.org/en", "https://diansou.org/en/",
+    "https://simbarna.com", "https://simbarna.com/",
     # 2026-12-24 02:37 CST 轮新到 5 条人工审补封 2 条（精确链接）：
     # Kiri Tea Pavilion 为步行模拟纯游戏体验（canvas、无工具
     # 界面），Wasmtm /tm/about 为无输入/按钮交互的介绍页，

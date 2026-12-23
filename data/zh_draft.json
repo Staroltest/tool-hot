@@ -293,6 +293,12 @@
     "zh_oneliner": "发现徒步路线、规划户外行程，出发前先把路线想清楚。",
     "zh_title": "Active Quests：发现并规划徒步与户外探险"
   },
+  "https://adam.am/saysans": {
+    "en_oneliner": "See how English sounds",
+    "en_title": "Say Sans English Sound Visualizer",
+    "zh_oneliner": "看英语单词听起来是什么样",
+    "zh_title": "Say Sans 英语发音可视化"
+  },
   "https://adamcadre.ac/lyttle/2026.html": {
     "en_oneliner": "The Lyttle Lytton Contest rewards the worst opening sentence to a novel, and the 2026 winners are out.",
     "en_title": "The Lyttle Lytton Contest 2026 winners",
@@ -20140,6 +20146,12 @@
     "en_title": "Ody Ai Business Phone",
     "zh_oneliner": "一部 AI 原生的商务电话：来电、短信和语音留言收进同一个收件箱，忙不过来时 AI 替你接听、分类并预约。",
     "zh_title": "Ody：AI 商务电话"
+  },
+  "https://offdays.io": {
+    "en_oneliner": "Plan annual leave around any country's public holidays",
+    "en_title": "Offdays Annual Leave Planner",
+    "zh_oneliner": "结合各国公共假日规划年假",
+    "zh_title": "Offdays 年假规划器"
   },
   "https://offer-check.workspace-479342.chatgpt.site/?market=uk&src=ignlab": {
     "en_oneliner": "Find the counteroffer that protects your target profit when selling abroad.",
