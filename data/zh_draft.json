@@ -24707,6 +24707,12 @@
     "zh_oneliner": "上传一张照片，就能在浏览器里玩像素、故障风、双色调、ASCII、半调、低多边形等 10 种图片特效，还能压缩和调整尺寸，全免费不用注册。",
     "zh_title": "Shimoi.art：免费图片特效工具合集"
   },
+  "https://shipquest.app": {
+    "en_oneliner": "Helps indie builders decide what to build and turn a vague idea into a direction worth validating",
+    "en_title": "Shipquest Idea Validation",
+    "zh_oneliner": "帮独立开发者判断该做什么产品，把模糊想法变成可验证的方向",
+    "zh_title": "Shipquest 产品想法验证"
+  },
   "https://shiprely.dev": {
     "en_oneliner": "Security audits for AI-built apps, with fix prompts you can apply straight away.",
     "en_title": "ShipRely AI App Security Audits",
