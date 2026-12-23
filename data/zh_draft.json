@@ -14429,6 +14429,12 @@
     "zh_oneliner": "用仿 Finder 的多栏布局刷 Hacker News，点开一条帖子，评论串就在旁边一栏展开，不用来回跳转。",
     "zh_title": "Hacker Column：多栏式 Hacker News 阅读器"
   },
+  "https://hnpeek.com/?ref=producthunt": {
+    "en_oneliner": "Turns Hacker News comment threads into readable pages with the main arguments mapped out, so you can scan the discussion before reading the article",
+    "en_title": "HNPeek Hacker News Comments-First Reader",
+    "zh_oneliner": "把 Hacker News 热帖的评论串整理成易读版式并梳理主要观点，适合先看讨论再决定读不读原文",
+    "zh_title": "HNPeek Hacker News 评论优先阅读器"
+  },
   "https://hoavik.com": {
     "en_oneliner": "Track HOA dues, reconcile bank activity, and hand the next board a clear record",
     "en_title": "Hoavik HOA dues and records",
@@ -25690,6 +25696,12 @@
     "en_title": "Geminids 2026: Local Viewing Window Calculator",
     "zh_oneliner": "按你的位置算出 2026 年双子座流星雨的最佳观测时段和辐射点高度，提前定好抬头看天的时间。",
     "zh_title": "Geminids 2026：双子座流星雨本地观测窗口计算器"
+  },
+  "https://starship-tracker-six.vercel.app/?ref=producthunt": {
+    "en_oneliner": "Follow SpaceX Starship around the Earth on a map and replay every flight from liftoff to landing",
+    "en_title": "Starship Tracker Flight Tracker",
+    "zh_oneliner": "在地图上追踪 SpaceX 星舰的实时位置，并可回放每次飞行从发射到落地的完整轨迹",
+    "zh_title": "Starship Tracker 星舰飞行追踪"
   },
   "https://stass.github.io/erXos": {
     "en_oneliner": "Boot this Erlang-based microkernel OS right in your browser — run the shell, write Erlang code, and watch process scheduling, with nothing to install.",

@@ -174,6 +174,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-23 16:07 CST 轮积压释放 5 条人工审补封 3 域
+    # （标题/简介+信号实测）：Axiom MCP 为可观测平台的
+    # MCP/API 集成页，YoLearn 为真人/AI 辅导服务落地页
+    # （注册/定价信号），TraceX 为需接入数据库与日志的
+    # AI 工程师服务（安装/MCP 信号），均无浏览器即开
+    # 即用工具界面，非浏览器即开即用工具
+    "axiom.co",
+    "yolearn.ai",
+    "tracexpro.com",
     # 2026-12-23 15:37 CST 轮新到 28 条人工审补封 7 域
     # （简介+信号实测）：Zangeki Tofu 为纯 3D 浏览器动作
     # 游戏，Thiqa 为承包商目录/清单平台，TranscriptFetch
