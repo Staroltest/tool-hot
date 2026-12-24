@@ -4749,6 +4749,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 01:07 CST 轮人工补封 3 条（精确链接）：陌生人
+    # 聊天、圣诞基准娱乐、扑克游戏
+    "https://8billionstrangers.pages.dev", "https://8billionstrangers.pages.dev/",
+    "https://www.santabench.lol", "https://www.santabench.lol/",
+    "https://poker.sanskarshukla.com", "https://poker.sanskarshukla.com/",
     # 2026-12-24 23:07 CST 轮人工补封 3 条（精确链接）：桌游、
     # 多人涂色、match3 游戏
     "https://boardgames.run", "https://boardgames.run/",
