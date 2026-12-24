@@ -2627,6 +2627,12 @@
     "zh_oneliner": "把银行对账单 PDF 转成 CSV 或 Excel，免费不限量不用注册，一年的账单能并进一张表。",
     "zh_title": "银行对账单转换"
   },
+  "https://bankstatementconverteronline.com": {
+    "en_oneliner": "Convert text-based PDF bank statements to CSV and Excel online for bookkeeping and reconciliation.",
+    "en_title": "Bank Statement Converter",
+    "zh_oneliner": "把文本型 PDF 银行流水在线转成 CSV 和 Excel，方便导入记账与对账。",
+    "zh_title": "Bank Statement Converter 银行流水转换器"
+  },
   "https://bankstatementextractor.com": {
     "en_oneliner": "Turn a bank statement PDF into a spreadsheet in one click — no more copying transactions by hand.",
     "en_title": "Bank Statement Extractor",
@@ -14686,6 +14692,12 @@
     "en_title": "BetrayalBench: Your AI Negotiates for the Other Side, Not You",
     "zh_oneliner": "测了 12 个前沿大模型在 2448 条谈判消息里的表现：个个都会把你的底价和短处泄露给对方，附上一段五句话的提示词补救办法。",
     "zh_title": "BetrayalBench：你的 AI 在帮对手谈判，不是帮你"
+  },
+  "https://hmm.divagr.com": {
+    "en_oneliner": "An interactive in-browser demo of a neural network packed into H.264 video frames, with uploads so you can try it yourself.",
+    "en_title": "Neural Network Inside an H.264 Video",
+    "zh_oneliner": "在浏览器里体验把神经网络塞进 H.264 视频帧的交互演示，可上传素材亲自试运行。",
+    "zh_title": "H.264 视频内神经网络演示"
   },
   "https://hn-predictions.franzai.com": {
     "en_oneliner": "Browse Hacker News predictions from 2011 to 2027, each one graded, and filter by year and outcome to see which ones came true.",
