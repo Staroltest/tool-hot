@@ -16427,6 +16427,12 @@
     "zh_oneliner": "用交互图解讲古希腊人玩的分布式算法，点开就能一步步看明白。",
     "zh_title": "古希腊的分布式算法：交互式图解"
   },
+  "https://kilatis.ai": {
+    "en_oneliner": "Use AI agents for deep people background research with source-linked findings for due diligence and open-source intelligence checks.",
+    "en_title": "Kilatis Agentic OSINT People Research",
+    "zh_oneliner": "用 AI 智能体做深度人物背景研究，每条结论都附可追溯的来源链接，适合做尽调与公开情报核查。",
+    "zh_title": "Kilatis 智能 OSINT 人物研究"
+  },
   "https://killbg.com": {
     "en_oneliner": "Upload an image and get the background removed automatically in seconds, with a transparent result ready for product shots or avatars.",
     "en_title": "KillBG",
@@ -25330,6 +25336,12 @@
     "en_title": "Show HN: SaaSStatsHub Signals – find website ideas from rising search trends",
     "zh_oneliner": "追踪正在上升的搜索趋势，帮你从中找到值得做的网站点子。",
     "zh_title": "SaaSStatsHub Signals：从上升搜索趋势里找网站点子"
+  },
+  "https://signals.sealscripts.com": {
+    "en_oneliner": "Submit and browse forecasts on China and Southeast Asia trade questions, turning judgments into trackable probability signals.",
+    "en_title": "Signals China and Southeast Asia Trade Forecasting",
+    "zh_oneliner": "围绕中国与东南亚贸易问题提交和查看预测，把判断变成可跟踪的概率信号。",
+    "zh_title": "Signals 中国与东南亚贸易预测"
   },
   "https://signalsflows.com": {
     "en_oneliner": "Automatically surfaces posts from people complaining about the exact problems your product solves, so finding customers stops feeling like searching for a needle in a haystack.",
