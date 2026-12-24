@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 20:37 CST 轮新到 2 条人工审补封 1 域：
+    # Paravion 为按封付费的邮件营销 SaaS 营销落地页，
+    # 无浏览器即开即用工具界面（定价/订阅信号）
+    "sendparavion.com",
     # 2026-12-24 16:37 CST 轮积压放行 27 条人工审补封 6 域：
     # EVPointHub 为充电桩目录，Gothic Lockpick 为游戏解谜
     # 攻略，Lifepathnumber 为命理测算，DM Flow、FormPip、

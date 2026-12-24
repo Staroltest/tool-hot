@@ -27635,6 +27635,12 @@
     "zh_oneliner": "一套能离线用的网页小工具合集，处理 PDF、图片，还能生成二维码，装成 PWA 后断网也能打开。",
     "zh_title": "Webtools：离线 PDF、图片与二维码工具箱"
   },
+  "https://thewingthewong.github.io/shredproof/web": {
+    "en_oneliner": "Test in your browser how many words a no-AI solver can recover from different shredder levels, a hands-on look at document shredding and reassembly",
+    "en_title": "Shredproof Shredded-Document Solver",
+    "zh_oneliner": "在浏览器里测试不用 AI 的求解器能从不同碎纸等级中还原出多少单词，适合对文档碎纸与重组感兴趣的人动手试",
+    "zh_title": "Shredproof 碎纸还原求解工具"
+  },
   "https://think-graft.vercel.app": {
     "en_oneliner": "Editing a single row of an LLM's output layer can stop it overthinking — a remarkably clever idea.",
     "en_title": "Editing one row of an LLM's output layer to stop it overthinking",
