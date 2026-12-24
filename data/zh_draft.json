@@ -1925,6 +1925,12 @@
     "zh_oneliner": "把需求交给 AI 智能体出报告、备忘录和演示文稿，整理待办、起草排期，每一步发送和改动都要人点头，全程留痕。",
     "zh_title": "Arbituro：有人工把关的 AI 智能体工作台"
   },
+  "https://arboretum-piece-finder.alikenectarine.chatgpt.site": {
+    "en_oneliner": "Find puzzle pieces from a photo",
+    "en_title": "Astra Puzzle Piece Finder",
+    "zh_oneliner": "用照片帮你找拼图碎片",
+    "zh_title": "Astra 拼图找片"
+  },
   "https://arc53.github.io/arc-decide": {
     "en_oneliner": "A 0.4B decision model that runs locally in your browser, scoring your options and flagging when none of them fit",
     "en_title": "arc-decide Browser Decision Model",
@@ -4144,6 +4150,12 @@
     "en_title": "Catkind: Cat Age to Human Years Calculator",
     "zh_oneliner": "把猫的年龄换算成人类年龄，也能反向换算，还附小猫月龄与成长里程碑对照。",
     "zh_title": "Catkind：猫年龄换算计算器"
+  },
+  "https://causality-lab.vercel.app": {
+    "en_oneliner": "Simulate system design and causality",
+    "en_title": "Causality System Design Simulator",
+    "zh_oneliner": "模拟系统设计与因果关系",
+    "zh_title": "Causality 系统设计模拟器"
   },
   "https://cazalead.com": {
     "en_oneliner": "Find local businesses whose websites need your help and pitch them first.",
@@ -22318,6 +22330,12 @@
     "en_title": "Postdate – share a link now that opens at a time you choose",
     "zh_oneliner": "现在写好消息或文件、发一个链接，对方只能到你定的时间才能打开，适合发布会、考试答案与生日惊喜。",
     "zh_title": "Postdate：写好链接，定时再打开"
+  },
+  "https://postermaker.savrum.com": {
+    "en_oneliner": "Print big posters on a regular printer",
+    "en_title": "Postermaker Poster Printer",
+    "zh_oneliner": "用普通打印机打大海报",
+    "zh_title": "Postermaker 海报打印"
   },
   "https://postermaker2000.com": {
     "en_oneliner": "Describe your event's time and place in one sentence and it pairs open clip art into a 2005-flavored word poster, handy for parties and community notices.",

@@ -4749,6 +4749,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 23:07 CST 轮人工补封 3 条（精确链接）：桌游、
+    # 多人涂色、match3 游戏
+    "https://boardgames.run", "https://boardgames.run/",
+    "https://playpainttheplanet.com", "https://playpainttheplanet.com/",
+    "https://giftwrappedgames.com/?demo", "https://giftwrappedgames.com/",
     # 2026-12-24 21:07 CST 轮人工补封 4 条（精确链接）：多人钢琴、
     # 飞行游戏、动作游戏、MCP 记忆层落地页
     "https://sharedkeys.netlify.app", "https://sharedkeys.netlify.app/",
