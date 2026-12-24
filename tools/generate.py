@@ -4753,6 +4753,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 03:37 CST 轮人工补封 1 条（精确链接）：纯 API
+    # 平台（标题明示 API for Agents，无浏览器可用工具），且为
+    # 归档中唯一缺中文翻译条目，封后翻译缺口清零
+    "https://franzpay.franzai.com", "https://franzpay.franzai.com/",
     # 2026-12-25 03:07 CST 轮人工补封 3 条（精确链接）：填字竞速
     # 纯游戏、电台收听娱乐、AI 智能体网络平台落地页
     "https://kestrel.gg", "https://kestrel.gg/",
