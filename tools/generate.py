@@ -4205,6 +4205,11 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-24 18:37 CST 轮新到 1 条人工审补封 1 域：
+    # Pgdorm 为需集成到代码中使用的 ORM 库，站点为文档/
+    # 介绍页（docs/install/database 信号，无 playground/
+    # 编辑器交互），非点开直接用的浏览器工具，整域拦
+    "pgdorm.wergstatt.eu",
     # 2026-12-24 04:37 CST 轮新到 5 条人工审补封 1 域：
     # The Adult Science Fair 为线下创意作品科学展活动站，
     # 无工具交互界面，非点开直接用的浏览器工具，整域拦
