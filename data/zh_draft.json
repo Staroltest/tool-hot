@@ -11579,6 +11579,12 @@
     "zh_oneliner": "对比各家商店的同款服装报价，还能虚拟试穿看看上身效果。",
     "zh_title": "Fashion Deals：跨店比价与虚拟试穿"
   },
+  "https://fastdecisions.dev": {
+    "en_oneliner": "Try public AI decision models on the web, or query them over DNS for a quick verdict",
+    "en_title": "Fast Decisions: Query Public Decision Models over DNS",
+    "zh_oneliner": "在网页上试用公开的 AI 决策模型，也能用 DNS 查询快速拿到判断结果",
+    "zh_title": "Fast Decisions：通过 DNS 查询公开决策模型"
+  },
   "https://fastfingers.in": {
     "en_oneliner": "Test your typing speed and accuracy online in several modes, and track how you improve over time.",
     "en_title": "FastFingers",
@@ -26038,6 +26044,12 @@
     "en_title": "Undertone: Encrypted Messaging over Ultrasound",
     "zh_oneliner": "用近超声波在两台设备之间传加密消息，打开网页就能发，不用联网也不用装应用",
     "zh_title": "Undertone：超声波加密传讯"
+  },
+  "https://speakcinema.interjectedfuture.com": {
+    "en_oneliner": "Learn shot sizes, camera angles, and movement interactively, then turn visual ideas into more precise generation prompts",
+    "en_title": "Speak Cinema: Learn Cinematography Terms for Better AI Prompts",
+    "zh_oneliner": "交互式认识景别、机位与运镜等摄影语言，把画面想法转成更准确的生成提示词",
+    "zh_title": "Speak Cinema：学电影摄影术语，写出更准的 AI 提示词"
   },
   "https://speaking.plus": {
     "en_oneliner": "Turn the English you understand into English you can speak: short line-by-line lessons, scored pronunciation, and real-life roleplays.",
