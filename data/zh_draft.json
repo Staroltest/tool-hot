@@ -221,6 +221,12 @@
     "zh_oneliner": "在浏览器里做土木工程 3D 设计，布设道路、管线和排水，还能导出原生格式。",
     "zh_title": "InfraGrid 3D 土木工程设计"
   },
+  "https://Similar.cat": {
+    "en_oneliner": "Arrange your own photos into a map by how alike they look, with similar shots side by side, all done in your browser.",
+    "en_title": "Similar.cat Similar Photo Map",
+    "zh_oneliner": "把自己的照片按长相相似程度排成一张地图，相像的照片并排出现，全程在浏览器里完成。",
+    "zh_title": "Similar.cat 相似照片地图"
+  },
   "https://a115.co.uk/tuning-a-linux-laptop-for-ai-assisted-development": {
     "en_oneliner": "How to tune a Linux laptop for smoother AI-assisted development, from system tweaks to tool setup.",
     "en_title": "Tuning a Linux laptop for AI-assisted development",
@@ -5968,6 +5974,12 @@
     "en_title": "Deep Down In My Heart",
     "zh_oneliner": "传两张照片就能复刻那个经典哭戏梗：一人表白一人破防大哭，15 秒竖版视频，5 美元一条。",
     "zh_title": "Deep Down In My Heart：表白哭戏梗视频生成器"
+  },
+  "https://deforestation-scanner.tech": {
+    "en_oneliner": "Draw an area, pick two years, and compare Sentinel-2 satellite imagery in your browser to spot tree-cover change and measure the affected area.",
+    "en_title": "Deforestation Scanner",
+    "zh_oneliner": "圈选一块区域、选两个年份，就能在浏览器里用 Sentinel-2 卫星影像对比树冠变化并量出受影响面积。",
+    "zh_title": "Deforestation Scanner 森林砍伐扫描器"
   },
   "https://demo.bookedhop.com/demo": {
     "en_oneliner": "Book meeting rooms for a small office or coworking space — try the live demo with no sign-up: browse the calendar, book a room and manage spaces.",
@@ -17866,6 +17878,12 @@
     "en_title": "MagicVio: 30-second videos with sound via MAGI-2",
     "zh_oneliner": "写一段场景或放一张照片，生成最长 30 秒的 1080p 视频，对白口型、音效和配乐都已同步好，注册送免费额度。",
     "zh_title": "MagicVio：用 MAGI-2 生成带声音的 30 秒视频"
+  },
+  "https://magijourney.replit.app": {
+    "en_oneliner": "Open a night sky in your browser and follow the journey of the Magi through the stars, a direct way to see the sky from an ancient stargazer's viewpoint.",
+    "en_title": "Astronomical Magi Journey Night Sky Viewer",
+    "zh_oneliner": "在浏览器里打开一片夜空，跟着东方三博士的旅程看星象，适合想直观感受古代观星视角的人。",
+    "zh_title": "Astronomical Magi Journey 夜空查看器"
   },
   "https://maglev.sh": {
     "en_oneliner": "A single gateway for AI agents to call tools, aggregating providers the way OpenRouter aggregates models.",

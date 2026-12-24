@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 22:37 CST 轮新到 4 条人工审补封 1 域：
+    # Keystroke sound-lab 为 Mac 桌面应用的营销页（Get for
+    # Mac、macOS 付费应用），无浏览器即开即用工具界面
+    "onekeystroke.com",
     # 2026-12-24 21:37 CST 轮新到 9 条人工审补封 2 域：
     # airlinesfun 为纯飞行游戏，OpenNöe 为 MCP 记忆层
     # API/SaaS 落地页，均无浏览器即开即用工具界面
