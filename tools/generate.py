@@ -4753,6 +4753,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 03:07 CST 轮人工补封 3 条（精确链接）：填字竞速
+    # 纯游戏、电台收听娱乐、AI 智能体网络平台落地页
+    "https://kestrel.gg", "https://kestrel.gg/",
+    "https://crickets.256.fi/guerrilla-radio",
+    "https://crickets.256.fi/guerrilla-radio/",
+    "https://app.itocita.com", "https://app.itocita.com/",
     # 2026-12-25 01:07 CST 轮人工补封 3 条（精确链接）：陌生人
     # 聊天、圣诞基准娱乐、扑克游戏
     "https://8billionstrangers.pages.dev", "https://8billionstrangers.pages.dev/",

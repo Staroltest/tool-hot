@@ -13271,6 +13271,12 @@
     "zh_oneliner": "把你这一年的代码写成一个故事，回看自己的 2026。",
     "zh_title": "GitHub Wrapped 2026"
   },
+  "https://gitframe.tillustack.com": {
+    "en_oneliner": "Enter a GitHub account to generate a shareable card with your coding archetype, repo stats and custom themes.",
+    "en_title": "Gitframe: Turn a GitHub Profile into a Shareable Card",
+    "zh_oneliner": "输入 GitHub 账号就能生成一张带编码风格、仓库数据和自定义主题的分享卡片。",
+    "zh_title": "Gitframe：把 GitHub 主页做成分享卡片"
+  },
   "https://github-unwrapped.netlify.app": {
     "en_oneliner": "Type any GitHub username, no login needed, and turn their public contributions, languages and streaks into nine animated cards.",
     "en_title": "GitHub Unwrapped: Turn a GitHub Profile into an Animated Story",
@@ -18952,6 +18958,12 @@
     "en_title": "Wi-Fi Signal Lab",
     "zh_oneliner": "免费交互模拟室内 Wi-Fi 路由器摆放位置的信号覆盖",
     "zh_title": "Wi-Fi Signal Lab 信号模拟"
+  },
+  "https://mnemosyneresearch.com/findings/plainsight": {
+    "en_oneliner": "Paste any text to see which characters render as nothing and which letters only look Latin, exposing the tricks hiding in plain text.",
+    "en_title": "Plainsight: Reveal Hidden Characters in Text",
+    "zh_oneliner": "把任意文本粘进来，就能看出哪些字符不显示、哪些字母只是长得像拉丁字母，专治文本里的小把戏。",
+    "zh_title": "Plainsight：揪出文本里藏着的隐形字符"
   },
   "https://mochicheeks.com": {
     "en_oneliner": "Add a playful blush effect to your photos — a quick, fun touch for editing and sharing.",
