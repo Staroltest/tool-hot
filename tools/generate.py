@@ -174,6 +174,22 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 16:37 CST 轮积压放行 27 条人工审补封 6 域：
+    # EVPointHub 为充电桩目录，Gothic Lockpick 为游戏解谜
+    # 攻略，Lifepathnumber 为命理测算，DM Flow、FormPip、
+    # Creator Roam 均为无可用工具界面的 SaaS 营销落地页
+    "evpointhub.com",
+    "gothiclockpicking.com",
+    "lifepathnumber.org",
+    "dmflow.app",
+    "formpip.com",
+    "creatorroam.com",
+    # 2026-12-24 16:37 CST 轮新到 17 条人工审补封 2 域：
+    # RAGE MATE 为 Windows 游戏伴侣桌面应用，MegaChef 为
+    # AI 项目展示/目录站，均非浏览器即开即用工具
+    "ragemateofficial.workers.dev",
+    "ragemate.com",
+    "megachef.ai",
     # 2026-12-24 16:07 CST 轮新放行 8 条人工审补封 4 域：
     # git.gp 为提交竞速纯游戏，OpenSurgery 为需账号的手术
     # 模拟器，Virtual Fireworks 为烟花娱乐模拟，21st 为
@@ -4715,6 +4731,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 16:37 CST 轮积压放行人工补封 2 条（精确链接）：
+    # Unse Hanjang 为新年运势算命页，HIFER Holland 为职业
+    # 兴趣测评问卷，只拦这两条链接，不封整个域名
+    "https://guidepick.kr/?s=pt",
+    "https://fermatmind.hifer.ai/en/tests/holland-career-interest-test",
+    "https://fermatmind.hifer.ai/en/tests/holland-career-interest-test/",
+    # 2026-12-24 16:37 CST 轮人工补封 1 条（精确链接）：
+    # agent-progress-guard-study 为研究文章页，非工具，
+    # 只拦这一条链接，不封 brickerp.github.io 整个域名
+    "https://brickerp.github.io/agent-progress-guard-study",
+    "https://brickerp.github.io/agent-progress-guard-study/",
     # 2026-12-24 16:07 CST 轮人工补封 1 条（精确链接）：
     # PlainReq 为 VS Code 等编辑器扩展客户端，非网页工具，
     # 只拦这一条链接，不封 claspware.com 整个域名
