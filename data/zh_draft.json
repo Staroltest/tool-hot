@@ -10325,6 +10325,12 @@
     "zh_oneliner": "优化 AI token 消耗，减少不必要的开支，并追踪任务效率。",
     "zh_title": "Dorothy Merge AI 成本优化"
   },
+  "https://dotfizz.design": {
+    "en_oneliner": "Browse copyable design references for color, type, and layout inspiration for designers and coding agents.",
+    "en_title": "Dotfizz Design Reference Library",
+    "zh_oneliner": "浏览可直接复制的设计参考，为设计师与编码智能体提供配色、字体与版式灵感。",
+    "zh_title": "Dotfizz 设计参考库"
+  },
   "https://dotplane.ai/app": {
     "en_oneliner": "Write SQL, browse databases and analyze data right in the browser, without hopping between separate tools for queries and charts.",
     "en_title": "Dotplane: SQL Editor with Built-in Data Analysis",
