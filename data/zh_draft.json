@@ -3785,6 +3785,12 @@
     "zh_oneliner": "百分比、年龄、BMI、热量这些常用计算器，每个结果都附带一步步的演算过程和实时图表，不用注册。",
     "zh_title": "CalcLion：每一步都写出来的在线计算器"
   },
+  "https://calcmint-woad.vercel.app": {
+    "en_oneliner": "A set of no-signup online calculators for freelance rates, SaaS metrics, AI API costs, loans and other everyday numbers, ready to use right in the browser.",
+    "en_title": "CalcMint — 14 Finance and AI Cost Calculators",
+    "zh_oneliner": "一组免注册的在线计算器，覆盖自由职业报价、SaaS 指标、AI API 成本和贷款等常见账目，打开网页就能算。",
+    "zh_title": "CalcMint — 14 个财务与 AI 成本计算器"
+  },
   "https://calcnetic.com": {
     "en_oneliner": "Free calculators that show not just the answer but the formula and step-by-step working behind it.",
     "en_title": "Calcnetic: free calculators that show the formula and working",
@@ -18935,6 +18941,12 @@
     "zh_oneliner": "14 个免费浏览器工具合集，压图片、合 PDF、生成密码、测打字速度，全程本地运行不上传文件。",
     "zh_title": "Moon Tools Hub 在线工具箱"
   },
+  "https://moosetools.app": {
+    "en_oneliner": "Enter any URL to run ten page checks and catch problems before your client does, with no signup required.",
+    "en_title": "MooseTools — No-Signup Page SEO and Technical Health Checker",
+    "zh_oneliner": "输入任意网址就能跑十项页面检查，帮交付网站的人在客户发现问题之前先找出毛病，无需注册。",
+    "zh_title": "MooseTools — 免注册的页面 SEO 与技术健康检查"
+  },
   "https://morphlab.site": {
     "en_oneliner": "Turn images or ideas into AI short videos for TikTok with ready-made effects you can tweak and post.",
     "en_title": "MorphLab",
@@ -30268,6 +30280,12 @@
     "en_title": "WearTryOn – Client-side virtual try-on for e-commerce",
     "zh_oneliner": "电商用的客户端虚拟试穿工具，上传照片就能在线试穿衣服，全程在浏览器里完成，不用注册。",
     "zh_title": "WearTryOn 电商虚拟试穿"
+  },
+  "https://weather.com/flights?ref=producthunt": {
+    "en_oneliner": "Track live flight status, weather delay risk and connection alerts so you can see whether weather might hold up your trip before you leave.",
+    "en_title": "Flights by The Weather Channel — Flight Status and Delay-Risk Tracking",
+    "zh_oneliner": "追踪航班实时状态、天气延误风险和转机提醒，出发前先看看这趟飞机会不会被天气拖住。",
+    "zh_title": "Flights by The Weather Channel — 航班状态与延误风险追踪"
   },
   "https://weaver.app/?ref=producthunt": {
     "en_oneliner": "Connect Gmail, Outlook and your calendar and it threads related mail, flags what needs attention, and drafts replies for your approval before sending.",

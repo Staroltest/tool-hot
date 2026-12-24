@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 16:07 CST 轮新放行 8 条人工审补封 4 域：
+    # git.gp 为提交竞速纯游戏，OpenSurgery 为需账号的手术
+    # 模拟器，Virtual Fireworks 为烟花娱乐模拟，21st 为
+    # React 组件目录/库，均非浏览器即开即用工具
+    "git.gp",
+    "opensurgery.com",
+    "virtualfireworks.org",
+    "21st.dev",
     # 2026-12-24 00:37 CST 轮新到 8 条人工审补封 2 域：
     # Community Cloud 为需自建节点的 Kubernetes 自托管云
     # 平台（安装/下载信号），Bureau 为需集成进自有 C++
@@ -4707,6 +4715,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 16:07 CST 轮人工补封 1 条（精确链接）：
+    # PlainReq 为 VS Code 等编辑器扩展客户端，非网页工具，
+    # 只拦这一条链接，不封 claspware.com 整个域名
+    "https://claspware.com/plainreq?ref=producthunt",
+    "https://claspware.com/plainreq",
     # 2026-12-24 07:07 CST 轮人工补封 2 条（精确链接）：浏览器策略
     # 游戏、圣诞互动贺卡
     "https://halflight.zindex.co.uk/?from=hn", "https://halflight.zindex.co.uk/",
