@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-24 21:37 CST 轮新到 9 条人工审补封 2 域：
+    # airlinesfun 为纯飞行游戏，OpenNöe 为 MCP 记忆层
+    # API/SaaS 落地页，均无浏览器即开即用工具界面
+    "airlinesfun.com",
+    "opennoe.com",
     # 2026-12-24 20:37 CST 轮新到 2 条人工审补封 1 域：
     # Paravion 为按封付费的邮件营销 SaaS 营销落地页，
     # 无浏览器即开即用工具界面（定价/订阅信号）
@@ -4740,6 +4745,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 21:07 CST 轮人工补封 4 条（精确链接）：多人钢琴、
+    # 飞行游戏、动作游戏、MCP 记忆层落地页
+    "https://sharedkeys.netlify.app", "https://sharedkeys.netlify.app/",
+    "https://airlinesfun.com", "https://airlinesfun.com/",
+    "https://playgama.com/sandbox/game/cn6wjh63irfry5",
+    "https://opennoe.com", "https://opennoe.com/",
     # 2026-12-24 19:37 CST 轮人工补封 1 条（精确链接）：柏林墙
     # 3D 展览页
     "https://mackgrenfell.com/berlin-wall", "https://mackgrenfell.com/berlin-wall/",

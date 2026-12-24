@@ -1739,6 +1739,12 @@
     "zh_oneliner": "美联社的一篇调查报道：骗子盗用一名男子的照片实施网恋诈骗，而受骗者却把怒火发向了照片本人。",
     "zh_title": "骗子盗用他的照片骗人，被骗的人反过来找上了他"
   },
+  "https://app.anagumai.com": {
+    "en_oneliner": "Citation-verified research matrices and apps",
+    "en_title": "The EYE Research Matrices",
+    "zh_oneliner": "生成带引用的研究矩阵和应用",
+    "zh_title": "The EYE 研究矩阵"
+  },
   "https://app.getgoldcrest.com": {
     "en_oneliner": "Skip the long forms: answer one short question at a time in a chat, and it projects your household plan year by year across thousands of market paths.",
     "en_title": "Show HN: Goldcrest, a household financial model you fill in by talking",
@@ -15833,6 +15839,12 @@
     "zh_oneliner": "上传一张自拍照，生成一个能抓、能拉、能转的弹性 3D 头像，像马里奥 64 的脸一样随便捏。",
     "zh_title": "Floppy Face：把自拍照变成可拉伸的 3D 大头"
   },
+  "https://itspsr.github.io/bharatbox": {
+    "en_oneliner": "A set of online tools",
+    "en_title": "BharatBox Toolbox",
+    "zh_oneliner": "一组在线小工具",
+    "zh_title": "BharatBox 工具箱"
+  },
   "https://itsrainingsomewhere.com": {
     "en_oneliner": "Pick any spot on a live weather map and hear simulated rain falling there, with different sounds for different surfaces.",
     "en_title": "Show HN: It's Raining Somewhere – hear live simulated weather anywhere on Earth",
@@ -19607,6 +19619,12 @@
     "zh_oneliner": "Nano Banana 3 图像生成器，1K 到 8K 出图，还支持透明 PNG 抠图和宽幅横幅。",
     "zh_title": "NeonBanana"
   },
+  "https://netprojects.com/netgenuine-ai-detection": {
+    "en_oneliner": "AI text detector that admits uncertainty",
+    "en_title": "NetGenuine AI Text Detector",
+    "zh_oneliner": "不确定时会直说不确定的 AI 检测器",
+    "zh_title": "NetGenuine AI 文本检测"
+  },
   "https://networkshard.com/blog/netmirror-smuggled-video": {
     "en_oneliner": "A look at how a pirate app disguises video as image files to smuggle it around — the technical details are fascinating.",
     "en_title": "How a Pirate \"Free Netflix\" App Smuggles Video Inside .jpg Files",
@@ -21976,6 +21994,12 @@
     "en_title": "BingoBloom",
     "zh_oneliner": "挑个主题、填 24 条内容，一键生成能打印、能分享的定制宾果卡，课堂派对都好用。",
     "zh_title": "BingoBloom：宾果卡片生成器"
+  },
+  "https://playbookcanvas.com": {
+    "en_oneliner": "Design flag football plays and export PDF cards",
+    "en_title": "PlaybookCanvas Play Designer",
+    "zh_oneliner": "设计腰旗橄榄球战术并导出 PDF 卡",
+    "zh_title": "PlaybookCanvas 战术设计器"
   },
   "https://player-roots.com/?ref=producthunt": {
     "en_oneliner": "Explore footballers' birthplaces and family roots on a 3D globe.",
@@ -25678,6 +25702,12 @@
     "en_title": "SocialToAI",
     "zh_oneliner": "一个 MCP 地址接通 18 个社交平台，让 AI 直接读帖子、评论和热榜，按次付费，失败不扣费。",
     "zh_title": "SocialToAI"
+  },
+  "https://softryva.com/tools/pdf-studio": {
+    "en_oneliner": "Free browser-based PDF tools",
+    "en_title": "SoftRyva PDF Studio",
+    "zh_oneliner": "浏览器里免费处理 PDF",
+    "zh_title": "SoftRyva PDF 工作室"
   },
   "https://softytools.com": {
     "en_oneliner": "Seventeen free trading calculators in one place — work out position size, risk and returns with no signup, right in the browser.",
