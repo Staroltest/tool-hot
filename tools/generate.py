@@ -14374,8 +14374,14 @@ def render_period(site, kind, report, base="", prev=None, next_=None, canonical=
     meta = (f'{esc(report["date"])} {wd} · {sched_txt} · {len(items)} picks from the {window}'
             if lang == "en" else
             f'{esc(report["date"])} {wd} · {sched_txt} · {window}精选 {len(items)} 条')
-    page_title = (f'{_name(site, lang)} {name} · {report["date"]}' if lang == "en"
-                  else f'{_name(site, lang)}{name} · {report["date"]}')
+    # 日报/周报/月报标题关键词前置（2026-12-24 流量改进）：此前品牌在前
+    # （"Tool Site HOT Daily · 日期"），与枢纽页、专题页已修的同一毛病；
+    # 改为新工具+周期词打头，日期与品牌随后，存档页同样生效。
+    _title_kw = {"daily": ("今日新工具日报", "New Online Tools Daily Digest"),
+                 "weekly": ("本周最佳新工具周报", "Best New Online Tools This Week"),
+                 "monthly": ("本月最佳新工具月报", "Best New Online Tools This Month")}[kind]
+    page_title = (f'{_title_kw[1]} · {report["date"]} · {_name(site, lang)}' if lang == "en"
+                  else f'{_title_kw[0]} · {report["date"]} · {_name(site, lang)}')
     description = report.get("summary") or (site.get("description_en") or site["description"] if lang == "en" else site["description"])
     return (page_open(site, kind, page_title, description,
                       prefix="index.html", base=base,
@@ -14565,8 +14571,9 @@ def render_archive(site, daily_entries, weekly_entries, monthly_entries, lang="z
         return (f'<div class="arch-month"><h3>{title}</h3>'
                 f'<ul class="arch-list">{rows}</ul></div>')
 
-    title = (f'{site.get("title_en") or site["title"]} · Archive' if lang == "en"
-             else f'{site["title"]} · 往期存档')
+    # 存档页标题关键词前置（2026-12-24 流量改进，同日报/周报/月报）。
+    title = (f'New Online Tools Digest Archive · {_name(site, lang)}' if lang == "en"
+             else f'新工具日报往期存档 · {_name(site, lang)}')
     description = _page_desc(site, lang, "archive")
     if lang == "en":
         lede = "The bound volumes of the daily, weekly and monthly digests."
