@@ -785,6 +785,12 @@
     "zh_oneliner": "上传照片后用一句话描述想改的地方，在浏览器里完成修图，无需注册。",
     "zh_title": "AI Image Editor 在线 AI 图片编辑器"
   },
+  "https://ai-math.io": {
+    "en_oneliner": "Enter a math problem for step-by-step solutions and tidy formulas with the LaTeX editor",
+    "en_title": "AIMath AI Math Solver",
+    "zh_oneliner": "输入数学题即可获得分步解答，并可用 LaTeX 编辑器整理公式",
+    "zh_title": "AIMath AI 数学解题工具"
+  },
   "https://ai-mazegenerator.com": {
     "en_oneliner": "Watch it build a unique maze, then play it right away.",
     "en_title": "AI Maze Generator",
@@ -20122,6 +20128,12 @@
     "en_title": "NYC Wikipedia Map: Find Articles by New York Address",
     "zh_oneliner": "在地图上浏览提及纽约市具体地址的维基百科条目，按地点探索城市里被写进百科的建筑与街区",
     "zh_title": "NYC Wikipedia 地图：按纽约地址找维基条目"
+  },
+  "https://nyria.io/tools/alert-tester": {
+    "en_oneliner": "Test TradingView and Discord trading alerts in the browser and preview how signals trigger orders",
+    "en_title": "Nyria Trading Alert Tester",
+    "zh_oneliner": "在浏览器里测试 TradingView 与 Discord 交易信号，预览信号触发与下单逻辑",
+    "zh_title": "Nyria 交易信号测试工具"
   },
   "https://obdlens.com": {
     "en_oneliner": "Look up what an OBD2 fault code means and inspect recorded scan data — understand the problem before heading to the shop.",
