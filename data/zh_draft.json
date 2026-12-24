@@ -14393,6 +14393,12 @@
     "zh_oneliner": "PDF 压缩合并、图片处理、文本格式化、计算器等几十个小工具全在浏览器本地运行，不上传文件，不用注册。",
     "zh_title": "HeavyToolz 免费在线工具箱"
   },
+  "https://hectorrguez.github.io/libredub": {
+    "en_oneliner": "An open-source video dubbing tool that aligns dubbed audio with on-screen lip movement, handy for multilingual versions.",
+    "en_title": "LibreDub — open-source video dubbing and lip-sync",
+    "zh_oneliner": "开源的视频配音工具，能把配音和画面里的口型对齐，适合给视频做多语言版本。",
+    "zh_title": "LibreDub 开源视频配音与口型同步"
+  },
   "https://hellonewname.com": {
     "en_oneliner": "Answer five questions and get a free step-by-step checklist for changing your name after marriage — Social Security, DMV, passport, banks — in the right order, with what to bring to each.",
     "en_title": "Hello New Name",
@@ -21544,6 +21550,12 @@
     "en_title": "PicNext: AI Product Images and Ad Creatives",
     "zh_oneliner": "给电商店铺传一张产品图或贴个链接，AI 直接生成商品图、短视频和广告素材，拿来就能上架投放。",
     "zh_title": "PicNext：AI 商品图与广告素材"
+  },
+  "https://picrelief.com": {
+    "en_oneliner": "Turns an image into a lithophane STL file right in the browser, ready to 3D print as a backlit photo relief.",
+    "en_title": "PicRelief — lithophane maker, image to STL in the browser",
+    "zh_oneliner": "在浏览器里把图片转成透光浮雕的 STL 文件，拿去 3D 打印就能做出对着光看的照片浮雕。",
+    "zh_title": "PicRelief 浮雕照片制作"
   },
   "https://pictcraft.com": {
     "en_oneliner": "Upload a photo and describe the change in one sentence — the AI redraws only that part while keeping the person, composition and lighting intact.",
@@ -31246,6 +31258,12 @@
     "en_title": "Visualizing Metra (2011)",
     "zh_oneliner": "2011 年的老文章，讲如何把芝加哥 Metra 通勤铁路的数据做成可视化。",
     "zh_title": "可视化 Metra（2011）"
+  },
+  "https://www.calculosfacil.com": {
+    "en_oneliner": "A single site gathering everyday calculators, ready to use in the browser with nothing to install.",
+    "en_title": "Cálculos Fácil — a free collection of online calculators",
+    "zh_oneliner": "把日常常用的各种计算器收在一个站里，打开就能算，不用装任何东西。",
+    "zh_title": "Cálculos Fácil 免费在线计算器合集"
   },
   "https://www.cansms.com": {
     "en_oneliner": "Receive SMS verification codes online: free public numbers, temporary or reusable virtual numbers, plus an API.",
