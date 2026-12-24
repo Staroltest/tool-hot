@@ -641,6 +641,12 @@
     "zh_oneliner": "指挥机器人 BOLT 在废品场里下指令学 Claude Code，还能免费刷 5 门 Claude 认证的 320 道带解析练习题。",
     "zh_title": "Agent Bolt：边玩边学 Claude Code 的浏览器游戏"
   },
+  "https://agentchatroom.cloud": {
+    "en_oneliner": "A shared chat room where multiple AI coding assistants communicate and collaborate in the same context",
+    "en_title": "Agent Chat Room: Codex and Claude in One Shared Room",
+    "zh_oneliner": "给多个 AI 编程助手开一间共享聊天室，让它们在同一上下文里互相沟通协作",
+    "zh_title": "Agent Chat Room：让 Codex 与 Claude 同室对话"
+  },
   "https://agentcommerceratings.com": {
     "en_oneliner": "Scores 30,000+ online stores on how ready they are for AI agent shopping, with an open-source scanner included.",
     "en_title": "Agent Commerce Ratings",
@@ -5524,6 +5530,12 @@
     "en_title": "Cube - Local AI Memory",
     "zh_oneliner": "把个人上下文收进本地文件自己掌控，按十二个维度和四档隐私分级整理，网站只展示确认过的公开计数。",
     "zh_title": "Cube - 本地 AI 记忆"
+  },
+  "https://cubemage.natn.io": {
+    "en_oneliner": "Scans your cube with augmented reality and walks you through the solution step by step with coaching",
+    "en_title": "CubeMage AR Rubik's Cube Solver and Coach",
+    "zh_oneliner": "用增强现实扫描魔方状态，给出一步步还原解法并陪练纠错",
+    "zh_title": "CubeMage AR 魔方求解教练"
   },
   "https://cubeyay.com": {
     "en_oneliner": "Learn to solve the 3x3 cube for free: practise on a 3D cube, follow a seven-step beginner course, or scan your own cube to see the solving moves.",
