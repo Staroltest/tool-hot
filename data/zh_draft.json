@@ -18245,6 +18245,12 @@
     "zh_oneliner": "输入收入就能查 Medicare 的收费档位，顺带估算每月要多交多少附加费。",
     "zh_title": "MedicareBrackets：美国医保收入档位查询"
   },
+  "https://mediquest.cool": {
+    "en_oneliner": "Mark symptoms on a body map without signing up and turn them into a checklist to prepare for a doctor visit",
+    "en_title": "MediQuest Visual Symptom Map",
+    "zh_oneliner": "免登录在身体图上标记症状，整理成看诊前可用的就诊准备清单",
+    "zh_title": "MediQuest 症状可视化地图"
+  },
   "https://medium.com/20minutesintothefuture/let-the-internet-die-then-what-7e875ecaf9de": {
     "en_oneliner": "A Hacker News essay imagining what comes after the internet dies.",
     "en_title": "Let the internet die. Then what?",
@@ -22510,6 +22516,12 @@
     "en_title": "Psi to Psia",
     "zh_oneliner": "把 psi 换算成 psia 的在线工具，注重隐私、不追踪，日常计算打开就能用。",
     "zh_title": "Psi to Psia"
+  },
+  "https://psl-scale.online": {
+    "en_oneliner": "Upload a photo in the browser for a PSL scale measurement and view the result with no install needed",
+    "en_title": "Psl Scale Photo Measurement Tool",
+    "zh_oneliner": "在浏览器里上传照片进行 PSL 量表测量，无需安装即可查看结果",
+    "zh_title": "Psl Scale 照片测量工具"
   },
   "https://psychevus.com/tools/supabase-rls": {
     "en_oneliner": "Paste your schema and simulate attacks right in your browser to see exactly who gets into each table, catching overly permissive RLS policies.",
