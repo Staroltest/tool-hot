@@ -11285,6 +11285,12 @@
     "zh_oneliner": "在浏览器里跑 PostgreSQL 17 和 DuckDB-WASM，调优 SQL 不用装数据库。",
     "zh_title": "ExplainLab SQL 调优工作台"
   },
+  "https://explosion-scratch.github.io/typst-wysiwyg": {
+    "en_oneliner": "Edit Typst documents visually in the browser, WYSIWYG-style, instead of tweaking markup blind.",
+    "en_title": "Typst Visual Editor",
+    "zh_oneliner": "在浏览器里以所见即所得的方式编辑 Typst 文档，不必对着标记代码盲改排版。",
+    "zh_title": "Typst 可视化编辑器"
+  },
   "https://expo.dev/blog/supernova-ios-keyboard-extension-expo": {
     "en_oneliner": "Five web developers built an iOS keyboard extension with Expo, showing that system-level utilities don't have to mean native code.",
     "en_title": "Five web developers built an iOS keyboard extension with Expo",
