@@ -341,6 +341,12 @@
     "zh_oneliner": "给测试用的随机地址生成器，美英加日四国的街道、邮编、区号都按当地邮政规则配对，还能批量导出 JSON、CSV 或 SQL。",
     "zh_title": "AddrBase：美英加日四国随机地址生成器"
   },
+  "https://addressproofs.com": {
+    "en_oneliner": "Prove who controls a crypto address",
+    "en_title": "AddressProofs Crypto Address Proof",
+    "zh_oneliner": "证明加密地址由谁控制",
+    "zh_title": "AddressProofs 地址控制权证明"
+  },
   "https://addressriskreport.com": {
     "en_oneliner": "Address-focused risk reports that help home buyers understand a location before committing.",
     "en_title": "AddressRiskReport: Address Risk Reports for Buyers",
