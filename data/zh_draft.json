@@ -11813,6 +11813,12 @@
     "zh_oneliner": "上传新手引导的截图或录屏，AI 逐屏标出卡点并给出改进实验与埋点方案，跑在你自己的 Claude 套餐上。",
     "zh_title": "FirstRun：AI 新手引导体验审计"
   },
+  "https://firstsky.siddheshnaik.dev": {
+    "en_oneliner": "Enter where and when you were born to recreate the real sky overhead at that moment in your browser",
+    "en_title": "First Sky Birth Sky Viewer",
+    "zh_oneliner": "输入出生地点与时间，在浏览器里重现你出生那一刻头顶的真实星空",
+    "zh_title": "First Sky 出生时刻星空查看"
+  },
   "https://firstthree.app": {
     "en_oneliner": "Describe your app idea and get the first three prompts to hand to an AI builder, so you can ship a first version fast.",
     "en_title": "FirstThree: Turn an App Idea into the First 3 Prompts for AI Builders",
