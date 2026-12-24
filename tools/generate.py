@@ -9653,6 +9653,12 @@ BLOCKED_URLS = {
     "https://whichspecialty.com",
     "https://developersx3.f-office.org",
     "https://aichesschampionship.com/qualifiers",
+    # 2026-12-25 00:07 CST 轮新到人工审补封 2 条（精确链接，不封域名）：
+    # Four browser games 为四款浏览器纯游戏合集；tangled Christmas
+    # lights 为发送一盒缠结圣诞灯的趣味互动页，均非能直接用的工具，
+    # 按游戏口径一律拦，只拦这两条链接
+    "https://yksanjo.github.io/blender-bevy-playground",
+    "https://anikalplabs.vercel.app/tangle",
 }
 
 # 文章味路径段（按段全等匹配）

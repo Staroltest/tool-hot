@@ -18449,6 +18449,12 @@
     "zh_oneliner": "专为面对面会议做的 AI 笔记工具，会后自动整理纪要，不用再边聊边记。",
     "zh_title": "MeetFolks：线下会议 AI 记录员"
   },
+  "https://meetona.com": {
+    "en_oneliner": "Generate a QR code that works only once to exchange contact details at conferences or events without leaving a fixed public profile",
+    "en_title": "Meetona Single-Use QR Contact Cards",
+    "zh_oneliner": "生成只能用一次的二维码来交换联系方式，在会议或活动上分享名片不用留下固定的公开主页",
+    "zh_title": "Meetona 一次性二维码名片"
+  },
   "https://meets.chat": {
     "en_oneliner": "Before a Luma event, let AI find the people worth meeting and introduce you, so you arrive already connected instead of starting from zero.",
     "en_title": "Show HN: Let AI intro you to ppl going to the same Luma events",
@@ -22474,6 +22480,12 @@
     "en_title": "PrePulsar",
     "zh_oneliner": "用 AI 帮忙打理社交媒体账号，内容排期、发布一站搞定，一个人也能管好几个号。",
     "zh_title": "PrePulsar：AI 社交媒体管理"
+  },
+  "https://prereasoner.com/interpretable": {
+    "en_oneliner": "Run interpretable reasoning over spreadsheets in the browser, for people who want to see the derivation rather than just the result",
+    "en_title": "Prereasoner Spreadsheet Reasoning Tool",
+    "zh_oneliner": "在浏览器里对电子表格做可解释的推理分析，适合想看清推导过程而不只是拿到结果的人",
+    "zh_title": "Prereasoner 电子表格推理工具"
   },
   "https://presellkit.com": {
     "en_oneliner": "Use AI to generate advertorial-style pages and listicle pre-sell landing pages that explain why a DTC product is worth buying before the ad click",
