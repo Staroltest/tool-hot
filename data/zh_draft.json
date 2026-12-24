@@ -35507,6 +35507,12 @@
     "zh_oneliner": "把全部 IPv4 地址按希尔伯特曲线排成一张星图，每个来访者都是一颗星，你的那颗最亮。",
     "zh_title": "You Are Hilbert：整个 IPv4 画成一张星图"
   },
+  "https://youcanevalthat.ai": {
+    "en_oneliner": "Judge a few AI answers that look fine and watch 18 kinds of eval fail, building eval intuition right in the browser",
+    "en_title": "You Can Eval That: A Hands-On Guide to AI Evals",
+    "zh_oneliner": "亲手判定几条看似没问题的 AI 回答，逐个看 18 类评测如何翻车，在浏览器里练出评测直觉",
+    "zh_title": "You Can Eval That：AI 评测实战指南"
+  },
   "https://youmiro.com": {
     "en_oneliner": "An all-in-one AI video generator with audio and images — drop in an idea and get a video out.",
     "en_title": "Youmiro",

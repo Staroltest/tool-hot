@@ -4759,6 +4759,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 07:37 CST 轮人工补封 1 条（精确链接）：SaaS
+    # 排名/目录内容页（无浏览器可用工具功能）
+    "https://hissingkitty.com/rankings",
+    "https://hissingkitty.com/rankings/",
     # 2026-12-25 05:07 CST 轮人工补封 2 条（精确链接）：圣诞打精灵
     # 纯游戏、AI 模型圣诞日历展示页（无工具功能信号）
     "https://santa-vs-everybody.vercel.app",
