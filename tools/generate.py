@@ -4736,6 +4736,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-24 19:37 CST 轮人工补封 1 条（精确链接）：柏林墙
+    # 3D 展览页
+    "https://mackgrenfell.com/berlin-wall", "https://mackgrenfell.com/berlin-wall/",
     # 2026-12-24 16:37 CST 轮积压放行人工补封 2 条（精确链接）：
     # Unse Hanjang 为新年运势算命页，HIFER Holland 为职业
     # 兴趣测评问卷，只拦这两条链接，不封整个域名

@@ -13073,6 +13073,12 @@
     "zh_oneliner": "给电工用的免费住宅负荷计算器，边填边按 NEC 规范校验，充电桩、热泵、光伏和备用发电机都能算，还能出许可证报告。",
     "zh_title": "PanelPass：免费住宅 NEC 负荷计算器"
   },
+  "https://getpostdelete.com/gitmap": {
+    "en_oneliner": "Hourly activity heatmap of any public repo",
+    "en_title": "GitMap Repo Heatmap",
+    "zh_oneliner": "看任意公开仓库的每小时活动热力图",
+    "zh_title": "GitMap 仓库热力图"
+  },
   "https://getprolifik.com/?ref=smollaunch": {
     "en_oneliner": "Paste a link and Prolifik writes, edits, captions and posts your short videos.",
     "en_title": "Prolifik: short-video posting",
