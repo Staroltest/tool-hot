@@ -14657,6 +14657,12 @@
     "zh_oneliner": "把一张照片做成头部晃动的动画，导出无水印的 GIF 或 MP4 直接发。",
     "zh_title": "Headbob：一张照片变点头动画"
   },
+  "https://headbop-maker.net": {
+    "en_oneliner": "Upload any drawing or photo and automatically generate an animated video that moves to the beat, adding motion to static images.",
+    "en_title": "Headbop Maker: Turn drawings or photos into beat-synced videos",
+    "zh_oneliner": "上传任意画作或照片，自动生成跟着节拍律动的动画视频，适合给静态图片加动感。",
+    "zh_title": "Headbop Maker：把画作或照片做成卡点律动视频"
+  },
   "https://headbopai.org": {
     "en_oneliner": "Upload an authorized portrait, pick a scene and style, and generate a 15-second vertical video with music and moves timed to the beat.",
     "en_title": "Headbop AI: Turn One Photo into a Beat-Synced Headbop Video",
@@ -17158,6 +17164,12 @@
     "en_title": "LeakRadar – 18-signal B2B domain and revenue leak auditor on Cloudflare Workers",
     "zh_oneliner": "用 18 个信号帮 B2B 公司查域名和收入哪里在漏水，跑在 Cloudflare Workers 上，即开即用。",
     "zh_title": "LeakRadar：跑在 Cloudflare Workers 上的 B2B 域名与收入泄漏审计工具"
+  },
+  "https://leaksweep.stunlist.com": {
+    "en_oneliner": "Parse a bank statement CSV locally in your browser to spot subscriptions and recurring charges, with no data uploaded to a server.",
+    "en_title": "LeakSweep: Find recurring charges in a bank CSV",
+    "zh_oneliner": "在浏览器本地解析银行流水 CSV，找出反复出现的订阅与定期扣费，数据不用上传服务器。",
+    "zh_title": "LeakSweep：从银行 CSV 里揪出定期扣费"
   },
   "https://leanproofs.com": {
     "en_oneliner": "Read a proof and check it in your browser.",
