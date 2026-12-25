@@ -4780,6 +4780,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 22:07 CST 轮人工补封 1 条（精确链接）：
+    # GuardingPearSoftware 为 Unity 代码保护/反作弊 SDK 落地页，
+    # 无浏览器可直接用的工具功能
+    "https://www.guardingpearsoftware.com",
+    "https://www.guardingpearsoftware.com/",
     # 2026-12-25 20:37 CST 轮人工补封 3 条（精确链接）：日语脑力
     # 游戏合集与像素游戏 harness 均为纯游戏信号占主导；HighClaws
     # 为智能体沙盒出租服务页，无浏览器可用工具功能信号

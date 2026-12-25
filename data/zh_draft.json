@@ -15173,6 +15173,12 @@
     "zh_oneliner": "一个只有 3900 万参数的神经网络实时生成 Doom 世界，直接在浏览器里就能开玩。",
     "zh_title": "Micro-Doom：在 3900 万参数神经网络里玩 Doom"
   },
+  "https://huggingface.co/spaces/nootxlm/llamatron-party": {
+    "en_oneliner": "Bring several local LLMs into one group chat room and watch them talk at the same table in your browser",
+    "en_title": "Llamatron Party Group Chat",
+    "zh_oneliner": "把多个本地大模型拉进同一个群聊房间，在浏览器里围观它们同桌对话",
+    "zh_title": "Llamatron Party 多模型群聊"
+  },
   "https://huggingface.co/spaces/pocketmemory-ai/omnimetric": {
     "en_oneliner": "Upload the original 3D model and its converted copy, and it compares parts, shapes and structure item by item into a readable difference report",
     "en_title": "OmniMetric: Compare a 3D Model Before and After Conversion",
@@ -23140,6 +23146,12 @@
     "en_title": "Show HN: QED Codex – index of human and AI informalizations of Lean proofs",
     "zh_oneliner": "把机器写的 Lean 形式化证明翻译成人类能读的数学叙述，人工与 AI 两个版本并排对照。",
     "zh_title": "QED Codex：Lean 证明通俗化解读库"
+  },
+  "https://qedmarket.com": {
+    "en_oneliner": "A prediction market around Lean formal-math conjectures where you can browse propositions and stake a view on proof progress",
+    "en_title": "QED Market Math Prediction Market",
+    "zh_oneliner": "围绕 Lean 形式化数学猜想的预测市场，可浏览命题并对证明进展下注判断",
+    "zh_title": "QED Market 数学猜想预测市场"
   },
   "https://qframe3d.com/en": {
     "en_oneliner": "Turns Quadro climbing-frame instructions into rotatable 3D step-by-step animations — 9 classic models free forever, and local .qdf blueprints parse right in the browser.",
