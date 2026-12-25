@@ -1943,6 +1943,12 @@
     "zh_oneliner": "免费的离线种植日记，不用注册，目标数值、种植记录和问题诊断都放在一个页面里，数据只保存在你的设备上。",
     "zh_title": "Growlog：离线种植日记，数据只存在你的设备上"
   },
+  "https://aprompt.org": {
+    "en_oneliner": "A library of 500 copy-ready AI photo prompts for image generation in Gemini and ChatGPT",
+    "en_title": "APrompt AI Photo Prompt Library",
+    "zh_oneliner": "收录 500 条可直接复制使用的 AI 照片提示词，适配 Gemini 与 ChatGPT 的图像生成",
+    "zh_title": "APrompt AI 照片提示词库"
+  },
   "https://aprotractor.com": {
     "en_oneliner": "An online protractor that works the moment you open it, no need to dig out a physical one from a drawer.",
     "en_title": "Show HN: Online Protractor",
@@ -11992,6 +11998,18 @@
     "en_title": "FinishBid Service Estimate Calculators",
     "zh_oneliner": "为汽车美容、住宅清洁和车队清洗生成可编辑的免费报价",
     "zh_title": "FinishBid 服务报价计算器"
+  },
+  "https://fireflysentinel.github.io/math/bb6": {
+    "en_oneliner": "Tracks live progress on BusyBeaver(6) Turing machines whose halting status is still undecided",
+    "en_title": "BusyBeaver(6) Holdout Live Tracker",
+    "zh_oneliner": "实时追踪 BusyBeaver(6) 尚未判定停机状态的图灵机进展",
+    "zh_title": "BusyBeaver(6) 未决机器实时追踪"
+  },
+  "https://fireplace.by.dai.studio": {
+    "en_oneliner": "A relaxing fireplace ambience page that runs right in your browser",
+    "en_title": "Fireplace in Your Browser",
+    "zh_oneliner": "在浏览器里打开即可享受的放松壁炉氛围页",
+    "zh_title": "Fireplace 浏览器壁炉"
   },
   "https://fireply.ai": {
     "en_oneliner": "Writes replies on X in your own voice, so you never have to agonize over wording when you want to respond.",
