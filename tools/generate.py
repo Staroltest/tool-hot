@@ -4759,6 +4759,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 08:37 CST 轮人工补封 3 条（精确链接）：太空人口
+    # 信息展示页、胡佛大坝导览/历史展示站、智能体小岛模拟观看页，
+    # 均无浏览器可用工具功能信号
+    "https://populationofspace.com", "https://populationofspace.com/",
+    "https://hooverdamusa.com", "https://hooverdamusa.com/",
+    "https://isleofagents.com", "https://isleofagents.com/",
     # 2026-12-25 07:37 CST 轮人工补封 1 条（精确链接）：SaaS
     # 排名/目录内容页（无浏览器可用工具功能）
     "https://hissingkitty.com/rankings",
