@@ -174,6 +174,17 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-25 14:37 CST 轮 Ignlab 批量新到 33 条人工审补封 5 域：
+    # That Wasn't Aired 为真人秀 bingo/选秀联赛纯游戏，
+    # creem.io 为技能包售卖产品页，NearbyBooker 为 AI 预约
+    # 代运营服务营销页，HUNGER Companion 为游戏陪玩地图/
+    # 任务追踪攻略站，Vitamin.tools 为广告充值返现服务，
+    # 均非浏览器即开即用工具
+    "thatwasntaired.com",
+    "creem.io",
+    "nearbybooker.com",
+    "hungerkit.com",
+    "vitamin.tools",
     # 2026-12-25 04:07 CST 轮新到 4 条人工审补封 2 域：
     # 2026 in Headlines 为年份头条回顾游戏/体验站（游戏/
     # 得分/挑战信号），Why AI Is Bad 为反 AI 观点分享社区，
@@ -4228,6 +4239,11 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-25 14:37 CST 轮人工审补封 1 子域：Rome: War of
+    # Empires 为浏览器 RTS 纯游戏，只拦该 surge.sh 子域
+    "rome-war-of-empires.surge.sh",
+    # 同轮第二批探查新到 NunchiCard 为性格测评问卷，只拦该子域
+    "nunchicard.pages.dev",
     # 2026-12-24 18:37 CST 轮新到 1 条人工审补封 1 域：
     # Pgdorm 为需集成到代码中使用的 ORM 库，站点为文档/
     # 介绍页（docs/install/database 信号，无 playground/
