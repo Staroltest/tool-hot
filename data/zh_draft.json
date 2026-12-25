@@ -4091,6 +4091,12 @@
     "zh_oneliner": "查某种金属能不能焊、该怎么焊，还有配套的焊接计算器，修东西之前先来这里确认。",
     "zh_title": "Can It Be Welded：焊接修复指南与计算器"
   },
+  "https://canorelle.life": {
+    "en_oneliner": "An online tool you can use right in your browser",
+    "en_title": "Canorelle",
+    "zh_oneliner": "浏览器里直接打开使用的在线工具",
+    "zh_title": "Canorelle"
+  },
   "https://canvas.agentgrid.io/?ref=producthunt": {
     "en_oneliner": "Open a canvas in the browser, drop in Figma, web or document files, and connect Claude or other agents to work on your designs right there.",
     "en_title": "Canvas by AgentGrid – An AI Agent Workspace for Design Files",
@@ -10516,6 +10522,12 @@
     "en_title": "Draft Queue Checker duplicate post finder",
     "zh_oneliner": "导入前先在表格里揪出重复的 WordPress 文章",
     "zh_title": "Draft Queue Checker 重复文章检查"
+  },
+  "https://drafting-table.justice.engineering/stl-to-svg": {
+    "en_oneliner": "Convert STL 3D models to SVG and PDF drawings",
+    "en_title": "STL to SVG and PDF Converter",
+    "zh_oneliner": "把 STL 三维模型转成 SVG 与 PDF 图纸",
+    "zh_title": "STL 转 SVG/PDF 转换器"
   },
   "https://draftlikeyou.com": {
     "en_oneliner": "Rewrite AI-generated text so it reads like a person wrote it — natural tone, free to use.",
