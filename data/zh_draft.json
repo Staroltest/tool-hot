@@ -23801,6 +23801,12 @@
     "zh_oneliner": "连上邮箱、CRM 和工单系统，它就自己学你公司的运转方式，找出能改进的环节并估算收益，还能帮你把流程跑起来。",
     "zh_title": "Regentis：自学习流程挖掘模型"
   },
+  "https://rejigged.app": {
+    "en_oneliner": "Enter the LEGO Technic sets you already own and generate new model designs you can build from your existing parts, right in the browser",
+    "en_title": "Rejigged: New Designs from Technic Sets You Already Own",
+    "zh_oneliner": "输入你已拥有的乐高 Technic 套装，在浏览器里生成能用现有零件拼出的新模型设计",
+    "zh_title": "Rejigged：用已有 Technic 套装零件生成新设计"
+  },
   "https://relayto.ai": {
     "en_oneliner": "Send the document and the reasoning behind it: their AI answers questions from your approved context, and decisions that need you come back.",
     "en_title": "Show HN : Relay – Share documents with context for the recipient's AI",
@@ -27280,6 +27286,12 @@
     "en_title": "SwaggerPulse: API Endpoint Monitoring",
     "zh_oneliner": "监控 Swagger 与 OpenAPI 接口的可用性、响应时间和规格变化，宕机时发邮件提醒。",
     "zh_title": "SwaggerPulse API 接口监控"
+  },
+  "https://swaptryon.com": {
+    "en_oneliner": "Upload a photo and swap outfits with AI locally in your browser, so images never leave your device while you preview looks",
+    "en_title": "Clothes Swap: Browser-Based AI Clothes Swapping, On-Device and Private",
+    "zh_oneliner": "上传照片在浏览器本地完成 AI 换装试穿，图片不离开设备，适合快速预览穿搭效果",
+    "zh_title": "Clothes Swap：浏览器端 AI 换装，本地处理更私密"
   },
   "https://swarkentin.github.io/synth-patch-hero": {
     "en_oneliner": "A bite-size game that trains your ear for synth patch design, teaching you as you build patches.",

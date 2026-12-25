@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-26 00:37 CST 轮热点抽查补封 1 域：
+    # Hacklab 为副业项目展示/发现目录站（Pinterest for
+    # Sideprojects），无浏览器即开即用工具功能信号
+    "hacklab.so",
+    # 同轮新到 pass 人工审补封 1 域：Rust Legacy 复刻为纯游戏
+    "rustinrust.com",
     # 2026-12-25 16:07 CST 轮新到 7 条 pass 人工审补封 2 域：
     # Key Weave 为需下载安装的 VST3/AU 钢琴伴奏插件，
     # Aryansaxena.fyi 为个人交互作品集，均非浏览器即开即用工具
@@ -14607,8 +14613,8 @@ def render_changelog(site, entries, lang="zh"):
             f'<article class="cl-item"><h3>{esc(title_e)}</h3>'
             f'<p class="cl-date">{esc(e.get("date", ""))}</p>'
             f"<ul>{lis}</ul></article>")
-    title = (f'{site.get("title_en") or site["title"]} · Changelog' if lang == "en"
-             else f'{site["title"]} · 更新日志')
+    title = (f'Changelog — Listing Rules, Sources and Site Updates · {_name(site, lang)}' if lang == "en"
+             else f'更新日志——收录规则、信源与站点变化 · {_name(site, lang)}')
     description = _page_desc(site, lang, "changelog")
     return (page_open(site, "changelog", title, description, prefix="index.html",
                       canonical=site_url + ("/en/changelog.html" if lang == "en" else "/changelog.html"),
@@ -14848,15 +14854,16 @@ def render_topics_index(site, tag_counts, lang="zh"):
             + page_close(site, "topics", prefix="index.html", lang=lang))
 
 
-def render_simple_page(site, active, title, lede, blocks, canonical_path, lang="zh", rel_path=None):
-    """静态文案页（B5 关于 / C4 条款与隐私）共用骨架。"""
+def render_simple_page(site, active, title, lede, blocks, canonical_path, lang="zh", rel_path=None, seo_title=None):
+    """静态文案页（B5 关于 / C4 条款与隐私）共用骨架。seo_title 给定时
+    用作 <title>（关键词前置），H1 仍用短 title。"""
     site_url = site.get("url", "")
     body = ""
     for h, paras in blocks:
         ps = "".join(f"<p>{p}</p>" for p in paras)
         body += (f'<h2 class="sec">{esc(h)}</h2>' if h else "") + ps
-    page_title = (f'{site.get("title_en") or site["title"]} · {title}' if lang == "en"
-                  else f'{site["title"]} · {title}')
+    page_title = seo_title or (f'{title} · {site.get("title_en") or site["title"]}' if lang == "en"
+                               else f'{title} · {site["title"]}')
     description = _page_desc(site, lang, canonical_path.rsplit(".", 1)[0])
     return (page_open(site, active, page_title, description, prefix="index.html",
                       canonical=site_url + ("/en/" if lang == "en" else "/") + canonical_path,
@@ -14894,7 +14901,8 @@ def render_about(site, lang="zh"):
                 "In Claude Desktop, for example, add an mcpServers entry to the config file with type http and the endpoint URL above."]))
         return render_simple_page(site, "about", "About",
                                   f"What {name} is, how it works, and who makes it.",
-                                  pairs, "about.html", lang=lang)
+                                  pairs, "about.html", lang=lang,
+                                  seo_title=f"About {name} — How We Find New Online Tools You Can Use in Your Browser")
     audience = site.get("audience", "")
     blocks = site.get("about_blocks") or [
         {"h": "定位", "paras": [f"{name} 是给{audience}看的热点站。"]},
@@ -14910,7 +14918,8 @@ def render_about(site, lang="zh"):
             "三个工具：get_hot（当前热点榜）、get_daily（最新一期日报）、search_items（按关键词与分类搜索最近动态）。",
             "三个工具都支持 lang 参数：默认返回中文，lang=en 返回英文版。",
             "以 Claude Desktop 为例，在配置文件里加一个 mcpServers 项，type 填 http，url 填上面这个端点即可。"]))
-    return render_simple_page(site, "about", "关于", f"{name} 是什么、怎么做、谁做的。", pairs, "about.html")
+    return render_simple_page(site, "about", "关于", f"{name} 是什么、怎么做、谁做的。", pairs, "about.html",
+                              seo_title=f"关于{name}——只收点开就能用的在线工具网站")
 
 
 def render_terms(site, lang="zh"):
