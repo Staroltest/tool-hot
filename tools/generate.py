@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-26 07:37 CST 轮新到 pass 2 条人工审补封 2 域：
+    # Xrpc.sh 为多链 RPC/MCP 纯 API 平台（endpoint/api key/
+    # 按调用付费信号占主导）；RickshawBench 为 AI 3D 模型
+    # 基准排行榜/画廊展示站（leaderboard/gallery 信号，
+    # 无输入/画布/表单工具界面），均非浏览器即开即用工具
+    "xrpc.sh",
+    "rickshawbench.com",
     # 2026-12-26 05:07 CST 轮新到 pass 人工审补封 1 域：
     # AI Self Portraits in SVG 为各模型自画像图片展示集，
     # 无生成/上传等浏览器即开即用工具功能，非工具
