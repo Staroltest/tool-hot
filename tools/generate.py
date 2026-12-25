@@ -4775,6 +4775,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 15:07 CST 轮人工补封 1 条（精确链接）：无限 scat
+    # 歌唱生成娱乐页，无浏览器可用工具功能信号
+    "https://scat.greg.technology", "https://scat.greg.technology/",
     # 2026-12-25 13:07 CST 轮人工补封 1 条（精确链接）：个人站
     # 体验型聆听俱乐部页，无浏览器可用工具功能信号
     "https://me.rawshn.com", "https://me.rawshn.com/",
