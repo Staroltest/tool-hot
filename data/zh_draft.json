@@ -1265,6 +1265,12 @@
     "zh_oneliner": "上传一张肖像照，生成圣诞说唱视频：自己写词或让 AI 写词，再选个节日场景，一键成片。",
     "zh_title": "圣诞说唱视频生成器"
   },
+  "https://airgen.ai/?ref=producthunt": {
+    "en_oneliner": "Build self-improving AI agent teams in your own cloud and let them split the work",
+    "en_title": "Airgen: AI Agent Teams in Your Cloud",
+    "zh_oneliner": "在自己的云环境里组建能自我改进的 AI 智能体团队，让它们分工替你干活",
+    "zh_title": "Airgen：云端 AI 智能体团队"
+  },
   "https://airlune.space": {
     "en_oneliner": "Turn study and deep work into virtual focus flights with a shared Pomodoro timer",
     "en_title": "Air Lune Virtual Focus Flights",
@@ -10193,6 +10199,12 @@
     "zh_oneliner": "像刷 LeetCode 一样练代码审查，在带刻意埋错的 AI 生成 PR 里找 Bug。",
     "zh_title": "DiffDojo – 代码审查练习场"
   },
+  "https://diffkind.com/?ref=producthunt": {
+    "en_oneliner": "Watches the APIs you depend on and drafts a fix PR when an interface change breaks your calls",
+    "en_title": "Diffkind: API Change Monitoring",
+    "zh_oneliner": "盯着你依赖的 API，一旦接口变更导致调用出错，就自动起草修复用的 PR",
+    "zh_title": "Diffkind：API 变更监控"
+  },
   "https://digicameffect.com": {
     "en_oneliner": "Turn any photo into a 2000s digicam shot with six CCD and Y2K looks, a date stamp and an LCD frame, processed entirely in your browser, free with no watermark.",
     "en_title": "Digicam Effect",
@@ -12034,6 +12046,12 @@
     "en_title": "Five Frames Wall Art Crop Preview",
     "zh_oneliner": "打印前先预览五种墙面画作裁切效果，选好构图再下单。",
     "zh_title": "Five Frames 墙面画作裁切预览"
+  },
+  "https://fixa.dev/?ref=producthunt": {
+    "en_oneliner": "Assign it development work like a teammate and get back a pull request to review",
+    "en_title": "Fixa 2.0: AI Coding Teammate",
+    "zh_oneliner": "像派活给队友一样把开发任务交给它，最后拿回一个可审的 PR",
+    "zh_title": "Fixa 2.0：AI 编程队友"
   },
   "https://fixmyepub.com": {
     "en_oneliner": "Fix Kindle EPUB covers in your browser.",
@@ -15154,6 +15172,12 @@
     "en_title": "Celestial Observer",
     "zh_oneliner": "输入出生信息立刻算出你的人类图，免费在线生成，对人类图好奇的可以玩一下。",
     "zh_title": "Celestial Observer：免费生成人类图"
+  },
+  "https://hunted.space/?ref=producthunt": {
+    "en_oneliner": "A command center for your Product Hunt launch with early stats, insights and dashboards",
+    "en_title": "Hunted Space 3: Product Hunt Dashboard",
+    "zh_oneliner": "给 Product Hunt 发布准备的指挥台，提前看统计、洞察和数据看板",
+    "zh_title": "Hunted Space 3：Product Hunt 数据看板"
   },
   "https://huntmonitor.netlify.app/?ref=producthunt": {
     "en_oneliner": "Watch today's Product Hunt live: points, speed and rank moves as products climb.",

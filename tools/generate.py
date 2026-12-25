@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-25 16:07 CST 轮新到 7 条 pass 人工审补封 2 域：
+    # Key Weave 为需下载安装的 VST3/AU 钢琴伴奏插件，
+    # Aryansaxena.fyi 为个人交互作品集，均非浏览器即开即用工具
+    "hannes-software.com",
+    "aryansaxena.fyi",
     # 2026-12-25 14:37 CST 轮 Ignlab 批量新到 33 条人工审补封 5 域：
     # That Wasn't Aired 为真人秀 bingo/选秀联赛纯游戏，
     # creem.io 为技能包售卖产品页，NearbyBooker 为 AI 预约
@@ -4775,6 +4780,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 16:07 CST 轮人工补封 1 条（精确链接）：ChatGPT
+    # 声音生成功能公告只链通用首页，非直达工具页
+    "https://chatgpt.com/?ref=producthunt",
+    "https://chatgpt.com",
+    # 2026-12-25 16:07 CST 轮人工补封 1 条（精确链接）：Sector
+    # Drift 为浏览器 P2P MMO 纯游戏，非工具；github.io 不整域封
+    "https://comalice.github.io/sector-drift",
+    "https://comalice.github.io/sector-drift/",
     # 2026-12-25 15:07 CST 轮人工补封 1 条（精确链接）：无限 scat
     # 歌唱生成娱乐页，无浏览器可用工具功能信号
     "https://scat.greg.technology", "https://scat.greg.technology/",
