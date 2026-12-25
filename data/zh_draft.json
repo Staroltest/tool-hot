@@ -1283,6 +1283,12 @@
     "zh_oneliner": "上传一张房间照片，告诉 AI 想换什么家具、改什么配色，动工花钱之前先看到改造后的样子。",
     "zh_title": "AI 房间改造预览"
   },
+  "https://airpods-drop-lab.cleanhydrangea1024.chatgpt.site": {
+    "en_oneliner": "Interactively simulate the anomalous kinetic energy of dropped AirPods and see the energy curve",
+    "en_title": "AirPods Drop Lab: Kinetic Energy Visualizer",
+    "zh_oneliner": "交互模拟 AirPods 掉落时的异常动能变化，直观看到能量曲线",
+    "zh_title": "AirPods 掉落动能可视化实验室"
+  },
   "https://airtruth.vercel.app": {
     "en_oneliner": "Enter a flight number to cross-check radar, airport weather, and crew duty records for the real cause of a delay, and get a free compensation claim letter.",
     "en_title": "I built AirTruth — a tool that cross-checks ADS-B radar and airport weather to bust fake airline \"weather\" delay excuses",
@@ -15227,6 +15233,12 @@
     "zh_oneliner": "输入出生信息立刻算出你的人类图，免费在线生成，对人类图好奇的可以玩一下。",
     "zh_title": "Celestial Observer：免费生成人类图"
   },
+  "https://humanitywrapped.com": {
+    "en_oneliner": "Explore an interactive world map of how people around the world rate their lives in 2026",
+    "en_title": "Humanity Wrapped: 2026 Global Life-Rating Map",
+    "zh_oneliner": "在交互式世界地图上查看各地人们如何评价自己 2026 年的生活",
+    "zh_title": "Humanity Wrapped 2026 全球生活评分地图"
+  },
   "https://hunted.space/?ref=producthunt": {
     "en_oneliner": "A command center for your Product Hunt launch with early stats, insights and dashboards",
     "en_title": "Hunted Space 3: Product Hunt Dashboard",
@@ -16876,6 +16888,12 @@
     "en_title": "Kotohiko: Sync X Posts to Bluesky",
     "zh_oneliner": "在 X 发一次帖，自动同步到 Bluesky，两个平台的粉丝都能看到。",
     "zh_title": "Kotohiko X 到 Bluesky 自动同步"
+  },
+  "https://kovaboard.app": {
+    "en_oneliner": "Plan projects in your browser with Kanban, Gantt and concept boards, with data kept locally",
+    "en_title": "Kova Board: Local-First Kanban and Gantt Board",
+    "zh_oneliner": "在浏览器里用看板、甘特图和概念板规划项目，数据保存在本地",
+    "zh_title": "Kova Board 本地优先看板与甘特图"
   },
   "https://kovejournal.com": {
     "en_oneliner": "A health journal your AI assistant writes for you over MCP — your readings and notes land in one place to look back on.",
