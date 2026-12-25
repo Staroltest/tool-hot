@@ -4780,6 +4780,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 20:37 CST 轮人工补封 3 条（精确链接）：日语脑力
+    # 游戏合集与像素游戏 harness 均为纯游戏信号占主导；HighClaws
+    # 为智能体沙盒出租服务页，无浏览器可用工具功能信号
+    "https://stikastudio.com/myrin/games",
+    "https://stikastudio.com/myrin/games/",
+    "https://pixelart.studio", "https://pixelart.studio/",
+    "https://highclaws.com", "https://highclaws.com/",
     # 2026-12-25 16:07 CST 轮人工补封 1 条（精确链接）：ChatGPT
     # 声音生成功能公告只链通用首页，非直达工具页
     "https://chatgpt.com/?ref=producthunt",
