@@ -4759,6 +4759,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 09:37 CST 轮人工补封 2 条（精确链接）：AI 智能体
+    # 湖心世界模拟观看页、音乐混音街机纯游戏，均无浏览器可用工具
+    # 功能信号（游戏/游玩/关卡/分数信号占主导）
+    "https://eim1verse.com", "https://eim1verse.com/",
+    "https://faderportarcade.com", "https://faderportarcade.com/",
     # 2026-12-25 08:37 CST 轮人工补封 3 条（精确链接）：太空人口
     # 信息展示页、胡佛大坝导览/历史展示站、智能体小岛模拟观看页，
     # 均无浏览器可用工具功能信号

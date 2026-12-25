@@ -14855,6 +14855,12 @@
     "zh_oneliner": "地板、油漆、混凝土、屋顶用量一个个算清楚，公式和损耗都公开在页面上，照着买就不会多跑一趟建材店。",
     "zh_title": "HomeMathLab：装修前先算清材料账"
   },
+  "https://homeofficepicks.com/tools/ergonomic-fit-calculator": {
+    "en_oneliner": "Enter your height and desk and chair dimensions to see whether the height pairing works, and tune your workstation into a posture that spares your back.",
+    "en_title": "Ergonomic Fit Calculator: Check Whether Your Desk and Chair Heights Suit You",
+    "zh_oneliner": "输入身高和桌椅尺寸，就能算出办公桌与人体工学椅的高度搭配是否合适，帮你把工位调到不累腰的姿势。",
+    "zh_title": "人体工学适配计算器：算出桌椅高度合不合身"
+  },
   "https://homepacklab.pages.dev/tools/product-feed-validator": {
     "en_oneliner": "Validate a Merchant Center product feed, score its health and auto-fix the errors",
     "en_title": "FeedFix Product Feed Checker",
