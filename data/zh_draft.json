@@ -5429,6 +5429,12 @@
     "zh_oneliner": "离线优先的安静阅读角和日记本，在浏览器里读书、记笔记不受打扰。",
     "zh_title": "Cozy Page 阅读与日记小屋"
   },
+  "https://cozyweather.com": {
+    "en_oneliner": "Look up a place's weather for outfit ideas matched to the feels-like temperature, plus packing lists built from years of climate data",
+    "en_title": "Cozy Weather: Outfits by Feels-Like Temperature and Trip Packing Lists",
+    "zh_oneliner": "查一地天气后按体感温度给出穿搭建议，还能按多年气候为旅行生成打包清单",
+    "zh_title": "Cozy Weather：按体感温度选穿搭与旅行打包清单"
+  },
   "https://cpagm.co.uk/instant-quote": {
     "en_oneliner": "Get free guide prices for garden and exterior maintenance around Chester in a few clicks in your browser, no phone call needed.",
     "en_title": "CPAGM Instant Quote",
@@ -33580,6 +33586,12 @@
     "en_title": "Orbyte Labs",
     "zh_oneliner": "帮团队把 AI 产品用量变现：按功能定价、经 Stripe 卖点数，自动跟踪用量与利润、管理余额与账目。",
     "zh_title": "Orbyte Labs：AI 产品用量变现工具"
+  },
+  "https://www.orderpilot.com.ng": {
+    "en_oneliner": "Turn scattered orders from chat messages into structured inventory drafts that small sellers can check and book",
+    "en_title": "OrderPilot: Turn Chat Orders into Inventory Drafts",
+    "zh_oneliner": "把聊天里零散的下单信息整理成结构化的库存草稿，方便小商家核对与入账",
+    "zh_title": "OrderPilot：把聊天订单整理成库存草稿"
   },
   "https://www.oreonit.com/deprecated-api-checker-for-kubernetes": {
     "en_oneliner": "Scan your manifests before a cluster upgrade to find removed apiVersions before they break a deploy.",
