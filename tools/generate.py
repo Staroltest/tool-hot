@@ -4759,6 +4759,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-25 13:07 CST 轮人工补封 1 条（精确链接）：个人站
+    # 体验型聆听俱乐部页，无浏览器可用工具功能信号
+    "https://me.rawshn.com", "https://me.rawshn.com/",
     # 2026-12-25 09:37 CST 轮人工补封 2 条（精确链接）：AI 智能体
     # 湖心世界模拟观看页、音乐混音街机纯游戏，均无浏览器可用工具
     # 功能信号（游戏/游玩/关卡/分数信号占主导）
