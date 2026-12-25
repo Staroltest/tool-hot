@@ -28541,6 +28541,12 @@
     "zh_oneliner": "把任何视频或音频转成文字稿，会议录音、讲座视频整理起来快得多。",
     "zh_title": "音视频转文字生成器"
   },
+  "https://transcriptgenerator.app": {
+    "en_oneliner": "Turn audio, video or link content into a transcript in the browser without keeping uploaded files",
+    "en_title": "Transcript Generator: audio and video to text",
+    "zh_oneliner": "在浏览器里把音频、视频或链接内容转成文字稿，不留存上传文件",
+    "zh_title": "Transcript Generator 音视频转文字"
+  },
   "https://transcriptlab.dev": {
     "en_oneliner": "Paste a YouTube link to read its transcript with timestamps, or upload audio and video for speech-to-text.",
     "en_title": "TranscriptLab",
