@@ -2783,6 +2783,12 @@
     "zh_oneliner": "免费八字排盘工具，输入出生日期就能看到四柱、日主和五行，用大白话解读。",
     "zh_title": "BaziLight"
   },
+  "https://bazipattern.com": {
+    "en_oneliner": "Cast BaZi charts for 1901 to 2099 using solar-term moments precise to the minute, handy for checking four-pillar calculations",
+    "en_title": "BaZi Pattern Chart Engine",
+    "zh_oneliner": "按分钟级节气时刻排 1901 至 2099 年的八字命盘，适合核对四柱推算",
+    "zh_title": "BaZi Pattern 八字排盘引擎"
+  },
   "https://beadles.ai": {
     "en_oneliner": "An AI tool that turns an image or a text prompt into a fuse bead pattern to follow.",
     "en_title": "Beadles AI — Fuse Bead Pattern Generator",
@@ -18658,6 +18664,12 @@
     "en_title": "Databricks new office in Amsterdam: a photo report 2026",
     "zh_oneliner": "一组 Databricks 阿姆斯特丹新办公室的照片报道，看看这家数据公司的办公空间长什么样。",
     "zh_title": "Databricks 阿姆斯特丹新办公室：2026 图文报道"
+  },
+  "https://medsjt.com": {
+    "en_oneliner": "Timed browser simulations of Casper, AAMC PREview and UCAT SJT scenarios to practice typed and video response pacing",
+    "en_title": "MedSJT Medical Situational Judgement Practice",
+    "zh_oneliner": "在浏览器里限时模拟 Casper、AAMC PREview 与 UCAT SJT 情境判断题，练打字与视频作答节奏",
+    "zh_title": "MedSJT 医学情境判断练习"
   },
   "https://meetadmiral.com/website-seo-checker": {
     "en_oneliner": "No sign-up and no changes to your site — paste a URL and it checks your site against the terms your buyers actually search for, showing where the site and ads don't line up.",
