@@ -4786,6 +4786,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-26 03:07 CST 轮人工补封 1 条（精确链接）：
+    # Swaydio 为摄像头体感节奏纯游戏，非工具，按游戏口径一律拦
+    "https://swaydio.com", "https://swaydio.com/",
     # 2026-12-25 22:07 CST 轮人工补封 1 条（精确链接）：
     # GuardingPearSoftware 为 Unity 代码保护/反作弊 SDK 落地页，
     # 无浏览器可直接用的工具功能

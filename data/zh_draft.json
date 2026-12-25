@@ -23285,6 +23285,12 @@
     "zh_oneliner": "给每日竞答玩家准备的提示与候选答案检查器，照着日期查就行。",
     "zh_title": "Quiet Trivia：每日竞答提示助手"
   },
+  "https://quirefield.vercel.app": {
+    "en_oneliner": "Map systems and assets in the browser to assess readiness for post-quantum cryptography migration",
+    "en_title": "Quirefield Post-Quantum Readiness Workspace",
+    "zh_oneliner": "在浏览器里梳理系统与资产，评估向后量子密码迁移的准备程度",
+    "zh_title": "Quirefield 后量子迁移准备工作台"
+  },
   "https://qulrayak.com": {
     "en_oneliner": "No registration needed: create a board, share the link with your team, and collect feedback, agree on decisions, and track action items, in Arabic and English.",
     "en_title": "Qul Rayak: Free Team Retrospective Boards",
