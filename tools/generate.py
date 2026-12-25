@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-26 05:07 CST 轮新到 pass 人工审补封 1 域：
+    # AI Self Portraits in SVG 为各模型自画像图片展示集，
+    # 无生成/上传等浏览器即开即用工具功能，非工具
+    "aiselfsvgs.com",
     # 2026-12-26 00:37 CST 轮热点抽查补封 1 域：
     # Hacklab 为副业项目展示/发现目录站（Pinterest for
     # Sideprojects），无浏览器即开即用工具功能信号
