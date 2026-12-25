@@ -1757,6 +1757,12 @@
     "zh_oneliner": "生成带引用的研究矩阵和应用",
     "zh_title": "The EYE 研究矩阵"
   },
+  "https://app.broadcastwell.com/named": {
+    "en_oneliner": "Enter a company name to see how leading AI models mention and describe it in their answers.",
+    "en_title": "Broadcastwell: See What AI Says About a Company",
+    "zh_oneliner": "输入公司名，查看主流 AI 模型在回答里如何提及和评价这家公司。",
+    "zh_title": "Broadcastwell：查 AI 怎么评价一家公司"
+  },
   "https://app.canvonce.com/?from=hn": {
     "en_oneliner": "A single shared online canvas you can paint on right in your browser, now beyond Japan",
     "en_title": "Canvonce Shared Canvas: Now You Can Paint Beyond Japan",
@@ -22618,6 +22624,12 @@
     "en_title": "PrintJobKit",
     "zh_oneliner": "给定制 T 恤定价，把团队订单变成采购清单和装箱单。",
     "zh_title": "PrintJobKit 印花订单工具"
+  },
+  "https://printmytoy.app": {
+    "en_oneliner": "Mix and match parts in your browser to customize your own toy design, then export the file for 3D printing.",
+    "en_title": "PrintMyToy: Customizable 3D-Printable Toys",
+    "zh_oneliner": "在浏览器里自由搭配部件、定制专属玩具造型，再导出文件拿去 3D 打印。",
+    "zh_title": "PrintMyToy：可定制的 3D 打印玩具"
   },
   "https://privacyboard.io/?ref=producthunt": {
     "en_oneliner": "Privacy compliance on autopilot — a web tool that keeps your product's privacy paperwork in order.",
