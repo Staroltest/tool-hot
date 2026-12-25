@@ -2147,6 +2147,12 @@
     "zh_oneliner": "收录 500 多条经过实战检验的 AI 绘画提示词，拿来就能用，不用自己从头试。",
     "zh_title": "artprompt：500+ 实测 AI 绘画提示词"
   },
+  "https://asaraldhahab.top": {
+    "en_oneliner": "Open it to check today's gold price and quickly keep up with the gold market.",
+    "en_title": "Gold Prices Today: check today's gold price",
+    "zh_oneliner": "打开就能查看今日金价，适合快速核对黄金行情。",
+    "zh_title": "Gold Prices Today：今日金价查询"
+  },
   "https://ascii.kushagraswami.com": {
     "en_oneliner": "Drop any image into your browser and watch it become animated ASCII art, with the effect dials right at hand.",
     "en_title": "Show HN: ASCII Studio, turn any image into animated ASCII art in the browser",
@@ -11530,6 +11536,12 @@
     "en_title": "FaceScan Lab: Free AI Face Analysis & Harmony Scanner",
     "zh_oneliner": "上传一张正面照，浏览器本地用 478 个面部关键点算出对称度、脸型与和谐度评分，照片不上传。",
     "zh_title": "FaceScan Lab：浏览器里的面部比例分析"
+  },
+  "https://facesketch.app": {
+    "en_oneliner": "Upload a portrait photo and turn it into a sketch-style drawing right in your browser.",
+    "en_title": "FaceSketch: turn a photo into a sketch",
+    "zh_oneliner": "上传人像照片，在浏览器里把它转换成素描风格的画像。",
+    "zh_title": "FaceSketch：照片转素描"
   },
   "https://facetry.beauty": {
     "en_oneliner": "Personal color analysis from one daylight selfie: your 12-season color type, undertone and face shape, as a starting point for outfits, makeup and hair.",
