@@ -4808,6 +4808,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-27 07:07 CST 轮人工补封 1 条（精确链接）：PolymerVCS
+    # 为面向游戏开发的版本控制软件，站点为下载/文档落地页、无
+    # 浏览器内可用工具，按下载安装口径拦
+    "https://polymervcs.com",
+    "https://polymervcs.com/",
     # 2026-12-26 22:37 CST 轮人工补封 3 条（精确链接）：Last Page
     # 为笔记本场景火柴人纯游戏，Otomo 为合作演奏纯游戏（非音乐
     # 制作工具），Is it Skynet yet 为 AI 意识互动挑战页，均无工具
