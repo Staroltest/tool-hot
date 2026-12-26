@@ -9843,6 +9843,12 @@ BLOCKED_URLS = {
     # Time Echo 为 3D 浏览器潜行解谜纯游戏，已进热点榜，按
     # 游戏口径一律拦，只拦这一条链接
     "https://arcadebop.com/game/time-echo",
+    # 2026-12-27 03:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # NYC Overworld 为浏览器自由漫游曼哈顿、MapGrab 为征服世界
+    # 地图游戏，均纯游戏且已进热点榜，按游戏口径一律拦，只拦
+    # 这两条链接
+    "https://nycoverworld.volkopat.me",
+    "https://mapgrab.app",
 }
 
 # 文章味路径段（按段全等匹配）
