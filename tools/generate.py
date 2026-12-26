@@ -4808,6 +4808,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-26 21:37 CST 轮人工补封 2 条（精确链接）：Centre
+    # Stage 为浏览器 3D 摄像头网球纯游戏，Hammer Time 为砸
+    # 玻璃器皿解压纯游戏/玩具，均无工具功能，按游戏口径拦；
+    # darzini.com 与 muv.io 不整域封
+    "https://centercourt.darzini.com",
+    "https://centercourt.darzini.com/",
+    "https://muv.io/hammer", "https://muv.io/hammer/",
     # 2026-12-26 18:37 CST 轮人工补封 8 条（精确链接）：设计工作室
     # 作品集/下载套件、互动故事游玩、游戏目录、职位目录、UI 画廊
     # 下载源码、AI 辅导服务目录，以及无可用工具输入的沙龙/车队

@@ -917,6 +917,12 @@
     "zh_oneliner": "把 YouTube 视频里的精彩片段一键剪成带字幕的 Shorts 或 Reels，浏览器里直接用，不用装剪辑软件。",
     "zh_title": "AI Clipper"
   },
+  "https://aiclippingtool.org": {
+    "en_oneliner": "AI cuts long videos into 9:16 vertical clips locally in your browser, with no watermark",
+    "en_title": "AI Clipping Tool for Shorts",
+    "zh_oneliner": "在浏览器本地用 AI 把长视频切成 9:16 竖屏短片，无水印，适合做 Shorts 等短视频素材",
+    "zh_title": "AI Clipping Tool 视频切片"
+  },
   "https://aiclotheschange.net": {
     "en_oneliner": "Try on different outfits online with AI — upload a photo and swap clothes virtually.",
     "en_title": "AI Clothes Changer",
@@ -16726,6 +16732,12 @@
     "en_title": "KI Bilder erstellen – Free German AI Image Generator",
     "zh_oneliner": "写一句提示词就能生成图片，7 个 AI 模型任选，最高支持 4K，还能在同一个编辑器里修自己的照片。",
     "zh_title": "KI Bilder erstellen：免费德语 AI 图片生成器"
+  },
+  "https://kidprompt.ai": {
+    "en_oneliner": "Kids describe a game in plain words and get a playable game in seconds, right in the browser",
+    "en_title": "KidPrompt Kids' Game Maker",
+    "zh_oneliner": "孩子用大白话描述想玩的游戏，几秒钟就能生成并直接在浏览器里玩，适合亲子一起做小游戏",
+    "zh_title": "KidPrompt 儿童游戏生成"
   },
   "https://kidsdrawingtolife.com": {
     "en_oneliner": "Turn your child's drawings into AI images and animations.",
