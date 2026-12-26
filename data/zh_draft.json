@@ -17849,6 +17849,12 @@
     "zh_oneliner": "PDF、简历、图片和短视频都在浏览器本地处理，不用把文件上传到服务器。",
     "zh_title": "LocalLeaf 浏览器本地工具箱"
   },
+  "https://localnpc-demo.dvnsh-work.workers.dev": {
+    "en_oneliner": "An 11M-parameter Transformer squeezed into 13MB and run locally in your browser via WASM, letting you interact with the NPC model right on the page.",
+    "en_title": "LocalNPC In-Browser Small Model Demo",
+    "zh_oneliner": "把 1100 万参数的 Transformer 模型压缩成 13MB 并用 WASM 在浏览器本地运行，可直接在页面上与 NPC 模型交互。",
+    "zh_title": "LocalNPC 浏览器内小模型演示"
+  },
   "https://localremove.com": {
     "en_oneliner": "Remove watermarks and backgrounds entirely in your browser — nothing is uploaded, so your images stay private.",
     "en_title": "LocalRemove",
@@ -31864,6 +31870,12 @@
     "en_title": "Chemical spills into drainage ditch at SpaceXAI in Southaven",
     "zh_oneliner": "SpaceXAI 位于南黑文的工厂发生化学品泄漏，流入了排水沟，当地新闻报道了这起事故。",
     "zh_title": "SpaceXAI 南黑文工厂化学品泄漏进排水沟"
+  },
+  "https://write.aroice.in": {
+    "en_oneliner": "A Markdown editor that runs right in your browser, with a focus mode that dims everything except the sentence you are on for immersive long-form writing.",
+    "en_title": "Graphite Focused Markdown Writing",
+    "zh_oneliner": "在浏览器里打开就能写的 Markdown 编辑器，专注模式会淡化除当前句子外的所有文字，长文写作更沉浸。",
+    "zh_title": "Graphite 专注 Markdown 写作"
   },
   "https://writermode.io/?ref=producthunt": {
     "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
