@@ -28193,6 +28193,12 @@
     "zh_oneliner": "一个新联盟想换种方式训练前沿基础模型：多家机构联合出资出力，而不是由一家巨头单打独斗。",
     "zh_title": "Tapestry 项目：用联盟模式训练前沿基础模型"
   },
+  "https://thebugdojo.com": {
+    "en_oneliner": "Debug buggy apps against real tests in your browser, starting with React",
+    "en_title": "BugDojo App Debugging Practice",
+    "zh_oneliner": "在浏览器里对着真实测试调试有 bug 的应用，先从 React 开始练手",
+    "zh_title": "BugDojo 应用调试练习"
+  },
   "https://thecalchq.com": {
     "en_oneliner": "40 offline-first, zero-login web calculators you can open and use right away for everyday and work numbers",
     "en_title": "TheCalcHQ Online Calculator Collection",
