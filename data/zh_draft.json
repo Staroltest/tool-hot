@@ -12269,6 +12269,12 @@
     "zh_oneliner": "裁布前先检查名字能不能绣进圣诞礼品签。",
     "zh_title": "Floss Fit 十字绣礼品签制作"
   },
+  "https://flow.google.com/?ref=producthunt": {
+    "en_oneliner": "Google's browser-based AI filmmaking tool for generating and editing video clips and scenes from text descriptions",
+    "en_title": "Google Flow AI Video Creation",
+    "zh_oneliner": "Google 的浏览器 AI 影视创作工具，用文字描述生成和编辑视频片段与场景",
+    "zh_title": "Google Flow AI 视频创作"
+  },
   "https://flowgraph.studio": {
     "en_oneliner": "A diagramming app for engineers, architects, and technical writers — write Mermaid with a live canvas, or draw diagrams straight from a GitHub, GitLab, or Bitbucket repository.",
     "en_title": "Flowgraph Studio",
@@ -30046,6 +30052,12 @@
     "en_title": "Fullweek",
     "zh_oneliner": "用 AI 客服接听家政维修行的电话、约单填档期，让档期一直是满的。",
     "zh_title": "Fullweek"
+  },
+  "https://usefulverse.com/tools/pdf-page-editor": {
+    "en_oneliner": "Upload a PDF in the browser to reorder, remove, or organize its pages, then export the updated file",
+    "en_title": "UsefulVerse PDF Page Editor",
+    "zh_oneliner": "在浏览器里上传 PDF 后调整页面顺序、删除或整理页面，再导出新文件",
+    "zh_title": "UsefulVerse PDF 页面编辑"
   },
   "https://useground.dev/?ref=producthunt": {
     "en_oneliner": "Related synthetic tables where every key and total holds.",
