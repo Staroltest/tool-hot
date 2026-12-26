@@ -4817,6 +4817,12 @@
     "zh_oneliner": "把大家用手指画出的字母取平均，生成一套不断演变的字体，可在线查看与试用",
     "zh_title": "Finger Font 手绘平均字体"
   },
+  "https://cleto.dev/bloodterm": {
+    "en_oneliner": "A browser terminal designed for touchscreens, ready to use right on the page",
+    "en_title": "BloodTerm Touchscreen Web Terminal",
+    "zh_oneliner": "为触屏设备设计的浏览器终端，可直接在网页里输入命令操作",
+    "zh_title": "BloodTerm 触屏网页终端"
+  },
   "https://clientish.co": {
     "en_oneliner": "An all-in-one client management workspace for agencies and freelancers — clients, projects, billing and support in one place with a client portal.",
     "en_title": "Clientish",
@@ -17296,6 +17302,12 @@
     "en_title": "Show HN: Learnmap, learn programming in a playful way",
     "zh_oneliner": "想学哪门语言、学到什么程度都由你定，Rust、Zig、Nim、Go、TypeScript 等 15 种以上语言都能按自己的路线学。",
     "zh_title": "Learnmap：按自己的路线学编程"
+  },
+  "https://learno.com": {
+    "en_oneliner": "Learn languages and other topics for free in the browser with interactive practice",
+    "en_title": "Learno Free Language Learning",
+    "zh_oneliner": "在浏览器里免费学习语言和其他主题，用互动练习巩固记忆",
+    "zh_title": "Learno 免费语言学习"
   },
   "https://learnsubs.dreamshrine.org": {
     "en_oneliner": "Watch videos with animated subtitles in the browser, where words flash as they are spoken in your first language so you can match sound to spelling.",
@@ -30928,6 +30940,12 @@
     "en_title": "VRAMGlass",
     "zh_oneliner": "对比显卡、估算本地跑大模型要多少显存，买卡或下载模型之前先算清楚能装下哪个。",
     "zh_title": "VRAMGlass：本地大模型显存估算器"
+  },
+  "https://vrroom.github.io/everysigncounts": {
+    "en_oneliner": "An interactive AI demo that recognises Indian Sign Language gestures in the browser",
+    "en_title": "Every Sign Counts Indian Sign Language Recognition",
+    "zh_oneliner": "用 AI 识别印度手语的互动演示，在网页里体验手势如何被理解",
+    "zh_title": "Every Sign Counts 印度手语识别"
   },
   "https://vsfcapitalstructuring.com/workflow-savings-calculator": {
     "en_oneliner": "Estimate how many staff hours a recurring task could free each year and what that time is worth.",
