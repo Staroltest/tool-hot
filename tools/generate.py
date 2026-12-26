@@ -9796,6 +9796,10 @@ BLOCKED_URLS = {
     # Xerras 简介自述为多人放置类浏览器游戏，纯游戏按游戏口径
     # 一律拦，只拦这一条链接
     "https://xerras.com",
+    # 2026-12-26 18:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Time Echo 为 3D 浏览器潜行解谜纯游戏，已进热点榜，按
+    # 游戏口径一律拦，只拦这一条链接
+    "https://arcadebop.com/game/time-echo",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -10622,6 +10626,12 @@ def title_gate(*titles):
         # （2026-12-26 16:07 CST 轮：Xerras 已进热点榜；离线验过
         # 全库标题/简介命中 14 条，均为纯游戏，0 误伤）
         if re.search(r"\bbrowser\s+game\b", low):
+            return False, "game_title"
+        # “browser stealth”（如“3D browser stealth puzzle”）：
+        # 浏览器潜行类纯游戏，按游戏口径一律拦
+        # （2026-12-26 18:07 CST 轮：Time Echo 已进热点榜；
+        # 离线验过全库标题/简介命中 2 条，均为纯游戏，0 误伤）
+        if re.search(r"\bbrowser\s+stealth\b", low):
             return False, "game_title"
         # “chase game”（如“Chase game on the live subways”）：
         # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
