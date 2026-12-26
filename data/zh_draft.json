@@ -21029,6 +21029,12 @@
     "zh_oneliner": "接上你的 YouTube 频道，每次发片 48 小时后对照你自己的平均数据复盘点击与留存，再按爆款的路子拟好下期标题、封面和拍摄提纲。",
     "zh_title": "Onset：YouTube 创作者的复盘助手"
   },
+  "https://onurgumus.github.io/DotNetProve/leetcode/index.html": {
+    "en_oneliner": "Browse formal verification of 75 LeetCode problems in C# and F# in your browser, with search and filters",
+    "en_title": "DotNetProve LeetCode Formal Verification",
+    "zh_oneliner": "在浏览器里浏览 75 道 LeetCode 题目的 C# 与 F# 形式化验证，带搜索与筛选",
+    "zh_title": "DotNetProve LeetCode 形式化验证"
+  },
   "https://onurgumus.github.io/FCQRS/concepts/workflows.html": {
     "en_oneliner": "A .NET workflow library for durable code that resumes where it stopped, for long-running workflows that need to survive interruptions.",
     "en_title": "FCQRS.Workflows for .NET: durable code that resumes where it stopped",
@@ -21208,6 +21214,12 @@
     "en_title": "Orbit AI Course Tutor",
     "zh_oneliner": "讲解课程难点并记住你的学习方式，把课表、截止日和阅读放一处",
     "zh_title": "Orbit AI 课程辅导助手"
+  },
+  "https://orbital-eyes-rho.vercel.app": {
+    "en_oneliner": "Predict when satellites pass overhead, with sky views and a terminal mode, right in your browser",
+    "en_title": "Orbital Eyes Satellite Pass Predictor",
+    "zh_oneliner": "预测卫星何时从头顶过境，带天空视图与终端模式，在浏览器里直接查",
+    "zh_title": "Orbital Eyes 卫星过境预测"
   },
   "https://orbital-neighborhoods.spandan7724.workers.dev": {
     "en_oneliner": "Watch satellites and space stations passing overhead in real time, with pass times and orbital history for the objects above you.",
