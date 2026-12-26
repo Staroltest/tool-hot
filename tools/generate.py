@@ -4808,6 +4808,16 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-26 22:37 CST 轮人工补封 3 条（精确链接）：Last Page
+    # 为笔记本场景火柴人纯游戏，Otomo 为合作演奏纯游戏（非音乐
+    # 制作工具），Is it Skynet yet 为 AI 意识互动挑战页，均无工具
+    # 功能，按游戏/语义口径拦；ionstage.org 不整域封
+    "https://last-page-game.vercel.app",
+    "https://last-page-game.vercel.app/",
+    "https://www.ionstage.org/otomo",
+    "https://www.ionstage.org/otomo/",
+    "https://is-it-skynet-yet.pages.dev",
+    "https://is-it-skynet-yet.pages.dev/",
     # 2026-12-26 21:37 CST 轮人工补封 2 条（精确链接）：Centre
     # Stage 为浏览器 3D 摄像头网球纯游戏，Hammer Time 为砸
     # 玻璃器皿解压纯游戏/玩具，均无工具功能，按游戏口径拦；
