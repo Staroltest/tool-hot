@@ -21137,6 +21137,12 @@
     "zh_oneliner": "面向阿根廷小型零售商的在线收银加库存管理，卖货、查库存都在浏览器里完成。",
     "zh_title": "oPOS：给阿根廷小零售店的收银与库存系统"
   },
+  "https://opportunity-hunter-main.vercel.app/tools/invoice-reconciliation": {
+    "en_oneliner": "Match bank deposits to unpaid invoices pair by pair in the browser, without manual cross-checking",
+    "en_title": "Invoice Reconciliation Matcher",
+    "zh_oneliner": "在浏览器里把银行到账记录与未付发票逐笔配对，省去手工对账的来回核对",
+    "zh_title": "发票对账匹配"
+  },
   "https://opshopsnearme.com": {
     "en_oneliner": "See which Australian op shops are open today.",
     "en_title": "Op Shops Near Me",

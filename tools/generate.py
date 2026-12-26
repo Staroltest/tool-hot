@@ -174,6 +174,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-26 19:37 CST 轮新到 pass 3 条人工审补封 2 域：
+    # MAN UP 为纯躲避游戏（标题自述 dodge game）；Gigbot
+    # 为 AI 智能体经 MCP 发任务/竞标的任务市场平台，
+    # 无浏览器即开即用工具界面，均非工具
+    "manup20.men",
+    "gigbot.work",
     # 2026-12-26 17:07 CST 轮新到 pass 1 条人工审补封 1 域：
     # OpenCognition 为共享 token/算力解开放问题的智能体
     # 问题看板平台（agent/problem 信号占主导，无输入/表单/
