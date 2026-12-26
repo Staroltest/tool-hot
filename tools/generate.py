@@ -15096,7 +15096,10 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
         {"@context": "https://schema.org", "@type": "BreadcrumbList",
          "itemListElement": [
              {"@type": "ListItem", "position": 1, "name": _L(lang, "首页", "Home"),
-              "item": site_url + "/"},
+              # 英文详情页面包屑首页须指 /en/（2026-12-26 流量改进）：
+              # 此前恒指中文根，Bing 收的全是英文详情页，等于把英文枢纽
+              # 的内链信号送回中文首页。
+              "item": site_url + ("/en/" if lang == "en" else "/")},
              {"@type": "ListItem", "position": 2, "name": mid_name,
               "item": site_url + mid_href},
              {"@type": "ListItem", "position": 3, "name": title,
@@ -15144,11 +15147,13 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
             + f'<h1 class="item-h1">{esc(title)}</h1>'
             + orig_html
             + f'<div class="well item-guide"><span class="kicker">{_L(lang, "导读", "Summary")}</span>'
-            + (f'<p>{esc(guide_text)}</p>' if guide_text else f'<p>{_L(lang, "这条动态暂无简介，点“打开原文”查看。", "No summary for this item yet — open the original to read it.")}</p>')
+            + (f'<p>{esc(guide_text)}</p>' if guide_text else f'<p>{_L(lang, "这个工具暂无简介，点“打开工具”直接用。", "No summary for this tool yet — open the tool to use it.")}</p>')
             + '</div>'
             + reason_html
             + f'<div class="item-actions">'
-            f'<a class="item-open-btn" href="{esc(it["link"])}" target="_blank" rel="noopener">{_L(lang, "打开原文 ↗", "Open original ↗")}</a>'
+            # 按钮文案（2026-12-26 流量改进）：本站只收能直接用的工具，
+            # “打开原文”是新闻站说法，改为“打开工具”与定位一致。
+            f'<a class="item-open-btn" href="{esc(it["link"])}" target="_blank" rel="noopener">{_L(lang, "打开工具 ↗", "Open tool ↗")}</a>'
             f'<button type="button" class="item-ghost-btn" id="itemStarBtn" data-id="{esc(it["id"])}" '
             f'data-title="{esc(title)}" data-link="{esc(it["link"])}" data-source="{esc(it["source"])}">'
             f'{icon("bookmark", 16)}<span>{_L(lang, "收藏", "Save")}</span></button>'
