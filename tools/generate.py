@@ -9787,6 +9787,10 @@ BLOCKED_URLS = {
     # 域名）：Minesweeper on a Torus 为环面扫雷纯游戏，按游戏
     # 口径一律拦，只拦这一条链接
     "https://pj-corridor.net/side-six/torus-minesweeper.html",
+    # 2026-12-26 16:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Xerras 简介自述为多人放置类浏览器游戏，纯游戏按游戏口径
+    # 一律拦，只拦这一条链接
+    "https://xerras.com",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -10608,6 +10612,11 @@ def title_gate(*titles):
         # 已进热点榜；离线验过全库标题/简介命中 2 条——本条与
         # App Store 扫雷应用，均为纯游戏，0 误伤）
         if re.search(r"\bminesweeper\b", low):
+            return False, "game_title"
+        # “browser game”：浏览器纯游戏自述，按游戏口径一律拦
+        # （2026-12-26 16:07 CST 轮：Xerras 已进热点榜；离线验过
+        # 全库标题/简介命中 14 条，均为纯游戏，0 误伤）
+        if re.search(r"\bbrowser\s+game\b", low):
             return False, "game_title"
         # “chase game”（如“Chase game on the live subways”）：
         # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
