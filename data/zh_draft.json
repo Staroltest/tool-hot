@@ -26195,6 +26195,12 @@
     "zh_oneliner": "给 AI 智能体配上自己的电脑、账号和预算，你只管用一句话交代任务，剩下的搭建、干活和验收都由它来。",
     "zh_title": "Solid"
   },
+  "https://solidcraft.io/?ref=producthunt": {
+    "en_oneliner": "Sketch and model with editable dimensions right on the web, handy for parts and 3D-printable designs without installing anything",
+    "en_title": "SolidCraft: open-source parametric 3D CAD in the browser",
+    "zh_oneliner": "不用安装就能在网页里草图建模、改尺寸参数，适合做可编辑的零件与 3D 打印模型",
+    "zh_title": "SolidCraft：浏览器里用的开源参数化 3D CAD"
+  },
   "https://sollecitofacile.uppercrust32.chatgpt.site": {
     "en_oneliner": "Draft Italian supplier follow-ups from overdue purchase orders",
     "en_title": "SollecitoFacile",
@@ -26938,6 +26944,12 @@
     "en_title": "Stingy",
     "zh_oneliner": "对比南非各家商店的价格，买东西之前先看看哪家更便宜。",
     "zh_title": "Stingy：南非跨店比价"
+  },
+  "https://stitch.google.com/?ref=producthunt": {
+    "en_oneliner": "Describe an idea in the browser to generate interface drafts and turn product concepts into discussable UI prototypes",
+    "en_title": "Google Stitch Skills: AI-generated interface designs",
+    "zh_oneliner": "在浏览器里描述想法即可生成界面稿，适合快速把产品构思变成可讨论的 UI 原型",
+    "zh_title": "Google Stitch Skills：用 AI 生成界面设计"
   },
   "https://stitch.google.com/loop/?ref=producthunt": {
     "en_oneliner": "Google's AI agent that ships fixes and watches the metric — it finds issues, fixes them, and keeps an eye on the results.",
