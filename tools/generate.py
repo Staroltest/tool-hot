@@ -4802,6 +4802,26 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-26 18:37 CST 轮人工补封 8 条（精确链接）：设计工作室
+    # 作品集/下载套件、互动故事游玩、游戏目录、职位目录、UI 画廊
+    # 下载源码、AI 辅导服务目录，以及无可用工具输入的沙龙/车队
+    # SaaS 定价落地页，均非点开即用的工具
+    "https://laura-design-ferro.framer.website",
+    "https://laura-design-ferro.framer.website/",
+    "https://spicastories.com", "https://spicastories.com/",
+    "https://webgameradar.com", "https://webgameradar.com/",
+    "https://roleglass.com", "https://roleglass.com/",
+    "https://appdiscount.ru/en/ui", "https://appdiscount.ru/en/ui/",
+    "https://aiexpert.fun", "https://aiexpert.fun/",
+    "https://chairbeat.com", "https://chairbeat.com/",
+    "https://fleetin.ai", "https://fleetin.ai/",
+    # 同轮第二次生成新到再补封 4 条：人机交互博客、找隐藏角色的
+    # 圣诞小镇纯游戏、BodytypeMBTI 测评、Yaadify 摄影服务页
+    "https://trimroder.net/sv", "https://trimroder.net/sv/",
+    "https://christmas.artconnects.club",
+    "https://christmas.artconnects.club/",
+    "https://sscalestudio.com/en", "https://sscalestudio.com/en/",
+    "https://www.yaadify.com/plan", "https://www.yaadify.com/plan/",
     # 2026-12-26 08:37 CST 轮人工补封 1 条（精确链接）：
     # Dex Defense 为像素塔防纯游戏（兼 Android 版），非工具，
     # 按游戏口径一律拦；gamercity.io 不整域封
