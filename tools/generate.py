@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-26 17:07 CST 轮新到 pass 1 条人工审补封 1 域：
+    # OpenCognition 为共享 token/算力解开放问题的智能体
+    # 问题看板平台（agent/problem 信号占主导，无输入/表单/
+    # 提交等浏览器即开即用工具界面），非工具
+    "opencognition.dev",
     # 2026-12-26 07:37 CST 轮新到 pass 2 条人工审补封 2 域：
     # Xrpc.sh 为多链 RPC/MCP 纯 API 平台（endpoint/api key/
     # 按调用付费信号占主导）；RickshawBench 为 AI 3D 模型
