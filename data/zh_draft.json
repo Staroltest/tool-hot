@@ -15251,6 +15251,12 @@
     "zh_oneliner": "在交互式世界地图上查看各地人们如何评价自己 2026 年的生活",
     "zh_title": "Humanity Wrapped 2026 全球生活评分地图"
   },
+  "https://humantimelineproject.pages.dev": {
+    "en_oneliner": "Explore the lifespans of peoples and civilizations on a map and timeline to see who shared the same era.",
+    "en_title": "Human Timeline Map: See Which Peoples Lived at the Same Time",
+    "zh_oneliner": "在地图与时间线上探索不同族群和文明的存续年代，直观看到谁曾与谁同处一个时代。",
+    "zh_title": "人类时间线地图：看哪些族群曾同时存在"
+  },
   "https://hunted.space/?ref=producthunt": {
     "en_oneliner": "A command center for your Product Hunt launch with early stats, insights and dashboards",
     "en_title": "Hunted Space 3: Product Hunt Dashboard",
@@ -30232,6 +30238,12 @@
     "en_title": "vibeaha",
     "zh_oneliner": "一个点子进，多个 AI 模型出：图片与视频一站式 AI 生成。",
     "zh_title": "vibeaha：多模型 AI 图片视频生成器"
+  },
+  "https://vibecheckai.com.au": {
+    "en_oneliner": "Checks web apps built quickly with AI from an outside perspective, surfacing issues that are easy to miss before launch.",
+    "en_title": "VibeCheck – External Health Check for Vibe-Coded Web Apps",
+    "zh_oneliner": "从外部视角检查 AI 快速搭建的网页应用，帮你发现上线前容易忽略的问题。",
+    "zh_title": "VibeCheck：给 vibe coding 做出的网页应用做外部健康检查"
   },
   "https://vibekids.io": {
     "en_oneliner": "Kids skip the syntax, start from a ready-made template, and describe each change in plain words while the AI builds it into a playable 2D or 3D browser game and explains the code behind it.",

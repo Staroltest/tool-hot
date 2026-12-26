@@ -4797,6 +4797,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-26 08:37 CST 轮人工补封 1 条（精确链接）：
+    # Dex Defense 为像素塔防纯游戏（兼 Android 版），非工具，
+    # 按游戏口径一律拦；gamercity.io 不整域封
+    "https://gamercity.io/juegos/dex-defense",
+    "https://gamercity.io/juegos/dex-defense/",
     # 2026-12-26 06:07 CST 轮人工补封 2 条（精确链接）：
     # Oye, Forever 为无限 oye 娱乐生成页（与同作者 scat.greg
     # 同类），Snow Simulator 为纯视觉落雪模拟玩具，均无工具功能
@@ -10587,6 +10592,12 @@ def title_gate(*titles):
         # 纯游戏，按游戏口径一律拦（2026-12-23 23:07 CST 轮：
         # 27 LEFT 已进热点榜；离线验过全库 9109 条，只命中本条，0 误伤）
         if re.search(r"\blanding\s+game\b", low):
+            return False, "game_title"
+        # “tower defense”：塔防类纯游戏，按游戏口径一律拦
+        # （2026-12-26 08:37 CST 轮：Dex Defense 已进热点榜；
+        # 离线验过全库 8835 条，标题/简介命中 2 条——Dex Defense
+        # 与 Torii Defense，均为纯塔防游戏，0 误伤）
+        if re.search(r"\btower\s+defense\b", low):
             return False, "game_title"
         # “chase game”（如“Chase game on the live subways”）：
         # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
