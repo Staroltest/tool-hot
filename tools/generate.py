@@ -9783,6 +9783,10 @@ BLOCKED_URLS = {
     # 按游戏口径一律拦，只拦这两条链接
     "https://yksanjo.github.io/blender-bevy-playground",
     "https://anikalplabs.vercel.app/tangle",
+    # 2026-12-26 15:07 CST 轮新到人工审补封 1 条（精确链接，不封
+    # 域名）：Minesweeper on a Torus 为环面扫雷纯游戏，按游戏
+    # 口径一律拦，只拦这一条链接
+    "https://pj-corridor.net/side-six/torus-minesweeper.html",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -10598,6 +10602,12 @@ def title_gate(*titles):
         # 离线验过全库 8835 条，标题/简介命中 2 条——Dex Defense
         # 与 Torii Defense，均为纯塔防游戏，0 误伤）
         if re.search(r"\btower\s+defense\b", low):
+            return False, "game_title"
+        # “minesweeper”：扫雷类纯游戏，按游戏口径一律拦
+        # （2026-12-26 15:07 CST 轮：Minesweeper on a Torus
+        # 已进热点榜；离线验过全库标题/简介命中 2 条——本条与
+        # App Store 扫雷应用，均为纯游戏，0 误伤）
+        if re.search(r"\bminesweeper\b", low):
             return False, "game_title"
         # “chase game”（如“Chase game on the live subways”）：
         # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
