@@ -21875,6 +21875,12 @@
     "zh_oneliner": "给坚持真人创作的小说作者的在线练习工具，用规律的重复训练打磨虚构写作手感。",
     "zh_title": "PenMightier：小说写作刻意练习"
   },
+  "https://pennywisehq.com/tryout": {
+    "en_oneliner": "Merge multiple bank statements and ask questions to see where your money went",
+    "en_title": "Pennywise Bank Statement Q&A",
+    "zh_oneliner": "合并多份银行流水后直接提问，快速看清钱都花在了哪里",
+    "zh_title": "Pennywise 银行流水问答"
+  },
   "https://pentestlynx.com": {
     "en_oneliner": "AI-powered penetration testing that attacks your web apps and APIs like a human tester, proving every finding with replayed exploits and fix guidance.",
     "en_title": "PentestLynx",

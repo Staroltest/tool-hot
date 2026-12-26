@@ -4825,6 +4825,11 @@ BLOCKED_URLS = {
     "https://centercourt.darzini.com",
     "https://centercourt.darzini.com/",
     "https://muv.io/hammer", "https://muv.io/hammer/",
+    # 2026-12-27 04:07 CST 轮人工补封 1 条（精确链接）：2006 年
+    # 手机购物时光机为怀旧互动体验/模拟游玩，无工具功能，按游戏
+    # 口径拦；labs.jessylin.com 不整域封
+    "https://labs.jessylin.com/iphone",
+    "https://labs.jessylin.com/iphone/",
     # 2026-12-26 18:37 CST 轮人工补封 8 条（精确链接）：设计工作室
     # 作品集/下载套件、互动故事游玩、游戏目录、职位目录、UI 画廊
     # 下载源码、AI 辅导服务目录，以及无可用工具输入的沙龙/车队
