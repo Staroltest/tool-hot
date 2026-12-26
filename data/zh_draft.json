@@ -30155,6 +30155,12 @@
     "zh_oneliner": "直接改海报、产品图和截图里的文字，字体排版和背景都尽量保持原样，不用源文件也不用 Photoshop。",
     "zh_title": "Vemlora：改图片里的文字，版式原样保留"
   },
+  "https://vemlora.io/en": {
+    "en_oneliner": "Open multiple temporary inboxes in the browser for verification codes and confirmation mail, with QR codes to jump back to each mailbox",
+    "en_title": "Vemlora: Temporary email with multiple inboxes and QR code access",
+    "zh_oneliner": "在浏览器里开多个临时收件箱收验证码和确认邮件，还能用二维码快速回到对应邮箱",
+    "zh_title": "Vemlora：带多收件箱与二维码访问的临时邮箱"
+  },
   "https://venturebeat.com/infrastructure/perplexity-partners-with-nvidia-to-launch-portable-computer-a-fully-local-ai-agent-with-zero-token-costs": {
     "en_oneliner": "Perplexity and Nvidia have teamed up on a portable computer running a fully local AI agent, with zero token costs.",
     "en_title": "Perplexity partners with Nvidia to launch Portable Computer",
@@ -35842,6 +35848,12 @@
     "en_title": "PubRescue Publisher to PDF Converter",
     "zh_oneliner": "用 WASM 在浏览器里把 Publisher .pub 文件转成 PDF，文件不用上传服务器。",
     "zh_title": "PubRescue Publisher 转 PDF"
+  },
+  "https://yearflix.vercel.app": {
+    "en_oneliner": "Sum up your year in 12 words and get a film recommendation matched to its mood",
+    "en_title": "Describe your year in 12 words, get a matching movie",
+    "zh_oneliner": "写下 12 个词概括你的这一年，工具会据此挑一部气质相合的电影推荐给你",
+    "zh_title": "用 12 个词描述这一年，配一部对应的电影"
   },
   "https://yearoftravel.com/?ref=producthunt": {
     "en_oneliner": "Draw a year of flights, trains, drives and ferries on a globe, play it back, and share it as a poster or video, with no account needed.",
