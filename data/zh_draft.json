@@ -23159,6 +23159,12 @@
     "zh_oneliner": "用一句话描述想要的 Roblox 游戏，AI 直接在浏览器里把它搭出来。",
     "zh_title": "PromptBlox"
   },
+  "https://promptdatabased.com/prompt-finder": {
+    "en_oneliner": "Search prompts by meaning locally in your browser with a 4 MB embedding model, no query sent to a server",
+    "en_title": "Prompt Finder: In-Browser Prompt Search",
+    "zh_oneliner": "在浏览器本地用 4 MB 嵌入模型按语义搜索提示词，查询不用发到服务器",
+    "zh_title": "Prompt Finder 浏览器本地提示词搜索"
+  },
   "https://proof.runmucom.com": {
     "en_oneliner": "A small checker that scans conversion event exports for duplicate records before you trust the numbers.",
     "en_title": "EventProof: Check Conversion Exports for Duplicates",

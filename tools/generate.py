@@ -9859,6 +9859,12 @@ BLOCKED_URLS = {
     # 这两条链接
     "https://nycoverworld.volkopat.me",
     "https://mapgrab.app",
+    # 2026-12-27 07:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Hill Raisers 为开放世界越野摩托纯游戏、Snoqualmie Pass
+    # Simulator 2027 为驾驶模拟纯游戏，均已进热点榜，按游戏
+    # 口径一律拦，只拦这两条链接
+    "https://hillraisers.milespember.com",
+    "https://thinkeng.netlify.app/games/countersteer",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -10691,6 +10697,11 @@ def title_gate(*titles):
         # （2026-12-26 18:07 CST 轮：Time Echo 已进热点榜；
         # 离线验过全库标题/简介命中 2 条，均为纯游戏，0 误伤）
         if re.search(r"\bbrowser\s+stealth\b", low):
+            return False, "game_title"
+        # “dirt bike game”：越野摩托类纯游戏，按游戏口径一律拦
+        # （2026-12-27 07:37 CST 轮：Hill Raisers 已进热点榜；
+        # 离线验过全库标题/简介只命中本条，0 误伤）
+        if re.search(r"\bdirt\s+bike\s+game\b", low):
             return False, "game_title"
         # “chase game”（如“Chase game on the live subways”）：
         # 追逐类纯游戏，按游戏口径一律拦（2026-12-24 00:07
