@@ -4817,6 +4817,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-27 12:37 CST 轮人工补封 2 条（精确链接）：UnitySvc
+    # 为小额服务集市、LabStock 为二手实验室设备集市，均只有浏览/
+    # 搜索/筛选与交易，没有点开能直接用的工具功能，按 marketplace
+    # 目录口径拦（与 trillionagent.com、perit.ai 同类）
+    "https://unitysvc.com",
+    "https://unitysvc.com/",
+    "https://www.labstock.shop",
+    "https://www.labstock.shop/",
     # 2026-12-27 07:07 CST 轮人工补封 1 条（精确链接）：PolymerVCS
     # 为面向游戏开发的版本控制软件，站点为下载/文档落地页、无
     # 浏览器内可用工具，按下载安装口径拦

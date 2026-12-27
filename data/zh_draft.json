@@ -4589,6 +4589,12 @@
     "zh_oneliner": "英文版中国传统黄历，每天宜忌按古籍规则算出并注明出处，还附农历、节气与吉时。",
     "zh_title": "ChineseHuangli：现代版中国传统黄历"
   },
+  "https://chipsimulator.vercel.app": {
+    "en_oneliner": "Open up the inside of a chip in your browser and interactively see how its components connect and work",
+    "en_title": "Inside 1900 Chips",
+    "zh_oneliner": "在浏览器里打开芯片内部结构，交互式查看元件如何连接与工作",
+    "zh_title": "Inside 1900 Chips 芯片内部探索"
+  },
   "https://chordwave.ichinaski.com": {
     "en_oneliner": "Separate song stems and detect chords in your browser with WebGPU, no software to install.",
     "en_title": "ChordWave Stem Separation and Chord Detection",
@@ -24820,6 +24826,12 @@
     "en_title": "Safe to Launch",
     "zh_oneliner": "AI 构建应用上线前的安全检查",
     "zh_title": "Safe to Launch 上线安全检查"
+  },
+  "https://sagasu.ai/demo": {
+    "en_oneliner": "Ask your own questions to predict what a site visitor will do next",
+    "en_title": "Sagasu Visitor Behavior Demo",
+    "zh_oneliner": "输入你想问的问题，预测网站访客下一步会做什么",
+    "zh_title": "Sagasu 访客行为预测演示"
   },
   "https://sahatamam.kerembsbg.chatgpt.site/oncesi-sonrasi-raporu": {
     "en_oneliner": "Combine before and after photos into a one-page A4 report, with a Turkish interface",
