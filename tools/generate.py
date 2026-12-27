@@ -4871,6 +4871,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 00:37 CST 轮人工补封 2 条（精确链接）：The
+    # Colophon 为网页设计/字体/工具的精选收藏目录（entry 条目页），
+    # GameHunt 为 AI 做的浏览器游戏集合，均无点开能直接用的工具
+    # 功能，按目录/纯游戏口径拦
+    "https://thecolophon.com",
+    "https://thecolophon.com/",
+    "https://gamehunt.lol",
+    "https://gamehunt.lol/",
     # 2026-12-27 23:37 CST 轮人工补封 1 条（精确链接）：
     # Enterprise-D 为 3D 漫游体验页，无工具功能；只拦该链接，
     # 不封父域

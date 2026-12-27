@@ -1889,6 +1889,12 @@
     "zh_oneliner": "把你教给 AI 的技能发布出来，别人下次聊天就能直接用，还能看到被用了多少次。",
     "zh_title": "SkillSync：把 AI 技能发布出来给别人用"
   },
+  "https://app.soniqo.audio/?operation=analyze_harmony&lang=en": {
+    "en_oneliner": "Adjust audio tempo and pitch independently in the browser and export the result as a WAV file",
+    "en_title": "Soniqo Tempo and Pitch Editor",
+    "zh_oneliner": "在浏览器里独立调整音频的速度与音高，处理完直接导出 WAV 文件",
+    "zh_title": "Soniqo 音频变速变调"
+  },
   "https://app.taxonomap.com": {
     "en_oneliner": "Explore species records from around the world on an interactive map — click any region to see its biodiversity data.",
     "en_title": "Taxonomap: An interactive map of biodiversity data from around the world",
@@ -22865,6 +22871,12 @@
     "zh_oneliner": "把 Wikipedia 文章做成可视化书架来逛，换个方式发现平时搜不到的有趣条目。",
     "zh_title": "The Library：可视化逛 Wikipedia 的小工具"
   },
+  "https://playground.thrice.me/mbe": {
+    "en_oneliner": "Explore in interactive 3D how molecular beam epitaxy grows materials with atomic precision",
+    "en_title": "MBE 3D Explorer",
+    "zh_oneliner": "用 3D 交互方式探索分子束外延如何以原子精度生长材料",
+    "zh_title": "MBE 3D 原子级制造探索器"
+  },
   "https://playrisca.com/en": {
     "en_oneliner": "Draw a single straight cut to split a shape into the exact target percentages — a steady-hand puzzle game where precision scores.",
     "en_title": "Risca: draw one line to split two shapes into target percentages",
@@ -29446,6 +29458,12 @@
     "en_title": "Show HN: ToolTrace – an email verifier that shows its SMTP evidence",
     "zh_oneliner": "验证邮箱地址是否真实可达，每个结论都附上 SMTP 握手证据和送达评分，批量验 5 万条也能自动去重。",
     "zh_title": "ToolTrace：看得见 SMTP 证据的邮箱验证器"
+  },
+  "https://tooltri.com": {
+    "en_oneliner": "A free collection of online calculators, PDF and developer tools that run right in the browser",
+    "en_title": "Tooltri Online Toolbox",
+    "zh_oneliner": "免费在线计算器、PDF 与开发者工具合集，打开网页就能直接用",
+    "zh_title": "Tooltri 在线工具箱"
   },
   "https://toolwavee.com": {
     "en_oneliner": "A free collection of online tools for SEO, editing and everyday tasks — fast and ready to use.",
