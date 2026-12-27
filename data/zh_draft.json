@@ -17849,6 +17849,12 @@
     "zh_oneliner": "PDF、简历、图片和短视频都在浏览器本地处理，不用把文件上传到服务器。",
     "zh_title": "LocalLeaf 浏览器本地工具箱"
   },
+  "https://localmetaclean.com/remove-metadata-from-video": {
+    "en_oneliner": "Strip metadata from MP4/MOV videos right in browser memory with no upload, handy for clearing capture details before sharing",
+    "en_title": "LocalMetaClean Video Metadata Remover",
+    "zh_oneliner": "在浏览器内存里直接剥掉 MP4/MOV 视频的元数据，不上传文件，适合分享前清理拍摄信息",
+    "zh_title": "LocalMetaClean 视频元数据清除"
+  },
   "https://localnpc-demo.dvnsh-work.workers.dev": {
     "en_oneliner": "An 11M-parameter Transformer squeezed into 13MB and run locally in your browser via WASM, letting you interact with the NPC model right on the page.",
     "en_title": "LocalNPC In-Browser Small Model Demo",
