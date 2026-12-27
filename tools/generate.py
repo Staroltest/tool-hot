@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 08:37 CST 轮新到 pass 1 条人工审补封 1 域：
+    # StartScreen 为分享 vibe coded 游戏的游戏分享/目录
+    # 平台，纯游戏内容，非浏览器即开即用工具
+    "startscreen.gg",
     # 2026-12-26 19:37 CST 轮新到 pass 3 条人工审补封 2 域：
     # MAN UP 为纯躲避游戏（标题自述 dodge game）；Gigbot
     # 为 AI 智能体经 MCP 发任务/竞标的任务市场平台，
