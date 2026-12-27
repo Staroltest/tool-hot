@@ -28073,6 +28073,12 @@
     "zh_oneliner": "在浏览器里查看真实 IBM 量子芯片跑出的实验数据，还能用交互模型模拟理想无噪声芯片，对照看看真实量子计算长什么样。",
     "zh_title": "Quantum Lab：真实量子芯片实验互动站"
   },
+  "https://synth.noribench.com": {
+    "en_oneliner": "124 Web Audio synths and drum machines you can play and tweak right in the browser",
+    "en_title": "NoriSynth Browser Synths and Drum Machines",
+    "zh_oneliner": "124 台用 Web Audio 做的合成器和鼓机，点开就能在浏览器里弹奏和调音色",
+    "zh_title": "NoriSynth 浏览器合成器与鼓机合集"
+  },
   "https://synthcamp.net/mastering": {
     "en_oneliner": "Master your audio for free right in the browser — files never leave your machine, and you export the finished track when done.",
     "en_title": "SynthCamp Mastering: Free Mastering in the Browser",
