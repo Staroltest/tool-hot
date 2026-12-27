@@ -4871,6 +4871,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 03:07 CST 轮人工补封 1 条（精确链接）：
+    # 2026 AI Wrapped 为 AI 年度事件交互日历内容页，无点开能
+    # 直接用的工具功能，按内容页口径拦；只拦该链接不封父域
+    "https://wrapped2026.artfish.ai",
+    "https://wrapped2026.artfish.ai/",
     # 2026-12-28 01:53 CST 主聊补轮人工补封 3 条（精确链接）：
     # escape.tenetsecurity.ai 为沙箱 CTF 挑战游戏，prance.party
     # 为 3D 时装秀娱乐页，cons-cat-apply.com 为 ECL 编程语言

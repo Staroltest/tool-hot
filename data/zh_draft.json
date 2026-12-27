@@ -27107,6 +27107,12 @@
     "zh_oneliner": "连上你的网站，它会告诉你该写什么、该修什么，草稿写好等你点头再发布，7 天免费试用，不用绑卡。",
     "zh_title": "SpicaSEO：网站 SEO 自动驾驶"
   },
+  "https://spillpoint.io": {
+    "en_oneliner": "Open-source startup exit waterfall modeling in the browser, simulating how proceeds split across parties under different exit scenarios",
+    "en_title": "Spillpoint Startup Exit Waterfall Modeling",
+    "zh_oneliner": "开源的创业公司退出收益瀑布建模工具，在浏览器里测算不同退出情形下各方分配",
+    "zh_title": "Spillpoint 创业退出瀑布建模"
+  },
   "https://spinbuild.ai": {
     "en_oneliner": "The AI app builder for real, full-stack products — describe it and get a working app.",
     "en_title": "SpinBuild: AI app builder",
