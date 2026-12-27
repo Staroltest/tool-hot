@@ -4703,6 +4703,12 @@
     "zh_oneliner": "一款浏览器扩展阅读器，能在本地打开 ePub、Kindle、FB2、PDF 和漫画，不把你的书传上云。",
     "zh_title": "E-Reader：私密的浏览器内阅读器，支持 ePub、Kindle、FB2、PDF 与漫画"
   },
+  "https://ciab-seven.vercel.app": {
+    "en_oneliner": "A chord synthesizer you play right in the browser, handy for ear training and improvised accompaniment",
+    "en_title": "Browser Chord Synthesizer",
+    "zh_oneliner": "在浏览器里直接弹奏和弦的合成器，打开就能试听不同和弦音色，适合练耳和即兴伴奏",
+    "zh_title": "浏览器和弦合成器"
+  },
   "https://circuitmill.com/en": {
     "en_oneliner": "Design PCB milling toolpaths right in the browser — turn board layouts into machining instructions without installing CAM software.",
     "en_title": "CircuitMill – Web-Based Tool for PCB Milling",
@@ -5638,6 +5644,12 @@
     "en_title": "CrewAndCost Job Costing",
     "zh_oneliner": "给小承包商的项目成本工具：定预算、记支出、拍收据，剩余金额一目了然。",
     "zh_title": "CrewAndCost 工程成本记账"
+  },
+  "https://crewchief.cc/tools/warranty-extensions": {
+    "en_oneliner": "Look up automaker warranty extensions buried in NHTSA filings to check whether your car is still covered",
+    "en_title": "Automaker Warranty Extension Lookup",
+    "zh_oneliner": "查询藏在 NHTSA 备案里的车企保修延期项目，帮车主确认自己的车是否还在延保覆盖范围内",
+    "zh_title": "汽车保修延期查询"
   },
   "https://cribbinsb.github.io/nanocodec": {
     "en_oneliner": "Encode and decode video locally with WebAssembly and compare quality and bitrate against mainstream codecs side by side, without files leaving your browser.",
