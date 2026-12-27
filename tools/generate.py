@@ -203,6 +203,10 @@ BLOCKED_DOMAINS = {
     # app_store/download 信号占主导，无 web app/登录入口），
     # 非点开就能用的工具网站
     "yprompt.app",
+    # 2026-12-27 18:07 CST 轮新到 pass 2 条人工审补封 1 域：
+    # WorknProof 为初创公司目录浏览/筛选站（search/filter/
+    # browse 信号占主导），是目录页而非点开能直接用的工具
+    "worknproof.online",
     # 2026-12-27 08:37 CST 轮新到 pass 1 条人工审补封 1 域：
     # StartScreen 为分享 vibe coded 游戏的游戏分享/目录
     # 平台，纯游戏内容，非浏览器即开即用工具
