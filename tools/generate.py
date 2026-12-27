@@ -174,6 +174,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 16:07 CST 轮新到 pass 7 条人工全审补封 3 域：
+    # sloppy.news 为 HN 文章镜像加投票（新闻内容）、Tower of HN
+    # 为漫游听评论的体验页、whatthefuck.in 为每日图表内容站，
+    # 均无点开能直接用的工具功能
+    "sloppy.news",
+    "towerofhn.taptappers.club",
+    "whatthefuck.in",
     # 2026-12-27 14:07 CST 轮 Ignlab 批量积压释放 39 条人工全审补封 6 域：
     # Throw Hands 为石头剪刀布纯游戏、Ohmydle 为每日 Wordle 类猜词游戏、
     # Idleton 为 3D 虚拟小屋装饰/日记（游戏化空间）、AI Lessons Ranked

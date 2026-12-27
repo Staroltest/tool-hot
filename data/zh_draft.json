@@ -15365,6 +15365,12 @@
     "zh_oneliner": "基于 Kokoro 的轻量文本转语音模型，速度达到 70 倍实时，可在 Hugging Face 上试用。",
     "zh_title": "Show HN：Nano-Edge-TTS——70 倍实时的轻量语音合成模型"
   },
+  "https://huggingface.co/spaces/KineforgeLab/kineforge-walker?ref=producthunt": {
+    "en_oneliner": "Watch a small robot learn to walk in real time, right in your browser",
+    "en_title": "KineForge Walker",
+    "zh_oneliner": "在浏览器里实时观看小机器人通过强化学习学会走路",
+    "zh_title": "KineForge Walker 机器人学走路模拟"
+  },
   "https://huggingface.co/spaces/kulikov0/micro-doom-world": {
     "en_oneliner": "A 39M-parameter neural network renders a Doom world in real time, playable right in your browser.",
     "en_title": "Show HN: Doom inside a 39M-parameter neural network",
@@ -17914,6 +17920,12 @@
     "en_title": "Show HN: Living Paris, a 3D miniature of Paris built from open data",
     "zh_oneliner": "用开放数据搭出的巴黎 3D 微缩城市，在浏览器里漫游街道与建筑。",
     "zh_title": "Living Paris：用开放数据建的巴黎 3D 微缩模型"
+  },
+  "https://lllab.space/?ref=producthunt": {
+    "en_oneliner": "Learn abstract concepts with AI-generated animated diagrams",
+    "en_title": "Learning Loop Lab",
+    "zh_oneliner": "用 AI 生成会动的图解，帮你把抽象概念学明白",
+    "zh_title": "Learning Loop Lab AI 动态图解学习"
   },
   "https://llm-track.com/demo": {
     "en_oneliner": "See which customer's LLM usage costs more than they pay.",
@@ -23267,6 +23279,12 @@
     "zh_oneliner": "把团队的流程文档、审批和合规检查搬到线上，用 AI 智能体和自动化把重复手工活接管过去。",
     "zh_title": "Process Street：团队流程与合规运营平台"
   },
+  "https://product-hunt-wrapped.vercel.app/?ref=producthunt": {
+    "en_oneliner": "Enter your Product Hunt username to generate a story-style recap of your year as a maker",
+    "en_title": "Product Hunt Wrapped 2026",
+    "zh_oneliner": "输入 Product Hunt 用户名，生成你的 maker 年度故事回顾",
+    "zh_title": "Product Hunt Wrapped 2026 产品猎人年度回顾"
+  },
   "https://product-story-testsuite.wasmer.app": {
     "en_oneliner": "A coding agent builds an API through 18 releases of changing product requirements, graded by hidden tests, comparing languages, models and harnesses.",
     "en_title": "Product Story Testsuite",
@@ -24592,6 +24610,12 @@
     "en_title": "Show HN: Revere – early warnings from silent security fixes in NPM packages",
     "zh_oneliner": "盯着上游提交里的静默安全修复，在 CVE 公布前就给你预警，还算出整个依赖栈的威胁等级和该升到哪个版本。",
     "zh_title": "Revere：npm 依赖的威胁预警"
+  },
+  "https://reverseapi.dev/?ref=producthunt": {
+    "en_oneliner": "Turn any website into a typed API client without wiring up the endpoints by hand",
+    "en_title": "Reverse API Engineer",
+    "zh_oneliner": "把任意网站逆向成类型安全的 API 客户端，省去手动对接接口的麻烦",
+    "zh_title": "Reverse API Engineer 网站转 API 客户端"
   },
   "https://revey.app/en": {
     "en_oneliner": "An alarm clock built for heavy sleepers — you must complete small missions after waking up before it lets you turn it off.",
