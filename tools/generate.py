@@ -174,6 +174,18 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 14:07 CST 轮 Ignlab 批量积压释放 39 条人工全审补封 6 域：
+    # Throw Hands 为石头剪刀布纯游戏、Ohmydle 为每日 Wordle 类猜词游戏、
+    # Idleton 为 3D 虚拟小屋装饰/日记（游戏化空间）、AI Lessons Ranked
+    # 为 AI 课程排名目录、DyrDyr.dk 为宠物用品比价集市、Nora AI Chat
+    # 为聊天机器人指南页，均无点开能直接用的工具功能
+    "dailycupping.com",
+    "throwhands.xyz",
+    "ohmydle.com",
+    "idleton.com",
+    "ailessonsranked.com",
+    "dyrdyr.dk",
+    "noraai.chat",
     # 2026-12-27 10:37 CST 轮新到 pass 2 条人工审补封 1 域：
     # Unshut 为需安装到手机并预下载约 270MB 离线库的
     # 可安装 Web 应用（install 信号占主导、无浏览器
