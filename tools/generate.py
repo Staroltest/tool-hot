@@ -4866,6 +4866,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-27 21:37 CST 轮人工补封 1 条（精确链接）：Tapeclub
+    # 为与陌生人配对、互换一首歌并互相打分的社交游戏，无工具
+    # 功能，按游戏/语义口径拦
+    "https://tapeclub.vercel.app",
+    "https://tapeclub.vercel.app/",
     # 2026-12-27 12:37 CST 轮人工补封 2 条（精确链接）：UnitySvc
     # 为小额服务集市、LabStock 为二手实验室设备集市，均只有浏览/
     # 搜索/筛选与交易，没有点开能直接用的工具功能，按 marketplace

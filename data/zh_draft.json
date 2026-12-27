@@ -18287,6 +18287,12 @@
     "zh_oneliner": "流程管理工具，帮团队把手头的工作一件件推下去。",
     "zh_title": "Lumen：让工作不停摆的流程管理"
   },
+  "https://lumenimg.com/ai-upscale-object-eraser-studio": {
+    "en_oneliner": "Cut out images, erase objects with LaMa, and upscale to 4K while preserving alpha, all in the browser",
+    "en_title": "LumenIMG Cutouts and Upscale",
+    "zh_oneliner": "在浏览器里一站完成图片抠图、LaMa 智能擦除与保透明通道的 4K 放大",
+    "zh_title": "LumenIMG 图片抠图与放大"
+  },
   "https://lumentide-playables.cyberpinky-6217.chatgpt.site/reconcile": {
     "en_oneliner": "Match payment CSVs to order CSVs by order ID and list what is underpaid, overpaid or missing.",
     "en_title": "Lumen Tide Order Reconciliation: match payments to orders by ID",
@@ -32374,6 +32380,12 @@
     "en_title": "Agentic Readiness Checker",
     "zh_oneliner": "输入网址即可在浏览器里评估网站对 AI 智能体的友好程度，并查看就绪度评分",
     "zh_title": "Agentic Readiness Checker 网站智能体就绪度检查"
+  },
+  "https://www.1emit.com": {
+    "en_oneliner": "Automatically publish product updates across multiple platforms instead of posting to each channel by hand",
+    "en_title": "1emit Multi-Platform Product Updates",
+    "zh_oneliner": "把产品更新自动同步发布到多个平台，省去逐个渠道重复发帖",
+    "zh_title": "1emit 产品更新多平台分发"
   },
   "https://www.1liter.club": {
     "en_oneliner": "Break down what a liter of gasoline really costs — fuel, taxes, and everything in between.",
