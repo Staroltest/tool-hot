@@ -15083,6 +15083,12 @@
     "zh_oneliner": "把 Hacker News 热帖的评论串整理成易读版式并梳理主要观点，适合先看讨论再决定读不读原文",
     "zh_title": "HNPeek Hacker News 评论优先阅读器"
   },
+  "https://hoafeecalculator.com": {
+    "en_oneliner": "Estimate monthly HOA dues and their long-term total cost in your browser by entering home price and fee rates to compare communities",
+    "en_title": "HOA Fee Calculator",
+    "zh_oneliner": "在浏览器里估算业主协会月费与多年总支出的计算器，填入房价和费率即可比较不同社区的持有成本",
+    "zh_title": "HOA Fee Calculator 物业费计算器"
+  },
   "https://hoavik.com": {
     "en_oneliner": "Track HOA dues, reconcile bank activity, and hand the next board a clear record",
     "en_title": "Hoavik HOA dues and records",
