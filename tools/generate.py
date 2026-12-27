@@ -198,6 +198,11 @@ BLOCKED_DOMAINS = {
     # 可安装 Web 应用（install 信号占主导、无浏览器
     # 即开即用工具界面），非点开就能用的工具网站
     "unshut.org",
+    # 2026-12-27 17:07 CST 轮新到 pass 1 条人工审补封 1 域：
+    # yPrompt 为 iPhone/iPad 提词器应用落地页（iphone/ipad/
+    # app_store/download 信号占主导，无 web app/登录入口），
+    # 非点开就能用的工具网站
+    "yprompt.app",
     # 2026-12-27 08:37 CST 轮新到 pass 1 条人工审补封 1 域：
     # StartScreen 为分享 vibe coded 游戏的游戏分享/目录
     # 平台，纯游戏内容，非浏览器即开即用工具
