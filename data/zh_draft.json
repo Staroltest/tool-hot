@@ -19421,6 +19421,12 @@
     "zh_oneliner": "一个浏览器标签页里同时启动三台 Linux 虚拟机，每台跑不同的浏览器，免安装、打开就能试。",
     "zh_title": "浏览器里并排跑三台 Linux"
   },
+  "https://michidk.github.io/undroid": {
+    "en_oneliner": "Try APKs in a local Android session right in your browser before installing them on your phone",
+    "en_title": "Undroid: Try APKs in Your Browser",
+    "zh_oneliner": "在浏览器里的本地 Android 会话中直接试运行 APK，先体验再决定是否装到手机上",
+    "zh_title": "Undroid 浏览器试 APK"
+  },
   "https://microterm.dev": {
     "en_oneliner": "Run a lightweight Linux VM in a WebGPU browser terminal with Kitty graphics support — open it and start typing.",
     "en_title": "Microterm – Pocket Linux VM in a Browser Terminal",

@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 20:37 CST 轮新到 pass 2 条人工审补封 1 子域：
+    # Macbeth as Puppet Theater 为木偶剧场娱乐/内容页
+    # （play/audio 信号），无浏览器即开即用工具功能；
+    # 只封该子域，不封父域
+    "macbeth.10kilobyte.com",
     # 2026-12-27 20:07 CST 轮新到 36 条人工全审补封 6 域：
     # Abaddon Weapons 为 Roblox 游戏武器数据对比（游戏攻略库）、
     # Indian Web Developers 为开发者社区展示站、Attractiveness
