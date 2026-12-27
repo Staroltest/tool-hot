@@ -523,6 +523,10 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
   border:1px solid var(--line-soft);border-radius:9999px;background:var(--surface);
   font-size:13.5px;color:var(--ink-3)}
 .item-back:hover{color:var(--accent);border-color:var(--line-strong)}
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--ink-4);margin:0 0 14px}
+.breadcrumb a{color:var(--ink-3);text-decoration:none}
+.breadcrumb a:hover{color:var(--accent);text-decoration:underline}
+.breadcrumb .bc-sep{color:var(--ink-4)}
 .item-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;color:var(--ink-4);margin-bottom:12px}
 .item-meta .src{font-weight:600;color:var(--ink-2)}
 .item-h1{font-size:32px;line-height:1.35;margin:0 0 10px}

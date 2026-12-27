@@ -4871,6 +4871,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 01:53 CST 主聊补轮人工补封 3 条（精确链接）：
+    # escape.tenetsecurity.ai 为沙箱 CTF 挑战游戏，prance.party
+    # 为 3D 时装秀娱乐页，cons-cat-apply.com 为 ECL 编程语言
+    # 主页，均无点开能直接用的工具功能，按纯游戏/娱乐/语言
+    # 主页口径拦
+    "https://escape.tenetsecurity.ai",
+    "https://escape.tenetsecurity.ai/",
+    "https://prance.party",
+    "https://prance.party/",
+    "https://cons-cat-apply.com",
+    "https://cons-cat-apply.com/",
     # 2026-12-28 00:37 CST 轮人工补封 2 条（精确链接）：The
     # Colophon 为网页设计/字体/工具的精选收藏目录（entry 条目页），
     # GameHunt 为 AI 做的浏览器游戏集合，均无点开能直接用的工具
@@ -12587,6 +12598,10 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
   border:1px solid var(--line-soft);border-radius:9999px;background:var(--surface);
   font-size:13.5px;color:var(--ink-3)}
 .item-back:hover{color:var(--accent);border-color:var(--line-strong)}
+.breadcrumb{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:13px;color:var(--ink-4);margin:0 0 14px}
+.breadcrumb a{color:var(--ink-3);text-decoration:none}
+.breadcrumb a:hover{color:var(--accent);text-decoration:underline}
+.breadcrumb .bc-sep{color:var(--ink-4)}
 .item-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;color:var(--ink-4);margin-bottom:12px}
 .item-meta .src{font-weight:600;color:var(--ink-2)}
 .item-h1{font-size:32px;line-height:1.35;margin:0 0 10px}
@@ -15270,6 +15285,15 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
                       lang=lang, rel_path=f"items/{it['id']}.html")
             + f'<article class="item-page" data-item-id="{esc(it["id"])}">'
             + f'<button type="button" class="item-back" id="backBtn" data-home="../index.html">{_L(lang, "← 返回", "← Back")}</button>'
+            # 可见面包屑（2026-12-27 流量改进）：此前只有 JSON-LD 面包屑，
+            # Bing 收的全是英文详情页、枢纽页未收录；可见面包屑把详情页
+            # 内链明确指向同语言首页与精选/全部枢纽页。
+            + f'<nav class="breadcrumb" aria-label="{_L(lang, "面包屑导航", "Breadcrumb")}">'
+              f'<a href="../index.html">{_L(lang, "首页", "Home")}</a>'
+              f'<span class="bc-sep" aria-hidden="true">›</span>'
+              f'<a href="{"../index.html" if is_selected else "../all.html"}">{mid_name}</a>'
+              f'<span class="bc-sep" aria-hidden="true">›</span>'
+              f'<span aria-current="page">{esc(title)}</span></nav>'
             + f'<div class="item-meta">{meta}</div>'
             + f'<h1 class="item-h1">{esc(title)}</h1>'
             + orig_html
