@@ -174,6 +174,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 23:37 CST 轮新到 pass 5 条人工审补封 2 域：
+    # Hourglass 为漫游历史时代的体验页、hackersx 为 HN 内容
+    # 阅读器，均无点开能直接用的工具功能，按体验/内容口径拦
+    "enterhourglass.com",
+    "hackersx.com",
     # 2026-12-27 20:37 CST 轮新到 pass 2 条人工审补封 1 子域：
     # Macbeth as Puppet Theater 为木偶剧场娱乐/内容页
     # （play/audio 信号），无浏览器即开即用工具功能；
@@ -4866,6 +4871,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-27 23:37 CST 轮人工补封 1 条（精确链接）：
+    # Enterprise-D 为 3D 漫游体验页，无工具功能；只拦该链接，
+    # 不封父域
+    "https://christian-stangier.com/tng/walk",
+    "https://christian-stangier.com/tng/walk/",
     # 2026-12-27 22:37 CST 轮人工补封 3 条（精确链接）：Chess in
     # the Park 为纯象棋游戏；Prune 的 case-studies 为案例/内容页，
     # 本体是需安装的包与需登录的独立应用；Open 3D London 为在

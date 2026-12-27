@@ -1493,6 +1493,12 @@
     "zh_oneliner": "在水印、标志或日期戳上刷一下，AI 就把它擦得干干净净，画质不打折，手机电脑都能用，免费免注册。",
     "zh_title": "AI Watermark Remover：一笔擦掉图片水印"
   },
+  "https://akintokinematics.com/structural-mechanics-from-scratch": {
+    "en_oneliner": "Build and solve structural models hands-on in the browser to learn structural mechanics and optimization from the basics",
+    "en_title": "Structural Mechanics and Optimization from Scratch",
+    "zh_oneliner": "在浏览器里动手搭建和求解结构模型，从基础概念一步步理解结构力学与优化方法",
+    "zh_title": "结构力学与优化交互式学习"
+  },
   "https://aktor.app/welcome": {
     "en_oneliner": "Describe the outcome you want and Aktor's team of agents divides the work, uses the tools you allow, and delivers a finished result — monitored and kept within limits you set.",
     "en_title": "Show HN: Aktor – Agents that hire their own sub-agents for deep work",
@@ -24694,6 +24700,12 @@
     "en_title": "Interview Copilot",
     "zh_oneliner": "面试时实时帮你组织回答的 AI 助手。",
     "zh_title": "Interview Copilot 面试助手"
+  },
+  "https://resume-skills.com/ats-resume-checker": {
+    "en_oneliner": "Upload your resume to see what hiring screening software actually reads and spot formatting and keyword issues early",
+    "en_title": "ATS Resume Checker",
+    "zh_oneliner": "上传简历查看招聘筛选软件实际读到的内容，提前发现格式与关键词问题",
+    "zh_title": "ATS 简历检查器"
   },
   "https://resumeground.co": {
     "en_oneliner": "Tailor your resume to any job with live ATS scoring.",
