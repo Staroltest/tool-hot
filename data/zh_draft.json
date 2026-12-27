@@ -24305,6 +24305,12 @@
     "zh_oneliner": "测试 AI 应用和 API 的点数包与按量计费逻辑",
     "zh_title": "Recvd AI 应用计费测试工具"
   },
+  "https://recyclingstats.com": {
+    "en_oneliner": "Look up which items each U.S. city's recycling program accepts before you sort or move",
+    "en_title": "U.S. City Recycling Rules Lookup",
+    "zh_oneliner": "按城市查询当地回收项目接受哪些物品，搬家或分类投放前先核对本地规则",
+    "zh_title": "美国城市回收接受规则查询"
+  },
   "https://red-tty.bounded.cc": {
     "en_oneliner": "An offensive security lab terminal that runs right in the browser, no local setup needed to practice hands-on",
     "en_title": "Red TTY Browser Security Lab",
@@ -27982,6 +27988,12 @@
     "en_title": "Sushi Don't Lie AI Meme Video Generator",
     "zh_oneliner": "上传一张照片，生成自己出演的 25 秒宴会梗 AI 视频，可单人也可带朋友一起。",
     "zh_title": "Sushi Don't Lie 寿司梗 AI 视频生成器"
+  },
+  "https://suvakov.github.io/vibes/TheCNVColorDilemma/index.html": {
+    "en_oneliner": "Interactively adjust color schemes for DNA copy number gains and losses and compare how readable each combination is",
+    "en_title": "DNA Copy Number Gain and Loss Color Explorer",
+    "zh_oneliner": "交互调整 DNA 拷贝数增加与缺失的配色方案，直观比较不同颜色组合的辨识度",
+    "zh_title": "DNA 拷贝数增减配色探索器"
   },
   "https://svg-viewer.org": {
     "en_oneliner": "Paste SVG code or drop files to preview at real size, find why an SVG will not show and fix it, then export PNG, a data URI, or a React component; files never leave the browser.",

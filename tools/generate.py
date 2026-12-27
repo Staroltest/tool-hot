@@ -4871,6 +4871,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 04:07 CST 轮人工补封 1 条（精确链接）：
+    # Noto Sans Markdown 字体页主交付为可下载字体文件、需安装
+    # 才能使用，页内打字区只是字体演示，按需下载安装口径拦；
+    # 只拦该链接不封父域
+    "https://krzyzanowskim.com/notosans-markdown",
+    "https://krzyzanowskim.com/notosans-markdown/",
     # 2026-12-28 03:07 CST 轮人工补封 1 条（精确链接）：
     # 2026 AI Wrapped 为 AI 年度事件交互日历内容页，无点开能
     # 直接用的工具功能，按内容页口径拦；只拦该链接不封父域
