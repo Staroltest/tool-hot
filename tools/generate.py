@@ -4866,6 +4866,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-27 22:37 CST 轮人工补封 3 条（精确链接）：Chess in
+    # the Park 为纯象棋游戏；Prune 的 case-studies 为案例/内容页，
+    # 本体是需安装的包与需登录的独立应用；Open 3D London 为在
+    # 伦敦 3D 模型里步行/驾驶/飞行的漫游体验页，均无点开能直接
+    # 用的工具功能，按游戏/内容/体验口径拦
+    "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+    "https://chess-in-the-park.crisp-rain-5916.chatgpt.site/",
+    "https://prune-agents.vercel.app/case-studies",
+    "https://prune-agents.vercel.app/case-studies/",
+    "https://open-3d-london.maxharrison.me",
+    "https://open-3d-london.maxharrison.me/",
     # 2026-12-27 21:37 CST 轮人工补封 1 条（精确链接）：Tapeclub
     # 为与陌生人配对、互换一首歌并互相打分的社交游戏，无工具
     # 功能，按游戏/语义口径拦

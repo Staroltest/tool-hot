@@ -15575,6 +15575,12 @@
     "zh_oneliner": "给机器人团队用的视频搜索工具，把多机位录像建成可按文字、图片或示例片段检索的时间轴，直接跳到故障与边缘场景的准确时间点。",
     "zh_title": "Ice Lab：机器人视频多模态搜索"
   },
+  "https://icon.cooking/demo": {
+    "en_oneliner": "Compose vector icons from concepts and operators and preview them live by tweaking parameters in the demo",
+    "en_title": "IconModel Programmable Vector Icons",
+    "zh_oneliner": "用概念与运算符组合生成矢量图标，在线演示里直接调整参数预览图标效果",
+    "zh_title": "IconModel 可编程矢量图标"
+  },
   "https://icondusk.com": {
     "en_oneliner": "Free icons for websites, apps and presentations — browse themed sets, recolor and download as SVG or PNG.",
     "en_title": "Icondusk",
@@ -23765,6 +23771,12 @@
     "zh_oneliner": "连上 PostgreSQL 就能发现变慢的查询，分清是查询本身退化还是流量涨了，并给出每个可能原因的证据，一个数据库免费。",
     "zh_title": "Querywake：查清 PostgreSQL 为什么变慢了"
   },
+  "https://quevvy.com": {
+    "en_oneliner": "Build apps with AI in the browser, with backend, auth and hosting included to ship an idea fast",
+    "en_title": "Quevvy All-in-One AI App Builder",
+    "zh_oneliner": "在浏览器里用 AI 搭建应用，自带后端、登录认证与托管，适合快速把想法做成可上线产品",
+    "zh_title": "Quevvy 一体化 AI 应用构建平台"
+  },
   "https://quickchat.ai/post/telegram-language-tutor-vocabulary-log": {
     "en_oneliner": "A Telegram language tutor bot that logs your vocabulary mistakes and quizzes you on your weak spots next time.",
     "en_title": "Build a Telegram Language Tutor That Remembers Your Mistakes",
@@ -26902,6 +26914,12 @@
     "en_title": "SoundLoadMate SoundCloud Downloader",
     "zh_oneliner": "粘贴 SoundCloud 链接就能把音频保存成 MP3，离线听歌不用一直开着网页。",
     "zh_title": "SoundLoadMate SoundCloud 下载工具"
+  },
+  "https://sowsquare.mybestpurchase.com": {
+    "en_oneliner": "Plan square-foot raised bed layouts for free with companion planting alerts for a smarter small garden",
+    "en_title": "SowSquare Square-Foot Raised Bed Planner",
+    "zh_oneliner": "免费规划一英尺方格的高架菜畦布局，并给出伴生种植提醒，帮你把小菜园排得更合理",
+    "zh_title": "SowSquare 方格菜畦规划器"
   },
   "https://sp.mapadoroubo.com.br": {
     "en_oneliner": "Draw a walking route on the map and, drawing on 386,000 phone-theft reports, estimate how risky that stretch is in São Paulo.",
