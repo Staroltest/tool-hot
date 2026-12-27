@@ -21245,6 +21245,12 @@
     "zh_oneliner": "AI 生成图书内页和 KDP 封面，附免费的 KDP 计算器和手动编辑工具。",
     "zh_title": "OneKDP：AI 图书与 KDP 封面生成"
   },
+  "https://onemilliontoken.com": {
+    "en_oneliner": "Drop Claude Code, Codex and other agent usage logs into your browser to grow a 3D planet of flowers and trees from your token use, with nothing uploaded.",
+    "en_title": "onemilliontoken: Turn AI usage logs into a 3D planet",
+    "zh_oneliner": "把 Claude Code、Codex 等工具的用量日志拖进浏览器，本地生成一颗以花朵和树木记录 token 消耗的 3D 星球，不上传数据。",
+    "zh_title": "onemilliontoken：把 AI 用量日志变成 3D 星球"
+  },
   "https://onepard.com": {
     "en_oneliner": "Add a chat entry point to your site so visitors can get things done by talking instead of hunting for buttons.",
     "en_title": "Onepard: Let Visitors Use Your Website Through Chat",

@@ -4877,6 +4877,12 @@ BLOCKED_URLS = {
     # 只拦该链接不封父域
     "https://krzyzanowskim.com/notosans-markdown",
     "https://krzyzanowskim.com/notosans-markdown/",
+    # 2026-12-28 06:07 CST 轮人工补封 1 条（精确链接）：
+    # OCR engine evaluation 为 OCR 模型基准结果查看页，访客
+    # 无可处理自己内容的工具功能，按基准报告页口径拦；只拦
+    # 该链接不封父域，标题门同步加 benchmarking 规则
+    "https://ilsilfverskiold.github.io/ocr-engine-evaluation",
+    "https://ilsilfverskiold.github.io/ocr-engine-evaluation/",
     # 2026-12-28 03:07 CST 轮人工补封 1 条（精确链接）：
     # 2026 AI Wrapped 为 AI 年度事件交互日历内容页，无点开能
     # 直接用的工具功能，按内容页口径拦；只拦该链接不封父域
@@ -10920,6 +10926,15 @@ def title_gate(*titles):
         # 过全库 8723 条，只多拦这一条，0 误伤）
         if re.search(r"\bblind\s+test\b", low):
             return False, "survey_title"
+        # “benchmarking”（如“Benchmarking VLMs, APIs, Pipelines
+        # against small OCR models”）：基准评测报告/框架自述，
+        # 页面是结果查看或须安装的框架、没有点开能直接用的工具，
+        # 按基准报告页拦；须在豁免之前拦（2026-12-28 06:07 CST
+        # 轮：OCR engine evaluation 已进热点榜；离线验过全库
+        # 8804 条，标题含此词共 7 条，全是仓库/文章/游戏/报告，
+        # 0 误伤）
+        if re.search(r"\bbenchmarking\b", low):
+            return False, "article_title"
         # “git hook”（如“Local Git hook for active code review”）：
         # 装进本地仓库运行的提交钩子，须下载安装、不是点开就能用
         # 的浏览器工具，按需安装的本地工具拦；须在豁免之前拦
