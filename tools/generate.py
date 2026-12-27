@@ -174,6 +174,22 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-27 20:07 CST 轮新到 36 条人工全审补封 6 域：
+    # Abaddon Weapons 为 Roblox 游戏武器数据对比（游戏攻略库）、
+    # Indian Web Developers 为开发者社区展示站、Attractiveness
+    # Test 为颜值测评、EssayMateAI 与 TentBrief 无浏览器可用
+    # 界面（应用/Excel 模板落地页）、Kapsul Waktu 为时间胶囊
+    # 娱乐页，均非点开就能用的工具网站
+    "abaddontrello.org",
+    "indianwebdevelopers.com",
+    "attractiveness-test.io",
+    "essaymateapp.com",
+    "tentbrief.com",
+    "kapsulwakt.com",
+    # 同轮二次生成释放 3 条再补封 2 域：Diveoff Game 为纯
+    # 游戏、ReadSignFlow 无浏览器可用界面（签批落地页）
+    "diveoffgame.com",
+    "readsignflow.com",
     # 2026-12-27 16:07 CST 轮新到 pass 7 条人工全审补封 3 域：
     # sloppy.news 为 HN 文章镜像加投票（新闻内容）、Tower of HN
     # 为漫游听评论的体验页、whatthefuck.in 为每日图表内容站，
