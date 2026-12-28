@@ -5303,6 +5303,12 @@
     "zh_oneliner": "免费准备 ASIC 表格并核对澳洲公司的股东名册",
     "zh_title": "CompanyForms 澳洲公司表格"
   },
+  "https://comparescreensizes.com": {
+    "en_oneliner": "Compare monitor sizes at 1:1 scale in SVG and plan how they fit on a curved desk",
+    "en_title": "CompareScreenSizes Monitor Size Comparison",
+    "zh_oneliner": "按 1:1 比例用 SVG 对比显示器尺寸，并规划曲面桌面上的摆放适配",
+    "zh_title": "CompareScreenSizes 显示器尺寸对比"
+  },
   "https://compound-interest-calculator.co": {
     "en_oneliner": "Model compound growth, savings goals and regular withdrawals in real time in your browser — adjust principal, rate and years to see where the money ends up, no sign-up needed.",
     "en_title": "Compound Interest Calculator: Model Growth, Goals and Withdrawals",
@@ -10570,6 +10576,12 @@
     "en_title": "DocTranslator",
     "zh_oneliner": "整篇文档拿来翻译，变的只是语言，排版和内容都原样保留。",
     "zh_title": "DocTranslator：文档翻译器"
+  },
+  "https://docuqueue.com": {
+    "en_oneliner": "Deterministic document generation via MCP, online",
+    "en_title": "DocuQueue Document Generation",
+    "zh_oneliner": "通过 MCP 在线确定性生成文档",
+    "zh_title": "DocuQueue 文档生成"
   },
   "https://doesitquantum.com": {
     "en_oneliner": "Search 458 pieces of software and services to see whether they support post-quantum key exchange — and how.",
@@ -19175,6 +19187,12 @@
     "zh_oneliner": "在交互式地形上模拟雪崩的形成与滑落，直观了解雪崩的触发条件。",
     "zh_title": "雷尼尔雪山雪崩模拟器"
   },
+  "https://mattersmore.hostedinthebarn.com": {
+    "en_oneliner": "List your tasks, answer which matters more two at a time, and get them back in order, with everything staying in your browser",
+    "en_title": "Matters More Priority Ranker",
+    "zh_oneliner": "列出待办事项，两两回答哪个更重要，就能得到排好序的清单，输入内容只留在浏览器里",
+    "zh_title": "Matters More 事项优先级排序"
+  },
   "https://matthorn.io/posts/2026-11-14-little-red-dog": {
     "en_oneliner": "The author shares building a pixel-art TV screensaver starring a little red dog by the sea — for readers who like pixel art and small hands-on projects.",
     "en_title": "Little Red Dog by the Sea: building a pixel art TV screensaver",
@@ -22060,6 +22078,12 @@
     "en_title": "PaibaoWork WhatsApp Appeal Letter Generator",
     "zh_oneliner": "按封号类型在浏览器里起草 WhatsApp 申诉信，不用注册也不上传数据",
     "zh_title": "PaibaoWork WhatsApp 申诉信生成器"
+  },
+  "https://paidcheck.app/tools/stripe-webhook-signature-debugger": {
+    "en_oneliner": "Verify Stripe webhook signatures and pinpoint why verification fails, entirely in your browser",
+    "en_title": "Stripe Webhook Signature Debugger",
+    "zh_oneliner": "在浏览器里校验 Stripe webhook 签名、定位验签失败原因，密钥不离开本机",
+    "zh_title": "Stripe Webhook 签名调试器"
   },
   "https://paintcolormatcher.org": {
     "en_oneliner": "Match a photo, HEX, or RGB value to paint colors from Sherwin-Williams, Benjamin Moore, Behr, PPG, and Valspar by Delta-E, with nothing uploaded.",
@@ -29255,6 +29279,12 @@
     "zh_oneliner": "给长期旅居者做的互动城市指南，按护照查签证可待天数，还能对比房租、网速、学校医院，每条数据都标明官方来源。",
     "zh_title": "The Nomad Creator"
   },
+  "https://theonetool.dev": {
+    "en_oneliner": "A privacy-first in-browser AEO toolkit for llms.txt, schema markup and token counting, with nothing uploaded",
+    "en_title": "TheOneTool AEO Toolkit",
+    "zh_oneliner": "在浏览器里生成 llms.txt、结构化数据并统计 token 的 AEO 工具集，注重隐私、无需上传内容",
+    "zh_title": "TheOneTool AEO 工具集"
+  },
   "https://theorbiteconomy.com/satellites": {
     "en_oneliner": "A satellite-network tracker built on CelesTrak snapshots — see where orbiting satellites sit and who they belong to, right in your browser.",
     "en_title": "A Satellite-Network Tracker Built from CelesTrak Snapshots",
@@ -30359,6 +30389,12 @@
     "zh_oneliner": "贴上代码、写一句想弄明白的问题，它就生成带旁白的动态图解，讲清代码各部分是怎么配合工作的。",
     "zh_title": "Codeclip：把代码变成会动的讲解视频"
   },
+  "https://trydishcraft.com/import/paprika": {
+    "en_oneliner": "Convert Paprika .paprikarecipes files to Markdown or JSON locally in your browser, with no upload",
+    "en_title": "Paprika Recipe File Converter",
+    "zh_oneliner": "在浏览器本地把 Paprika 的 .paprikarecipes 菜谱文件转换成 Markdown 或 JSON，无需上传",
+    "zh_title": "Paprika 菜谱文件转换器"
+  },
   "https://tryh3.com": {
     "en_oneliner": "Pick a viral AI video trend and upload your photo to recreate the routine.",
     "en_title": "TryH3 Viral Video Trends",
@@ -30886,6 +30922,12 @@
     "en_title": "UncensoredWriter AI Story Generator",
     "zh_oneliner": "选好题材、视角和篇幅，在浏览器里生成完整的 AI 故事场景。",
     "zh_title": "UncensoredWriter AI 故事生成"
+  },
+  "https://unfographic.com": {
+    "en_oneliner": "Turn X infographics into searchable, sortable tables",
+    "en_title": "Unfographic",
+    "zh_oneliner": "把 X 上的信息图转成可搜索排序的表格",
+    "zh_title": "Unfographic 信息图转表格"
   },
   "https://unfold.mom": {
     "en_oneliner": "A reading tool that breaks a sentence into clickable ideas — click one and it unfolds into an explanation right where it sits, and each explanation can unfold further as you dig deeper.",
@@ -32356,6 +32398,12 @@
     "en_title": "AI and Automation ROI Calculator",
     "zh_oneliner": "填入手头重复活的人力成本，就能估算上自动化后一年能省多少、多久回本，给要不要投入一个数字依据。",
     "zh_title": "AI 与自动化 ROI 计算器"
+  },
+  "https://webhealth.co": {
+    "en_oneliner": "Audit a URL and get fixes to paste into your AI assistant",
+    "en_title": "WebHealth URL Audit",
+    "zh_oneliner": "输入网址在线审计并给出可粘贴给 AI 的修复建议",
+    "zh_title": "WebHealth 网址审计"
   },
   "https://webhosting.today/market-insights": {
     "en_oneliner": "A live leaderboard mapping 438 million domains to their hosting providers, filterable by country to see rankings and migrations.",

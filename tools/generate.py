@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 01:07 CST 轮积压释放 10 条人工全审补封 3 域：
+    # Unfographic 为 Chrome 扩展落地页（仅预置示例演示、
+    # 处理自己的图表需装扩展），Referencer 为产品拆解内容库（浏览型、无工具
+    # 功能），Webnerd 为 RSS 内容阅读平台（精选订阅包/社区
+    # 内容），均无浏览器即开即用工具功能
+    "unfographic.com",
+    "referencer.io",
+    "webnerd.ai",
     # 2026-12-28 23:37 CST 轮新到 6 条人工全审补封 2 域：
     # LanzAudio 为 AI 朗读故事内容库（收听内容、非工具），
     # ClaimFeed 为医保理赔数据 API/服务落地页（首页无交互
@@ -4935,6 +4943,34 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 01:07 CST 轮积压释放补封 2 条（精确链接）：
+    # cavern.xccvlabs.com 为与 LLM 竞速的网格世界游戏实验页，
+    # lukasschwab.me/glint 为 Go linter 库的介绍文章（需在
+    # 本地项目中集成），均非浏览器即用工具
+    "https://cavern.xccvlabs.com",
+    "https://cavern.xccvlabs.com/",
+    "https://lukasschwab.me/glint",
+    "https://lukasschwab.me/glint/",
+    # 2026-12-29 01:11 CST 主聊接管补封 4 条（精确链接）：
+    # cavern.xccvlabs.com 为网格世界竞速游戏，Glint 为需
+    # 本地运行的 lint 工具介绍页，Webnerd Reader 为 RSS
+    # 阅读器，Referencer 为产品拆解内容浏览，均非即用工具
+    "https://cavern.xccvlabs.com",
+    "https://cavern.xccvlabs.com/",
+    "https://lukasschwab.me/glint",
+    "https://lukasschwab.me/glint/",
+    "https://webnerd.ai",
+    "https://webnerd.ai/",
+    "https://referencer.io",
+    "https://referencer.io/",
+    # 2026-12-29 00:37 CST 轮（08:37 PST 生成、09:07 PST 轮补完审计）
+    # 人工补封 2 条（精确链接）：talker.work 为可玩的 The Swimmer
+    # 戏仿纯游戏，thomasmcgee.co 为个人网站改成的 3D 冒险游戏，
+    # 均按纯游戏口径拦，非浏览器即用工具
+    "https://talker.work",
+    "https://talker.work/",
+    "https://www.thomasmcgee.co",
+    "https://www.thomasmcgee.co/",
     # 2026-12-28 22:37 CST 轮人工补封 2 条（精确链接）：
     # Blackwell SciML Atlas 为基准结果图谱展示页（无交互
     # 元素、链向仓库），Do you feel free using AI 为问卷式
