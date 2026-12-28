@@ -12077,6 +12077,12 @@
     "zh_oneliner": "把用户反馈整理成可行动的洞察",
     "zh_title": "FeedbackSage 反馈分析"
   },
+  "https://feedrule.github.io/indexer/topics": {
+    "en_oneliner": "An explorable 3D map of blog RSS and Atom topics clustered by similarity, leading to active feeds",
+    "en_title": "3D Map of RSS Topics",
+    "zh_oneliner": "把博客 RSS/Atom 主题按相似度排成可探索的 3D 地图，点选主题直达活跃订阅源",
+    "zh_title": "RSS 主题 3D 地图"
+  },
   "https://feefern-studio.speckledplum64.chatgpt.site": {
     "en_oneliner": "Price freelance projects, print invoices and draft client follow-ups without signing up",
     "en_title": "Feefern Freelance Pricing Tool",
@@ -25157,6 +25163,12 @@
     "zh_oneliner": "估算塑料回料的料斗容积，选设备前先算一遍。",
     "zh_title": "RHONG 塑料回料堆积密度计算器"
   },
+  "https://rhttp.vercel.app": {
+    "en_oneliner": "A live demo where an AI model answers every HTTP request directly instead of app code, tryable through a quiz",
+    "en_title": "rHTTP Model-Driven Site Demo",
+    "zh_oneliner": "不用应用代码、由 AI 模型直接响应每个 HTTP 请求的在线演示，可通过测验亲手体验",
+    "zh_title": "rHTTP 模型驱动网站演示"
+  },
   "https://ribbonarchitect.com": {
     "en_oneliner": "Measure a gift, browse ribbon patterns made for its exact proportions or design your own, then follow step-by-step instructions to tie it.",
     "en_title": "Show HN: Ribbon Architect – Endless ways to tie a gift ribbon",
@@ -25342,6 +25354,12 @@
     "en_title": "ROCm Compatibility Tracker Matrix",
     "zh_oneliner": "查 ROCm 与 TheRock 在不同显卡上的兼容情况，PyTorch、vLLM、Ollama 能不能跑先来这里对一遍。",
     "zh_title": "ROCm 兼容性追踪矩阵"
+  },
+  "https://roderickgreen.com/demos/circuit-equity": {
+    "en_oneliner": "Computes exact poker hand equity in the browser with WebGPU, compiling hand evaluators into logic-circuit shaders",
+    "en_title": "WebGPU Poker Equity Calculator",
+    "zh_oneliner": "用 WebGPU 在浏览器里精确计算扑克手牌胜率，牌力评估被编译成逻辑电路着色器",
+    "zh_title": "WebGPU 扑克胜率计算器"
   },
   "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does": {
     "en_oneliner": "A Rodney Brooks essay on the strange way things work until they don't — and don't until they do.",
@@ -28384,6 +28402,12 @@
     "en_title": "Sunzu: product feedback from synthetic users in minutes",
     "zh_oneliner": "让 AI 合成用户先替真人试你的想法、设计和文案，几分钟拿到可用性结论，不必等一轮真人调研。",
     "zh_title": "Sunzu：用合成用户几分钟测出产品反馈"
+  },
+  "https://sup.horse/hall/1hackernews1bbg4xx3anf3zj6": {
+    "en_oneliner": "Open the link to join a group voice call with no account, tuned for poor network conditions",
+    "en_title": "Sup.horse No-Signup Voice Rooms",
+    "zh_oneliner": "点开链接即可加入多人语音通话，无需注册账号，专为网络条件差的场景优化",
+    "zh_title": "Sup.horse 免注册语音房间"
   },
   "https://supercedric.com/?ref=producthunt": {
     "en_oneliner": "It learns your product from your docs and help center, then guides each new user by voice on the real screen until their first workflow is done.",
