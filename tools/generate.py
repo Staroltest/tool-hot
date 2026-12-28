@@ -4335,6 +4335,11 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-28 09:37 CST 轮二次生成释放 1 条人工审补封：
+    # AI Lounge 为 AI 创始人社区/目录/资讯站（会员地图、
+    # 工具目录、新闻与线下活动），非点开直接用的浏览器
+    # 工具，只拦该子域
+    "ai.lounge.ai",
     # 2026-12-28 09:07 CST 轮新到 7 条人工审补封 4 域：
     # zaDojo 为须接 MCP 服务器/API key 才能用的纯 MCP 平台，
     # Testsy 为须注册接入的 AI QA 智能体服务，Claudeagents

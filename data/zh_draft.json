@@ -25235,6 +25235,12 @@
     "zh_oneliner": "一篇关于打造“会说不的家”的文章，聊自给自足、边界感和真正自由的生活设计。",
     "zh_title": "一个会说不的家"
   },
+  "https://salarydata.info": {
+    "en_oneliner": "Look up US wages by occupation, state and city, adjusted for cost of living and compared with H-1B filing data",
+    "en_title": "SalaryData US Salary Data Explorer",
+    "zh_oneliner": "按职业、州和城市查询美国工资，并结合生活成本与 H-1B 申请数据做对比",
+    "zh_title": "SalaryData 美国薪资数据查询"
+  },
   "https://salegine.com/ai-roi-calculator.html": {
     "en_oneliner": "Estimate payback and first-year return on an automation project, with time saved kept apart from cash saved.",
     "en_title": "Salegine: AI Automation ROI Calculator",
@@ -27784,6 +27790,12 @@
     "en_title": "StudioQuote tattoo deposit calculator",
     "zh_oneliner": "计算纹身报价应收的定金和尾款金额",
     "zh_title": "StudioQuote 纹身定金计算器"
+  },
+  "https://study1central.pages.dev": {
+    "en_oneliner": "Manage study topics and flashcard reviews in the browser, with your own AI key or a local model for help",
+    "en_title": "Study1Central Offline-First Study Workspace",
+    "zh_oneliner": "在浏览器里管理学习主题与闪卡复习，可自带 AI 密钥或连接本地模型辅助学习",
+    "zh_title": "Study1Central 离线优先学习工作台"
   },
   "https://studyingermanyhub.com": {
     "en_oneliner": "Browse 2,377 free degree programs in Germany with a GPA tool and a seven-step roadmap from application to visa.",
