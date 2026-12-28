@@ -4909,6 +4909,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 18:07 CST 轮人工补封 1 条（精确链接）：
+    # Fabr 为 AI 记忆基准成绩展示页，页面无交互元素、仅链向
+    # 仓库，不是浏览器里能直接用的工具
+    "https://team-fabr.github.io/fabr",
+    "https://team-fabr.github.io/fabr/",
     # 2026-12-28 17:08 CST 主聊补轮二次生成释放补封 1 条：
     # Couples Quiz 为情侣问卷测评，按问卷类口径拦
     "https://couplesquiz.co",
