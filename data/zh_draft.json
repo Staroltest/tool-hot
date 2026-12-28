@@ -26831,6 +26831,12 @@
     "zh_oneliner": "上传一张照片或写一句想法，就能生成可直接穿上的 64x64 Minecraft 皮肤。",
     "zh_title": "SkinGen：把照片或一句话变成 Minecraft 皮肤"
   },
+  "https://skorokithakis.github.io/vim.ttf": {
+    "en_oneliner": "A Vim editor packed into a single font file, ready to try right in the browser",
+    "en_title": "Vim.ttf: The Vim Editor Inside a Font",
+    "zh_oneliner": "把 Vim 编辑器塞进一个字体文件里，在浏览器打开就能体验这种另类的文本编辑玩法",
+    "zh_title": "Vim.ttf 字体里的 Vim 编辑器"
+  },
   "https://skpconvert.com/formats/skp-to-glb": {
     "en_oneliner": "Convert SketchUp SKP models into self-contained GLB files for web viewing.",
     "en_title": "SKPConvert Model Converter",
@@ -37150,6 +37156,12 @@
     "en_title": "Building a 40k lumen DIY lamp",
     "zh_oneliner": "作者自己动手做了一盏亮度高达 4 万流明的灯，从选件到散热都自己搞定，喜欢 DIY 的人可以照着学。",
     "zh_title": "自制一盏 4 万流明的灯"
+  },
+  "https://yamen-morgan1213.github.io": {
+    "en_oneliner": "Paste a Postgres migration to see which statements will lock the table before you ship it",
+    "en_title": "Postgres Migration Lock Checker",
+    "zh_oneliner": "粘贴 Postgres 迁移语句，立刻看出哪些语句会锁表，方便上线前排查风险",
+    "zh_title": "Postgres 迁移锁表检查器"
   },
   "https://yapayzannet.wavybough64.chatgpt.site": {
     "en_oneliner": "Check spreadsheet results and video or PDF links in the browser",

@@ -174,6 +174,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-28 21:37 CST 轮新到 7 条人工全审补封 3 域：
+    # Newsroom Floor 为媒体品牌服务落地页（定价/订阅信号）、
+    # Agapp 为需下载的 Godot 智能体应用（下载信号、无可用
+    # 输入）、MachSTT 为纯语音转文字 API 平台，均无浏览器
+    # 即开即用工具功能
+    "newsroomfloor.com",
+    "agapp.dev",
+    "machstt.com",
     # 2026-12-28 19:37 CST 轮新到 1 条人工审补封 1 域：Refgrow
     # 为联盟/推荐计划 SaaS 平台（需把跟踪脚本/组件装进
     # 自家应用、定价信号占主导），无免登录即开即用工具
@@ -4917,6 +4925,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 21:37 CST 轮人工补封 2 条（精确链接）：
+    # flights.iskan.ai 为浏览器飞行模拟纯游戏，按纯游戏口径
+    # 拦；fast-qr.app/learn 页为二维码加 Logo 指南文章，
+    # 非工具本身（fast-qr.app 工具站本身不封）
+    "https://flights.iskan.ai",
+    "https://flights.iskan.ai/",
+    "https://fast-qr.app/learn/qr-code-with-logo",
+    "https://fast-qr.app/learn/qr-code-with-logo/",
     # 2026-12-28 21:07 CST 轮人工补封 1 条（精确链接）：
     # 智能体工厂直播展示页，页面无交互元素，不是浏览器里
     # 能直接用的工具；只拦该隧道链接
