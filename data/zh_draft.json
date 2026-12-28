@@ -203,6 +203,12 @@
     "zh_oneliner": "在浏览器本地审计近两周的 AI 代理会话记录，看看时间与额度都花在了哪里，无需注册。",
     "zh_title": "8hats AI 代理会话审计"
   },
+  "https://99datarooms.com": {
+    "en_oneliner": "Build controlled document rooms in the browser to share files, track reading and collect e-signatures for fundraising and deal diligence",
+    "en_title": "99 Data Rooms virtual data room",
+    "zh_oneliner": "在浏览器里建受控文档室，分享文件、追踪阅读并收集电子签名，适合融资与交易尽调",
+    "zh_title": "99 Data Rooms 虚拟数据室"
+  },
   "https://Daniil-Myagkov.github.io/qftm-1024": {
     "en_oneliner": "An open-source personality profiler with 1,024 profiles instead of 16 MBTI types, plus Big Five dynamics and partner compatibility.",
     "en_title": "Show HN: QFTM-1024 – An open-source MBTI alternative with 1024 profiles",
