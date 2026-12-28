@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 02:37 CST 轮新到 3 条人工全审补封 1 域：
+    # 7MEX 为面向 AI 智能体的交易系统平台（首页无输入/表单
+    # 交互、文档信号），无浏览器即开即用工具功能
+    "7mex.ai",
     # 2026-12-29 01:07 CST 轮积压释放 10 条人工全审补封 3 域：
     # Unfographic 为 Chrome 扩展落地页（仅预置示例演示、
     # 处理自己的图表需装扩展），Referencer 为产品拆解内容库（浏览型、无工具
@@ -4943,6 +4947,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 02:37 CST 轮新到 3 条人工全审补封 1 条（精确链接）：
+    # getsonar.report/tree 为陌生人协作装饰圣诞树的娱乐体验页，
+    # 非工具；只拦这一条链接，不封整个域名
+    "https://getsonar.report/tree",
+    "https://getsonar.report/tree/",
     # 2026-12-29 01:07 CST 轮积压释放补封 2 条（精确链接）：
     # cavern.xccvlabs.com 为与 LLM 竞速的网格世界游戏实验页，
     # lukasschwab.me/glint 为 Go linter 库的介绍文章（需在

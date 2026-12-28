@@ -5993,6 +5993,12 @@
     "zh_oneliner": "不用注册就能在浏览器里填写经历、排版并导出简历，适合快速赶出一份干净的求职简历。",
     "zh_title": "CVBurst 免费简历生成器"
   },
+  "https://cvemesh.com": {
+    "en_oneliner": "Match vendor security advisories against your own tech stack to see which vulnerability notices actually affect your software",
+    "en_title": "CVEMesh Vendor Advisory Matching",
+    "zh_oneliner": "把厂商安全公告与自家技术栈对照匹配，快速看出哪些漏洞公告与自己的软件有关",
+    "zh_title": "CVEMesh 厂商安全公告匹配"
+  },
   "https://cvhirerise.vercel.app": {
     "en_oneliner": "Free resume and job tools that run in the browser with no sign-up and no payment.",
     "en_title": "CV Hire Rise Resume and Job Tools",
