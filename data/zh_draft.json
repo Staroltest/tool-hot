@@ -18971,6 +18971,12 @@
     "zh_oneliner": "把 Google 地图里收藏的地点导进来，就能按城市、类型、营业时间和标签快速搜索，还能打卡记录去过哪。",
     "zh_title": "Show HN：MapTools：给 Google 地图收藏夹装上搜索和标签"
   },
+  "https://marbler.corporateshill.com/welcome": {
+    "en_oneliner": "Simulate water marbling in the browser and stir the surface into one-of-a-kind swirling patterns",
+    "en_title": "Marbler Water Marbling in the Browser",
+    "zh_oneliner": "在浏览器里模拟水面拓印，搅动画布生成独一无二的纹理图案",
+    "zh_title": "Marbler 浏览器水拓画"
+  },
   "https://margeux.com/studio.html": {
     "en_oneliner": "An indentation-based Lisp dialect with an in-browser editor and WASM runtime — open the page and start writing and running code.",
     "en_title": "Margeux — An Indentation-Based Lisp with a WASM Runtime",
@@ -26051,6 +26057,12 @@
     "zh_oneliner": "粘贴一条可疑链接，先看清它最终跳转到哪里再决定点不点，防钓鱼的小帮手。",
     "zh_title": "SecURL：点开链接前，先看它通向哪里"
   },
+  "https://seechange.io": {
+    "en_oneliner": "Turns changes in terms and conditions into plain English so you can see what actually changed",
+    "en_title": "SeeChange Terms Change Explainer",
+    "zh_oneliner": "把服务条款的改动翻成大白话，一眼看清到底变了什么",
+    "zh_title": "SeeChange 条款变更解读"
+  },
   "https://seed-audio.com": {
     "en_oneliner": "Paste a script to generate natural AI narration, clone your own voice from a short recording, or design a brand-new voice from scratch, then tune emotion and pace before exporting.",
     "en_title": "Seed Audio: AI narration with voice cloning and voice design",
@@ -29026,6 +29038,12 @@
     "en_title": "Tesla FSD Cost Calculator",
     "zh_oneliner": "估算 Tesla FSD 订阅 1 到 120 个月的总花费",
     "zh_title": "Tesla FSD 订阅成本计算器"
+  },
+  "https://tessarum.com/boards": {
+    "en_oneliner": "Wander lesser-known public-domain paintings by visual similarity with CLIP embeddings in the browser",
+    "en_title": "Tessarum Obscure Public-Domain Painting Explorer",
+    "zh_oneliner": "用 CLIP 向量在浏览器里按相似度漫游鲜为人知的公版绘画作品",
+    "zh_title": "Tessarum 冷门公版名画探索"
   },
   "https://tesseracted.com/experiments-llm-os": {
     "en_oneliner": "A tiny 52 KB WebAssembly engine that runs the Qwen3.5-2B model right in a browser tab — no install, no server needed.",
@@ -35860,6 +35878,12 @@
     "en_title": "ResumeMakery: Free ATS Resume Builder with 50 Templates, No Watermark",
     "zh_oneliner": "面向印度求职者的在线简历制作工具，套用模板填写经历即可生成能过 ATS 筛选的简历，导出不带水印。",
     "zh_title": "ResumeMakery：免费 ATS 简历生成器，50 套模板无水印"
+  },
+  "https://www.resumesquadai.com/jobs": {
+    "en_oneliner": "Search and filter jobs posted directly in company ATS systems on a map, with no aggregators in between",
+    "en_title": "ResumeSquad Direct ATS Job Map",
+    "zh_oneliner": "在地图上搜索筛选企业 ATS 直发的岗位，不经聚合站转手",
+    "zh_title": "ResumeSquad 直招岗位地图"
   },
   "https://www.retainiqplatform.com/?ref=producthunt": {
     "en_oneliner": "Shows which customers need attention, why, and what to do next.",
