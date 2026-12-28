@@ -4917,6 +4917,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 21:07 CST 轮人工补封 1 条（精确链接）：
+    # 智能体工厂直播展示页，页面无交互元素，不是浏览器里
+    # 能直接用的工具；只拦该隧道链接
+    "https://fct-npzfc2z2.tunn.rocks",
+    "https://fct-npzfc2z2.tunn.rocks/",
     # 2026-12-28 19:07 CST 轮人工补封 1 条（精确链接）：
     # Ember 为合作生存纯游戏，按纯游戏口径拦；只拦该链接
     "https://xmas2026.camplight.net/ember",

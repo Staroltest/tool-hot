@@ -18575,6 +18575,12 @@
     "zh_oneliner": "九个免费计算器规划综合布线、PoE、摄像头存储、Wi-Fi、机柜和 UPS 续航。",
     "zh_title": "拉斯维加斯布线规划计算器：九个免费小工具"
   },
+  "https://lxmone.xyz/tools/ai-video-api-cost-calculator": {
+    "en_oneliner": "Compare API costs across AI video models like Seedance, Wan and Kling, and estimate the price per generation by picking your parameters",
+    "en_title": "AI Video API Cost Calculator",
+    "zh_oneliner": "对比 Seedance、Wan、Kling 等 AI 视频模型的 API 调用成本，选参数即可估算单次生成费用",
+    "zh_title": "AI 视频 API 成本计算器"
+  },
   "https://lyrasoftlab.com": {
     "en_oneliner": "An Android circuit editor and simulator for relay and motor-control systems — place buttons, relays and motors, wire them up, then run the circuit to watch coils energize and powered paths light up.",
     "en_title": "Ileta: Android Circuit Editor and Simulator",
