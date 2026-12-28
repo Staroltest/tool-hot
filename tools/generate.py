@@ -4335,6 +4335,20 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-28 09:07 CST 轮新到 7 条人工审补封 4 域：
+    # zaDojo 为须接 MCP 服务器/API key 才能用的纯 MCP 平台，
+    # Testsy 为须注册接入的 AI QA 智能体服务，Claudeagents
+    # 为须下载安装的 Claude Code 智能体目录，GoalKicker
+    # 为仅有注册入口、须连接 AI 对话的目标跟进服务落地页，
+    # 均非点开直接用的浏览器工具，整域拦
+    "zadojo.com",
+    "www.zadojo.com",
+    "testsy.dev",
+    "www.testsy.dev",
+    "claudeagents.co",
+    "www.claudeagents.co",
+    "goalkicker.app",
+    "www.goalkicker.app",
     # 2026-12-25 14:37 CST 轮人工审补封 1 子域：Rome: War of
     # Empires 为浏览器 RTS 纯游戏，只拦该 surge.sh 子域
     "rome-war-of-empires.surge.sh",

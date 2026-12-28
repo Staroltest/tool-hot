@@ -4559,6 +4559,12 @@
     "zh_oneliner": "编码助手每次部署后，自动检查线上应用是否真的跑起来了，替你把关。",
     "zh_title": "CheckMyApp：每次部署后自动验查应用"
   },
+  "https://checkmymonitor.com": {
+    "en_oneliner": "Check OLED burn-in and screen refresh rate locally in your browser, with a blind recheck to confirm the result",
+    "en_title": "CheckMyMonitor Burn-in and Refresh Rate Test",
+    "zh_oneliner": "在浏览器本地检测 OLED 烧屏与屏幕刷新率，还带盲测复核，帮你确认显示器状态",
+    "zh_title": "CheckMyMonitor 显示器烧屏与刷新率测试"
+  },
   "https://checks.dorbit.ai": {
     "en_oneliner": "Labels your pull requests automatically, so you can skip the manual triage.",
     "en_title": "Auto PR Labeling with Jev",
@@ -27881,6 +27887,12 @@
     "zh_oneliner": "帮你更快读论文，并生成有出处支撑的文献综述",
     "zh_title": "SumiNote AI 研究助手"
   },
+  "https://sumkittool.com": {
+    "en_oneliner": "Hundreds of free online calculators and small tools you can open and use right away, no sign-up needed",
+    "en_title": "SumKitTool Online Calculator Toolbox",
+    "zh_oneliner": "汇集数百个免费在线计算器与小工具，打开页面选一个就能直接算，无需注册",
+    "zh_title": "SumKitTool 在线计算器工具箱"
+  },
   "https://summarizeimages.com": {
     "en_oneliner": "Pull the text out of an image and get a clean summary — no more retyping what's in a screenshot.",
     "en_title": "Summarize Text from Image",
@@ -32434,6 +32446,12 @@
     "en_title": "Graphite Focused Markdown Writing",
     "zh_oneliner": "在浏览器里打开就能写的 Markdown 编辑器，专注模式会淡化除当前句子外的所有文字，长文写作更沉浸。",
     "zh_title": "Graphite 专注 Markdown 写作"
+  },
+  "https://writenaturally.com": {
+    "en_oneliner": "Rewrite AI-generated text to sound more natural and check a passage for AI traces, just paste it in",
+    "en_title": "WriteNaturally AI Text Humanizer and Detector",
+    "zh_oneliner": "把 AI 生成的文字改写得更自然，也能检测一段文本的 AI 痕迹，粘贴进去即可处理",
+    "zh_title": "WriteNaturally AI 文本人性化与检测"
   },
   "https://writermode.io/?ref=producthunt": {
     "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
