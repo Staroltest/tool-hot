@@ -4913,6 +4913,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 19:07 CST 轮人工补封 1 条（精确链接）：
+    # Ember 为合作生存纯游戏，按纯游戏口径拦；只拦该链接
+    "https://xmas2026.camplight.net/ember",
+    "https://xmas2026.camplight.net/ember/",
     # 2026-12-28 18:07 CST 轮人工补封 1 条（精确链接）：
     # Fabr 为 AI 记忆基准成绩展示页，页面无交互元素、仅链向
     # 仓库，不是浏览器里能直接用的工具

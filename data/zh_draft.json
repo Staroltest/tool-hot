@@ -30365,6 +30365,12 @@
     "zh_oneliner": "从文字描述、照片或 3D 模型出发，为日常物体生成可交互的仿真物理属性。",
     "zh_title": "Rumio Assets 仿真物体物理层"
   },
+  "https://trytenet.io": {
+    "en_oneliner": "An AI film studio in the browser, taking a video from idea to finished cut without leaving the page",
+    "en_title": "Tenet Browser AI Film Studio",
+    "zh_oneliner": "在浏览器里用 AI 制作影片的影棚工具，从构思到成片都在网页里完成",
+    "zh_title": "Tenet 浏览器 AI 影棚"
+  },
   "https://trytinydeskai.com": {
     "en_oneliner": "Upload one to five photos and AI turns them into a 15-second vertical Tiny Desk-style band performance, no prompt writing needed.",
     "en_title": "Tiny Desk AI",
