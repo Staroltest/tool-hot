@@ -4909,6 +4909,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 17:08 CST 主聊补轮二次生成释放补封 1 条：
+    # Couples Quiz 为情侣问卷测评，按问卷类口径拦
+    "https://couplesquiz.co",
+    "https://couplesquiz.co/",
+    # 2026-12-28 17:08 CST 主聊补轮人工补封 4 条（精确链接）：
+    # battle.anakos.net 为编程智能体擂台游戏，惠州建筑数字
+    # 博物馆为 3D 展览体验页，Tool Directory AI 为工具目录站，
+    # Berkelana PLUS 为游戏路线查找，均无直接可用的工具功能
+    "https://battle.anakos.net",
+    "https://battle.anakos.net/",
+    "https://huizhou-museum.427795.xyz",
+    "https://huizhou-museum.427795.xyz/",
+    "https://tooldirectoryai.com",
+    "https://tooldirectoryai.com/",
+    "https://berkelanagame.com/ms/berkelana-plus",
+    "https://berkelanagame.com/ms/berkelana-plus/",
     # 2026-12-28 14:37 CST 轮二次生成释放补封 1 条：Vera 为
     # AI 接待/销售服务落地页；只拦该链接不封父域
     "https://businessinteldna.com/vera",
