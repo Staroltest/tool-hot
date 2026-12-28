@@ -1709,6 +1709,12 @@
     "zh_oneliner": "可以无限畅玩的在线 Antakshari 接歌游戏，喜欢印度经典音乐游戏的可以直接开玩。",
     "zh_title": "Show HN：在线玩经典 Antakshari 接歌游戏"
   },
+  "https://antiaifilter.app": {
+    "en_oneliner": "Images never leave your device: add a pixel filter and strip EXIF metadata right in the browser, making photos harder for AI to scrape and analyze.",
+    "en_title": "AntiAIFilter: Browser-Local Anti-AI Pixel Filter and EXIF Scrubber",
+    "zh_oneliner": "图片不上传服务器，在浏览器里加像素滤镜并抹掉 EXIF 元数据，让照片更难被 AI 抓取分析。",
+    "zh_title": "AntiAIFilter：浏览器本地反 AI 像素滤镜与 EXIF 清除"
+  },
   "https://antigravityreset.net": {
     "en_oneliner": "A live tracker for Google Antigravity quota resets: did a global reset land today, and will your quota last until it refreshes?",
     "en_title": "Antigravity Reset",
@@ -20944,6 +20950,12 @@
     "en_title": "notarity: online notarisation and apostille",
     "zh_oneliner": "线上预约公证人、视频核验身份并签署文件，公证件与 apostille 几分钟就能下载，不用出门跑腿。",
     "zh_title": "notarity：在线公证与海牙认证"
+  },
+  "https://notclass.com/?ref=producthunt": {
+    "en_oneliner": "Sketch on a whiteboard while an AI teacher offers hints instead of answers, handy when you want to work through a problem yourself.",
+    "en_title": "NotClass: An Online Whiteboard with an AI Teacher",
+    "zh_oneliner": "在白板上写写画画，AI 老师只给提示不直接给答案，适合自己推导题目时用。",
+    "zh_title": "NotClass：带 AI 老师的在线白板"
   },
   "https://notedis.com": {
     "en_oneliner": "Add one script to a website and clients can screenshot, annotate, and send feedback right on the page, with the URL and browser details landing in your dashboard.",
