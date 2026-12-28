@@ -174,6 +174,19 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-28 14:37 CST 轮二次生成释放补封 1 域：Agentscm
+    # 为 CI/CD 智能体平台（安装/定价信号），非浏览器即用工具
+    "agentscm.ai",
+    # 2026-12-28 14:37 CST 轮新到 36 条人工全审补封 5 域：
+    # Free Proxy List 为代理列表/目录、Physio Companion 与
+    # WorkspaceB2B 为服务/SaaS 落地页（无可用输入、定价信号）、
+    # 答案针AI 为 GEO 营销服务页、Spirit Light Oracles 为
+    # 塔罗/星座娱乐内容，均无浏览器即开即用工具功能
+    "thefreeproxylist.com",
+    "physio-companion.com",
+    "workspaceb2b.com",
+    "answai.cn",
+    "spiritlightoracles.com",
     # 2026-12-27 23:37 CST 轮新到 pass 5 条人工审补封 2 域：
     # Hourglass 为漫游历史时代的体验页、hackersx 为 HN 内容
     # 阅读器，均无点开能直接用的工具功能，按体验/内容口径拦
@@ -4890,6 +4903,22 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 14:37 CST 轮二次生成释放补封 1 条：Vera 为
+    # AI 接待/销售服务落地页；只拦该链接不封父域
+    "https://businessinteldna.com/vera",
+    "https://businessinteldna.com/vera/",
+    # 2026-12-28 14:37 CST 轮人工补封 4 条（精确链接）：
+    # Afterparty 为解谜游戏、HasenChat Games 为游戏集合、
+    # Coach Desk 主交付为 Excel 工作簿需下载、ChairRelay 为
+    # 理发店管理 SaaS 落地页；只拦该链接不封父域
+    "https://scherer-studio-games.jubilantpeanut64.chatgpt.site/afterparty",
+    "https://scherer-studio-games.jubilantpeanut64.chatgpt.site/afterparty/",
+    "https://hasenchat.com/games",
+    "https://hasenchat.com/games/",
+    "https://coach-desk-tracker.fizzystone513.chatgpt.site",
+    "https://coach-desk-tracker.fizzystone513.chatgpt.site/",
+    "https://chairrelay.toastychime9.chatgpt.site",
+    "https://chairrelay.toastychime9.chatgpt.site/",
     # 2026-12-28 04:07 CST 轮人工补封 1 条（精确链接）：
     # Noto Sans Markdown 字体页主交付为可下载字体文件、需安装
     # 才能使用，页内打字区只是字体演示，按需下载安装口径拦；
