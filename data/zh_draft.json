@@ -10949,6 +10949,12 @@
     "zh_oneliner": "一张照片、一幅草图或一句提示词，转成带贴图的 3D 模型下载走，建模小白也能用。",
     "zh_title": "EasyTo3D：照片转 3D 模型"
   },
+  "https://ebarates.com/outcomes": {
+    "en_oneliner": "Interactively explore Australian career pay and outcomes across 7,180 Fair Work enterprise agreements",
+    "en_title": "EBA Rates Australian Career and Pay Explorer",
+    "zh_oneliner": "基于 7,180 份 Fair Work 企业协议数据，交互探索澳大利亚各职业的薪酬与就业结果",
+    "zh_title": "EBA Rates 澳大利亚职业与薪酬探索器"
+  },
   "https://ebb.lyfmail.com": {
     "en_oneliner": "Log periods, symptoms and moods right in your browser — no account, no ads, and your data never leaves your device.",
     "en_title": "Ebb – A Local-First Period Tracker With No Account or Ads",
