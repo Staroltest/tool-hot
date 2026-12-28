@@ -22013,6 +22013,12 @@
     "zh_oneliner": "在浏览器里免费打开已签名的 .p7m 文件，不用装专用软件。",
     "zh_title": "P7mapri：在线打开 .p7m 签名文件"
   },
+  "https://pabloian92.github.io/mcp-trust-lens": {
+    "en_oneliner": "Statically scan an MCP server's capability list in your browser to spot overreach and rug-pull risks",
+    "en_title": "MCP Trust Lens Capability Scanner",
+    "zh_oneliner": "在浏览器里静态扫描 MCP 服务器的能力清单，揪出权限过大或中途变卦的风险",
+    "zh_title": "MCP Trust Lens 能力扫描器"
+  },
   "https://packetlosstest.dev": {
     "en_oneliner": "Test packet loss, latency and jitter from your browser — the first stop when your connection stutters.",
     "en_title": "Packet Loss Test",
