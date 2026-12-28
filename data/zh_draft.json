@@ -25571,6 +25571,12 @@
     "zh_oneliner": "挑一个热门梗视频模板，上传一两张自己的照片，就能生成主角换成你的同款短视频。",
     "zh_title": "SameButMe：用一两张照片把自己放进梗视频模板"
   },
+  "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1": {
+    "en_oneliner": "Compare places by latitude, longitude and true size across map projections, dragging the globe to see position and scale differences.",
+    "en_title": "SameLine Latitude and Size Comparison",
+    "zh_oneliner": "在多种地图投影下对比不同地点的纬度、经度与真实大小，拖动地球即可直观看到位置与尺度差异。",
+    "zh_title": "SameLine 国家纬度与大小对比"
+  },
   "https://samemoon.world/?ref=producthunt": {
     "en_oneliner": "Free bedtime stories for children who had to leave home — one story before sleep to feel a little safer.",
     "en_title": "Same Moon",
@@ -25924,6 +25930,12 @@
     "en_title": "ScrubiMail: Check Email Addresses Before You Send",
     "zh_oneliner": "在网页后台逐个或批量上传 CSV 核查邮箱是否真实、是否一次性地址，再用同一账号从自有域名发信，免得硬退信拖累发信声誉。",
     "zh_title": "ScrubiMail：发送前先验一遍邮箱地址真假"
+  },
+  "https://sculta.net": {
+    "en_oneliner": "A parametric CAD modeling tool for AI agents, with in-browser 3D model previews and export to formats such as STL and STEP.",
+    "en_title": "Sculta Parametric CAD and 3D Modeling",
+    "zh_oneliner": "面向 AI 智能体的参数化 CAD 建模工具，在浏览器中预览三维模型并导出 STL、STEP 等格式。",
+    "zh_title": "Sculta 参数化 CAD 与 3D 建模"
   },
   "https://seaalbum.com/en": {
     "en_oneliner": "Browse 2,896 marine species with paper-cut illustrations, sorted by colour, type, and habitat — handy for inspiration or learning.",
@@ -34876,6 +34888,12 @@
     "en_title": "ATS Resume Checker: Paste Your Resume and JD to Check",
     "zh_oneliner": "把简历和岗位描述一起粘贴，立刻检查匹配度，投简历前先过一遍机器筛。",
     "zh_title": "ATS 简历检查器：粘贴简历对照岗位描述"
+  },
+  "https://www.onestoplinkedin.com/free/youtube-transcript-extractor": {
+    "en_oneliner": "Paste a YouTube video link to extract its transcript and export it as a TXT or SRT file, with no account needed.",
+    "en_title": "YouTube Transcript Extractor",
+    "zh_oneliner": "粘贴 YouTube 视频链接即可提取字幕文本，可导出为 TXT 或 SRT 文件，无需注册账号。",
+    "zh_title": "YouTube 字幕文本提取器"
   },
   "https://www.onestoplinkedin.com/reddit-reply-generator": {
     "en_oneliner": "Generates natural, rule-friendly Reddit replies so you can promote without getting banned.",
