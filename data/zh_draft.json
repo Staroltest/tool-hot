@@ -1067,6 +1067,12 @@
     "zh_oneliner": "把机器腔明显的 AI 文稿粘进来，一键润色成更像真人写的表达，适合改论文和营销文案",
     "zh_title": "AI Humanize Text：把 AI 文本改得更自然"
   },
+  "https://aihwlab.com": {
+    "en_oneliner": "Drop KiCad or Gerber files into the browser to check a board for physics issues before fabrication, all locally.",
+    "en_title": "AIHWLab PCB Physics Checker",
+    "zh_oneliner": "把 KiCad 或 Gerber 文件拖进浏览器，在打样前本地检查电路板的物理问题，文件不用上传服务器。",
+    "zh_title": "AIHWLab PCB 物理检查器"
+  },
   "https://aiimage.com": {
     "en_oneliner": "Turn a text prompt into a high-quality picture, free to start with no design skills needed",
     "en_title": "AI Image Generator and Photo Editor",
@@ -14549,6 +14555,12 @@
     "zh_oneliner": "先看 ChatGPT 对你的业务怎么说，再动手把短板补上。",
     "zh_title": "GrowDesk：看看 ChatGPT 怎么评价你的生意"
   },
+  "https://growpost.space/tools": {
+    "en_oneliner": "A set of no-install browser utilities for everyday calculating, downloading and converting, ready to pick and use.",
+    "en_title": "Growpost Free Online Tools",
+    "zh_oneliner": "一组免安装的浏览器小工具，涵盖计算、下载与转换等日常需求，打开页面就能挑着用。",
+    "zh_title": "Growpost 免费在线工具集"
+  },
   "https://growpython.com": {
     "en_oneliner": "An AI agent that finds prospects, runs LinkedIn and email outreach, and follows up until the sales call is booked.",
     "en_title": "Show HN: GrowPython, an AI agent that runs outreach up to the booked call",
@@ -26651,6 +26663,12 @@
     "zh_oneliner": "围绕中国与东南亚贸易问题提交和查看预测，把判断变成可跟踪的概率信号。",
     "zh_title": "Signals 中国与东南亚贸易预测"
   },
+  "https://signalsandsorcery.com/examples": {
+    "en_oneliner": "Browser-playable audio examples from a drum machine and wave editor to a mixer, each opening ready to try.",
+    "en_title": "Signals and Sorcery Audio Examples",
+    "zh_oneliner": "一组可在浏览器直接打开试玩的音频示例，从鼓机、波形编辑到混音台，点开就能上手。",
+    "zh_title": "Signals and Sorcery 音频示例"
+  },
   "https://signalsflows.com": {
     "en_oneliner": "Automatically surfaces posts from people complaining about the exact problems your product solves, so finding customers stops feeling like searching for a needle in a haystack.",
     "en_title": "Show HN: Finds posts by people with the problems your product solves",
@@ -28943,6 +28961,12 @@
     "zh_oneliner": "打开网页就能拿到一个一次性邮箱地址，在浏览器里收验证码和确认邮件，不用注册也不用暴露真实邮箱",
     "zh_title": "temp-mail.dev 临时邮箱"
   },
+  "https://temp-transfer.com": {
+    "en_oneliner": "Upload a file in the browser to get a temporary sharing link, with AES-256-GCM encryption for one-off private sends.",
+    "en_title": "Temp Transfer Encrypted File Sharing",
+    "zh_oneliner": "在浏览器里上传文件生成临时分享链接，传输用 AES-256-GCM 加密，适合一次性私密发送。",
+    "zh_title": "Temp Transfer 加密临时文件分享"
+  },
   "https://tempboxy.com": {
     "en_oneliner": "A disposable inbox that opens instantly and pulls verification codes out automatically — handy when you don't want to share your real email.",
     "en_title": "Tempboxy",
@@ -29836,6 +29860,12 @@
     "en_title": "Atik Tools — Free Online Calculators",
     "zh_oneliner": "免费在线计算器合集，每个公式都配了通俗易懂的说明，不用注册。",
     "zh_title": "Atik Tools 免费在线计算器"
+  },
+  "https://tools.iamalexc.com/break-even-roas-calculator": {
+    "en_oneliner": "No signup needed: enter costs and prices to work out a Shopify store's break-even ad return, return burn and margin.",
+    "en_title": "Shopify Break-Even ROAS Calculator",
+    "zh_oneliner": "不用注册，填入成本与售价就能算 Shopify 店铺的保本广告回报、退货损耗和利润率。",
+    "zh_title": "Shopify 保本 ROAS 计算器"
   },
   "https://tools.imuxuan.com/agent-leak-scan": {
     "en_oneliner": "Scan Cursor and Claude Code logs locally in your browser to spot secrets and tokens accidentally written into them, without files leaving your machine.",

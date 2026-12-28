@@ -174,6 +174,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-28 22:37 CST 轮新到 8 条人工全审补封 1 域：Talkasu
+    # 为对话练习应用落地页（无输入/文本框、应用商店信号），
+    # 无免登录即开即用浏览器工具功能
+    "talkasu.com",
     # 2026-12-28 21:37 CST 轮新到 7 条人工全审补封 3 域：
     # Newsroom Floor 为媒体品牌服务落地页（定价/订阅信号）、
     # Agapp 为需下载的 Godot 智能体应用（下载信号、无可用
@@ -4925,6 +4929,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-28 22:37 CST 轮人工补封 2 条（精确链接）：
+    # Blackwell SciML Atlas 为基准结果图谱展示页（无交互
+    # 元素、链向仓库），Do you feel free using AI 为问卷式
+    # 互动页，均非浏览器即用工具
+    "https://zuhalsicimkaradavut.com/blackwell-atlas",
+    "https://zuhalsicimkaradavut.com/blackwell-atlas/",
+    "https://youpaywhodecides.alperugurcan.workers.dev",
+    "https://youpaywhodecides.alperugurcan.workers.dev/",
     # 2026-12-28 21:37 CST 轮人工补封 2 条（精确链接）：
     # flights.iskan.ai 为浏览器飞行模拟纯游戏，按纯游戏口径
     # 拦；fast-qr.app/learn 页为二维码加 Logo 指南文章，
