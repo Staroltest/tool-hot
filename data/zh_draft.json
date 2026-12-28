@@ -29669,6 +29669,12 @@
     "zh_oneliner": "上传录音或视频即可转成带时间戳、可编辑的文字稿，还能导出 SRT、VTT 字幕。",
     "zh_title": "TranscribeBolt 音频转文字"
   },
+  "https://transcribepod.app": {
+    "en_oneliner": "Turn podcast links or MP3s into editable transcripts you can revise online",
+    "en_title": "TranscribePod Editable Podcast Transcripts",
+    "zh_oneliner": "把播客链接或 MP3 转成可编辑的文字稿，在线修改后导出",
+    "zh_title": "TranscribePod 播客转录编辑器"
+  },
   "https://transcript.you": {
     "en_oneliner": "Get a transcript of any YouTube video in one click — handy for finding quotes or taking notes.",
     "en_title": "Transcript.you",
@@ -29896,6 +29902,12 @@
     "en_title": "TryCardMaker Pokémon-Style Fan Card Editor",
     "zh_oneliner": "在浏览器里设计并打印专属的宝可梦风格粉丝收藏卡，无需注册账号或安装软件。",
     "zh_title": "TryCardMaker 宝可梦风格粉丝卡牌编辑器"
+  },
+  "https://trycasegrid.com": {
+    "en_oneliner": "Timed practice exercises in the style of McKinsey Solve assessments, right in your browser",
+    "en_title": "CaseGrid Timed Assessment Practice",
+    "zh_oneliner": "模拟 McKinsey Solve 风格测评的限时练习题，在浏览器里计时刷题备考",
+    "zh_title": "CaseGrid 咨询测评限时练习"
   },
   "https://trycodeclip.com": {
     "en_oneliner": "Turn code and a prompt into a narrated motion-graphics video that shows how the pieces of your code fit together.",
