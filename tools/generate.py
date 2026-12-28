@@ -4947,6 +4947,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 05:07 CST 轮新到 5 条人工全审补封 2 条（精确链接）：
+    # maratmingazov.github.io/conway-village 为 Conway 生命游戏
+    # 村庄模拟、yacht-simulator.up.railway.app 为游艇驾驶 3D
+    # 模拟练习，均为纯游戏/模拟体验，非浏览器即用工具；
+    # 只拦这两条链接，不封整个域名
+    "https://maratmingazov.github.io/conway-village",
+    "https://maratmingazov.github.io/conway-village/",
+    "https://yacht-simulator.up.railway.app",
+    "https://yacht-simulator.up.railway.app/",
     # 2026-12-29 02:37 CST 轮新到 3 条人工全审补封 1 条（精确链接）：
     # getsonar.report/tree 为陌生人协作装饰圣诞树的娱乐体验页，
     # 非工具；只拦这一条链接，不封整个域名

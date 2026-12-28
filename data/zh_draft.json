@@ -12527,6 +12527,12 @@
     "zh_oneliner": "免费在线涂鸦画板，画完立刻生成 GIF 回放",
     "zh_title": "FlickPencil 在线画板"
   },
+  "https://flip-a-coin.us": {
+    "en_oneliner": "Flip a coin online for heads or tails, with best-of-3 and best-of-5 modes for quick decisions",
+    "en_title": "Flip A Coin Online",
+    "zh_oneliner": "在线抛硬币定正反面，支持三局两胜与五局三胜，纠结时快速做决定",
+    "zh_title": "Flip A Coin 在线抛硬币"
+  },
   "https://flirtypickuplines.com": {
     "en_oneliner": "Upload two selfies, describe the style you want, and get a pair of matching profile pictures.",
     "en_title": "AI Matching PFP Maker",
@@ -36317,6 +36323,12 @@
     "zh_oneliner": "所谓 SaaS 末日并没有到来，文章认为这场震荡更像一次文艺复兴：旧模式退场，新玩法正在接管。",
     "zh_title": "SaaS 末日更像一场 SaaS 文艺复兴"
   },
+  "https://www.subcode.studio": {
+    "en_oneliner": "A browser electronic music studio where code and grid are the same, so you arrange beats as you write",
+    "en_title": "Subcode: Electronic Music Studio",
+    "zh_oneliner": "把代码与网格合二为一的浏览器电子音乐工作室，边写边听编排节拍",
+    "zh_title": "Subcode 电子音乐工作室"
+  },
   "https://www.sumkittool.com": {
     "en_oneliner": "Mortgage, salary and tax, BMI, unit conversion, QR codes and more — over three hundred calculators and generators that run right in your browser, no sign-up or download, each with its formula and a worked example.",
     "en_title": "SumKitTool: 332 Free Calculators and Handy Tools in One Place",
@@ -36772,6 +36784,12 @@
     "en_title": "VideoUpscalerAI: upscale AI clips to 4K",
     "zh_oneliner": "把 AI 生成的短视频片段提升到 4K 清晰度，按秒计价，适合给生成素材做收尾。",
     "zh_title": "VideoUpscalerAI：AI 短片放大到 4K"
+  },
+  "https://www.vimdaily.dev": {
+    "en_oneliner": "Practice a set of Vim movement and editing motions in the browser every day to build muscle memory",
+    "en_title": "Vimdaily: Daily Vim Motion Practice",
+    "zh_oneliner": "每天在浏览器里练一组 Vim 移动与编辑动作，把快捷键练成肌肉记忆",
+    "zh_title": "Vimdaily 每日 Vim 动作练习"
   },
   "https://www.visafilecheck.com": {
     "en_oneliner": "Pick your embassy and upload your visa documents, and the AI checks them against that embassy's requirements to flag anything missing or inconsistent.",
