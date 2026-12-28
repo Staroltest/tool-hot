@@ -18197,6 +18197,12 @@
     "zh_oneliner": "打开摄像头就能实时换脸直播，Zoom、OBS、Discord 里都能用，不用装软件。",
     "zh_title": "LiveFaceSwap Pro：浏览器里实时换脸"
   },
+  "https://livefly.net": {
+    "en_oneliner": "View live airport flight activity in a 3D browser map to quickly grasp arriving and departing traffic",
+    "en_title": "LiveFly 3D Live Airport Traffic Map",
+    "zh_oneliner": "在浏览器里以 3D 视角查看机场实时航班动态，适合快速摸清进出港流量",
+    "zh_title": "LiveFly 机场实时流量 3D 地图"
+  },
   "https://livepaycounter.com": {
     "en_oneliner": "Enter your pay and watch earnings tick up second by second, turning a monthly salary into a live number.",
     "en_title": "Live Pay Counter",
@@ -33466,6 +33472,12 @@
     "en_title": "Cálculos Fácil — a free collection of online calculators",
     "zh_oneliner": "把日常常用的各种计算器收在一个站里，打开就能算，不用装任何东西。",
     "zh_title": "Cálculos Fácil 免费在线计算器合集"
+  },
+  "https://www.callgeist.com": {
+    "en_oneliner": "Move Artifacts and MCP servers out of Claude into your own space by pasting a link to connect and keep using them",
+    "en_title": "Callgeist: Move Your Artifacts Out of Claude",
+    "zh_oneliner": "把 Claude 里的 Artifacts 与 MCP 服务迁到自己的空间，粘贴链接即可接入并继续使用",
+    "zh_title": "Callgeist：把 Claude Artifacts 迁出来"
   },
   "https://www.cansms.com": {
     "en_oneliner": "Receive SMS verification codes online: free public numbers, temporary or reusable virtual numbers, plus an API.",
