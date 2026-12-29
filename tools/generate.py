@@ -4435,6 +4435,11 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-29 17:37 CST 轮新到人工审补封：Andromedus 为
+    # 开源实时数据库平台落地页（自托管/API key 信号），非
+    # 点开直接用的浏览器工具，整域拦
+    "andromedus.dev",
+    "www.andromedus.dev",
     # 2026-12-28 09:37 CST 轮二次生成释放 1 条人工审补封：
     # AI Lounge 为 AI 创始人社区/目录/资讯站（会员地图、
     # 工具目录、新闻与线下活动），非点开直接用的浏览器

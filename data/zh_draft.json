@@ -1679,6 +1679,12 @@
     "zh_oneliner": "把静态照片变成 AI 短视频，上传图片、指定动作方向就能生成，费用事先明示，新用户送 20 个免费额度。",
     "zh_title": "AnimatePhoto AI：照片变视频 AI 工具"
   },
+  "https://animatedbackgrounds.me": {
+    "en_oneliner": "Browse over 650 curated CSS, Canvas and WebGL animated backgrounds, preview them online and use them to add flowing visuals to a web page.",
+    "en_title": "Animated Backgrounds: Animated Background Library",
+    "zh_oneliner": "精选六百五十多个 CSS、Canvas 与 WebGL 动态背景，可在线预览并取用，为网页快速加上流动的视觉效果。",
+    "zh_title": "Animated Backgrounds 动态背景库"
+  },
   "https://animatedlogoai.com": {
     "en_oneliner": "Turns your existing PNG, SVG or JPG into an animated logo — preview eight motion styles with sound design in the browser, download a free 720p MP4, or pay for HD, 4K, GIF and transparent video.",
     "en_title": "Animated Logo AI: Animate Your Logo",
