@@ -14621,6 +14621,12 @@
     "zh_oneliner": "为森林修复项目众筹的平台，在网页上选一份植树计划、支持种出一整片森林，还能实时看到自己的正向影响。",
     "zh_title": "GreenWedge：众筹森林修复平台"
   },
+  "https://gridcheck.ai": {
+    "en_oneliner": "Test AI models on power grid and circuit design tasks to see how they handle real engineering problems",
+    "en_title": "GridCheck Power Grid AI Testing",
+    "zh_oneliner": "用电力系统与电路设计任务测试 AI 模型，看它在专业工程题上的真实水平",
+    "zh_title": "GridCheck 电网 AI 评测"
+  },
   "https://gridfinity3d.com": {
     "en_oneliner": "Generates Gridfinity storage bin 3D models locally in your browser with WASM; set the dimensions and export for printing.",
     "en_title": "Gridfinity 3D Generator (Runs Locally in Your Browser)",
@@ -18304,6 +18310,12 @@
     "en_title": "Listvane",
     "zh_oneliner": "扫描网店的公开页面，提前找出 Google Merchant Center 可能判违规的地方，免费给出评分和问题数量。",
     "zh_title": "Listvane"
+  },
+  "https://litelambda.in/tools/mcp-endpoint-tester": {
+    "en_oneliner": "Check a remote MCP server's health, SSE connection, and tool list right in your browser before you wire it up",
+    "en_title": "Free Remote MCP Endpoint Tester",
+    "zh_oneliner": "在浏览器里直接检测远程 MCP 服务的健康状态、SSE 连接与工具列表，接入前先验一遍通不通",
+    "zh_title": "免费远程 MCP 端点测试器"
   },
   "https://literstogallons.net": {
     "en_oneliner": "Convert liters to US and UK gallons side by side so the two gallon types stop confusing you",
@@ -22649,6 +22661,12 @@
     "zh_oneliner": "一整套 PDF 工具全在浏览器本地跑，合并、拆分、压缩都不用上传文件。",
     "zh_title": "PDF ProMaster：浏览器里直接用的 PDF 工具箱"
   },
+  "https://pdfsplit.polebug.com": {
+    "en_oneliner": "Draw zones on the page to split W-2 and invoice PDFs and rename them in bulk, entirely in your browser with no uploads",
+    "en_title": "Split and Rename PDFs by Drawn Zone",
+    "zh_oneliner": "在页面上画出区域就能拆分 W-2 与发票 PDF 并批量改名，全程在浏览器本地完成不上传",
+    "zh_title": "PDF 按区域拆分改名"
+  },
   "https://pdftocbz.com": {
     "en_oneliner": "PDF to CBZ converter: no upload, no sign-up.",
     "en_title": "PDF to CBZ",
@@ -23632,6 +23650,12 @@
     "en_title": "Police Sketch Maker",
     "zh_oneliner": "根据文字描述拼出一张警方素描式人像，免费就能生成。",
     "zh_title": "通缉画像生成器"
+  },
+  "https://policyfeed.dev/check": {
+    "en_oneliner": "Search thousands of CPSC and FDA recall records by keyword to see whether a product is on a recall list",
+    "en_title": "Policy Feed Recall Screener",
+    "zh_oneliner": "汇总数千条 CPSC 与 FDA 召回记录，输入关键词即可快速筛查产品是否在召回名单里",
+    "zh_title": "Policy Feed 召回筛查器"
   },
   "https://polityatlas.org": {
     "en_oneliner": "An open atlas of how societies govern themselves, free to explore.",
@@ -33202,6 +33226,12 @@
     "en_title": "WordHub",
     "zh_oneliner": "用词源讲解加间隔重复记单词，查词时直接在语境里看用法，记得更牢。",
     "zh_title": "WordHub 词根记单词"
+  },
+  "https://wordloom-app.pages.dev/practice": {
+    "en_oneliner": "Practice English vocabulary online with a built-in set of 28,000 words, straight from your browser",
+    "en_title": "Wordloom English Vocabulary Practice",
+    "zh_oneliner": "内置两万八千个英文单词的在线练习工具，打开网页就能刷词巩固词汇量",
+    "zh_title": "Wordloom 英语词汇练习"
   },
   "https://wordsintomusic.com": {
     "en_oneliner": "Turn a sentence or your own lyrics into a full song with vocals — pick the genre, instruments and language, then listen and download the MP3.",

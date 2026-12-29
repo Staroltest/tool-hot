@@ -5008,6 +5008,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 23:37 CST 轮新到 9 条人工全审补封 4 条（精确链接）：
+    # Last Plug 为恐怖纯游戏、Marbaze 为每日弹珠迷宫纯游戏、
+    # Windows 3.1 为系统移植演示、SysLounge demo 为系统监控演示页，
+    # 均非浏览器即用的做事工具；标题门同步加 horror game 规则
+    "https://bhavye2003developer.github.io/Last-Plug",
+    "https://bhavye2003developer.github.io/Last-Plug/",
+    "https://marbaze.com",
+    "https://marbaze.com/",
+    "https://john-leitch.github.io/win31.html",
+    "https://pherrite.com/syslounge/demo",
+    "https://pherrite.com/syslounge/demo/",
     # 2026-12-29 22:07 CST 轮新到 4 条人工全审补封 2 条（精确链接）：
     # Pimple Popper 为纯游戏；NexaPilot demo 为 B2B 服务演示页，
     # 同域名下另有可用工具，故只拦这两条链接
@@ -11126,6 +11137,11 @@ def title_gate(*titles):
         # CST 轮：Dosirun 新到；离线验过全库 9114 条，只命中
         # 本条，0 误伤）
         if re.search(r"\bchase\s+game\b", low):
+            return False, "game_title"
+        # “horror game”（如“Last Plug – An extension cord horror
+        # game”）：恐怖类纯游戏（2026-12-29 23:37 CST 轮新到；
+        # 离线验过全库只命中本条，0 误伤）
+        if re.search(r"\bhorror\s+game\b", low):
             return False, "game_title"
         # “daily game”（如“Calibrated – a daily game with no words or
         # trivia, just your senses”）：每日游戏类纯游戏，按游戏口径一
