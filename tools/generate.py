@@ -175,6 +175,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 20:07 CST 轮新到 4 条人工全审补封 2 域：
+    # Swfactory 为 AI 编程智能体论文/发布/帖子新闻聚合站，
+    # decks.arcana.land 为塔罗牌组浏览/下载目录（无搜索或
+    # 输入类工具功能、下载信号占主导），均非浏览器即用工具
+    "swfactory.org",
+    "decks.arcana.land",
     # 2026-12-29 14:37 CST 轮新到 31 条人工全审补封 6 域：
     # Grab The Goose 为 3D 物理分拣纯游戏、Ragdoll Prison
     # 为游戏徽章清单/攻略站，均按游戏口径拦；Shiba 为 AI

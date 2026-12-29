@@ -6395,6 +6395,12 @@
     "zh_oneliner": "圈选一块区域、选两个年份，就能在浏览器里用 Sentinel-2 卫星影像对比树冠变化并量出受影响面积。",
     "zh_title": "Deforestation Scanner 森林砍伐扫描器"
   },
+  "https://delin-lang.github.io/delin": {
+    "en_oneliner": "Try the Delin static data notation in your browser, with live parsing alongside JSON and YAML",
+    "en_title": "Delin Data Notation Playground",
+    "zh_oneliner": "在浏览器里试写 Delin 静态数据记法，实时解析并与 JSON、YAML 对照",
+    "zh_title": "Delin 数据记法演练场"
+  },
   "https://demo.bookedhop.com/demo": {
     "en_oneliner": "Book meeting rooms for a small office or coworking space — try the live demo with no sign-up: browse the calendar, book a room and manage spaces.",
     "en_title": "BookedHop – Simple Room Booking for Small Offices and Coworking Spaces",
@@ -28096,6 +28102,12 @@
     "en_title": "Geminids 2026: Local Viewing Window Calculator",
     "zh_oneliner": "按你的位置算出 2026 年双子座流星雨的最佳观测时段和辐射点高度，提前定好抬头看天的时间。",
     "zh_title": "Geminids 2026：双子座流星雨本地观测窗口计算器"
+  },
+  "https://starposure.com": {
+    "en_oneliner": "Plan night shoots by place and date, weighing moon phase, Milky Way position, light pollution and weather to pick a good window",
+    "en_title": "Starposure Night Photography Planner",
+    "zh_oneliner": "按地点与日期规划夜拍，结合月相、银河位置、光污染与天气挑合适的拍摄窗口",
+    "zh_title": "Starposure 夜空摄影规划器"
   },
   "https://starship-tracker-six.vercel.app/?ref=producthunt": {
     "en_oneliner": "Follow SpaceX Starship around the Earth on a map and replay every flight from liftoff to landing",
