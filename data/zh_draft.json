@@ -31847,6 +31847,12 @@
     "zh_oneliner": "一批写好的 80 年代复古照片提示词，复制就能喂给 AI 绘图工具，胶片感老照片一张接一张出。",
     "zh_title": "Vintage Photo Prompt：复古 80 年代照片提示词"
   },
+  "https://vinylmidi.com/audio-to-midi": {
+    "en_oneliner": "Split audio into stems first, then convert it to editable MIDI for transcription or rearrangement, right in the browser",
+    "en_title": "VinylMIDI Audio to MIDI",
+    "zh_oneliner": "先把音频拆成分轨，再转成可编辑的 MIDI，适合想扒谱或重编曲的人在浏览器里直接试",
+    "zh_title": "VinylMIDI 音频转 MIDI"
+  },
   "https://viralmaker.ai": {
     "en_oneliner": "A viral AI short video generator with photos and trending templates, watermark-free 9:16 export.",
     "en_title": "ViralMaker",
