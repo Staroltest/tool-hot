@@ -175,6 +175,28 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 14:37 CST 轮新到 31 条人工全审补封 6 域：
+    # Grab The Goose 为 3D 物理分拣纯游戏、Ragdoll Prison
+    # 为游戏徽章清单/攻略站，均按游戏口径拦；Shiba 为 AI
+    # 员工智能体平台落地页（文档/自托管信号）、GetIndexed
+    # 与 Equipment Rental Software、MyFieldHub 为需注册的
+    # SaaS 服务落地页（首页无可用输入、定价/注册信号占
+    # 主导），均无浏览器即开即用工具功能
+    "grabthegoose.com",
+    "ragdollprison.com",
+    "tryshiba.dev",
+    "getindexed.app",
+    "equipmentrentalsoftware.io",
+    "myfieldhub.com",
+    # 同轮二次生成释放积压 11 条人工全审再补封 4 域：
+    # Skydive Alternative 为替代品目录站、Dirtillion Wiki
+    # 为游戏物品数值/攻略 Wiki、Arbi-X 为足球赔率数据服务
+    # 落地页（无交互元素）、Billiie 为多分支管理 SaaS 平台
+    # 落地页（定价信号占主导），均非浏览器即用工具
+    "skydivealternative.online",
+    "dirtillionwiki.com",
+    "arbi-x.com",
+    "billiie.co",
     # 2026-12-29 11:37 CST 轮新到 5 条人工全审补封 3 域：
     # Wordle2 为无限 Wordle 猜词纯游戏（按游戏口径整域拦）、
     # Chorus Review 为需安装接入代码托管的智能体开发环境
@@ -4971,6 +4993,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 14:37 CST 轮新到 31 条人工全审补封 2 条
+    # （精确链接）：basifulgames.com/hauntedlife.html 为
+    # 真人恐怖纯游戏、basifulgames.com/product 的 Lecturack
+    # 为游戏商店产品 listing 页，均非浏览器即用工具本身；
+    # 只拦这两条链接，不封整个域名
+    "https://www.basifulgames.com/hauntedlife.html",
+    "https://www.basifulgames.com/product?id=4DwGKLGPQh",
     # 2026-12-29 09:07 CST 轮新到 4 条人工全审补封 1 条
     # （精确链接）：fclairamb.github.io/vortex-go/rust.html 为
     # Go 列式文件格式库与 Rust 实现的对比/文档页，需在本地
