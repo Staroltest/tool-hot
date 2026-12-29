@@ -4993,6 +4993,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 16:08 CST 主聊补轮补封 2 条（精确链接）：
+    # Dinghy Chat 为聊天服务、Vessel 为 JS 框架落地页，
+    # 均无浏览器即用的工具功能
+    "https://dinghy.chat/?ref=producthunt",
+    "https://dinghy.chat",
+    "https://dinghy.chat/",
+    "https://vesseljs.com/?ref=producthunt",
+    "https://vesseljs.com",
+    "https://vesseljs.com/",
     # 2026-12-29 14:37 CST 轮新到 31 条人工全审补封 2 条
     # （精确链接）：basifulgames.com/hauntedlife.html 为
     # 真人恐怖纯游戏、basifulgames.com/product 的 Lecturack
