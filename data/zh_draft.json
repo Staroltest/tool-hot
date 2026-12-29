@@ -18509,6 +18509,12 @@
     "zh_oneliner": "算清含费用后的贷款总成本并比较还款方案",
     "zh_title": "LoWi 贷款成本计算器"
   },
+  "https://lowlatencykit.com/tariff/en": {
+    "en_oneliner": "Check HTS customs codes for a small Shopify catalog right in the browser to see whether tariff classifications line up",
+    "en_title": "HTS Code Checker for Small Shopify Catalogs",
+    "zh_oneliner": "为小型 Shopify 商品目录核对 HTS 海关编码，在浏览器里填商品信息就能查关税分类是否对得上",
+    "zh_title": "Shopify 小目录 HTS 编码检查器"
+  },
   "https://lowtools.app": {
     "en_oneliner": "14 free browser tools for photos, PDFs, money and text, with no file uploads.",
     "en_title": "LowPick Tools",
@@ -36550,6 +36556,12 @@
     "en_title": "Email addresses used in Euro school bomb hoaxes spotted in old infostealer logs",
     "zh_oneliner": "调查发现，欧洲校园炸弹威胁案中使用的邮箱早在旧的窃密软件日志里出现过，安全研究者可以跟进这条线索。",
     "zh_title": "欧洲校园炸弹恶作剧案的邮箱，出现在旧窃密日志里"
+  },
+  "https://www.theseatview.com/new-york/amc-lincoln-square": {
+    "en_oneliner": "Pick good cinema seats from auditorium maps and view photos, checking what each spot looks like before buying tickets",
+    "en_title": "TheSeatView Best Movie Seat Finder",
+    "zh_oneliner": "按影厅座位图和视角照片挑电影院的好座位，先看清每个位置的观影效果再买票",
+    "zh_title": "TheSeatView 电影院最佳座位查找"
   },
   "https://www.thetimes.com/world/europe/article/how-to-save-a-city-from-mass-tourism-when-the-mob-wants-you-dead-0g7d626m2": {
     "en_oneliner": "A mayor's story of fighting back against mass tourism, where cleaning up the visitor chaos turns out far more dangerous than expected.",
