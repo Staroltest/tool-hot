@@ -212,6 +212,10 @@ BLOCKED_DOMAINS = {
     "wordle2.org",
     "buildwithchorus.com",
     "startupclosure.com",
+    # 2026-12-29 21:07 CST 轮新到 3 条人工全审补封 1 域：
+    # Homemade 为每分支一台云电脑的开发环境 SaaS 落地页
+    # （定价/文档信号占主导），非浏览器即开即用工具
+    "homemade.dev",
     # 2026-12-29 11:07 CST 轮新到 3 条人工全审补封 1 域：
     # Cowork.fm 为陌生人共听的社交电台娱乐站（每日一间房
     # 听歌聊天），无浏览器即开即用工具功能

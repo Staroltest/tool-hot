@@ -1601,6 +1601,12 @@
     "zh_oneliner": "粘贴一句话创意，立刻查到有哪些开源项目已经在做类似的东西，对比各自覆盖的能力，看看自己的想法到底新在哪。",
     "zh_title": "AlsoBuilt：开源创意撞车雷达"
   },
+  "https://amberg-labs.dev/anthropic-data-request": {
+    "en_oneliner": "Fill in your details to generate a formal email requesting your personal data from Anthropic, ready to copy and send",
+    "en_title": "Anthropic Personal Data Request Email Generator",
+    "zh_oneliner": "填好信息即可生成向 Anthropic 索取个人数据的正式邮件，复制发送就能行使数据权利",
+    "zh_title": "Anthropic 个人数据索取邮件生成器"
+  },
   "https://amilcarmalave.github.io/CalmMD": {
     "en_oneliner": "Write Markdown in your browser with files that stay fully GitHub-compatible — free, open source, no account needed, and it works offline.",
     "en_title": "I made a free, open-source Markdown editor that keeps your files GitHub-compatible",
@@ -27160,6 +27166,12 @@
     "en_title": "SKUStitch Shopify Sale Price Checker",
     "zh_oneliner": "对比几份 Shopify 商品导出表，揪出忘了恢复的促销价，并生成一份可选择性回滚的清单，数据不离开浏览器。",
     "zh_title": "SKUStitch Shopify 售价检查"
+  },
+  "https://skycanvaspro.vercel.app": {
+    "en_oneliner": "A Figma-compatible online canvas where AI agents draw and edit designs right in the browser",
+    "en_title": "SkyCanvasPro AI Agent Canvas",
+    "zh_oneliner": "兼容 Figma 的在线画布，让 AI 智能体直接在浏览器里绘制和编辑设计稿",
+    "zh_title": "SkyCanvasPro AI 智能体画布"
   },
   "https://skydip.app": {
     "en_oneliner": "Watch the fare on a flight you already booked and spot price drops worth rebooking for",
