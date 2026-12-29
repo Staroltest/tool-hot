@@ -10318,6 +10318,12 @@ BLOCKED_URLS = {
     # 只拦这一条链接，不封域名
     "https://exodia.lt/en/tars",
     "https://exodia.lt/en/tars/",
+    # 2026-12-30 02:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # ZeroRange 为 VR 射击靶场纯游戏；commits.space 为把 GitHub
+    # 提交变成可漫游景观的娱乐可视化，均非能直接用的工具，
+    # 只拦这两条链接，不封域名
+    "https://zero.by.vg",
+    "https://commits.space",
 }
 
 # 文章味路径段（按段全等匹配）

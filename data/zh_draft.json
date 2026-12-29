@@ -28793,6 +28793,12 @@
     "zh_oneliner": "上传一张照片，生成自己出演的 25 秒宴会梗 AI 视频，可单人也可带朋友一起。",
     "zh_title": "Sushi Don't Lie 寿司梗 AI 视频生成器"
   },
+  "https://suvakov.github.io/three-body-catalogue": {
+    "en_oneliner": "Browse and filter 1.5 million periodic orbits of the planar three-body problem in your browser, and open any one to see its shape and parameters.",
+    "en_title": "Three-Body Periodic Orbit Catalogue: Explore 1.5M Orbits Interactively",
+    "zh_oneliner": "在浏览器里浏览和筛选 150 万条平面三体问题周期轨道，点开任意一条就能看它的轨道形状与参数。",
+    "zh_title": "三体周期轨道目录：150 万条轨道交互探索"
+  },
   "https://suvakov.github.io/vibes/TheCNVColorDilemma/index.html": {
     "en_oneliner": "Interactively adjust color schemes for DNA copy number gains and losses and compare how readable each combination is",
     "en_title": "DNA Copy Number Gain and Loss Color Explorer",
@@ -34762,6 +34768,12 @@
     "en_title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
     "zh_oneliner": "HN 招聘趋势数据显示招聘帖跌到 12 年低点，而 AI 相关岗位已占到一半，聊聊这波变化意味着什么。",
     "zh_title": "「Who is Hiring？」招聘帖跌至 12 年低点，AI 已触及半数岗位"
+  },
+  "https://www.honestmath.com": {
+    "en_oneliner": "Run advisor-grade long-term financial planning on the web, modeling retirement, savings and spending goals in one place.",
+    "en_title": "Honest Math: Pro-Grade Financial Planning for DIY Folks",
+    "zh_oneliner": "在网页上做接近专业顾问水准的长期财务规划，把退休、储蓄与支出目标放在同一套模型里推演。",
+    "zh_title": "Honest Math：给 DIY 人群的专业财务规划工具"
   },
   "https://www.hookally.com": {
     "en_oneliner": "Write attention-grabbing hooks for videos and posts, with templates and free tools for creators stuck on the first line.",
