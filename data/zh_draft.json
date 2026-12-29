@@ -791,6 +791,12 @@
     "zh_oneliner": "看到一张图，丢进来就反推出生成它的提示词，学 AI 画图从抄作业开始。",
     "zh_title": "AhaPrompt：图片反推提示词"
   },
+  "https://ahriy.github.io/pitchpop/?ref=producthunt": {
+    "en_oneliner": "Monitor your singing pitch in real time in the browser and practice vocal control and accuracy with guided lessons",
+    "en_title": "PitchPop Real-Time Pitch Monitor and Singing Practice",
+    "zh_oneliner": "在浏览器里实时监测演唱音高，并跟着分级课程练习发声与音准",
+    "zh_title": "PitchPop 实时音高监测与歌唱练习"
+  },
   "https://ai-anime-generator.io": {
     "en_oneliner": "Describe a character or upload a photo and get anime portraits, turnarounds and reference sheets — 3 free images a day.",
     "en_title": "AI Anime Generator",
@@ -29260,6 +29266,12 @@
     "en_title": "Tend",
     "zh_oneliner": "定好你的时间单价、分享一条链接，别人预约会议时直接付款，省去讨价还价的尴尬。",
     "zh_title": "Tend：按时间收费的预约工具"
+  },
+  "https://tenmyth.com/bazi-calculator": {
+    "en_oneliner": "Enter a birth time to cast a BaZi chart with solar-term and daylight-saving corrections included",
+    "en_title": "Tenmyth BaZi Chart Calculator",
+    "zh_oneliner": "输入出生时间即可排八字命盘，节气与夏令时校正都已算入",
+    "zh_title": "Tenmyth 八字排盘计算器"
   },
   "https://tensorviz.dev/?ref=producthunt": {
     "en_oneliner": "Let your coding agent see inside your PyTorch model, with its structure drawn out in the open.",
