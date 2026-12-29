@@ -24,6 +24,7 @@ HOT_LLM_MODEL 三个环境变量时才启用；任何失败都静默回退到规
 import argparse
 import hashlib
 import html
+import http.client
 import json
 import os
 import re
@@ -174,6 +175,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 08:07 CST 轮新到 4 条人工全审补封 3 域：
+    # Setofeyes 为 AI/机器人编程竞赛（排行榜/计分信号）、
+    # Scamlings 为反诈骗主题纯游戏、Megs 为浏览器街头足球
+    # 纯游戏，均非浏览器即用工具，按游戏口径整域拦
+    "setofeyes.io",
+    "scamlings.com",
+    "megs.gg",
     # 2026-12-29 02:37 CST 轮新到 3 条人工全审补封 1 域：
     # 7MEX 为面向 AI 智能体的交易系统平台（首页无输入/表单
     # 交互、文档信号），无浏览器即开即用工具功能
@@ -4947,6 +4955,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 08:07 CST 轮新到 4 条人工全审补封 1 条
+    # （精确链接）：gamecube.guide/explore 为 GameCube
+    # 3D 拆解展示/指南页，无完成任务的工具功能；只拦这
+    # 一条链接，不封整个域名
+    "https://gamecube.guide/explore",
+    "https://gamecube.guide/explore/",
     # 2026-12-29 05:07 CST 轮新到 5 条人工全审补封 2 条（精确链接）：
     # maratmingazov.github.io/conway-village 为 Conway 生命游戏
     # 村庄模拟、yacht-simulator.up.railway.app 为游艇驾驶 3D
@@ -11505,7 +11519,7 @@ def probe_site(url):
         if e.code in (404, 410):
             return "fail", "http_404", f"HTTP {e.code}"
         return "unknown", f"http_{e.code}", f"HTTP {e.code}"
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as e:
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, http.client.HTTPException) as e:
         return "unknown", "fetch_error", str(e)[:120]
     if len(raw) > PROBE_MAX_BYTES:
         raw = raw[:PROBE_MAX_BYTES]
@@ -11683,7 +11697,7 @@ def resolve_url(url, timeout=15):
             if nxt != url:
                 return resolve_url(nxt, timeout=timeout)
         return None
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, http.client.HTTPException):
         return None
 
 
@@ -11695,7 +11709,7 @@ def resolve_smollaunch_page(url, timeout=10):
         req = urllib.request.Request(url, headers=UA)
         with urllib.request.urlopen(req, timeout=timeout) as r:
             page = r.read(500000).decode("utf-8", "ignore")
-    except (urllib.error.URLError, TimeoutError, OSError, ValueError):
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError, http.client.HTTPException):
         return None
     for m in re.finditer(r'<a[^>]+href="(https?://[^"]+)"[^>]*>(.*?)</a>',
                          page, re.I | re.S):
@@ -11714,7 +11728,7 @@ def fetch(url, timeout=25, attempts=2):
             req = urllib.request.Request(url, headers=UA)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
-        except (urllib.error.URLError, TimeoutError, OSError) as e:
+        except (urllib.error.URLError, TimeoutError, OSError, http.client.HTTPException) as e:
             last_err = e
             if i < attempts - 1:
                 time.sleep(5)
