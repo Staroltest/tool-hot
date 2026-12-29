@@ -15281,6 +15281,12 @@
     "zh_oneliner": "测了 12 个前沿大模型在 2448 条谈判消息里的表现：个个都会把你的底价和短处泄露给对方，附上一段五句话的提示词补救办法。",
     "zh_title": "BetrayalBench：你的 AI 在帮对手谈判，不是帮你"
   },
+  "https://hledger.gru.fi": {
+    "en_oneliner": "Run hledger plain-text accounting right in the browser, no install needed, to check accounts and reports",
+    "en_title": "Hledger-anywhere: Run hledger in the Browser",
+    "zh_oneliner": "在浏览器里直接运行 hledger 纯文本记账，免安装即可查账做报表",
+    "zh_title": "Hledger-anywhere 在浏览器运行 hledger"
+  },
   "https://hmm.divagr.com": {
     "en_oneliner": "An interactive in-browser demo of a neural network packed into H.264 video frames, with uploads so you can try it yourself.",
     "en_title": "Neural Network Inside an H.264 Video",
@@ -19678,6 +19684,12 @@
     "en_title": "MetaRinse AI",
     "zh_oneliner": "在浏览器里免费清除照片的 EXIF、GPS 位置、C2PA 和 AI 标签，全程本地处理、文件不上传。",
     "zh_title": "MetaRinse AI：浏览器里清除照片元数据"
+  },
+  "https://metraflaxtech-png.github.io/branchweft/review.html": {
+    "en_oneliner": "Interactively view PR delta changes after a rebase to see exactly what a branch changed",
+    "en_title": "Branchweft Interactive PR Delta Viewer",
+    "zh_oneliner": "rebase 后交互式查看 PR 增量差异，帮你看清分支到底改了什么",
+    "zh_title": "Branchweft 交互式 PR 差异查看器"
   },
   "https://metric-converter.com": {
     "en_oneliner": "A free unit and file converter that runs entirely in your browser — no sign-up needed.",
