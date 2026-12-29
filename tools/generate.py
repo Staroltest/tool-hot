@@ -5014,6 +5014,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 13:07 PST 轮：AegisAgent 为 AI 智能体防火墙
+    # API/SDK 接入型服务（api_key/sdk/docker/定价信号，无
+    # demo/playground），非浏览器即用工具，精确链接封禁
+    "https://agent-trust-gateway.onrender.com",
+    "https://agent-trust-gateway.onrender.com/",
     # 2026-12-30 04:38 CST 主聊补轮补封 5 条（精确链接）：
     # Proofsheet 为开源智能体视频编辑（需本地运行）、
     # Atewithme 为饮食日记 demo、mathy.game 为数学地图

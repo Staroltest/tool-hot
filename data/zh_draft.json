@@ -37883,6 +37883,12 @@
     "zh_oneliner": "亲手判定几条看似没问题的 AI 回答，逐个看 18 类评测如何翻车，在浏览器里练出评测直觉",
     "zh_title": "You Can Eval That：AI 评测实战指南"
   },
+  "https://youexec.com/margin": {
+    "en_oneliner": "Annotate and comment on images and videos in the browser so teams can give pinpoint feedback on creative drafts",
+    "en_title": "Margin: Free Creative Markup Tool",
+    "zh_oneliner": "在浏览器里给图片和视频加标注与评论，方便团队围绕创意稿逐处反馈修改",
+    "zh_title": "Margin 免费创意标注工具"
+  },
   "https://youmiro.com": {
     "en_oneliner": "An all-in-one AI video generator with audio and images — drop in an idea and get a video out.",
     "en_title": "Youmiro",
