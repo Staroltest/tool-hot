@@ -5025,6 +5025,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 15:07 PST 轮：zero-csharp/beacon 为 1,579 字节
+    # WASM 技术演示页（单 canvas、无输入/工具功能），非可用工具，
+    # 精确链接封禁，不封 onurgumus.github.io 整个域名
+    "https://onurgumus.github.io/zero-csharp/beacon",
+    "https://onurgumus.github.io/zero-csharp/beacon/",
     # 2026-12-29 13:07 PST 轮：AegisAgent 为 AI 智能体防火墙
     # API/SDK 接入型服务（api_key/sdk/docker/定价信号，无
     # demo/playground），非浏览器即用工具，精确链接封禁

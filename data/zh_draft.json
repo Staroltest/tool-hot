@@ -17615,6 +17615,12 @@
     "zh_oneliner": "给 Ozon 跨境卖家算售价，把进货成本、平台佣金和运费一起折进卢布定价里。",
     "zh_title": "KuaKuaKua Ozon 定价计算器：跨境卖家的卢布售价"
   },
+  "https://kuber.studio/math": {
+    "en_oneliner": "Run a WASM Lean compiler in the browser to interactively check and explore math proofs",
+    "en_title": "Kuber's Maths WASM Lean Compiler",
+    "zh_oneliner": "在浏览器里运行 WASM 版 Lean 编译器，交互式验证与探索数学证明",
+    "zh_title": "Kuber's Maths WASM Lean 编译器"
+  },
   "https://kuvmusic.com": {
     "en_oneliner": "An AI music generator that works from an idea, lyrics, or a hum.",
     "en_title": "Kuv Music",
@@ -25103,6 +25109,12 @@
     "zh_oneliner": "把漏项和材料预留都算进去，再对比两份装修报价哪份更实在。",
     "zh_title": "RemodelerIntro 装修报价对比"
   },
+  "https://remodeltotals.com": {
+    "en_oneliner": "Estimate home remodel project cost ranges by US ZIP code",
+    "en_title": "RemodelTotals Home Remodel Cost Calculators",
+    "zh_oneliner": "按美国邮编估算各类房屋翻新项目的成本范围",
+    "zh_title": "RemodelTotals 房屋翻新成本计算器"
+  },
   "https://remotedevwork.com": {
     "en_oneliner": "A job search tool for remote developer roles, filterable by skill and location.",
     "en_title": "RemoteDevWork – a remote dev job search tool",
@@ -31714,6 +31726,12 @@
     "en_title": "Efimera – Run Python in a Fresh MicroVM",
     "zh_oneliner": "打开网页就能在隔离的微型虚拟机里直接运行 Python 代码，无需本地安装环境。",
     "zh_title": "Efimera：在浏览器里运行 Python 的微型系统"
+  },
+  "https://utilityscoreboard.com": {
+    "en_oneliner": "Track live California utility outages and replay the last 24 hours of storm impact on a map",
+    "en_title": "California Utility Outage Scoreboard",
+    "zh_oneliner": "实时查看加州电力停电情况，并回放过去 24 小时的风暴影响地图",
+    "zh_title": "加州公用事业停电记分牌"
   },
   "https://uyo.io": {
     "en_oneliner": "Type a prompt or upload a photo to generate an image, then turn it into a short video — creators and small brands can do it all in the browser.",
