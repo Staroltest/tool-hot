@@ -4445,6 +4445,17 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-30 06:07 CST 轮新到 5 条人工全审补封 3 条：
+    # givemebackmydata.com 为关闭 AI 训练/导出数据的指南链接
+    # 目录页，页上无可用工具；cuebump.com 为需账号令牌并在
+    # 本地编码智能体里配钩子的 API/MCP 平台，非浏览器即用；
+    # chesscii.com 为键盘下棋纯游戏，按游戏口径一律拦
+    "givemebackmydata.com",
+    "www.givemebackmydata.com",
+    "cuebump.com",
+    "www.cuebump.com",
+    "chesscii.com",
+    "www.chesscii.com",
     # 2026-12-30 03:37 CST 轮新到 6 条人工全审补封 2 条：
     # new-year.lokenlow.com 为圣诞树装饰娱乐页，Bordawax 为
     # 专辑共识排名娱乐榜，均非可用工具，拦

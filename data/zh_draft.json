@@ -16577,6 +16577,12 @@
     "zh_oneliner": "给常驻 AI 智能体用的个性化信息流，随时看到每个智能体在忙什么。",
     "zh_title": "HeyCube：为常驻 AI 智能体准备的个性化信息流"
   },
+  "https://inzuapp.com/en": {
+    "en_oneliner": "Snap a supplier receipt to log purchases, update ingredient prices, and see what each dish earns",
+    "en_title": "Inzu Restaurant Cost Assistant",
+    "zh_oneliner": "拍下供应商收据即可自动记账并更新食材价格，算清每道菜到底赚多少钱",
+    "zh_title": "Inzu 餐厅成本核算助手"
+  },
   "https://ipaddresslookup.dev": {
     "en_oneliner": "Look up any IP address's location and network details — useful for geolocation and troubleshooting.",
     "en_title": "IP Address Lookup",
@@ -31366,6 +31372,12 @@
     "en_title": "Universal Code Maker: QR and barcode generators with labels and guides",
     "zh_oneliner": "在浏览器本地生成 10 种条码与 13 种二维码，可自定义样式并排成标签，代码与摄像头画面都不上传，免费免账号，还附使用指南。",
     "zh_title": "Universal Code Maker：二维码与条码生成器，带标签与指南"
+  },
+  "https://universalsignalbooster.com/signal-tools": {
+    "en_oneliner": "Free online calculators to estimate cell signal strength and plan booster selection and placement",
+    "en_title": "Cell Signal and Booster Planning Calculators",
+    "zh_oneliner": "一组免费在线计算器，帮你估算手机信号强度，并规划信号放大器的选型与安装位置",
+    "zh_title": "手机信号与放大器规划计算器"
   },
   "https://unlab.run": {
     "en_oneliner": "Boot a whole network of Linux machines in a browser tab — Alpine or Debian VMs wired together, with files staying local.",
