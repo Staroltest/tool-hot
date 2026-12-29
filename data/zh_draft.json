@@ -1997,6 +1997,12 @@
     "zh_oneliner": "开源的参数化排版工具，用可变字体实时调节字重、宽度等轴向并预览版面效果",
     "zh_title": "TypeRoof 参数化排版工具"
   },
+  "https://app.uxwoz.com": {
+    "en_oneliner": "Describe your idea in one sentence and AI plays the wizard behind the curtain, acting out a clickable app mock for early user testing.",
+    "en_title": "UXWoz: Clickable UX Prototypes from One Sentence",
+    "zh_oneliner": "用一句话描述想法，AI 就在幕后扮演“巫师”，把可点击的应用原型 mock 直接演出来，方便早期用户测试。",
+    "zh_title": "UXWoz：一句话生成可点击的 UX 原型"
+  },
   "https://app.weaveos.com/start?plan=max&ref=producthunt": {
     "en_oneliner": "High-quality coding agent work without frontier-model prices.",
     "en_title": "Weave Code Max",

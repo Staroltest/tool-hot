@@ -5008,6 +5008,9 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 09:37 PST 轮：Lidar cities 为美国市中心 3D 模型展示页，无可用工具功能，精确链接封禁
+    "https://projects.brethorsting.com/city-models",
+    "https://projects.brethorsting.com/city-models/",
     # 2026-12-30 00:38 CST 主聊补轮补封 5 条（精确链接）：
     # viahorizon 为地块 Lidar 渲染展示、gamingcouch 为派对
     # 游戏、yoohoo.stream 为网页变房间的趣味站、dayeye.dev
@@ -12951,6 +12954,8 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
 .breadcrumb .bc-sep{color:var(--ink-4)}
 .item-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;color:var(--ink-4);margin-bottom:12px}
 .item-meta .src{font-weight:600;color:var(--ink-2)}
+.item-meta a.cat-link{color:var(--ink-3);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+.item-meta a.cat-link:hover{color:var(--accent);border-color:var(--accent)}
 .item-h1{font-size:32px;line-height:1.35;margin:0 0 10px}
 .item-en-title{font-size:15px;line-height:1.6;color:var(--ink-4);margin:0 0 16px}
 .item-guide{margin:16px 0}
@@ -15594,7 +15599,20 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
              {"@type": "ListItem", "position": 3, "name": title,
               "item": canonical}]},
     ]
-    meta = (f'<span class="src">{esc(it["source"])}</span>'
+    # 分类内链（2026-12-29 流量改进，补 12-28 恢复点）：详情页 meta 区
+    # 此前没有指向分类枢纽页的链接，Bing 收的全是英文详情页、枢纽页
+    # 未收录；分类链接把详情页内链信号送回同语言主题枢纽页。
+    _cat_slug = {
+        "zh": {"ai": "AI", "dev": "developer", "design": "design",
+               "productivity": "productivity", "data": "data",
+               "opensource": "open-source"},
+        "en": {"ai": "AI", "dev": "Development", "design": "Design",
+               "productivity": "Productivity", "data": "data",
+               "opensource": "open-source"},
+    }[lang].get(it.get("category", ""))
+    cat_link = (f'<a class="cat-link" href="../topics/{_cat_slug}.html">{esc(cat_label)}</a>'
+                if _cat_slug and cat_label else "")
+    meta = (f'<span class="src">{esc(it["source"])}</span>' + cat_link
             + (f'<span class="off-tag">{_L(lang, "官方", "Official")}</span>' if it.get("tier") == "T1" else "")
             + f'<time>· {esc(fmt_cst_en(pub) if lang == "en" else fmt_cst(pub))}</time>'
             + (f'<span class="pick">{_L(lang, "精选", "Featured")}</span>' if is_selected else "")

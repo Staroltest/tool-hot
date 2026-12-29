@@ -529,6 +529,8 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
 .breadcrumb .bc-sep{color:var(--ink-4)}
 .item-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px;color:var(--ink-4);margin-bottom:12px}
 .item-meta .src{font-weight:600;color:var(--ink-2)}
+.item-meta a.cat-link{color:var(--ink-3);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:1px 9px}
+.item-meta a.cat-link:hover{color:var(--accent);border-color:var(--accent)}
 .item-h1{font-size:32px;line-height:1.35;margin:0 0 10px}
 .item-en-title{font-size:15px;line-height:1.6;color:var(--ink-4);margin:0 0 16px}
 .item-guide{margin:16px 0}
