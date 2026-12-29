@@ -5014,6 +5014,20 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 04:38 CST 主聊补轮补封 5 条（精确链接）：
+    # Proofsheet 为开源智能体视频编辑（需本地运行）、
+    # Atewithme 为饮食日记 demo、mathy.game 为数学地图
+    # 展示、brian.nyc 为假游戏机个人站、helike.io 为
+    # 进化纯游戏
+    "https://proofsheet.cc",
+    "https://proofsheet.cc/",
+    "https://atewithme-demo.netlify.app/entries.html",
+    "https://mathy.game/math-map",
+    "https://mathy.game/math-map/",
+    "https://brian.nyc",
+    "https://brian.nyc/",
+    "https://helike.io",
+    "https://helike.io/",
     # 2026-12-29 09:37 PST 轮：Lidar cities 为美国市中心 3D 模型展示页，无可用工具功能，精确链接封禁
     "https://projects.brethorsting.com/city-models",
     "https://projects.brethorsting.com/city-models/",

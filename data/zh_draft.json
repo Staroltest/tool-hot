@@ -167,6 +167,12 @@
     "zh_oneliner": "在可旋转的三维地球上查看各地当前时间，跨时区约会和排班时一眼对齐时差。",
     "zh_title": "3D Time Zones：三维地球时区查看器"
   },
+  "https://3odesic.com": {
+    "en_oneliner": "A Desmos-style live Python playground in the browser",
+    "en_title": "3odesic Python Playground",
+    "zh_oneliner": "Desmos 风格的浏览器实时 Python 演练场，边写边看结果",
+    "zh_title": "3odesic Python 演练场"
+  },
   "https://4dev.net": {
     "en_oneliner": "A free online converter for images, video, audio, and data, plus 100+ everyday utilities for developers and QA engineers — nothing to install, just open a page.",
     "en_title": "4Dev",
@@ -12718,6 +12724,12 @@
     "en_title": "Flux Klein AI Image and Video",
     "zh_oneliner": "在线运行 Flux Klein AI 模型，生成图片和短视频",
     "zh_title": "Flux Klein AI 生图与视频"
+  },
+  "https://flxcode.com/sky/sun-path": {
+    "en_oneliner": "Find the next solar eclipse and sun path for your location",
+    "en_title": "Sun Eclipse and Sun Path Finder",
+    "zh_oneliner": "查询本地下一次日食时间与太阳路径",
+    "zh_title": "日食与太阳路径查询"
   },
   "https://fmrl.live": {
     "en_oneliner": "Publish a website or livestream with no server at all: the content lives in your browser tab, and visitors load it straight from your browser over WebRTC.",
