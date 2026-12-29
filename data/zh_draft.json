@@ -19451,6 +19451,12 @@
     "zh_oneliner": "把会计系统与 Google 商家资料连起来，每完成一单就自动向客户发出评价邀请，省去手动催评。",
     "zh_title": "Meisan：发票完成自动索取 Google 评价"
   },
+  "https://melb.now": {
+    "en_oneliner": "Watch Melbourne trams, trains and buses move in real time on a 3D map in your browser.",
+    "en_title": "Melbourne in 3D, with Its Real Trams, Trains and Buses",
+    "zh_oneliner": "在浏览器里以 3D 视角实时查看墨尔本电车、火车和公交的运行位置。",
+    "zh_title": "墨尔本 3D 实时交通地图"
+  },
   "https://melbourneinmotion.vercel.app": {
     "en_oneliner": "A live simulation of every tram and train running in Melbourne, turning city transit into a visualization — for readers who like transport data visuals.",
     "en_title": "Show HN: Live simulation of every tram/train in Melbourne",
@@ -31073,6 +31079,12 @@
     "zh_oneliner": "在线制作情人节电子信件",
     "zh_title": "Unseala 情人节信件制作"
   },
+  "https://unsealwithfriends.com": {
+    "en_oneliner": "Write New Year wishes with friends, seal them in a time capsule, and open them together in 2027.",
+    "en_title": "Unseal with Friends – Free Online 2027 New Year Time Capsule",
+    "zh_oneliner": "和朋友一起写下新年心愿并封存成时间胶囊，到 2027 年再一起打开重温。",
+    "zh_title": "Unseal with Friends：免费在线 2027 新年时间胶囊"
+  },
   "https://unweekend.fr": {
     "en_oneliner": "Compare weekend trips by budget and time at your destination",
     "en_title": "UnWeekend Weekend Trip Comparison",
@@ -31342,6 +31354,12 @@
     "en_title": "UtilGears – Calculators That Show Their Work",
     "zh_oneliner": "100 多个免费计算器、换算器和文本工具都在浏览器里用，每个结果都配图示和完整计算步骤。",
     "zh_title": "UtilGears：会画图、会列步骤的计算器合集"
+  },
+  "https://utilitar.io/efimera": {
+    "en_oneliner": "Run Python code directly in an isolated microVM in your browser, with no local setup needed.",
+    "en_title": "Efimera – Run Python in a Fresh MicroVM",
+    "zh_oneliner": "打开网页就能在隔离的微型虚拟机里直接运行 Python 代码，无需本地安装环境。",
+    "zh_title": "Efimera：在浏览器里运行 Python 的微型系统"
   },
   "https://uyo.io": {
     "en_oneliner": "Type a prompt or upload a photo to generate an image, then turn it into a short video — creators and small brands can do it all in the browser.",
