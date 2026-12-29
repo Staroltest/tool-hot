@@ -4998,6 +4998,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 19:08 CST 主聊补轮补封 1 条（精确链接）：
+    # Moving Math 为可交互的数学讲解演示页，非做事工具
+    "https://moving-math.pjstack.dev",
+    "https://moving-math.pjstack.dev/",
     # 2026-12-29 16:08 CST 主聊补轮补封 2 条（精确链接）：
     # Dinghy Chat 为聊天服务、Vessel 为 JS 框架落地页，
     # 均无浏览器即用的工具功能
