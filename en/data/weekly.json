@@ -5,8 +5,8 @@
  "date": "December 30, 2026",
  "date_iso": "2026-12-30",
  "issue": 7,
- "generated_at": "2026-12-29T22:12:15.996798+00:00",
- "summary": "536 items collected in the past 7 days, 10 picks (AI Tools 7, Open Source Tools 2, Developer Tools 1). Headline: Nuko: Motion Design in Your Browser.",
+ "generated_at": "2026-12-29T22:38:01.485948+00:00",
+ "summary": "534 items collected in the past 7 days, 10 picks (AI Tools 7, Open Source Tools 2, Developer Tools 1). Headline: Nuko: Motion Design in Your Browser.",
  "items": [
   {
    "id": "f3bf27f67aa08cce0b91b3caf436c24258ec755d",
@@ -29,9 +29,9 @@
    "reason": "Official source · Covers Tools and AI · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 82.2,
-   "prev_rank": 6,
-   "prev_hot_score": 82.3
+   "hot_score": 81.9,
+   "prev_rank": 5,
+   "prev_hot_score": 82.2
   },
   {
    "id": "bf024ae5014347c909e3508c232e3bd14e8c9570",
@@ -54,7 +54,7 @@
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.4,
+   "hot_score": 68.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -78,9 +78,9 @@
    "reason": "Covers AI and Data · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 82.7,
-   "prev_rank": 5,
-   "prev_hot_score": 82.8
+   "hot_score": 82.4,
+   "prev_rank": 4,
+   "prev_hot_score": 82.7
   },
   {
    "id": "01a803154253a1b143643e2808db5c5e4c0c3552",
@@ -102,8 +102,8 @@
    "reason": "Covers Tools and Free · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 83.8,
-   "prev_rank": 4,
+   "hot_score": 83.4,
+   "prev_rank": 3,
    "prev_hot_score": 83.8
   },
   {
@@ -126,9 +126,9 @@
    "reason": "Covers Tools and Free · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.8,
-   "prev_rank": 2,
-   "prev_hot_score": 84.9
+   "hot_score": 84.5,
+   "prev_rank": 1,
+   "prev_hot_score": 84.8
   },
   {
    "id": "b137fe79a99a9e98bcc5d99612cfab1f6f57afd7",
@@ -150,8 +150,8 @@
    "reason": "Covers AI and Assistant · Published within 6 hours",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.3,
-   "prev_rank": 3,
+   "hot_score": 83.9,
+   "prev_rank": 2,
    "prev_hot_score": 84.3
   },
   {
@@ -173,9 +173,9 @@
    "score": 80,
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
-   "trend": "up",
-   "hot_score": 70.3,
-   "prev_rank": 19,
+   "trend": "same",
+   "hot_score": 70.0,
+   "prev_rank": 17,
    "prev_hot_score": 70.3
   },
   {
@@ -197,10 +197,10 @@
    "score": 80,
    "reason": "Covers Tools and AI · Published within 24 hours",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 70.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 69.8,
+   "prev_rank": 19,
+   "prev_hot_score": 70.1
   },
   {
    "id": "0a0ecc3a421a21aa3edaffdf2b5de1c37c3e065a",
@@ -221,10 +221,10 @@
    "score": 80,
    "reason": "Covers AI and Free · Published within 24 hours",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 70.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 69.8,
+   "prev_rank": 20,
+   "prev_hot_score": 70.1
   },
   {
    "id": "d16346a962fe1e5821ba3c5e44809d92bec12253",
@@ -246,7 +246,7 @@
    "reason": "Covers Tools and Free · Published within 24 hours",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
+   "hot_score": 69.3,
    "prev_rank": null,
    "prev_hot_score": null
   }

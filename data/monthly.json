@@ -5,7 +5,7 @@
  "date": "2026年12月30日",
  "date_iso": "2026-12-30",
  "issue": 2,
- "generated_at": "2026-12-29T22:12:15.996798+00:00",
+ "generated_at": "2026-12-29T22:38:01.485948+00:00",
  "summary": "过去 30 天共收录 3267 条动态，精选 10 条（AI 工具 7 条、开源工具 2 条、开发工具 1 条）。头条：Nuko：浏览器里的动效设计工具。",
  "items": [
   {
@@ -29,9 +29,9 @@
    "reason": "官方来源 · 涉及工具与AI · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 82.2,
-   "prev_rank": 6,
-   "prev_hot_score": 82.3
+   "hot_score": 81.9,
+   "prev_rank": 5,
+   "prev_hot_score": 82.2
   },
   {
    "id": "bf024ae5014347c909e3508c232e3bd14e8c9570",
@@ -54,7 +54,7 @@
    "reason": "涉及AI与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 68.4,
+   "hot_score": 68.1,
    "prev_rank": null,
    "prev_hot_score": null
   },
@@ -78,9 +78,9 @@
    "reason": "涉及AI与数据 · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 82.7,
-   "prev_rank": 5,
-   "prev_hot_score": 82.8
+   "hot_score": 82.4,
+   "prev_rank": 4,
+   "prev_hot_score": 82.7
   },
   {
    "id": "01a803154253a1b143643e2808db5c5e4c0c3552",
@@ -102,8 +102,8 @@
    "reason": "涉及工具与free · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 83.8,
-   "prev_rank": 4,
+   "hot_score": 83.4,
+   "prev_rank": 3,
    "prev_hot_score": 83.8
   },
   {
@@ -126,9 +126,9 @@
    "reason": "涉及工具与free · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.8,
-   "prev_rank": 2,
-   "prev_hot_score": 84.9
+   "hot_score": 84.5,
+   "prev_rank": 1,
+   "prev_hot_score": 84.8
   },
   {
    "id": "b137fe79a99a9e98bcc5d99612cfab1f6f57afd7",
@@ -150,8 +150,8 @@
    "reason": "涉及AI与assistant · 6 小时内发布",
    "is_new": true,
    "trend": "same",
-   "hot_score": 84.3,
-   "prev_rank": 3,
+   "hot_score": 83.9,
+   "prev_rank": 2,
    "prev_hot_score": 84.3
   },
   {
@@ -173,9 +173,9 @@
    "score": 80,
    "reason": "涉及AI与free · 24 小时内发布",
    "is_new": false,
-   "trend": "up",
-   "hot_score": 70.3,
-   "prev_rank": 19,
+   "trend": "same",
+   "hot_score": 70.0,
+   "prev_rank": 17,
    "prev_hot_score": 70.3
   },
   {
@@ -197,10 +197,10 @@
    "score": 80,
    "reason": "涉及工具与AI · 24 小时内发布",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 70.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 69.8,
+   "prev_rank": 19,
+   "prev_hot_score": 70.1
   },
   {
    "id": "0a0ecc3a421a21aa3edaffdf2b5de1c37c3e065a",
@@ -221,10 +221,10 @@
    "score": 80,
    "reason": "涉及AI与free · 24 小时内发布",
    "is_new": false,
-   "trend": "new",
-   "hot_score": 70.1,
-   "prev_rank": null,
-   "prev_hot_score": null
+   "trend": "same",
+   "hot_score": 69.8,
+   "prev_rank": 20,
+   "prev_hot_score": 70.1
   },
   {
    "id": "d16346a962fe1e5821ba3c5e44809d92bec12253",
@@ -246,7 +246,7 @@
    "reason": "涉及工具与free · 24 小时内发布",
    "is_new": false,
    "trend": "same",
-   "hot_score": 69.6,
+   "hot_score": 69.3,
    "prev_rank": null,
    "prev_hot_score": null
   }
