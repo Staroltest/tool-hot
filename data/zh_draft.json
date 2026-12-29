@@ -21473,6 +21473,12 @@
     "zh_oneliner": "直接在浏览器里做多维建模，维度、数据集和视图都能管，计算在本地跑，适合财务模型这类多维表格场景。",
     "zh_title": "Open Modeling：浏览器里的多维建模引擎"
   },
+  "https://omalled.com/projects/apps/uncraq": {
+    "en_oneliner": "Upload your own image and use AI in the browser to erase cracks from the picture with a live preview of the repair",
+    "en_title": "Uncraq: AI Image Crack Repair in the Browser",
+    "zh_oneliner": "在浏览器里上传自己的图片，用 AI 抹去画面上的裂纹并实时预览修复效果",
+    "zh_title": "Uncraq 浏览器 AI 图片裂纹修复"
+  },
   "https://ombak.ai": {
     "en_oneliner": "An AI video and image generator that starts from real creator cases — reuse a prompt, swap in your own photo, and make a short clip with sound in minutes.",
     "en_title": "Ombak",
@@ -33100,6 +33106,12 @@
     "en_title": "3D Editor – A Blender-style 3D editor that runs in the browser",
     "zh_oneliner": "完全在浏览器里跑的 3D 编辑器，界面和快捷键都照着 Blender 来，建模、雕刻、UV、材质、动画、渲染都能做，还能打开 .blend 文件，附带免费的 3D 打印小工具。",
     "zh_title": "3D Editor：浏览器里的 Blender 风格 3D 编辑器"
+  },
+  "https://www.3d-mcp.com": {
+    "en_oneliner": "A 3D modeling editor that opens right in the browser, where you can build and adjust three-dimensional models hands-on",
+    "en_title": "Kiln: 3D Modeling Playground in the Browser",
+    "zh_oneliner": "直接在浏览器里打开的 3D 建模编辑场，可动手搭建和调整三维模型",
+    "zh_title": "Kiln 浏览器 3D 建模场"
   },
   "https://www.5year.art/wall": {
     "en_oneliner": "Type a short idea and spend idle Claude API credits painting it on a shared wall, with your choice of style and model.",

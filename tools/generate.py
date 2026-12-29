@@ -4946,6 +4946,9 @@ BLOCKED_EXACT = {
     # 工具（2026-12-16 06:07 CST 轮 SMLX 漏进热点榜；全库仅 2 条均为
     # projects 下载页，0 误伤）
     "sourceforge.net",
+    # FilmElo 是电影 Elo 投票排名娱乐站，投票改排名、无完成任务的
+    # 工具功能（2026-12-29 09:07 CST 轮新到 4 条人工全审补封）
+    "filmelo.com",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -4955,6 +4958,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 09:07 CST 轮新到 4 条人工全审补封 1 条
+    # （精确链接）：fclairamb.github.io/vortex-go/rust.html 为
+    # Go 列式文件格式库与 Rust 实现的对比/文档页，需在本地
+    # 项目集成，非浏览器即用工具；只拦这一条链接
+    "https://fclairamb.github.io/vortex-go/rust.html",
     # 2026-12-29 08:07 CST 轮新到 4 条人工全审补封 1 条
     # （精确链接）：gamecube.guide/explore 为 GameCube
     # 3D 拆解展示/指南页，无完成任务的工具功能；只拦这
