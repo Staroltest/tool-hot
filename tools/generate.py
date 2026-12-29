@@ -10237,6 +10237,13 @@ BLOCKED_URLS = {
     # 口径一律拦，只拦这两条链接
     "https://hillraisers.milespember.com",
     "https://thinkeng.netlify.app/games/countersteer",
+    # 2026-12-29 15:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # The Climb 为 AI 研究智能体基准榜（问题集＋排名展示，站上
+    # 没有能直接用的工具）；Relay（trynavix.com）为 AI 模型路由
+    # API 平台的售卖着陆页（定价＋控制台入口，工具本体不在浏览
+    # 器里直接用）；均只拦精确链接，不封域名
+    "https://the-climb-bench.ai",
+    "https://trynavix.com",
 }
 
 # 文章味路径段（按段全等匹配）

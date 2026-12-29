@@ -17729,6 +17729,12 @@
     "zh_oneliner": "把你的 Sleeper 联盟赛季做成年鉴，含每周比分、奖项和分享卡",
     "zh_title": "League Rewind 梦幻橄榄球年鉴"
   },
+  "https://leaklah.sg": {
+    "en_oneliner": "A searchable online tracker of confirmed data breaches in Singapore, with records by company and incident",
+    "en_title": "Leaklah.sg Singapore Data Breach Tracker",
+    "zh_oneliner": "可搜索查询新加坡已确认数据泄露事件的在线追踪站，按公司与事件检索泄露记录",
+    "zh_title": "Leaklah.sg 新加坡数据泄露追踪"
+  },
   "https://leakradar.leakradar.workers.dev": {
     "en_oneliner": "An 18-signal auditor that helps B2B companies find where domains and revenue are leaking, running on Cloudflare Workers.",
     "en_title": "LeakRadar – 18-signal B2B domain and revenue leak auditor on Cloudflare Workers",
