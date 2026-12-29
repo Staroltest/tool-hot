@@ -4445,6 +4445,12 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-30 03:37 CST 轮新到 6 条人工全审补封 2 条：
+    # new-year.lokenlow.com 为圣诞树装饰娱乐页，Bordawax 为
+    # 专辑共识排名娱乐榜，均非可用工具，拦
+    "new-year.lokenlow.com",
+    "bordawax.com",
+    "www.bordawax.com",
     # 2026-12-29 17:37 CST 轮新到人工审补封：Andromedus 为
     # 开源实时数据库平台落地页（自托管/API key 信号），非
     # 点开直接用的浏览器工具，整域拦

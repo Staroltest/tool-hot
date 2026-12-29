@@ -2441,6 +2441,12 @@
     "zh_oneliner": "一百多个免注册计算器，覆盖承包、投资、餐饮等经营场景。",
     "zh_title": "Atlas & Ledger 免费计算器集"
   },
+  "https://atlasoceani.com": {
+    "en_oneliner": "Explore the whole ocean on one rotatable, zoomable 3D map, from seabed terrain to currents, right in your browser",
+    "en_title": "Atlas Oceani 3D Ocean Atlas",
+    "zh_oneliner": "把整片海洋装进一张可旋转缩放的 3D 地图，打开浏览器就能探索海底地形与洋流",
+    "zh_title": "Atlas Oceani 3D 海洋地图集"
+  },
   "https://atlasofmoney.org": {
     "en_oneliner": "An evidence-graded history of money, from barter to paper credit, with sourced entries you can explore on a map and a timeline.",
     "en_title": "Show HN: Atlas of Money",
@@ -14681,6 +14687,12 @@
     "zh_oneliner": "数据是资产还是负债，这个问题没有标准答案，作者试着从几个角度算一算数据的价值，帮你换个思路看自己手里的数据。",
     "zh_title": "数据到底值多少钱？"
   },
+  "https://groundbroken.com": {
+    "en_oneliner": "Track data center construction across the US and worldwide on an interactive map, with project locations visible at a glance",
+    "en_title": "Groundbroken Data Center Construction Tracker Map",
+    "zh_oneliner": "在交互地图上追踪美国乃至全球数据中心的建设动态，点开即可查看各地项目分布",
+    "zh_title": "Groundbroken 数据中心建设追踪地图"
+  },
   "https://growasengineers.com/system-design/topic/high-level-design": {
     "en_oneliner": "Pick a system-design problem like a URL shortener or a news feed, sketch the architecture on a canvas, then run simulated traffic through it to see how it holds up at scale and under failure.",
     "en_title": "GrowAsEngineers: Draw a System Design, Then Run Simulated Traffic Through It",
@@ -25007,6 +25019,12 @@
     "zh_oneliner": "发给对方的不只是文件，还有这份文件为什么这样写的背景，对方的 AI 据此答疑，需要你拍板的决定再传回来。",
     "zh_title": "Relay：发文档时把背后的上下文一起发给对方的 AI"
   },
+  "https://relearncs.com": {
+    "en_oneliner": "Refresh your C++ fundamentals with short, bite-sized practice sessions you can start right in the browser",
+    "en_title": "RelearnCS Daily C++ Practice",
+    "zh_oneliner": "像刷单词一样用短练习重温 C++ 基础，打开网页就能做题保持手感",
+    "zh_title": "RelearnCS C++ 每日练习"
+  },
   "https://releasebase.io/?ref=producthunt": {
     "en_oneliner": "Turn commits into polished release notes, ready to ship.",
     "en_title": "ReleaseBase",
@@ -27184,6 +27202,12 @@
     "en_title": "SKAEL",
     "zh_oneliner": "用一句话说清想要什么样的网站，它就帮你搭好带数据库、登录和表单的成品站并直接发布上线，不用写代码、不用自己配服务器。",
     "zh_title": "SKAEL：说句话就能建网站"
+  },
+  "https://sketchshot.app": {
+    "en_oneliner": "Draw annotations directly on screenshots to show AI agents exactly what you mean, right in the browser",
+    "en_title": "SketchShot Screen Annotation Tool",
+    "zh_oneliner": "在截图上直接圈画标注，把视觉意图清楚地传给 AI 智能体，浏览器里就能用",
+    "zh_title": "SketchShot 屏幕标注工具"
   },
   "https://skidsteermachines.com/container-loading-calculator": {
     "en_oneliner": "Estimate how many skid steer loaders fit in a 40HQ container",
