@@ -5008,6 +5008,21 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 00:38 CST 主聊补轮补封 5 条（精确链接）：
+    # viahorizon 为地块 Lidar 渲染展示、gamingcouch 为派对
+    # 游戏、yoohoo.stream 为网页变房间的趣味站、dayeye.dev
+    # 为 vibe coding 落地页、Balfolk Molecules 为舞蹈可视化
+    "https://viahorizon.com/?lang=en&mtm_source=hackernews&mtm_medium=showhn&mtm_campaign=launch2026",
+    "https://viahorizon.com",
+    "https://viahorizon.com/",
+    "https://play.gamingcouch.com",
+    "https://play.gamingcouch.com/",
+    "https://yoohoo.stream",
+    "https://yoohoo.stream/",
+    "https://dayeye.dev",
+    "https://dayeye.dev/",
+    "https://p.migdal.pl/balfolk-molecules",
+    "https://p.migdal.pl/balfolk-molecules/",
     # 2026-12-29 23:37 CST 轮新到 9 条人工全审补封 4 条（精确链接）：
     # Last Plug 为恐怖纯游戏、Marbaze 为每日弹珠迷宫纯游戏、
     # Windows 3.1 为系统移植演示、SysLounge demo 为系统监控演示页，
