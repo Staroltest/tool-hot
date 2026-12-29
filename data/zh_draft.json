@@ -10853,6 +10853,12 @@
     "zh_oneliner": "导入前先在表格里揪出重复的 WordPress 文章",
     "zh_title": "Draft Queue Checker 重复文章检查"
   },
+  "https://draftblind.com": {
+    "en_oneliner": "A solver for blind sports drafts that quickly finds the best pick order across all permutations",
+    "en_title": "DraftBlind Blind Draft Solver",
+    "zh_oneliner": "为盲选秀排顺序的求解工具，快速算出全部排列里最优的选秀次序",
+    "zh_title": "DraftBlind 盲选秀顺序求解器"
+  },
   "https://drafting-table.justice.engineering/stl-to-svg": {
     "en_oneliner": "Convert STL 3D models to SVG and PDF drawings",
     "en_title": "STL to SVG and PDF Converter",
@@ -16967,6 +16973,12 @@
     "zh_oneliner": "面向咖啡馆和餐车的收银工具，带后厨视图且无月费",
     "zh_title": "Junior POS 咖啡馆收银系统"
   },
+  "https://justdrop.site": {
+    "en_oneliner": "Over 2,800 file tools run locally in your browser, so you can convert and edit files with no uploads",
+    "en_title": "JustDrop Local File Tools",
+    "zh_oneliner": "两千八百多个文件处理工具全在浏览器本地运行，文件不用上传就能转换和编辑",
+    "zh_title": "JustDrop 本地文件工具集"
+  },
   "https://justone.video": {
     "en_oneliner": "Record a reel cut by cut and keep only your best take for each segment — no more retaking the whole video.",
     "en_title": "Justone.video: Record a reel one cut at a time, keep the best take",
@@ -17518,6 +17530,12 @@
     "en_title": "Show HN: Kove, a health journal your assistant writes to over MCP",
     "zh_oneliner": "健康日记不用自己动手记，AI 助手通过 MCP 帮你写进去，随时翻出来回顾身体状态。",
     "zh_title": "Kove：AI 助手帮你写的健康日记"
+  },
+  "https://kovexi.xyz": {
+    "en_oneliner": "A zero-setup Solidity compiler and EVM lab in the browser for writing and trying contracts",
+    "en_title": "Kovexi Solidity Compiler Lab",
+    "zh_oneliner": "免安装的 Solidity 在线编译与 EVM 实验环境，打开浏览器就能写合约试运行",
+    "zh_title": "Kovexi Solidity 编译实验室"
   },
   "https://krilion.app/?ref=smollaunch": {
     "en_oneliner": "A free daily space trivia game — one round a day to test how much you know about the universe.",
@@ -24875,6 +24893,12 @@
     "zh_oneliner": "在浏览器里直接打开的进攻性安全实验终端，无需本地搭建环境即可动手练攻防操作",
     "zh_title": "Red TTY 浏览器攻防实验终端"
   },
+  "https://redactlatch.llmcosthub.com": {
+    "en_oneliner": "Mask keys and secrets locally before pasting into AI chats, with no network calls at all",
+    "en_title": "RedactLatch Secret Redactor",
+    "zh_oneliner": "贴进 AI 对话前先在本地把密钥和敏感信息打码，全程不联网不外传",
+    "zh_title": "RedactLatch 密钥脱敏工具"
+  },
   "https://redactlocal.site": {
     "en_oneliner": "Redact PDFs and screenshots in your browser with nothing uploaded",
     "en_title": "RedactLocal in-browser redaction",
@@ -28960,6 +28984,12 @@
     "en_title": "TakeMargin UGC Deal Calculator",
     "zh_oneliner": "用自己的视频播放量估算一单 UGC 合作到底值不值这个时间",
     "zh_title": "TakeMargin UGC 合作收益测算"
+  },
+  "https://takeoff.vamsik.tech": {
+    "en_oneliner": "Drop a PDF blueprint into your browser to measure quantities, with files processed only on your device",
+    "en_title": "ProofTakeoff PDF Blueprint Takeoff",
+    "zh_oneliner": "把 PDF 建筑图纸拖进浏览器就能做工程量测算，文件只在本地处理不外传",
+    "zh_title": "ProofTakeoff PDF 图纸工程量测算"
   },
   "https://taleboundpuzzles.com": {
     "en_oneliner": "Recreate your WoW Talebound board in the browser and get the solution steps from six solvers, with a 24-item achievement checklist.",
@@ -37510,6 +37540,12 @@
     "en_title": "Zeros of Zeta: An Interactive Path from Euler to the Riemann Hypothesis",
     "zh_oneliner": "一步步互动探索，从欧拉一路走到黎曼猜想，把抽象的数学变成可以动手玩的旅程。",
     "zh_title": "Zeros of Zeta：从欧拉到黎曼猜想的互动之旅"
+  },
+  "https://www.zwplayer.com/tools/videoplayer": {
+    "en_oneliner": "Play HLS, WebRTC and RTSP streams right in your browser, with a few handy tools alongside",
+    "en_title": "ZWPlayer Web Video Player",
+    "zh_oneliner": "在浏览器里直接播放 HLS、WebRTC 与 RTSP 视频流，还附带几个顺手的小工具",
+    "zh_title": "ZWPlayer 网页视频播放器"
   },
   "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html": {
     "en_oneliner": "A German local news report: during the Microsoft 365 outage, a hotel chlorine leak poisoned 15 guests.",

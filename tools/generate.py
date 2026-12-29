@@ -5008,6 +5008,17 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 22:07 CST 轮新到 4 条人工全审补封 2 条（精确链接）：
+    # Pimple Popper 为纯游戏；NexaPilot demo 为 B2B 服务演示页，
+    # 同域名下另有可用工具，故只拦这两条链接
+    "https://pimple-popper.netlify.app",
+    "https://pimple-popper.netlify.app/",
+    "https://nexapilot.xyz/demo",
+    "https://nexapilot.xyz/demo/",
+    # 同轮二次生成新到 5 条补封 1 条：foxmot 为每日单词折叠
+    # 益智纯游戏，非工具
+    "https://foxmot.com",
+    "https://foxmot.com/",
     # 2026-12-29 19:08 CST 主聊补轮补封 1 条（精确链接）：
     # Moving Math 为可交互的数学讲解演示页，非做事工具
     "https://moving-math.pjstack.dev",
