@@ -5735,6 +5735,12 @@
     "zh_oneliner": "算免费视频额度并对比各家 AI 订阅的实际成本",
     "zh_title": "AI Creator Deal Radar 订阅比价"
   },
+  "https://creatorapp.devignlb.com": {
+    "en_oneliner": "A web management tool for TikTok LIVE agencies covering creator rosters, pay rules and requests",
+    "en_title": "CN Creator App for TikTok LIVE Agencies",
+    "zh_oneliner": "为 TikTok LIVE 机构整合主播名册、薪酬规则与申请流程的网页管理工具",
+    "zh_title": "CN Creator App TikTok 直播机构管理工具"
+  },
   "https://creatorstackpricing.com": {
     "en_oneliner": "Compare creator platform fees and work out how much switching could save you in a year.",
     "en_title": "Creator Platform Pricing Calculator",
@@ -18622,6 +18628,12 @@
     "en_title": "January Challenge Graphics Studio",
     "zh_oneliner": "给一月挑战活动批量生成带日期的整套宣传图，一次出齐每天一张。",
     "zh_title": "January Challenge Studio 挑战活动图组生成器"
+  },
+  "https://lulladesk.com/?lang=en": {
+    "en_oneliner": "A browser ambient-sound desk built on Web Audio, with playable Excel and VS Code modes",
+    "en_title": "LullaDesk Web Audio Ambient Desk",
+    "zh_oneliner": "用 Web Audio 在浏览器里营造专注氛围，还带可玩的 Excel 与 VS Code 模式",
+    "zh_title": "LullaDesk 网页环境音工作台"
   },
   "https://lumber-jack.koenvangilst.nl": {
     "en_oneliner": "Play as an engineer who lost his job to AI and chop wood in the browser — a small game about being replaced.",
