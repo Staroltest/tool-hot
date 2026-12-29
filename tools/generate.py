@@ -10312,6 +10312,12 @@ BLOCKED_URLS = {
     # 器里直接用）；均只拦精确链接，不封域名
     "https://the-climb-bench.ai",
     "https://trynavix.com",
+    # 2026-12-30 02:07 CST 轮热点榜人工审补封 1 条（精确链接）：
+    # TARS by Exodia 为面向 Telegram 与 CRM 的团队 AI 助手服务
+    # 营销/定价页，产品本体不在浏览器里直接用，非即用工具，
+    # 只拦这一条链接，不封域名
+    "https://exodia.lt/en/tars",
+    "https://exodia.lt/en/tars/",
 }
 
 # 文章味路径段（按段全等匹配）
