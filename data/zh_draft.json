@@ -18713,6 +18713,12 @@
     "zh_oneliner": "图片处理全在本地浏览器完成，不上传服务器，去水印、去背景都行，注重隐私也能放心用。",
     "zh_title": "LocalRemove：本地去水印去背景"
   },
+  "https://loccomp.com": {
+    "en_oneliner": "Compare job offers across countries side by side to see the real gap in pay and living costs.",
+    "en_title": "Loccomp Cross-Country Job Offer Comparison",
+    "zh_oneliner": "把不同国家的工作机会放到一起细算，帮你看清薪酬与生活成本的真实差距。",
+    "zh_title": "Loccomp 跨国工作机会对比"
+  },
   "https://lockwave.live/?ref=producthunt": {
     "en_oneliner": "Spin a 3D globe, tap a dot, and hear live radio from that spot.",
     "en_title": "Lockwave",
@@ -30676,6 +30682,12 @@
     "en_title": "ToneSeam Sample Instrument Maker",
     "zh_oneliner": "把一段录音变成可演奏的延音乐器，带 WAV 循环点和 SFZ 映射",
     "zh_title": "ToneSeam 采样乐器生成"
+  },
+  "https://toolbanyan.com/bank-statement-converter": {
+    "en_oneliner": "Convert a bank statement into a spreadsheet right in your browser, without the file leaving your device.",
+    "en_title": "ToolBanyan Bank Statement to Spreadsheet",
+    "zh_oneliner": "在浏览器里把银行对账单转成电子表格，文件不用离开本机处理。",
+    "zh_title": "ToolBanyan 银行流水转表格"
   },
   "https://toolberry.app": {
     "en_oneliner": "Track and follow up field-service jobs in your browser, even offline, built for small trade teams like plumbers and repair crews.",

@@ -175,6 +175,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-30 14:37 PST / 12-31 06:37 CST 轮新到 5 条人工全审
+    # 补封 2 域：FlickToy 为 AI 小游戏刷取信息流（纯游戏）、
+    # Pipelai 为智能体 CI/CD 服务落地页（install/SDK/docker/
+    # 自托管与定价信号、无输入控件），均非浏览器即用工具
+    "flicktoy.com",
+    "pipelai.dev",
     # 2026-12-30 06:07 PST / 22:07 CST 轮新到 9 条人工全审补封 3 域：
     # sayaimen 为给 AI 智能体安装虚构宗教的新奇页（install 信号
     # 占主导）、hq3 为新闻流/聊天平台、thegistofit 为 ArXiv 每日
@@ -5086,6 +5092,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 14:37 PST / 12-31 06:37 CST 轮新到 5 条人工全审
+    # 补封 1 条精确链接：Clarena 为记忆、推理、练耳与心算练习
+    # 游戏（game/play 信号占主导），纯练习游戏非工具
+    "https://clarena.app",
+    "https://clarena.app/",
     # 2026-12-30 08:07 PST / 12-31 00:07 CST 轮新到 4 条人工全审
     # 补封 2 条精确链接：hellojomp 该页为 SDF 虫战游戏/模拟演示、
     # groupchatshowdown 该页为猜朋友的 gzip 对决纯游戏，均非工具
