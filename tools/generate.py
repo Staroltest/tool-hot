@@ -4457,6 +4457,28 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-29 22:37 PST 轮二次生成新到 5 条补封 1 域：
+    # JustFriendly 为 18+ 双人游戏站，纯游戏口径拦
+    "justfriendly.app",
+    "www.justfriendly.app",
+    # 2026-12-29 22:37 PST 轮新到 38 条人工全审补封 7 域：
+    # AI 3D Prompts 为浏览器游戏/WebGL 演示与提示词目录；
+    # Quotientia 为 IQ 测评；Crewferry/LearnQuarter/Merus
+    # Tracker/Voice Trio 为 SaaS 服务落地页（定价/注册信号，
+    # 无即开即用工具）；LifeGuide USA 为生活指南内容站
+    "ai3dprompts.com",
+    "www.ai3dprompts.com",
+    "brainsmate.wiki",
+    "www.brainsmate.wiki",
+    "crewferry.com",
+    "www.crewferry.com",
+    "learnquarter.com",
+    "www.learnquarter.com",
+    "lifeguides.vercel.app",
+    "merustracker.com.br",
+    "www.merustracker.com.br",
+    "voicetrio.com",
+    "www.voicetrio.com",
     # 2026-12-30 06:07 CST 轮新到 5 条人工全审补封 3 条：
     # givemebackmydata.com 为关闭 AI 训练/导出数据的指南链接
     # 目录页，页上无可用工具；cuebump.com 为需账号令牌并在
@@ -5037,6 +5059,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 22:37 PST 轮二次生成：SamePlanet 为每日
+    # 挑战游戏，精确链接封禁
+    "https://sameplanet-challenge.modernant64.chatgpt.site",
+    "https://sameplanet-challenge.modernant64.chatgpt.site/",
+    # 2026-12-29 22:37 PST 轮：Switchyard Glass 为游戏音效
+    # 猜谜纯游戏/测验，精确链接封禁
+    "https://switchyard-glass.amicablebuddy5.chatgpt.site/challenge",
+    "https://switchyard-glass.amicablebuddy5.chatgpt.site/challenge/",
     # 2026-12-29 16:07 PST 轮新到 3 条人工全审补封 2 条精确
     # 链接：Falling Sand 为沙粒模拟玩具（纯游戏口径，只拦
     # 这一条、不封 geopatternlab.com 工具站）；HF Space 为
