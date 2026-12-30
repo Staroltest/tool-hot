@@ -14003,6 +14003,12 @@
     "zh_oneliner": "STL、ATL 和自定义池分配器同台对比，实测了谁的 C++ 字符串类最快，写 C++ 的性能党可以围观结果。",
     "zh_title": "魔镜魔镜，谁是最快的 C++ 字符串类？"
   },
+  "https://git-jukebox.vercel.app/?ref=producthunt": {
+    "en_oneliner": "Turn your GitHub commit history into a cheerful little tune and hear the rhythm of your code in the browser",
+    "en_title": "git-jukebox Commit Music Box",
+    "zh_oneliner": "把 GitHub 提交记录变成一首轻快小曲，在浏览器里就能听见自己代码的节奏",
+    "zh_title": "git-jukebox 提交音乐盒"
+  },
   "https://git-star-ranking.com": {
     "en_oneliner": "Daily rankings of GitHub users, organizations and repositories by stars — look up where your profile stands.",
     "en_title": "Check where your GitHub profile ranks",
@@ -33497,6 +33503,12 @@
     "zh_oneliner": "用自己的话说出想要什么、在哪买、预算多少，它会在商品与服务目录里帮你找到并对比各家选择。",
     "zh_title": "Wisho：用大白话找商品和服务"
   },
+  "https://wislet.addicted.sh/?ref=producthunt": {
+    "en_oneliner": "Your local weather rendered as a small living 3D island you can read at a glance",
+    "en_title": "Wislet Weather Island",
+    "zh_oneliner": "把当地天气变成一座会动的 3D 小岛，打开页面就能直观感受此刻的晴雨",
+    "zh_title": "Wislet 天气小岛"
+  },
   "https://wispim.com/?ref=producthunt": {
     "en_oneliner": "An online teleprompter that follows your voice, scrolling along as you read so you can focus on delivery.",
     "en_title": "Wispim",
@@ -33628,6 +33640,12 @@
     "en_title": "Show HN: Reaktiv Workbook – A spreadsheet where every cell is Python",
     "zh_oneliner": "一张每个单元格都能写 Python 的电子表格，在浏览器里直接算数据、做分析。",
     "zh_title": "Reaktiv Workbook：每个单元格都是 Python 的电子表格"
+  },
+  "https://workflou.com/?ref=producthunt": {
+    "en_oneliner": "Visualize the structure of an AI-written app as a flow diagram to see how its pages and logic connect",
+    "en_title": "workflou App Flow Visualizer",
+    "zh_oneliner": "把 AI 写出的应用结构画成流程图，看清页面与逻辑之间如何衔接运转",
+    "zh_title": "workflou 应用流程可视化"
   },
   "https://workingremote.pl/en": {
     "en_oneliner": "Compare European contractor take-home pay, Polish taxes and engineering rates to see what a B2B contract is really worth.",
