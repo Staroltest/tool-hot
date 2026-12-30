@@ -5717,6 +5717,12 @@
     "zh_oneliner": "浏览器里直接玩的免费拼词游戏，分难度打电脑对手，打完还能看复盘分析。",
     "zh_title": "Show HN：Crabble：免费浏览器拼词游戏"
   },
+  "https://craft.yxtk.click/tools/3mf-to-stl": {
+    "en_oneliner": "Split and convert MakerWorld and Bambu 3MF files to STL locally in your browser, with no upload.",
+    "en_title": "Browser-local 3MF to STL splitter",
+    "zh_oneliner": "在浏览器本地把 MakerWorld 与 Bambu 的 3MF 文件拆分并转成 STL，文件无需上传。",
+    "zh_title": "3MF 转 STL 浏览器本地拆分工具"
+  },
   "https://craftvis.com": {
     "en_oneliner": "Create images and edit photos using plain-language prompts.",
     "en_title": "CraftVis: create and edit images with plain-language prompts",
@@ -24257,6 +24263,12 @@
     "zh_oneliner": "反向叠叠乐：从二维城市的高楼里抽走方块，掉到街上的都算分，每轮只有 10 次机会。",
     "zh_title": "Pullapse：点方块，看整座城市塌下来"
   },
+  "https://pulseagent.io/leaderboard": {
+    "en_oneliner": "Free check of whether AI agents can parse your site, with an audit leaderboard for comparison.",
+    "en_title": "PulseAgent AX Audit: AI-agent parseability check",
+    "zh_oneliner": "免费检测你的网站能否被 AI 智能体顺利解析，并查看同类站点的审计排名。",
+    "zh_title": "PulseAgent AX Audit：AI 智能体可解析性检测"
+  },
   "https://pumpup.com": {
     "en_oneliner": "Build fully agentic workflows to grow your startup, no code needed.",
     "en_title": "Pump Up",
@@ -37396,6 +37408,12 @@
     "en_title": "Show HN: WiFriends – Talk to people on the same Wi-Fi",
     "zh_oneliner": "连上同一个 Wi-Fi 就能和身边的人聊天，咖啡馆、青旅、火车上的店家也能借此和顾客搭话，不用加好友、不用留手机号。",
     "zh_title": "WiFriends：和同一 Wi-Fi 下的人聊天"
+  },
+  "https://www.wikis.ai": {
+    "en_oneliner": "Ask one question and compare answers from leading AI models side by side.",
+    "en_title": "Wikis.ai: compare leading AI models in one ask",
+    "zh_oneliner": "输入一个问题，同时查看多家主流 AI 模型的回答，方便横向对比。",
+    "zh_title": "Wikis.ai：一次提问对比多家 AI 模型"
   },
   "https://www.wired.com/story/we-have-to-take-over-far-right-extremists-want-to-seize-control-of-the-gop": {
     "en_oneliner": "A WIRED investigation into how far-right extremists are trying to seize control of the GOP from within.",
