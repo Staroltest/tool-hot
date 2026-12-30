@@ -175,6 +175,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-30 06:07 PST / 22:07 CST 轮新到 9 条人工全审补封 3 域：
+    # sayaimen 为给 AI 智能体安装虚构宗教的新奇页（install 信号
+    # 占主导）、hq3 为新闻流/聊天平台、thegistofit 为 ArXiv 每日
+    # 简报内容站，均非浏览器即用工具
+    "sayaimen.com",
+    "hq3.cc.cd",
+    "thegistofit.app",
     # 2026-12-30 02:37 PST / 18:37 CST 轮新到 1 条人工审补封：
     # FlirtyBots 为 AI 陪伴应用的独立评测/对比站（目录/评测
     # 内容），非浏览器即用工具
@@ -5079,6 +5086,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 06:07 PST / 22:07 CST 轮新到 9 条人工全审补封
+    # 2 条精确链接：rightsatlas 该页为公有领域影片数据集列表、
+    # gyani 该页为印中对比数据故事，均非工具，只拦链接不封域名
+    "https://rightsatlas.net/entering-public-domain-2027",
+    "https://rightsatlas.net/entering-public-domain-2027/",
+    "https://gyani.net/india-v-china",
+    "https://gyani.net/india-v-china/",
     # 2026-12-29 22:37 PST 轮二次生成：SamePlanet 为每日
     # 挑战游戏，精确链接封禁
     "https://sameplanet-challenge.modernant64.chatgpt.site",

@@ -1745,6 +1745,12 @@
     "zh_oneliner": "收录 AI 生成的数学论文与证明，支持匿名投稿，按领域和分类号浏览，不用注册就能翻。",
     "zh_title": "Anonymath：AI 生成数学的匿名投稿档案馆"
   },
+  "https://answerwisedev.github.io/ReaderCore": {
+    "en_oneliner": "A browser playground for an e-book layout and typography engine where you can try content and see the typesetting",
+    "en_title": "ReaderCore E-book Layout Engine",
+    "zh_oneliner": "可在浏览器里试玩的电子书版式与字体排版引擎演示，上传内容即可看排版效果",
+    "zh_title": "ReaderCore 电子书排版引擎"
+  },
   "https://ant-lang.org": {
     "en_oneliner": "A lightweight scripting language with goroutines and static types for quick automation and concurrent tasks.",
     "en_title": "Ant – A Scripting Language with Goroutines and Static Types",
@@ -5626,6 +5632,12 @@
     "en_title": "ConvertQBO: bank CSV to QuickBooks QBO in the browser",
     "zh_oneliner": "把银行导出的 CSV 在浏览器里转成 QuickBooks 能导入的 .qbo 文件，账目数据不用上传到服务器。",
     "zh_title": "ConvertQBO：银行 CSV 转 QuickBooks QBO"
+  },
+  "https://convertsvg.app": {
+    "en_oneliner": "Convert between SVG and images and edit them in the browser, handy for quick icon and vector work",
+    "en_title": "ConvertSVG SVG Converter",
+    "zh_oneliner": "在浏览器里把 SVG 与图片互相转换并编辑，适合快速处理图标和矢量图",
+    "zh_title": "ConvertSVG SVG 转换工具"
   },
   "https://cookconvert.bond": {
     "en_oneliner": "Free kitchen conversions for cups to grams, oven temperatures and recipe scaling",
@@ -29693,6 +29705,12 @@
     "zh_oneliner": "输入任意维基百科条目，现场生成一集短电视节目边生成边看。",
     "zh_title": "WikiTV 把维基百科条目变成电视节目"
   },
+  "https://tellcad.com": {
+    "en_oneliner": "Parametric 3D modeling in the browser with sliders and AI, adjusting the model live as parameters change",
+    "en_title": "TellCAD Parametric CAD in the Browser",
+    "zh_oneliner": "用滑杆和 AI 在浏览器里做参数化三维建模，改参数即可实时调整模型",
+    "zh_title": "TellCAD 浏览器参数化 CAD"
+  },
   "https://temp-mail.dev": {
     "en_oneliner": "Open the page to get a disposable email address and read verification and confirmation messages right in your browser, with no signup and no need to share your real inbox",
     "en_title": "temp-mail.dev Temporary Email",
@@ -37162,6 +37180,12 @@
     "en_title": "The SaaSpocalypse was more like a RenaiSaaS",
     "zh_oneliner": "所谓 SaaS 末日并没有到来，文章认为这场震荡更像一次文艺复兴：旧模式退场，新玩法正在接管。",
     "zh_title": "SaaS 末日更像一场 SaaS 文艺复兴"
+  },
+  "https://www.studyspacellm.tech": {
+    "en_oneliner": "Turn PDFs and notes into cited notebooks and mind maps for review with traceable sources",
+    "en_title": "Study Space Study Notes Organizer",
+    "zh_oneliner": "把 PDF 和笔记整理成带引用的笔记本与思维导图，方便复习和追溯出处",
+    "zh_title": "Study Space 学习笔记整理"
   },
   "https://www.subcode.studio": {
     "en_oneliner": "A browser electronic music studio where code and grid are the same, so you arrange beats as you write",
