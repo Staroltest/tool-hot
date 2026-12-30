@@ -11789,6 +11789,12 @@
     "zh_oneliner": "给投资人做的公司尽调工具，输入一家公司和一个问题，一小时左右拿回带来源标注的拆解报告，还能每周盯着持仓公司的变化发提醒。",
     "zh_title": "Every Signal：一小时出炉的公司尽调报告"
   },
+  "https://everything-dies.github.io/mechanization-takes-command": {
+    "en_oneliner": "A contract compiler and runtime for Go and PostgreSQL 17 that turns constraint definitions into executable validation logic",
+    "en_title": "Mechanization Takes Command Contract Compiler",
+    "zh_oneliner": "面向 Go 与 PostgreSQL 17 的合约编译与运行时工具，把约束定义编译成可执行的校验逻辑",
+    "zh_title": "Mechanization Takes Command 合约编译器"
+  },
   "https://evilpet.app/pqc": {
     "en_oneliner": "Free in-browser check of whether your TLS and SSH default to post-quantum key exchange — test any domain's handshake, no signup needed.",
     "en_title": "Post-Quantum Check: See If Your Browser and Domains Support Quantum-Safe Encryption",
@@ -27989,6 +27995,12 @@
     "zh_oneliner": "在浏览器里直接剪播客和媒体的开源编辑器，不用安装，打开就能剪。",
     "zh_title": "SoundEtch：浏览器里的开源播客/媒体编辑器"
   },
+  "https://soundflick.com": {
+    "en_oneliner": "Generate 60fps audio visualizations locally in your browser and export them as MP4, with no files uploaded to a server",
+    "en_title": "SoundFlick Audio Visualizer",
+    "zh_oneliner": "在本地浏览器里以 60fps 生成音频可视化效果并导出 MP4，文件不上传服务器",
+    "zh_title": "SoundFlick 音频可视化工具"
+  },
   "https://soundloadmate.org": {
     "en_oneliner": "Paste a SoundCloud link to save the audio as MP3, so listening offline needs no open tab.",
     "en_title": "SoundLoadMate SoundCloud Downloader",
@@ -33598,6 +33610,12 @@
     "en_title": "Wizstar R1",
     "zh_oneliner": "上传最多 9 张参考图，生成 5–15 秒带音频的 720p 视频，画面质量对标 Seedance 2.0。",
     "zh_title": "Wizstar R1：参考图转视频模型"
+  },
+  "https://wobbl.studio/mochitone": {
+    "en_oneliner": "An open-source sound maker for synthesizing and exporting game sound effects right in the browser, handy for indie developers dialing in a tone fast",
+    "en_title": "Mochitone Game Sound Maker",
+    "zh_oneliner": "在浏览器里合成并导出游戏音效的开源声音制作工具，适合独立开发者快速调出想要的音色",
+    "zh_title": "Mochitone 游戏音效制作器"
   },
   "https://wolfi.studio/en-us": {
     "en_oneliner": "Upload a MIDI file of a piano piece and it builds a daily practice plan matched to your level, so you can work through the whole piece step by step.",
