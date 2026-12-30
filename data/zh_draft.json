@@ -19925,6 +19925,12 @@
     "zh_oneliner": "rebase 后交互式查看 PR 增量差异，帮你看清分支到底改了什么",
     "zh_title": "Branchweft 交互式 PR 差异查看器"
   },
+  "https://metraflaxtech-png.github.io/repoquest": {
+    "en_oneliner": "Enter any GitHub repository and explore its structure as a walkable pixel map",
+    "en_title": "RepoQuest: Explore GitHub Repos as Pixel Adventures",
+    "zh_oneliner": "输入任意 GitHub 仓库，把代码结构变成可走动探索的像素地图来逛",
+    "zh_title": "RepoQuest 像素冒险式 GitHub 仓库探索"
+  },
   "https://metric-converter.com": {
     "en_oneliner": "A free unit and file converter that runs entirely in your browser — no sign-up needed.",
     "en_title": "Metric Converter",
@@ -32074,6 +32080,12 @@
     "en_title": "VibeCheck – External Health Check for Vibe-Coded Web Apps",
     "zh_oneliner": "从外部视角检查 AI 快速搭建的网页应用，帮你发现上线前容易忽略的问题。",
     "zh_title": "VibeCheck：给 vibe coding 做出的网页应用做外部健康检查"
+  },
+  "https://vibehour.app": {
+    "en_oneliner": "Browse and find happy hour deals by city to quickly pick a convenient bar",
+    "en_title": "VibeHour: Happy Hour Finder Across 20 US Cities",
+    "zh_oneliner": "按城市浏览和查找正在进行的欢乐时光优惠，方便快速挑一家顺路的酒吧",
+    "zh_title": "VibeHour 美国 20 城欢乐时光查找"
   },
   "https://vibekids.io": {
     "en_oneliner": "Kids skip the syntax, start from a ready-made template, and describe each change in plain words while the AI builds it into a playable 2D or 3D browser game and explains the code behind it.",
