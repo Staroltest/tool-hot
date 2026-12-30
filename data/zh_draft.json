@@ -27899,6 +27899,12 @@
     "zh_oneliner": "一周科技新闻的快速合集，把本周值得知道的大事浓缩成一篇，适合周末一次性补课。",
     "zh_title": "本周科技新闻大杂烩：11 月 8 日那周"
   },
+  "https://song-map.com": {
+    "en_oneliner": "Breaks a song into a visual section map with instrument mixer controls, so you can practice along with its structure while learning or transcribing",
+    "en_title": "Song Map Song Practice Tool",
+    "zh_oneliner": "把一首歌拆成可视化的段落地图并配乐器混音控制，练琴或扒带时能对着结构反复跟练",
+    "zh_title": "Song Map 歌曲练习工具"
+  },
   "https://song-mashup-maker.com": {
     "en_oneliner": "Layer two songs on top of each other right in your browser — no uploads, just pick two tracks and mix.",
     "en_title": "Show HN: Song Mashup Maker – overlay two songs in-browser, no upload",
@@ -31109,6 +31115,12 @@
     "zh_oneliner": "在浏览器本地把 Paprika 的 .paprikarecipes 菜谱文件转换成 Markdown 或 JSON，无需上传",
     "zh_title": "Paprika 菜谱文件转换器"
   },
+  "https://tryebru.com/marbling-simulator": {
+    "en_oneliner": "Drop paint and pull patterns on a browser canvas to simulate Turkish Ebru marbling, handy for getting a feel for it before buying materials",
+    "en_title": "TryEbru Paper Marbling Simulator",
+    "zh_oneliner": "在浏览器画布上滴颜料、拉纹理，模拟土耳其 Ebru 水拓画的成纹过程，适合想先试手感再备材料的人",
+    "zh_title": "TryEbru 纸纹大理石模拟器"
+  },
   "https://tryh3.com": {
     "en_oneliner": "Pick a viral AI video trend and upload your photo to recreate the routine.",
     "en_title": "TryH3 Viral Video Trends",
@@ -34066,6 +34078,12 @@
     "en_title": "Backdrop",
     "zh_oneliner": "给任何工作流配一个 AI 同事，在浏览器里搭好就能用。",
     "zh_title": "Backdrop"
+  },
+  "https://www.banners.sh": {
+    "en_oneliner": "Enter a GitHub username to generate an embeddable year-in-review card that condenses a year of commits and project activity into one image",
+    "en_title": "Gitreel GitHub Year-in-Review Card Generator",
+    "zh_oneliner": "输入 GitHub 账号就能生成一张可嵌入主页的年度回顾卡片，把一年的提交与项目活动浓缩成一张图",
+    "zh_title": "Gitreel GitHub 年度卡片生成器"
   },
   "https://www.baseten.co/blog/the-efficient-frontier-of-llm-inference": {
     "en_oneliner": "A technical post from Baseten on the efficient frontier of LLM inference — including quantization trade-offs — to help balance cost and speed.",
