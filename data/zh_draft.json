@@ -12113,6 +12113,12 @@
     "zh_oneliner": "给市集摊主和手作卖家的免费计算器，算清出摊一天的账。",
     "zh_title": "Fair Day Ledger 市集摊位计算器"
   },
+  "https://faironce.com": {
+    "en_oneliner": "Zero-dependency offline browser tools, nothing uploaded",
+    "en_title": "FairOnce Offline Tools",
+    "zh_oneliner": "零依赖离线浏览器工具，数据不上传",
+    "zh_title": "FairOnce 离线工具箱"
+  },
   "https://fairwheel.app": {
     "en_oneliner": "Spin a wheel to pick names or settle choices on the spot.",
     "en_title": "FairWheel: spin a wheel to pick names or choices",
@@ -12492,10 +12498,10 @@
     "zh_title": "Find My Size 女式牛仔裤尺码转换"
   },
   "https://findfreeapi.com/en": {
-    "en_oneliner": "Try 1,047 public APIs right in the browser with no sign-up, handy for finding and testing an interface.",
-    "en_title": "FreeAPI: test 1,047 public APIs in the browser without signing up",
-    "zh_oneliner": "1047 个公开 API 不用注册就能在浏览器里直接试，找接口、调接口都方便。",
-    "zh_title": "FreeAPI：浏览器里直接试 1047 个免费公开 API"
+    "en_oneliner": "Test over a thousand public REST APIs in your browser",
+    "en_title": "FindFreeAPI API Tester",
+    "zh_oneliner": "在浏览器里测试上千个公开 REST API",
+    "zh_title": "FindFreeAPI 接口测试"
   },
   "https://findgoolinks.com": {
     "en_oneliner": "Search secondhand listings from China: type in English, get listing links out.",
@@ -13684,6 +13690,12 @@
     "en_title": "GeoToolkit AI",
     "zh_oneliner": "免费查你的网站能不能被 ChatGPT、Claude 和 Perplexity 抓取、读懂并引用，看看 AI 时代的可见度。",
     "zh_title": "GeoToolkit AI：测你的网站能不能被 AI 引用"
+  },
+  "https://gergltd.com/signalassassin/demo": {
+    "en_oneliner": "Automatic SDR signal identification in your browser",
+    "en_title": "SignalAssassin SDR Identifier",
+    "zh_oneliner": "在浏览器里自动识别 SDR 无线电信号类型",
+    "zh_title": "SignalAssassin 信号识别"
   },
   "https://gesturesynth.org": {
     "en_oneliner": "Open your webcam and play live synth chords in the browser with hand gestures, or switch to the virtual guitar for open-chord strumming — no install, no sign-up.",
@@ -27910,6 +27922,12 @@
     "en_title": "LLM API Cost and Carbon Calculator",
     "zh_oneliner": "按自己的 token 用量算一算，调用 LLM API 要花多少钱、产生多少碳排放。",
     "zh_title": "LLM API 成本与碳排放计算器"
+  },
+  "https://someniak.github.io/tessera": {
+    "en_oneliner": "A local slide library that runs offline in your browser",
+    "en_title": "Tessera Slide Library",
+    "zh_oneliner": "在浏览器离线运行的本地幻灯片库",
+    "zh_title": "Tessera 幻灯片库"
   },
   "https://somuchtechnews.substack.com/p/so-much-tech-news-the-week-of-11082026": {
     "en_oneliner": "A quick roundup of the week's tech news, packing everything worth knowing into one read for a weekend catch-up.",

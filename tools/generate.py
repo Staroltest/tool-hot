@@ -5086,6 +5086,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 22:49 CST 主聊补轮补封 2 条（精确链接）：
+    # CloseLink 为签约收款服务 demo、Shelter Ready Weather
+    # 为天气预警查看页，均无浏览器即用的工具功能
+    "https://usecloselink.com/demo",
+    "https://usecloselink.com/demo/",
+    "https://shelterreadyweather.com",
+    "https://shelterreadyweather.com/",
     # 2026-12-30 06:07 PST / 22:07 CST 轮新到 9 条人工全审补封
     # 2 条精确链接：rightsatlas 该页为公有领域影片数据集列表、
     # gyani 该页为印中对比数据故事，均非工具，只拦链接不封域名
