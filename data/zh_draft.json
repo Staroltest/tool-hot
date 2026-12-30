@@ -5525,6 +5525,12 @@
     "zh_oneliner": "免费计算楼板、基础、柱子、墙体等混凝土用量，施工备料一次算清。",
     "zh_title": "Concrete Slab Calculator：混凝土用量计算器"
   },
+  "https://conductor.tanishq.xyz": {
+    "en_oneliner": "Conduct a virtual choir in the browser with hand gestures, cueing voices in and out and shaping the dynamics",
+    "en_title": "Conductor — Conduct a Choir With Your Hands",
+    "zh_oneliner": "用手势在浏览器里指挥一支虚拟合唱团，挥动手臂控制声部进出与强弱",
+    "zh_title": "Conductor 手势指挥合唱"
+  },
   "https://confetti.to": {
     "en_oneliner": "Everyone sends a short clip over WhatsApp, and at the set time the clips are stitched into one greeting video.",
     "en_title": "Confetti: Group Video Greetings Made on WhatsApp",
@@ -21641,6 +21647,12 @@
     "zh_oneliner": "巴西的在线司法外通知服务，用邮件、短信和 WhatsApp 发通知，附数字回执、时间戳和法律效力的鉴定报告。",
     "zh_title": "Notificamos：在线发司法外通知"
   },
+  "https://notoriousbfg.com/better-fpl": {
+    "en_oneliner": "Machine-learning analysis of Fantasy Premier League player performance to help you pick your squad on data, not gut feel",
+    "en_title": "Better FPL — Fantasy Premier League Analysis",
+    "zh_oneliner": "用机器学习模型分析英超梦幻足球球员表现，帮你挑人排阵时看数据说话",
+    "zh_title": "Better FPL 英超梦幻足球数据分析"
+  },
   "https://nousviz.com": {
     "en_oneliner": "Connect your databases and business tools, then build dashboards, reports and alerts in the browser while AI agents watch for changes in your data.",
     "en_title": "NousViz: open-source BI analytics for the agentic era",
@@ -32380,6 +32392,12 @@
     "en_title": "Verifly: Email Verification",
     "zh_oneliner": "单个查或批量上传 CSV 验证邮箱是否真实可达，只对确定可达或不可达的结果收费，拿不准的免费，还能用 API 或 MCP 接进自己的应用。",
     "zh_title": "Verifly：邮箱验证工具"
+  },
+  "https://verigini.com": {
+    "en_oneliner": "An AI detector built for humanized and non-English text — paste content to check whether AI wrote it",
+    "en_title": "Verigini AI Text Detector",
+    "zh_oneliner": "专为润色过与非英文文本设计的 AI 检测工具，粘贴内容即可判断是否由 AI 生成",
+    "zh_title": "Verigini AI 文本检测"
   },
   "https://veritygrovetech.com": {
     "en_oneliner": "Compare restaurant invoices and spot supplier price increases",
