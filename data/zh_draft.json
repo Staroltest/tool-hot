@@ -4841,6 +4841,12 @@
     "zh_oneliner": "在浏览器里打开芯片内部结构，交互式查看元件如何连接与工作",
     "zh_title": "Inside 1900 Chips 芯片内部探索"
   },
+  "https://chipsrc.com": {
+    "en_oneliner": "Explore the global chip supply chain from 2005 to 2026 on an interactive map, year by year",
+    "en_title": "ChipSrc Global Chip Supply Chain Map",
+    "zh_oneliner": "在交互地图上按年份探索 2005 至 2026 年全球芯片供应链的节点与流向",
+    "zh_title": "ChipSrc 全球芯片供应链地图"
+  },
   "https://chordwave.ichinaski.com": {
     "en_oneliner": "Separate song stems and detect chords in your browser with WebGPU, no software to install.",
     "en_title": "ChordWave Stem Separation and Chord Detection",
