@@ -22151,6 +22151,12 @@
     "zh_oneliner": "开源滑雪地图编辑器和导航器，在浏览器里画雪道、查路线。",
     "zh_title": "Openski：开源滑雪地图编辑与导航"
   },
+  "https://openstationery.com": {
+    "en_oneliner": "Design printable stationery and letterhead templates in the browser and export them ready to use.",
+    "en_title": "OpenStationery",
+    "zh_oneliner": "在浏览器里设计可打印的文具与信纸模板，调好版式直接导出使用",
+    "zh_title": "OpenStationery 开源文具设计"
+  },
   "https://openvfx.ai": {
     "en_oneliner": "Search, preview and tweak over two thousand open-source game effects in your browser, then copy the TypeScript code into your own project",
     "en_title": "OpenVFX Game Visual Effects Library",
@@ -24364,6 +24370,12 @@
     "en_title": "Show HN: A browser engine that tells the agent when its click did nothing",
     "zh_oneliner": "给 AI 智能体用的浏览器引擎，每次操作后都会回读页面、如实汇报到底变了什么，点空了也会明确说没点上，不再谎报完成。",
     "zh_title": "Protocolis：告诉 AI 智能体点击是否生效的浏览器引擎"
+  },
+  "https://proxy.neulume.ai/en/guide/bandwidth-planner": {
+    "en_oneliner": "Estimate traffic and bandwidth for regional site checks so you can size proxy costs up front.",
+    "en_title": "NeuLume Proxy Bandwidth Planner",
+    "zh_oneliner": "按地区站点检查需求估算流量与带宽用量，帮你提前算清代理成本",
+    "zh_title": "NeuLume Proxy 带宽规划器"
   },
   "https://prozen-trechner.de": {
     "en_oneliner": "A free German percentage calculator that shows the full working for every result",

@@ -10437,6 +10437,11 @@ BLOCKED_URLS = {
     "https://trexgamestudio.com/games/immortal-rex-chess",
     # 每日文字游戏合集为纯游戏（2026-12-30 17:37 CST 轮新到人工审，按游戏口径只拦精确链接）
     "https://www.indextring.com/word-games/today",
+    # 2026-12-30 18:07 CST 轮新到人工审补封 2 条（精确链接）：
+    # Robotchichi 为海滩清理纯游戏（介绍页），Pawbar 为桌面终端
+    # 状态栏、需在本地桌面使用，均非浏览器直接可用工具
+    "https://joaquimrocha.com/introducing-robotchichi",
+    "https://pawbar.codelif.in",
 }
 
 # 文章味路径段（按段全等匹配）
@@ -11421,6 +11426,13 @@ def title_gate(*titles):
         # 豁免之前拦（2026-12-21 23:37 CST 轮：Winter Post 与
         # Color Mixing 两条纯游戏混入热点榜；离线验过全库 8846
         # 条，三种写法命中 5+2 条全是纯游戏，0 误伤）
+        # "cleaning game" / "status bar"（2026-12-30 18:07 CST 轮：
+        # Robotchichi 纯游戏与 Pawbar 桌面状态栏混入；离线验全库
+        # 9002 条，两种写法各仅命中本条，0 误伤）
+        if re.search(r"\bcleaning\s+game\b", low):
+            return False, "game_title"
+        if re.search(r"\bstatus\s+bar\b", low):
+            return False, "installable_title"
         if re.search(r"\bparty\s+game\b", low) or re.search(
                 r"\bmultiplayer\b.{0,30}\bgame\b", low) or re.search(
                 r"\bmatching\s+game\b", low):
