@@ -38573,6 +38573,12 @@
     "zh_oneliner": "离线记录力量训练并支持中英双语，练完可把数据导出成 CSV",
     "zh_title": "Lift Ledger 力量训练记录"
   },
+  "https://zhukovskyi.space/tools/fileforge": {
+    "en_oneliner": "A collection of file tools that run directly in the browser for converting, compressing and editing files, with no software to install",
+    "en_title": "FileForge Browser File Tools",
+    "zh_oneliner": "在浏览器里直接处理文件的工具集合，涵盖转换、压缩与编辑等常用操作，无需安装软件",
+    "zh_title": "FileForge 浏览器文件工具集"
+  },
   "https://zilvo.co": {
     "en_oneliner": "An AI growth toolkit that scrapes leads from LinkedIn and Google Maps, verifies them, analyzes companies, and drafts blog and social content.",
     "en_title": "Zilvo: Linked Scraper and AI Company Analyzer",
