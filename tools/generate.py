@@ -175,6 +175,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 22:07 PST / 12-30 14:07 CST 轮新到 1 条人工审补封 1 域：
+    # ChaiShip 为产品发布目录/周排行榜推广平台（submit/launch/
+    # directory/featured 信号占主导），属目录推广类，非浏览器即用工具
+    "chaiship.com",
     # 2026-12-29 18:37 PST / 12-30 10:37 CST 轮新到 1 条人工审补封 1 域：
     # APIWallet 为预付钱包式 API/MCP 网关平台（api_key/定价/
     # 订阅信号占主导），属纯 API 平台，非浏览器即用工具
