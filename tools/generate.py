@@ -5086,6 +5086,13 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 08:07 PST / 12-31 00:07 CST 轮新到 4 条人工全审
+    # 补封 2 条精确链接：hellojomp 该页为 SDF 虫战游戏/模拟演示、
+    # groupchatshowdown 该页为猜朋友的 gzip 对决纯游戏，均非工具
+    "https://hellojomp.com/sdf",
+    "https://hellojomp.com/sdf/",
+    "https://groupchatshowdown.com/gzip",
+    "https://groupchatshowdown.com/gzip/",
     # 2026-12-30 22:49 CST 主聊补轮补封 2 条（精确链接）：
     # CloseLink 为签约收款服务 demo、Shelter Ready Weather
     # 为天气预警查看页，均无浏览器即用的工具功能

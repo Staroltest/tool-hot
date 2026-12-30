@@ -4889,6 +4889,12 @@
     "zh_oneliner": "一款浏览器扩展阅读器，能在本地打开 ePub、Kindle、FB2、PDF 和漫画，不把你的书传上云。",
     "zh_title": "E-Reader：私密的浏览器内阅读器，支持 ePub、Kindle、FB2、PDF 与漫画"
   },
+  "https://chuanqisun.github.io/warp-tts": {
+    "en_oneliner": "A 260KB neural speech model running directly in the browser via WebAssembly, ready to try on open",
+    "en_title": "Warp-TTS Neural Speech in the Browser",
+    "zh_oneliner": "仅 260KB 的神经语音模型在浏览器里以 WebAssembly 直接运行，打开就能试听合成效果",
+    "zh_title": "Warp-TTS 浏览器神经语音合成"
+  },
   "https://ciab-seven.vercel.app": {
     "en_oneliner": "A chord synthesizer you play right in the browser, handy for ear training and improvised accompaniment",
     "en_title": "Browser Chord Synthesizer",
@@ -20075,6 +20081,12 @@
     "zh_oneliner": "在浏览器里免费清除照片的 EXIF、GPS 位置、C2PA 和 AI 标签，全程本地处理、文件不上传。",
     "zh_title": "MetaRinse AI：浏览器里清除照片元数据"
   },
+  "https://metatext.io": {
+    "en_oneliner": "Inspect tools your agents are about to install in the browser, checking permissions and risks before you commit",
+    "en_title": "Metatext Agent Tool Scanner",
+    "zh_oneliner": "在浏览器里检查智能体要安装的工具，提前看清权限与风险再决定装不装",
+    "zh_title": "Metatext 智能体工具安全扫描"
+  },
   "https://meterfold-plan-replay.skippinghull8.chatgpt.site": {
     "en_oneliner": "Replays your Codex workload to see whether a smaller plan would fit without an early reset",
     "en_title": "Meterfold Codex Plan Replay",
@@ -23962,6 +23974,12 @@
     "en_title": "Polystatus Free Status Page Generator",
     "zh_oneliner": "输入域名就能生成公开状态页，带可用性检查、事件记录、订阅和徽章，不用自己搭监控页。",
     "zh_title": "Polystatus 免费状态页生成器"
+  },
+  "https://ponder.bible/read/psalms/23": {
+    "en_oneliner": "Read scripture in the browser with interlinear original text, for personal or small-group study",
+    "en_title": "Ponder Browser Bible Study",
+    "zh_oneliner": "在浏览器里逐行对照原文读经，适合个人或小组一起研读讨论",
+    "zh_title": "Ponder 浏览器圣经研读"
   },
   "https://poolmathtools.site": {
     "en_oneliner": "Free calculators for pool and aquarium water chemistry, so balancing water is easier",
