@@ -15735,7 +15735,17 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
         title = it.get("zh_title") or it["title"]
         orig_title = it["title"] if (it.get("zh_title") and it["zh_title"] != it["title"]) else ""
         oneliner = it.get("zh_oneliner") or ""
-    desc = oneliner if oneliner else title
+    # 详情页描述补浏览器即用信号（2026-12-30 流量改进）：此前描述只有
+    # 一句话简介（无简介时只有标题），Bing 收的全是英文详情页、摘要里
+    # 看不出本站只收点开就能用的工具；补一句与收录标准一致的说明，
+    # 历史详情页用 patch_item_desc_20261230.py 同步补齐。
+    _desc_base = (oneliner or title).rstrip()
+    if lang == "en":
+        desc = _desc_base + ("" if _desc_base.endswith((".", "!", "?")) else ".") \
+            + " Use it right in your browser — no install needed."
+    else:
+        desc = _desc_base + ("" if _desc_base.endswith(("。", "！", "？")) else "。") \
+            + "点开就能在浏览器里用，无需下载安装。"
     pub = _pub_dt(it)
     domain = urllib.parse.urlparse(it["link"]).netloc
     canonical = f"{site_url}/{'en/' if lang == 'en' else ''}items/{it['id']}.html"
