@@ -175,6 +175,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 16:07 PST 轮新到 3 条人工全审补封 1 域：
+    # New Driver Hub 为英国驾考理论测验/模拟考试备考平台
+    # （quiz/定价/订阅信号占主导），属测验备考类，非工具
+    "newdriverhub.co.uk",
     # 2026-12-29 20:07 CST 轮新到 4 条人工全审补封 2 域：
     # Swfactory 为 AI 编程智能体论文/发布/帖子新闻聚合站，
     # decks.arcana.land 为塔罗牌组浏览/下载目录（无搜索或
@@ -5025,6 +5029,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-29 16:07 PST 轮新到 3 条人工全审补封 2 条精确
+    # 链接：Falling Sand 为沙粒模拟玩具（纯游戏口径，只拦
+    # 这一条、不封 geopatternlab.com 工具站）；HF Space 为
+    # 小模型生成演示页，非可用工具
+    "https://geopatternlab.com/tools/falling-sand",
+    "https://geopatternlab.com/tools/falling-sand/",
+    "https://huggingface.co/spaces/jrvr16f84/onb-blood-hotswap-space",
+    "https://huggingface.co/spaces/jrvr16f84/onb-blood-hotswap-space/",
     # 2026-12-29 15:07 PST 轮：zero-csharp/beacon 为 1,579 字节
     # WASM 技术演示页（单 canvas、无输入/工具功能），非可用工具，
     # 精确链接封禁，不封 onurgumus.github.io 整个域名
