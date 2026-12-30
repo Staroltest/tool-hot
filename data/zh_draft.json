@@ -19451,6 +19451,12 @@
     "zh_oneliner": "把 SVG 与 PNG 标志文件打包成给客户的 ZIP，附可视化文件说明、品牌色与社交图片，适合品牌设计师交付。",
     "zh_title": "MarkParcel 品牌标志打包工具"
   },
+  "https://marksnip.com": {
+    "en_oneliner": "Annotate screenshots locally in your browser and auto-redact sensitive text with WASM OCR, without uploading images to a server.",
+    "en_title": "MarkSnip: Local Screenshot Annotator with Auto-Redaction",
+    "zh_oneliner": "在浏览器本地给截图加标注，并用 WASM OCR 自动识别敏感文字打码，不用把图片传到服务器。",
+    "zh_title": "MarkSnip：本地截图标注与自动打码"
+  },
   "https://marktruth.com/product/remove-synthid": {
     "en_oneliner": "Upload an image you own and clear Google's invisible SynthID watermark with a seven-stage GPU redraw that keeps the picture looking like itself — about a minute per image, with one free credit to try.",
     "en_title": "Remove Image SynthID Online",

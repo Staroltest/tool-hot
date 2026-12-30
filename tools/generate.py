@@ -5064,6 +5064,8 @@ BLOCKED_EXACT = {
     # FilmElo 是电影 Elo 投票排名娱乐站，投票改排名、无完成任务的
     # 工具功能（2026-12-29 09:07 CST 轮新到 4 条人工全审补封）
     "filmelo.com",
+    # TradeLog 是 MT5 交易锁定应用落地页（2026-12-30 17:37 CST 轮新到人工审：下载/登录/SaaS 信号、无浏览器可用工具）
+    "tradelog.ai",
 }
 # 精确链接封禁（只拦这一条完整链接，不拦整个域名；与 BLOCKED_EXACT
 # 按 host 封禁不同，这里是按 norm_link 后的完整链接精确匹配）：
@@ -10433,6 +10435,8 @@ BLOCKED_URLS = {
     # Immortal Chess 为在线国际象棋纯游戏，按游戏口径一律拦，
     # 只拦这一条链接，不封域名
     "https://trexgamestudio.com/games/immortal-rex-chess",
+    # 每日文字游戏合集为纯游戏（2026-12-30 17:37 CST 轮新到人工审，按游戏口径只拦精确链接）
+    "https://www.indextring.com/word-games/today",
 }
 
 # 文章味路径段（按段全等匹配）
