@@ -641,6 +641,12 @@
     "zh_oneliner": "按你的日程与排版偏好生成会议议程，版式与风格都能自己调。",
     "zh_title": "Agenda Hero Magic 议程设计"
   },
+  "https://agent-gym.olib.dev": {
+    "en_oneliner": "A simulated company network where AI agents can be tested on break-in and task execution in the browser.",
+    "en_title": "Agent Gym: AI Agent Break-In Testbed",
+    "zh_oneliner": "一套模拟公司内网环境，让 AI 智能体在浏览器里实测渗透与任务执行能力。",
+    "zh_title": "Agent Gym 智能体攻防演练场"
+  },
   "https://agent-link-first.agentlink-lab.workers.dev/en/services": {
     "en_oneliner": "Sends a sample request between AI agents and checks which request each result belongs to",
     "en_title": "Agent Link Agent Request Demo",

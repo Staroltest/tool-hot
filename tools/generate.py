@@ -10474,6 +10474,11 @@ BLOCKED_URLS = {
     # 状态栏、需在本地桌面使用，均非浏览器直接可用工具
     "https://joaquimrocha.com/introducing-robotchichi",
     "https://pawbar.codelif.in",
+    # 2026-12-31 01:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Rubik's Cube art project 为可拖拽打乱/重置的魔方艺术玩具，
+    # 无生成、导出等工具功能，纯游戏/玩具，按游戏口径一律拦，
+    # 只拦这一条链接，不封域名
+    "https://rubixcube.net",
 }
 
 # 文章味路径段（按段全等匹配）
