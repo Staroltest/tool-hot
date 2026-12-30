@@ -25013,6 +25013,12 @@
     "zh_oneliner": "按量付费生成电商 AI UGC 视频广告，无订阅。",
     "zh_title": "ReelPenny AI 商品视频广告"
   },
+  "https://referencechecker.app": {
+    "en_oneliner": "Parse your reference list locally in the browser and verify each citation against academic databases before submission",
+    "en_title": "Reference Checker: Academic Citation Verifier",
+    "zh_oneliner": "在浏览器本地解析参考文献引用，再对照学术数据库逐条核验真伪，适合投稿前自查引用列表",
+    "zh_title": "Reference Checker 学术引用核查器"
+  },
   "https://refinance-breakeven-calculator-production.up.railway.app": {
     "en_oneliner": "Work out how long until a refinance actually saves you money — don't be fooled by a lower rate alone.",
     "en_title": "Refinance Break-Even Calculator",
