@@ -175,6 +175,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-29 23:07 PST / 12-30 15:07 CST 轮新到 15 条人工全审补封 3 域：
+    # DleCharts 为每日浏览器益智游戏榜单/索引目录（game/play
+    # 信号占主导），MIRSAD 为需订阅的进口业务管理 SaaS 落地页
+    # （dashboard/定价/订阅/演示信号占主导、无输入控件），Gliff
+    # 为市场平台落地页（定价信号占主导、无输入控件），均非
+    # 浏览器即用工具
+    "dlecharts.com",
+    "mirsadapp.com",
+    "gliff.si",
     # 2026-12-29 22:07 PST / 12-30 14:07 CST 轮新到 1 条人工审补封 1 域：
     # ChaiShip 为产品发布目录/周排行榜推广平台（submit/launch/
     # directory/featured 信号占主导），属目录推广类，非浏览器即用工具

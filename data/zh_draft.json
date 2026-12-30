@@ -4259,6 +4259,12 @@
     "zh_oneliner": "实时追踪公开模型与私有顶尖模型之间的能力差距，差距变化一目了然。",
     "zh_title": "The Dulling Index：公开与私有 AI 的差距追踪"
   },
+  "https://callmeter-tools.web.app": {
+    "en_oneliner": "Free Korean calculators for delivery pay, car running costs and daily spending",
+    "en_title": "Callmeter Tools",
+    "zh_oneliner": "韩文免费计算器集合，算配送收入、用车成本与日常开支",
+    "zh_title": "Callmeter 工具集"
+  },
   "https://callsantaclaus.app": {
     "en_oneliner": "Open your browser and have a real-time voice or video chat with an AI Santa — a festive toy for kids, with open-source code.",
     "en_title": "Call Santa: Real-Time Video Calls with an AI Santa",
@@ -10619,6 +10625,12 @@
     "zh_oneliner": "用自家投放数据算线索、合格买家、看房和成交的单客成本",
     "zh_title": "房产线索漏斗计算器"
   },
+  "https://dimedimebaby.co": {
+    "en_oneliner": "Turn photos from your camera roll into an AI-generated dance video",
+    "en_title": "Bby Wow AI Video Generator",
+    "zh_oneliner": "把相册照片变成 AI 生成的舞蹈视频",
+    "zh_title": "Bby Wow AI 视频生成器"
+  },
   "https://dinoignacio.com/lcars/?source=wp": {
     "en_oneliner": "Browse Wikipedia in a Star Trek LCARS interface — the world's largest library, starship style.",
     "en_title": "Star Trek-themed Wikipedia Reader",
@@ -13582,6 +13594,12 @@
     "en_title": "Genjutsu AI: edit clips, keep the motion",
     "zh_oneliner": "上传片段和参考图，换掉人物、服装、产品或背景，也可整体换风格，原动作保留不动。",
     "zh_title": "Genjutsu AI：换人换景不丢动作的视频编辑"
+  },
+  "https://genjutsuai.io": {
+    "en_oneliner": "AI video-to-video tool for motion transfer and object swapping",
+    "en_title": "Genjutsuai AI Video-to-Video",
+    "zh_oneliner": "AI 视频到视频工具，做动作迁移与画面对象替换",
+    "zh_title": "Genjutsuai AI 视频变换"
   },
   "https://genjutsulite.com": {
     "en_oneliner": "Pick a scene and make it yours.",
@@ -17783,6 +17801,12 @@
     "zh_oneliner": "把运费、关税等成本摊进美国到岸价，再对比不同供应商报价，跨境卖家定价前先把真实毛利算透。",
     "zh_title": "LandedMargin 到岸成本与毛利测算"
   },
+  "https://landed-quote-studio.pages.dev": {
+    "en_oneliner": "Check whether a buyer offer covers freight, duty and your target margin",
+    "en_title": "Landed Quote Studio",
+    "zh_oneliner": "算清运费、关税与目标利润，判断买家报价是否划算",
+    "zh_title": "Landed Quote Studio 到岸成本计算器"
+  },
   "https://landloops.app": {
     "en_oneliner": "Pick any place on Earth and generate a satellite time-lapse going back to 1984, with every frame traced to its source image.",
     "en_title": "Landloops: Satellite Time-lapses",
@@ -18304,6 +18328,12 @@
     "en_title": "LingoNibble – Conversational Language Trainer",
     "zh_oneliner": "用 AI 角色扮演练口语：在酒店入住、面试、咖啡馆等真实情景里开口说外语，还能收到母语讲解的语法纠错。",
     "zh_title": "LingoNibble：开口说外语的情景口语教练"
+  },
+  "https://lingopod.app": {
+    "en_oneliner": "Listen to a podcast without the text, then reveal the line you missed",
+    "en_title": "LingoPod Podcast Listening Practice",
+    "zh_oneliner": "先不看文本听播客，再逐句揭开没听清的那一行",
+    "zh_title": "LingoPod 播客听力练习"
   },
   "https://linjal.app/template/spectrum": {
     "en_oneliner": "Draw vector graphics and create animations right in your browser, starting from ready-made templates",
@@ -18976,6 +19006,12 @@
     "en_title": "Shelf Proof Code 128 Barcode Generator",
     "zh_oneliner": "在线生成 Code 128 条形码并导出",
     "zh_title": "Shelf Proof Code 128 条码生成器"
+  },
+  "https://madebynight.github.io/twinpeek": {
+    "en_oneliner": "Compare two videos locally and share an interactive offline report",
+    "en_title": "TwinPeek Video Comparison",
+    "zh_oneliner": "在本地并排对比两段视频，并生成可分享的离线交互报告",
+    "zh_title": "TwinPeek 双视频对比"
   },
   "https://madethefront.com/hn": {
     "en_oneliner": "Generate a badge for stories that reached the Hacker News front page to display on your project page",
@@ -20069,6 +20105,12 @@
     "zh_oneliner": "为《Tomodachi Life》规划岛民阵容，对照 16 种性格算出精确的 Mii 捏脸参数。",
     "zh_title": "Mii Planner"
   },
+  "https://mileafter.hussbig.chatgpt.site": {
+    "en_oneliner": "Work out real delivery pay after unpaid miles, waiting time and vehicle costs",
+    "en_title": "MileAfter Delivery Pay Calculator",
+    "zh_oneliner": "扣除空驶里程、等待时间与车辆成本，算清一单配送的真实收入",
+    "zh_title": "MileAfter 配送收入计算器"
+  },
   "https://militarytimeconverter.site": {
     "en_oneliner": "Convert between 24-hour military time and AM/PM both ways, works offline too",
     "en_title": "Military Time Converter",
@@ -20578,6 +20620,12 @@
     "en_title": "Muse Video: AI video generation with native sound",
     "zh_oneliner": "在浏览器里生成 4 到 30 秒、720p 且带原生声音的 AI 视频。",
     "zh_title": "Muse Video：带原生声音的 AI 视频生成"
+  },
+  "https://muse-video.ai": {
+    "en_oneliner": "Turn a single prompt into a multi-scene video with sound",
+    "en_title": "Muse Video AI Generator",
+    "zh_oneliner": "一句话提示生成带声音的多场景视频",
+    "zh_title": "Muse Video AI 视频生成"
   },
   "https://museai.pro": {
     "en_oneliner": "Describe what you need in words to generate music, ambient soundscapes and audio effects in your browser, tweak the style, mood and length, then export it ready to use.",
@@ -28709,6 +28757,12 @@
     "zh_oneliner": "Stripo 编辑器里的现成邮件组件库，拖进模板、口头说出要改的地方，不用写代码就能给邮件加上交互区块。",
     "zh_title": "Stripo 邮件小部件库"
   },
+  "https://structscene.structlab.cn": {
+    "en_oneliner": "Extrude DXF 2D drawings into a 3D scene, preview from multiple angles and export GLB",
+    "en_title": "StructScene 3D Scene Editor",
+    "zh_oneliner": "把 DXF 二维图纸拉伸成三维场景，多视角预览并导出 GLB",
+    "zh_title": "StructScene 三维场景编辑器"
+  },
   "https://structurify.io/en/pptx-fidelity": {
     "en_oneliner": "Open PPTX files right in the browser and export them to PDF, with layout fidelity that beats many office suites.",
     "en_title": "View PPTX Files in the Browser and Export Them to PDF with High Fidelity",
@@ -29380,6 +29434,12 @@
     "en_title": "TapSlot WhatsApp Booking Link",
     "zh_oneliner": "给个体服务者生成 WhatsApp 预约链接，客户点开就能约时间。",
     "zh_title": "TapSlot WhatsApp 预约链接"
+  },
+  "https://tarifa-al-dia.gabriel1977granada.chatgpt.site/en": {
+    "en_oneliner": "Generate a PDF price list for each customer from one Excel or CSV file",
+    "en_title": "Tarifa al Día Price List Maker",
+    "zh_oneliner": "用一份 Excel 或 CSV 为每位客户生成 PDF 价格表",
+    "zh_title": "Tarifa al Día 价格表生成器"
   },
   "https://tarotpause.shop/en": {
     "en_oneliner": "Draw cards without signing in — pick three or six tarot cards and let AI interpret them against your question, free up to three readings a day.",
@@ -32123,6 +32183,12 @@
     "zh_oneliner": "把写词作曲、录音和与人合写收进同一个在线工作台，不用在几个软件之间来回倒文件。",
     "zh_title": "Veinote：写歌、录歌、共创一处搞定"
   },
+  "https://velen-market.netlify.app/en/creator-tools": {
+    "en_oneliner": "Calculate video dimensions, audio delay and project time in one page",
+    "en_title": "VELEN Creator Calculators",
+    "zh_oneliner": "在一个页面算视频尺寸、音频延迟与项目时长",
+    "zh_title": "VELEN 创作者计算器"
+  },
   "https://velocest.vercel.app": {
     "en_oneliner": "A speed test site built because Fast.com's UI was too boring — a fresh look, open source and free.",
     "en_title": "Velocest: A Nicer-Looking Speed Test",
@@ -32512,6 +32578,12 @@
     "en_title": "Virtua City: Explore San Francisco in 3D",
     "zh_oneliner": "在浏览器里以 3D 方式漫游旧金山，可以搜索地点并从不同视角查看城市街景布局。",
     "zh_title": "Virtua City 旧金山 3D 城市探索"
+  },
+  "https://virtual-drums.org": {
+    "en_oneliner": "Playable virtual drums in the browser with multiple kits, lessons and WAV/MIDI export",
+    "en_title": "Virtual Drums",
+    "zh_oneliner": "浏览器里直接敲的虚拟架子鼓，含多套音色、课程与 WAV/MIDI 导出",
+    "zh_title": "Virtual Drums 在线架子鼓"
   },
   "https://visittally.grainyclove.chatgpt.site/?src=ignlab": {
     "en_oneliner": "Check the margin on a commercial cleaning job before sending the quote.",
