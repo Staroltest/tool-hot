@@ -17879,6 +17879,12 @@
     "zh_oneliner": "用开放数据地图估算苏格兰各地征收土地价值税能带来多少收入。",
     "zh_title": "苏格兰土地价值税地图"
   },
+  "https://lang-d.github.io/agentpulse-suite": {
+    "en_oneliner": "Edit PPTX, DOCX, XLSX and API specs fully offline in the browser, with files never leaving your machine",
+    "en_title": "AgentPulse Offline Document Editor Suite",
+    "zh_oneliner": "纯前端离线编辑 PPTX、DOCX、XLSX 与 API 规范，文件不离开本机浏览器",
+    "zh_title": "AgentPulse 离线文档编辑套件"
+  },
   "https://lang.foundation/events/port-night": {
     "en_oneliner": "Run the original notes program in the terminal on the left, edit the Foundation code on the right, and run it to compare output — with hints, a reference solution, and ten automatic checks, no install needed.",
     "en_title": "Port Night: Port a Notes CLI to the Foundation Language in Your Browser",
@@ -19667,6 +19673,12 @@
     "zh_oneliner": "把 MCP 官方注册表里的远程服务器每天都测一遍，能不能连上、提供哪些工具都列得清清楚楚，还能筛选排序。",
     "zh_title": "MCP Station：MCP 官方注册表远程服务器每日巡检"
   },
+  "https://mcpwrapped.dev": {
+    "en_oneliner": "Turn a year of MCP usage into a visual year-in-review summary",
+    "en_title": "MCP Wrapped Year in Review",
+    "zh_oneliner": "把你一年的 MCP 使用记录汇总成一份可视化的年度回顾",
+    "zh_title": "MCP Wrapped 年度回顾"
+  },
   "https://mcucraft.com": {
     "en_oneliner": "Describe an electronic device in one chat and get the architecture, a parts list with live prices, and the circuit design.",
     "en_title": "MCUcraft: Electronics Project Generator",
@@ -20614,6 +20626,12 @@
     "en_title": "Movsona MAGI-2 Video Generator With Sound",
     "zh_oneliner": "把文字提示或图片帧做成带声音的高清短视频。",
     "zh_title": "Movsona MAGI-2 有声视频生成"
+  },
+  "https://mowhry.github.io/git-orbit": {
+    "en_oneliner": "Enter a GitHub username and turn commit activity into a pixel-art planet right in your browser",
+    "en_title": "Git Orbit GitHub Activity Planet",
+    "zh_oneliner": "输入 GitHub 用户名，把提交活动变成一颗像素风小行星，在浏览器里直接欣赏",
+    "zh_title": "Git Orbit GitHub 活动星球图"
   },
   "https://mozolite.com": {
     "en_oneliner": "Paste a URL to see how search engines and AI assistants read your page, with 200+ checks ranked by search impact and a plain fix for each.",
