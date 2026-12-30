@@ -10429,6 +10429,10 @@ BLOCKED_URLS = {
     # 只拦这两条链接，不封域名
     "https://zero.by.vg",
     "https://commits.space",
+    # 2026-12-30 16:37 CST 轮新到人工审补封 1 条（精确链接）：
+    # Immortal Chess 为在线国际象棋纯游戏，按游戏口径一律拦，
+    # 只拦这一条链接，不封域名
+    "https://trexgamestudio.com/games/immortal-rex-chess",
 }
 
 # 文章味路径段（按段全等匹配）

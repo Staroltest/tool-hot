@@ -1799,6 +1799,18 @@
     "zh_oneliner": "像逛地图应用一样浏览火星地表，还能切换到街道风格视图看地名与地貌。",
     "zh_title": "火星交互地图：带街道视图的火星漫游"
   },
+  "https://anvil-ide.vercel.app": {
+    "en_oneliner": "Train open models in the browser with coding agents such as Claude Code and Codex.",
+    "en_title": "Anvil: Train Open Models with Agents",
+    "zh_oneliner": "在浏览器里用 Claude Code、Codex 等编程智能体训练开源模型。",
+    "zh_title": "Anvil：用智能体训练开源模型"
+  },
+  "https://anvil-ide.vercel.app/?ref=producthunt": {
+    "en_oneliner": "Train open models in the browser with coding agents such as Claude Code and Codex.",
+    "en_title": "Anvil: Train Open Models with Agents",
+    "zh_oneliner": "在浏览器里用 Claude Code、Codex 等编程智能体训练开源模型。",
+    "zh_title": "Anvil：用智能体训练开源模型"
+  },
   "https://any-save.com": {
     "en_oneliner": "Paste a public video link from YouTube, TikTok and similar platforms to save the video right in your browser.",
     "en_title": "AnySave — Online Video Downloader",
@@ -31780,6 +31792,12 @@
     "en_title": "UpSearch Quick SEO Audit",
     "zh_oneliner": "粘贴网址即可在一分钟内拿到最重要的三条 SEO 改进建议，无需注册",
     "zh_title": "UpSearch SEO 快速诊断"
+  },
+  "https://upskill.sh": {
+    "en_oneliner": "Keep track of the computer science topics you are learning and turn a sprawling study list into progress you can follow.",
+    "en_title": "Upskill: Track Your CS Learning",
+    "zh_oneliner": "记录自己正在补的计算机知识点，把庞杂的学习清单整理成能跟进的进度。",
+    "zh_title": "Upskill：计算机学习进度追踪"
   },
   "https://upstream.do": {
     "en_oneliner": "Email, drafted in your voice.",
