@@ -25331,6 +25331,12 @@
     "zh_oneliner": "按量付费生成电商 AI UGC 视频广告，无订阅。",
     "zh_title": "ReelPenny AI 商品视频广告"
   },
+  "https://refactory.uriv.me": {
+    "en_oneliner": "Refactor TypeScript code automatically in your browser, with Lean 4 formal proofs guaranteeing each change is correct.",
+    "en_title": "Refactory: Automated TypeScript Refactoring with Lean 4 Proofs",
+    "zh_oneliner": "在浏览器里对 TypeScript 代码做自动重构，并用 Lean 4 形式化证明保证每次改动都正确。",
+    "zh_title": "Refactory：带 Lean 4 证明的 TypeScript 自动重构"
+  },
   "https://referencechecker.app": {
     "en_oneliner": "Parse your reference list locally in the browser and verify each citation against academic databases before submission",
     "en_title": "Reference Checker: Academic Citation Verifier",
@@ -25630,6 +25636,12 @@
     "en_title": "RepMates",
     "zh_oneliner": "用语音记录力量训练，自动生成训练进度可视化。",
     "zh_title": "RepMates"
+  },
+  "https://repobankroll.com": {
+    "en_oneliner": "Enter any GitHub repo to estimate how many tokens it takes and what it costs for an AI to read it, so you can check the cost first.",
+    "en_title": "RepoBankroll: Estimate the AI Token Bill for a GitHub Repo",
+    "zh_oneliner": "输入任意 GitHub 仓库，估算让 AI 读完它要花多少 token 和费用，先算清成本再动手。",
+    "zh_title": "RepoBankroll：估算 GitHub 仓库的 AI token 账单"
   },
   "https://repostit.io/clips": {
     "en_oneliner": "Turn a YouTube video into scored vertical clips and pick the ones most worth posting.",

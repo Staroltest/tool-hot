@@ -2332,7 +2332,7 @@ BLOCKED_DOMAINS = {
     "lithub.com", "harpers.org", "science.org", "newscientist.com",
     "livescience.com", "wired.com", "bloomberg.com", "apnews.com", "npr.org",
     "axios.com", "vox.com", "cnet.com", "zdnet.com", "pcworld.com",
-    "mashable.com", "hackaday.com", "ieee.org", "ietf.org",
+    "mashable.com", "hackaday.com", "hackaday.io", "ieee.org", "ietf.org",
     "googleblog.com", "openai.com", "anthropic.com",
     "v.redd.it", "i.redd.it", "preview.redd.it",
     "imgur.com",
@@ -5092,6 +5092,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 15:37 PST / 12-31 07:37 CST 轮新到 4 条人工全审
+    # 补封 1 条精确链接：Museum of Ancient Software Engineering
+    # 为交互式博物馆展览页（tour/walk/photo 信号），内容展览非工具；
+    # 同轮 hackaday.io 硬件项目页已整域封禁（项目帖目录，非工具站）
+    "https://greenere.github.io/mase",
+    "https://greenere.github.io/mase/",
     # 2026-12-30 14:37 PST / 12-31 06:37 CST 轮新到 5 条人工全审
     # 补封 1 条精确链接：Clarena 为记忆、推理、练耳与心算练习
     # 游戏（game/play 信号占主导），纯练习游戏非工具
