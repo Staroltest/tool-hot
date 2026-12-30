@@ -3311,6 +3311,12 @@
     "zh_oneliner": "一篇前瞻文章，谈 AI 如何重塑工程团队的管理方式，适合带团队的技术管理者参考。",
     "zh_title": "AI 将如何改变 2027 年的工程管理"
   },
+  "https://bkmrk.it": {
+    "en_oneliner": "A deliberately retro social bookmarking tool for saving, organizing, and sharing links, straight out of the early-2000s bookmark-site era.",
+    "en_title": "bkmrk: Social Bookmarks Like It's 2003",
+    "zh_oneliner": "复古味十足的社交书签工具，收藏、整理并分享链接，像回到千禧年初的书签网站时代。",
+    "zh_title": "bkmrk：2003 年风格的社交书签站"
+  },
   "https://blackandwhitephototrend.net": {
     "en_oneliner": "Make black-and-white portraits in your browser without uploading photos.",
     "en_title": "Black and White Photo Trend",
@@ -17848,6 +17854,12 @@
     "en_title": "LeakSweep: Find recurring charges in a bank CSV",
     "zh_oneliner": "在浏览器本地解析银行流水 CSV，找出反复出现的订阅与定期扣费，数据不用上传服务器。",
     "zh_title": "LeakSweep：从银行 CSV 里揪出定期扣费"
+  },
+  "https://leanlean.fillinger.xyz": {
+    "en_oneliner": "Compile Lean programs to machine code in the browser, with every translation step backed by a formal proof — built for developers curious about trustworthy compilation.",
+    "en_title": "LeanLean: A Formally Verified Compiler from Lean to Machine Code",
+    "zh_oneliner": "在浏览器里把 Lean 程序编译到机器码，每一步转换都有形式化证明背书，适合想看可信编译链路的开发者。",
+    "zh_title": "LeanLean：从 Lean 到机器码的形式化验证编译器"
   },
   "https://leanproofs.com": {
     "en_oneliner": "Read a proof and check it in your browser.",
