@@ -10483,6 +10483,11 @@ BLOCKED_URLS = {
     # Firehold 为每日防火优化纯游戏，按游戏口径一律拦，
     # 只拦这一条链接，不封域名
     "https://windingkeygames.com",
+    # 2026-12-31 05:37 CST 轮新到人工审补封 2 条（精确链接）：
+    # Nodra 为每日答题纯游戏，Statecraft 为政治经济策略纯游戏，
+    # 均已进热点榜，按游戏口径一律拦，只拦这两条链接
+    "https://playnodra.com",
+    "https://statecraft.world",
 }
 
 # 文章味路径段（按段全等匹配）

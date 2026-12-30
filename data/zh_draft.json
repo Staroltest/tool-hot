@@ -2363,6 +2363,12 @@
     "zh_oneliner": "输入或拍照上传数学题，逐步给出解法和每步理由，基础题型在浏览器里无限次免费解。",
     "zh_title": "Ask Math Solver：分步数学解题工具"
   },
+  "https://askpaulette.com": {
+    "en_oneliner": "Ask Paulette 1 questions directly in your browser and try this human-tuned AI model free during its preview.",
+    "en_title": "Paulette 1: Ask the AI Model in Your Browser",
+    "zh_oneliner": "在浏览器里直接向 Paulette 1 提问，预览期免费体验这款主打真人调校的 AI 模型。",
+    "zh_title": "Paulette 1：可直接提问的 AI 模型预览"
+  },
   "https://askthissite.com": {
     "en_oneliner": "Paste any docs URL to get an answer box for that site — ask the documentation questions directly instead of digging through pages.",
     "en_title": "Show HN: I built an answer box for documentation sites (try it on any docs URL)",
@@ -5758,6 +5764,12 @@
     "en_title": "Couple Name Generator",
     "zh_oneliner": "输入两个人的名字，几秒钟拼出一个专属的情侣合名，秀恩爱的小工具。",
     "zh_title": "情侣名生成器"
+  },
+  "https://courtriskradar.com": {
+    "en_oneliner": "Turns NBA injury reports into 0-100 risk scores for every player, helping fantasy managers spot absences early.",
+    "en_title": "Court Risk Radar: NBA Injury Risk Scores",
+    "zh_oneliner": "解析 NBA 伤病报告，为每位球员给出 0 到 100 的出场风险分，帮梦幻篮球玩家提前避险。",
+    "zh_title": "Court Risk Radar：NBA 伤病风险雷达"
   },
   "https://coveredyears.com": {
     "en_oneliner": "Enter your age, take-home pay, insurance and savings to see how many years your cover would last — all calculated in your browser.",
@@ -11164,6 +11176,12 @@
     "en_title": "Duihao: Unit Price Comparison",
     "zh_oneliner": "供應商改包裝規格時，快速換算單位價格看清到底漲沒漲。",
     "zh_title": "對好價 (Duihao)：單位價格比較"
+  },
+  "https://dumbbelldays.com/try?from=hn": {
+    "en_oneliner": "Follow short guided dumbbell workouts, track each session, and share your progress with friends right from the browser.",
+    "en_title": "Dumbbell Days: Short Guided Dumbbell Workouts",
+    "zh_oneliner": "跟着短时引导课程练哑铃，记录每次训练并和好友分享进度，打开网页就能开始。",
+    "zh_title": "Dumbbell Days：短时哑铃训练与好友打卡"
   },
   "https://dwcxy.github.io/biubiu-tools/maskcheck.html": {
     "en_oneliner": "Check saved blur rules before screen sharing in Chrome or Edge",
@@ -35956,6 +35974,12 @@
     "en_title": "Offiz",
     "zh_oneliner": "一个由专业 AI 部门和经理组成的虚拟公司，帮你分工处理公司里的各项事务。",
     "zh_title": "Offiz：由各部门 AI 经理组成的 AI 公司"
+  },
+  "https://www.oikonomia-platform.com/mcp-certify": {
+    "en_oneliner": "Statically scan MCP and SKILL.md files for tool-poisoning and silent manifest changes, with SHA-256 pinning.",
+    "en_title": "MCP Security Scanner for Tool Poisoning and Rug Pulls",
+    "zh_oneliner": "静态扫描 MCP 与 SKILL.md 的投毒和静默篡改风险，并用 SHA-256 固定清单版本。",
+    "zh_title": "MCP 安全扫描：查工具投毒与清单篡改风险"
   },
   "https://www.onairbuddy.com": {
     "en_oneliner": "Gift scoring and PK overlays for TikTok LIVE group battles, so hosts no longer keep score by hand.",
