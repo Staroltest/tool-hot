@@ -32987,6 +32987,12 @@
     "zh_oneliner": "不用再对着调用链树状图猜，AI 智能体到底跟工具说了什么、怎么想的，直接读对话原文就清楚了。",
     "zh_title": "ViewChat：直接读 AI 智能体的真实对话"
   },
+  "https://viewandreach.com/captions": {
+    "en_oneliner": "Generate and edit auto-captions for Shorts and TikTok videos locally in your browser with Whisper WASM, no upload needed",
+    "en_title": "Browser-Only Auto-Caption Editor",
+    "zh_oneliner": "在浏览器本地用 Whisper WASM 为 Shorts 与 TikTok 短视频生成并编辑自动字幕，无需上传视频",
+    "zh_title": "浏览器内自动字幕编辑器"
+  },
   "https://viewmade.com": {
     "en_oneliner": "Make AI videos on autopilot in many languages with synced sound.",
     "en_title": "ViewMade AI Video Generator",
