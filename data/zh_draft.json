@@ -3017,6 +3017,12 @@
     "zh_oneliner": "免费在线八字命盘计算与双人契合度工具",
     "zh_title": "BaZiTurn 八字排盘与合婚"
   },
+  "https://bbboxstudio-a01d8.web.app": {
+    "en_oneliner": "Generate packaging box dielines with real board thickness, handy for sizing a carton blank before prototyping",
+    "en_title": "BBBoxStudio Box Dieline Generator",
+    "zh_oneliner": "按真实板厚生成包装盒刀模图，适合做纸盒打样前先算展开尺寸",
+    "zh_title": "BBBoxStudio 盒型刀模生成器"
+  },
   "https://beadles.ai": {
     "en_oneliner": "An AI tool that turns an image or a text prompt into a fuse bead pattern to follow.",
     "en_title": "Beadles AI — Fuse Bead Pattern Generator",
@@ -6550,6 +6556,12 @@
     "en_title": "HN: Teach a bot a secret rule and watch it learn from your answers",
     "zh_oneliner": "一个互动小演示，你先给机器人定一条秘密规则，再看它如何从你的回答中一点点把它学到手。",
     "zh_title": "教机器人一条秘密规则，看它从你的回答里学会"
+  },
+  "https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7": {
+    "en_oneliner": "See how server break-ins are detected and replayed step by step in a live demo environment",
+    "en_title": "WatchLog Server Break-in Detection and Replay Demo",
+    "zh_oneliner": "在演示环境里看服务器入侵如何被发现并逐步回放，适合评估安全监控思路",
+    "zh_title": "WatchLog 服务器入侵检测与回放演示"
   },
   "https://demoly.ai": {
     "en_oneliner": "Paste a product URL and AI builds a demo video, interactive demo, and step-by-step guide in minutes, with no video editing on your side.",
@@ -25780,6 +25792,12 @@
     "en_title": "Why did modems have speakers?",
     "zh_oneliner": "复古计算社区里一个有趣的问题：当年拨号调制解调器上的扬声器到底是用来干什么的。",
     "zh_title": "调制解调器为什么会有扬声器？"
+  },
+  "https://retrotechcollector.app": {
+    "en_oneliner": "Browse a catalogue of vintage computers and consoles with price tracking, useful for checking the market before buying",
+    "en_title": "RetroTechCollector Vintage Computer and Console Price Tracker",
+    "zh_oneliner": "查老电脑和游戏主机的目录与价格走势，收藏入手前先摸清行情",
+    "zh_title": "RetroTechCollector 老电脑与主机价格追踪"
   },
   "https://returnmd.dev/?ref=producthunt": {
     "en_oneliner": "See which AI agents visit your website and serve them a Markdown version that's easier to read.",
