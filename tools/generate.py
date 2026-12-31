@@ -5149,6 +5149,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 15:37 PST / 2027-01-01 07:37 CST 轮新到 2 条
+    # 人工全审补封 2 条精确链接：Peace-keeping at speed 为
+    # Vulkan 程序化世界游戏/演示页（game/photo/tour 信号）、
+    # Interactive Ramayana Exploration 为史诗互动探索内容站
+    # （JS 空壳、无工具控件信号），均非浏览器即用工具；
+    # 只拦链接，不封域名
+    "https://axelhj.github.io/site/index.html",
+    "https://theramayana.app",
+    "https://theramayana.app/",
     # 2026-12-31 14:37 PST / 2027-01-01 06:37 CST 轮新到 3 条
     # 人工全审补封 2 条精确链接：Code Clash 为编程语言
     # 格斗纯游戏（canvas、game/level/challenge/score 信号）、
