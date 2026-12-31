@@ -4526,6 +4526,15 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2026-12-31 10:07 PST / 2027-01-01 02:07 CST 轮新到 4 条
+    # 人工全审补封 3 域：Science Signals 为每日论文资讯/
+    # 订阅服务，Burn 为烧纸模拟玩具，Big Wide 为社交网络
+    # 服务，均非浏览器即用工具
+    "sciencesignals.com",
+    "www.sciencesignals.com",
+    "burn.nk412.com",
+    "bigwide.net",
+    "www.bigwide.net",
     # 2026-12-29 22:37 PST 轮二次生成新到 5 条补封 1 域：
     # JustFriendly 为 18+ 双人游戏站，纯游戏口径拦
     "justfriendly.app",
@@ -5130,6 +5139,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 10:07 PST / 2027-01-01 02:07 CST 轮新到 4 条
+    # 人工全审补封 1 条精确链接：新年许愿点亮为互动祝福页，
+    # 非工具；只拦这一条链接，不封整个域名
+    "https://anikalplabs.vercel.app/wish",
+    "https://anikalplabs.vercel.app/wish/",
     # 2026-12-31 21:08 CST 主聊补轮补封 3 条（精确链接）：
     # EventMy 为活动发现服务、Pixel Mystery 为陌生人协作
     # 揭图社交游戏、Firefox Reader View 为 Mozilla 支持
