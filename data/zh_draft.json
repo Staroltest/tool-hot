@@ -2009,6 +2009,12 @@
     "zh_oneliner": "把你教给 AI 的技能发布出来，别人下次聊天就能直接用，还能看到被用了多少次。",
     "zh_title": "SkillSync：把 AI 技能发布出来给别人用"
   },
+  "https://app.snapkeep.online/demo": {
+    "en_oneliner": "Import XML or SRT captions in the browser to automatically flag silence and filler words and clean up edits without uploading your files",
+    "en_title": "SnapKeep Zero-Upload Silence and Filler-Word Cutter",
+    "zh_oneliner": "在浏览器里导入 XML 或 SRT 字幕，自动标出静音段和口头填充词，文件不上传服务器就能完成剪辑清理",
+    "zh_title": "SnapKeep 零上传静音与填充词剪辑"
+  },
   "https://app.soniqo.audio/?operation=analyze_harmony&lang=en": {
     "en_oneliner": "Adjust audio tempo and pitch independently in the browser and export the result as a WAV file",
     "en_title": "Soniqo Tempo and Pitch Editor",
@@ -32350,6 +32356,12 @@
     "en_title": "Show HN: Find ideas worth building with AI",
     "zh_oneliner": "用 AI 帮你发掘值得动手做的产品点子，从模糊的念头到可落地的方向一次理清。",
     "zh_title": "UseLand：用 AI 找值得做的产品点子"
+  },
+  "https://useliftoff.app": {
+    "en_oneliner": "Enter your product details to get a launch plan plus ready-made posts tailored to each launch site, without rewriting for every platform",
+    "en_title": "Liftoff Product Launch Planner and Post Writer",
+    "zh_oneliner": "输入产品信息后生成发布计划，并为各个发布站点分别写好配套帖子文案，省去逐站改稿",
+    "zh_title": "Liftoff 产品发布策划与文案生成"
   },
   "https://usemarketaiapp.com": {
     "en_oneliner": "A set of AI marketing tools for small businesses that generates promotional content right in the browser",

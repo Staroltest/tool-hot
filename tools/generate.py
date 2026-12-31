@@ -175,6 +175,9 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-31 03:37 PST / 19:37 CST 轮新到 5 条人工全审
+    # 补封 1 域：SnakeKick 为贪吃蛇加足球纯游戏，按游戏口径拦
+    "snakekick.com",
     # 2026-12-31 00:37 PST / 16:37 CST 轮新到 2 条人工全审
     # 补封 1 域：Gap Boom 为浏览器打砖块纯游戏，按游戏口径拦
     "gapboom.com",
@@ -5114,6 +5117,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 03:37 PST / 19:37 CST 轮新到 5 条人工全审
+    # 补封 2 条精确链接：systems-thinking 为交互式系统思维
+    # 教程内容页（chapter/lesson 信号），非工具；Chiptunes
+    # 产品页无可用工具控件、仅产品介绍与下载信号，非即用工具
+    "https://erkanerol.github.io/systems-thinking",
+    "https://erkanerol.github.io/systems-thinking/",
+    "https://companycompany.company/products/chiptunes",
+    "https://companycompany.company/products/chiptunes/",
     # 2026-12-31 01:37 PST / 17:37 CST 轮新到 2 条人工全审
     # 补封 1 条精确链接：health.vavusai.com/discoveries 为疾病
     # 档案资料归档浏览页（search/browse/archive/download 信号），
