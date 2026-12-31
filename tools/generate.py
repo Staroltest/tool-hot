@@ -175,6 +175,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-31 14:37 PST / 2027-01-01 06:37 CST 轮新到 3 条
+    # 人工全审补封 1 域：getreservr 为面向预约型商家的预订
+    # SaaS 落地页（JS 空壳、无输入/按钮/表单控件信号），
+    # 非浏览器即用工具
+    "getreservr.app",
     # 2026-12-31 07:07 PST / 23:07 CST 轮新到 2 条人工全审
     # 补封 1 域：HackathonBuddy 为黑客松目录/追踪服务站
     # （分类列表、plans、signin 信号、无输入控件），非浏览器
@@ -5144,6 +5149,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 14:37 PST / 2027-01-01 06:37 CST 轮新到 3 条
+    # 人工全审补封 2 条精确链接：Code Clash 为编程语言
+    # 格斗纯游戏（canvas、game/level/challenge/score 信号）、
+    # richardberwick.com/fun 为鸭子互动玩具页（game/play
+    # 信号、无工具控件），均非工具；只拦链接，不封域名
+    "https://tesserula.github.io/code-clash/?lang=en",
+    "https://tesserula.github.io/code-clash?lang=en",
+    "https://tesserula.github.io/code-clash",
+    "https://richardberwick.com/fun",
     # 2026-12-31 11:37 PST / 2027-01-01 03:37 CST 轮新到 2 条
     # 人工全审补封 1 条精确链接：3D 共享新年树与贺卡为
     # 互动祝福体验页，非工具；只拦这一条链接，不封整个域名
