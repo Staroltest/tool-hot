@@ -536,6 +536,7 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
 .item-guide{margin:16px 0}
 .item-guide p{font-size:18px;line-height:1.7;margin:0}
 .item-guide .guide-note{font-size:13px;color:var(--ink-4);margin-bottom:6px}
+.item-guide p.item-context{font-size:13.5px;line-height:1.7;color:var(--ink-4);margin-top:8px}
 .item-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 .item-open-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;
   border-radius:9999px;background:var(--accent);color:#fff;font-size:15px;font-weight:600}

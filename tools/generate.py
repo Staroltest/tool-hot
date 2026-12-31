@@ -13236,6 +13236,7 @@ button.chip:hover{color:var(--accent);border-color:var(--line-strong)}
 .item-guide{margin:16px 0}
 .item-guide p{font-size:18px;line-height:1.7;margin:0}
 .item-guide .guide-note{font-size:13px;color:var(--ink-4);margin-bottom:6px}
+.item-guide p.item-context{font-size:13.5px;line-height:1.7;color:var(--ink-4);margin-top:8px}
 .item-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
 .item-open-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;
   border-radius:9999px;background:var(--accent);color:#fff;font-size:15px;font-weight:600}
@@ -15905,6 +15906,24 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
     orig_html = (f'<p class="item-en-title">{_L(lang, "原文标题：", "Original title: ")}{esc(orig_title)}</p>' if orig_title and not (lang == "en" and _CJK_RE.search(orig_title)) else "")
     # 导读：只显示本站自己写的一句话简介；没有简介时不展示任何源站摘要文字。
     guide_text = oneliner
+    # 详情页上下文句（2026-12-31 流量改进）：此前导读区只有一句话简介，
+    # Bing 收的全是英文详情页、正文里没有分类与「浏览器即用」的事实
+    # 上下文；补一句带分类的说明，历史详情页用
+    # patch_item_context_20261231.py 同步补齐。
+    if lang == "en":
+        context_text = (
+            f"Listed under {cat_label} on {_name(site, lang)} — every tool "
+            "here works right in your browser, no download or install needed."
+            if cat_label and not _CJK_RE.search(cat_label) else
+            f"Listed on {_name(site, lang)} — every tool here works right "
+            "in your browser, no download or install needed.")
+    else:
+        context_text = (
+            f"本站将其归入「{cat_label}」；{_name(site, lang)} 只收点开就能"
+            "在浏览器里用的工具，无需下载安装。"
+            if cat_label else
+            f"{_name(site, lang)} 只收点开就能在浏览器里用的工具，无需下载安装。")
+    context_html = f'<p class="item-context">{esc(context_text)}</p>'
     reason_html = (f'<section class="item-sec"><h2>{_L(lang, "推荐理由", "Why this matters")}</h2>'
                    f'<p>{esc(it.get("reason", ""))}</p></section>' if it.get("reason") else "")
     tags_html = ""
@@ -15949,6 +15968,7 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
             + orig_html
             + f'<div class="well item-guide"><span class="kicker">{_L(lang, "导读", "Summary")}</span>'
             + (f'<p>{esc(guide_text)}</p>' if guide_text else f'<p>{_L(lang, "这个工具暂无简介，点“打开工具”直接用。", "No summary for this tool yet — open the tool to use it.")}</p>')
+            + context_html
             + '</div>'
             + reason_html
             + f'<div class="item-actions">'
