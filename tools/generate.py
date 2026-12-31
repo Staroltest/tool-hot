@@ -10528,6 +10528,12 @@ BLOCKED_URLS = {
     # 均已进热点榜，按游戏口径一律拦，只拦这两条链接
     "https://playnodra.com",
     "https://statecraft.world",
+    # 2026-12-31 16:07 CST 轮新到人工审补封 1 条（精确链接）：
+    # Firecrawl People Search 为数据提供商目录/API 平台分类页，
+    # 实际调用需账号或 API 密钥，浏览器里无可直接用的工具，
+    # 按“不收目录页/纯 API 平台”口径拦，只拦这一条链接
+    "https://alexandria.firecrawl.dev/categories/people",
+    "https://alexandria.firecrawl.dev/categories/people?ref=producthunt",
 }
 
 # 文章味路径段（按段全等匹配）
