@@ -4913,6 +4913,12 @@
     "zh_oneliner": "一款浏览器扩展阅读器，能在本地打开 ePub、Kindle、FB2、PDF 和漫画，不把你的书传上云。",
     "zh_title": "E-Reader：私密的浏览器内阅读器，支持 ePub、Kindle、FB2、PDF 与漫画"
   },
+  "https://chuanqisun.github.io/warp-stt": {
+    "en_oneliner": "Runs a speech recognition model of just 16MB via WebAssembly in your browser, turning uploaded or recorded audio into text",
+    "en_title": "Warp-STT: 16MB speech recognition in the browser",
+    "zh_oneliner": "在浏览器里用 WebAssembly 跑仅 16MB 的语音识别模型，上传或录制音频即可转成文字",
+    "zh_title": "Warp-STT：16MB 浏览器语音识别"
+  },
   "https://chuanqisun.github.io/warp-tts": {
     "en_oneliner": "A 260KB neural speech model running directly in the browser via WebAssembly, ready to try on open",
     "en_title": "Warp-TTS Neural Speech in the Browser",
