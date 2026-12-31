@@ -5139,6 +5139,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 11:07 PST / 2027-01-01 03:07 CST 轮新到 2 条
+    # 人工全审补封 1 条精确链接：Wrong Number 为拨号玩具页，
+    # 纯娱乐玩具非工具；只拦这一条链接，不封整个域名
+    "https://onepagetoys.com/toys/wrong-number",
+    "https://onepagetoys.com/toys/wrong-number/",
     # 2026-12-31 10:07 PST / 2027-01-01 02:07 CST 轮新到 4 条
     # 人工全审补封 1 条精确链接：新年许愿点亮为互动祝福页，
     # 非工具；只拦这一条链接，不封整个域名
