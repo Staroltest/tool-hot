@@ -5117,6 +5117,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 21:08 CST 主聊补轮补封 3 条（精确链接）：
+    # EventMy 为活动发现服务、Pixel Mystery 为陌生人协作
+    # 揭图社交游戏、Firefox Reader View 为 Mozilla 支持
+    # 文章，均非浏览器即用工具
+    "https://eventmy.com",
+    "https://eventmy.com/",
+    "https://pixel-mystery.pixel-mystery.workers.dev",
+    "https://pixel-mystery.pixel-mystery.workers.dev/",
+    "https://support.mozilla.org/en-US/kb/firefox-reader-view-clutter-free-web-pages",
     # 2026-12-31 03:37 PST / 19:37 CST 轮新到 5 条人工全审
     # 补封 2 条精确链接：systems-thinking 为交互式系统思维
     # 教程内容页（chapter/lesson 信号），非工具；Chiptunes
