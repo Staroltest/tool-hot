@@ -33785,6 +33785,12 @@
     "zh_oneliner": "上传音频视频或直接在浏览器里录音，用 Whisper 把语音转成可搜索、可编辑的文字稿，支持 100 多种语言，还能导出字幕和文档。",
     "zh_title": "Whisper AI：在线语音转文字"
   },
+  "https://whisperai.dev/offline-audio-to-text": {
+    "en_oneliner": "Transcribe audio locally in your browser and edit the subtitles as SRT.",
+    "en_title": "Local Whisper Transcription and SRT Editor",
+    "zh_oneliner": "在浏览器本地转写音频，并直接编辑 SRT 字幕。",
+    "zh_title": "本地 Whisper 转写与 SRT 字幕编辑器"
+  },
   "https://whisperdesk-five.vercel.app": {
     "en_oneliner": "Offline in-browser Whisper audio transcription",
     "en_title": "WhisperDesk Transcriber",

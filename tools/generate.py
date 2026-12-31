@@ -175,6 +175,9 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-31 00:37 PST / 16:37 CST 轮新到 2 条人工全审
+    # 补封 1 域：Gap Boom 为浏览器打砖块纯游戏，按游戏口径拦
+    "gapboom.com",
     # 2026-12-30 22:37 PST / 12-31 14:37 CST 轮新到 37 条人工全审
     # 补封 6 域：SoloFlow 为 Notion 模板售卖页、LoverPoly 与
     # CatToy 与 Me Hungry 为纯游戏、Kas D'atay 为创作者打赏
