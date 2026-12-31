@@ -26027,6 +26027,12 @@
     "zh_oneliner": "AI 质检 agent：给它需求、用户故事或一段白话描述，它就规划测试用例、跨 Web、移动端、API 与桌面跑测试，失败时定位根因，UI 变了还会自动修复测试。",
     "zh_title": "Robonito：给需求描述就自动跑测试的 AI 质检员"
   },
+  "https://roboride.cc/airport-transfer-deadline": {
+    "en_oneliner": "Enter your flights to work out the latest check-in moment for a cross-timezone transfer, with baggage rules included.",
+    "en_title": "Cross-Timezone Airport Transfer Deadline Checker",
+    "zh_oneliner": "输入航班与转机信息，算出跨时区转机的最晚办理时刻，并附行李规则说明。",
+    "zh_title": "跨时区机场转机截止时间检查器"
+  },
   "https://roboticslab.work": {
     "en_oneliner": "Experiment with microcontroller circuits interactively in WebGL, right in your browser with nothing to install",
     "en_title": "RoboticsLab 3D Microcontroller Workbench",
