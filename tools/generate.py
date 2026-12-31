@@ -175,6 +175,10 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-30 22:07 PST / 12-31 14:07 CST 轮新到 1 条人工审
+    # 补封 1 域：Tellawynn 为 3D 星球观赏/探索页（canvas、
+    # explore/walk/map 信号、无输入控件），非浏览器即用工具
+    "tellawynn.com",
     # 2026-12-30 21:07 PST / 12-31 13:07 CST 轮新到 2 条人工全审
     # 补封 1 域：Realdetector 为面向 AI 智能体的 MCP 服务落地页
     # （mcp/定价信号、无输入控件），非浏览器即用工具
