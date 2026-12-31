@@ -3670,6 +3670,11 @@ BLOCKED_DOMAINS = {
     # breakthroughs on a timeline”不露游戏痕迹，实测放行，人工抽查封
     # 禁（2026-11-28 14:07 CST 轮：热点榜第 20 条混入，实测确认）
     "youraitimelines.com",
+    # cosenselabs.com：记忆增强 LLM 的研究展示落地页，只有预置样例
+    # 节选与评测结果，没有访客能输入并得到结果的工具功能，模型与
+    # 代码在外部仓库；标题不露痕迹，实测放行，人工抽查封禁
+    # （2027-01-01 05:37 CST 轮：热点榜第 1 条混入，实测确认）
+    "cosenselabs.com",
     # inotherwords.fun：每日文字游戏（In Other Words，标题自述
     # "a daily wordplay game"），点开只能玩猜词游戏、没有能用来完成
     # 任务的工具功能，纯游戏按游戏口径一律拦；整站就是这一个游戏，
