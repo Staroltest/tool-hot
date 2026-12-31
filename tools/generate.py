@@ -175,6 +175,17 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-30 22:37 PST / 12-31 14:37 CST 轮新到 37 条人工全审
+    # 补封 6 域：SoloFlow 为 Notion 模板售卖页、LoverPoly 与
+    # CatToy 与 Me Hungry 为纯游戏、Kas D'atay 为创作者打赏
+    # 会员平台、Minellion 为 Minecraft 问答测验，均非浏览器
+    # 即用工具；Speka 为 Windows 桌面听写应用，精确链接封禁
+    "thesoloflow.com",
+    "loverpoly.com",
+    "playcattoy.com",
+    "kasdatay.com",
+    "minellion.pro",
+    "mehungry.com",
     # 2026-12-30 22:07 PST / 12-31 14:07 CST 轮新到 1 条人工审
     # 补封 1 域：Tellawynn 为 3D 星球观赏/探索页（canvas、
     # explore/walk/map 信号、无输入控件），非浏览器即用工具
@@ -5100,6 +5111,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-30 22:37 PST / 12-31 14:37 CST 轮：Speka 为
+    # Windows 桌面听写翻译应用，需下载安装，精确链接封禁
+    "https://studios.web.id/speka",
+    "https://studios.web.id/speka/",
     # 2026-12-30 15:37 PST / 12-31 07:37 CST 轮新到 4 条人工全审
     # 补封 1 条精确链接：Museum of Ancient Software Engineering
     # 为交互式博物馆展览页（tour/walk/photo 信号），内容展览非工具；
