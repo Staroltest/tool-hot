@@ -175,6 +175,11 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-31 07:07 PST / 23:07 CST 轮新到 2 条人工全审
+    # 补封 1 域：HackathonBuddy 为黑客松目录/追踪服务站
+    # （分类列表、plans、signin 信号、无输入控件），非浏览器
+    # 即用工具
+    "hackathonbuddy.com",
     # 2026-12-31 03:37 PST / 19:37 CST 轮新到 5 条人工全审
     # 补封 1 域：SnakeKick 为贪吃蛇加足球纯游戏，按游戏口径拦
     "snakekick.com",

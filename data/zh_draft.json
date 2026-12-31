@@ -16055,6 +16055,12 @@
     "zh_oneliner": "在浏览器里实时观看小机器人通过强化学习学会走路",
     "zh_title": "KineForge Walker 机器人学走路模拟"
   },
+  "https://huggingface.co/spaces/ProgramComputer/Speech2Face": {
+    "en_oneliner": "Upload or record a voice clip and the model infers and generates a matching face image, playable directly in the browser.",
+    "en_title": "Speech2Face: Generate a Face from Voice",
+    "zh_oneliner": "上传或录制一段语音，模型据此推测并生成一张对应的人脸图像，可在浏览器里直接试玩。",
+    "zh_title": "Speech2Face 用声音生成人脸"
+  },
   "https://huggingface.co/spaces/kulikov0/micro-doom-world": {
     "en_oneliner": "A 39M-parameter neural network renders a Doom world in real time, playable right in your browser.",
     "en_title": "Show HN: Doom inside a 39M-parameter neural network",
