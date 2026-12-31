@@ -1439,6 +1439,12 @@
     "zh_oneliner": "把各家大模型 API 的输入输出价、缓存价和上下文逐行对照，每行都附官方定价页来源和核实日期，还能按用量算实际花销。",
     "zh_title": "AI Signal：各家大模型 API 价格对照表"
   },
+  "https://aisle.wedding": {
+    "en_oneliner": "Build a dedicated website for a destination wedding and manage venues, guest replies and schedules in one place.",
+    "en_title": "Aisle Wedding Website Builder",
+    "zh_oneliner": "为目的地婚礼搭建专属网站，集中管理场地、宾客回复与行程安排。",
+    "zh_title": "Aisle 婚礼网站搭建"
+  },
   "https://aislehouse.co": {
     "en_oneliner": "Plan your wedding free with a private online checklist, budget, and guest list, plus optional printable workbooks.",
     "en_title": "Aisle House: Free Wedding Planner & Printables",
