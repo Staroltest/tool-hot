@@ -3797,6 +3797,12 @@
     "zh_oneliner": "免费在线调整歌曲速度，同时保持原来的音高不变",
     "zh_title": "BPM Changer 速度调整器"
   },
+  "https://bpmdrop.com": {
+    "en_oneliner": "Drop audio into the browser to detect BPM, musical key, and Camelot code with no file upload, handy for DJs and producers matching tracks.",
+    "en_title": "BPMDrop Browser BPM and Key Analyzer",
+    "zh_oneliner": "把音频拖进浏览器就能测 BPM、调性和 Camelot 编码，全程不上传文件，适合 DJ 和制作人快速对拍选曲。",
+    "zh_title": "BPMDrop 浏览器 BPM 与调性分析"
+  },
   "https://bpmfinderonline.com": {
     "en_oneliner": "Detect the tempo of a full audio file right in the browser — open the page, pick a file, get the BPM, no install needed.",
     "en_title": "BPM Finder: In-Browser Tempo Detector for Full Audio Files",
@@ -22829,6 +22835,12 @@
     "zh_oneliner": "在浏览器里直接翻漫画：AI 识别对话框，译文贴回原位。",
     "zh_title": "Panel Font：漫画翻译"
   },
+  "https://paper-birch-house.mrhazard.workers.dev/msx2": {
+    "en_oneliner": "Run an MSX 2 emulation environment right in the browser with nothing to install, so classic computer software opens on a web page.",
+    "en_title": "MSX 2 Browser Emulator",
+    "zh_oneliner": "直接在浏览器里运行 MSX 2 模拟环境，无需安装，老式电脑软件打开网页就能体验。",
+    "zh_title": "MSX 2 浏览器模拟器"
+  },
   "https://paper.forth.ink": {
     "en_oneliner": "Design your own lined paper, graph paper and flyers, then print them ready to use.",
     "en_title": "Paperlilt: Design and Print Lined and Graph Paper",
@@ -26860,6 +26872,12 @@
     "en_title": "Draw a quick doodle for the next visitor",
     "zh_oneliner": "现代版留言簿：随手画张涂鸦，留给下一位访客看。",
     "zh_title": "scribbles：给下一位访客留张涂鸦"
+  },
+  "https://scribd.umikflow.com": {
+    "en_oneliner": "Paste a Scribd document link to fetch the document on the web, handy when you need to save material for offline reading.",
+    "en_title": "Scribd Document Downloader",
+    "zh_oneliner": "粘贴 Scribd 文档链接即可在网页上获取文档，适合需要离线保存资料时使用。",
+    "zh_title": "Scribd 文档下载工具"
   },
   "https://scribeany.ai": {
     "en_oneliner": "Turn audio, video, or public video links into editable transcripts, handy for interviews and meeting notes.",
@@ -34810,6 +34828,12 @@
     "en_title": "Estonia to shut its border with Russia, blaming Moscow for foiled arson plot",
     "zh_oneliner": "爱沙尼亚宣布关闭与俄罗斯的边境，称挫败了一起由莫斯科策划的纵火阴谋。",
     "zh_title": "爱沙尼亚将关闭与俄罗斯的边境，指责莫斯科策划纵火阴谋未遂"
+  },
+  "https://www.codeyst.app": {
+    "en_oneliner": "Describe an idea in the browser to build web and mobile apps, handy for quickly turning a product prototype into something real.",
+    "en_title": "Codeyst 2.0 Web and Mobile App Builder",
+    "zh_oneliner": "在浏览器里描述想法就能搭建网页和移动应用，适合想快速把产品原型做出来的人试用。",
+    "zh_title": "Codeyst 2.0 网页与移动应用搭建"
   },
   "https://www.codigomorse.com": {
     "en_oneliner": "Translate between Morse code and text, and practise recognising letters and words by ear, in Portuguese or Spanish.",
