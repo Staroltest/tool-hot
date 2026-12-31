@@ -21881,6 +21881,12 @@
     "zh_oneliner": "输入路线或上传 GPX 文件，按海拔、配速、日照和天气拆解每一段路，提前算出跑完要花多长时间。",
     "zh_title": "Nstride：超写实跑步路线模拟分析"
   },
+  "https://nubotrip.com": {
+    "en_oneliner": "A free offline-first travel toolkit for checking border rules, roaming costs and EU261 flight compensation",
+    "en_title": "NuboTrip Border and Roaming Toolkit",
+    "zh_oneliner": "免费的离线优先旅行工具箱，帮你查边境、漫游费用与 EU261 航班赔偿规则",
+    "zh_title": "NuboTrip 边境与漫游工具箱"
+  },
   "https://nuclearsimulator.com": {
     "en_oneliner": "Pick any spot on the map and a warhead yield, and instantly see the fireball, blast and thermal rings and the downwind fallout plume on a 3D map, with casualty estimates included.",
     "en_title": "Show HN: NukeSim – Interactive 3D Nuclear Blast Radius and Fallout Map",

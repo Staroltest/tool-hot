@@ -5114,6 +5114,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2026-12-31 01:37 PST / 17:37 CST 轮新到 2 条人工全审
+    # 补封 1 条精确链接：health.vavusai.com/discoveries 为疾病
+    # 档案资料归档浏览页（search/browse/archive/download 信号），
+    # 内容归档非浏览器即用工具
+    "https://health.vavusai.com/discoveries",
+    "https://health.vavusai.com/discoveries/",
     # 2026-12-30 22:37 PST / 12-31 14:37 CST 轮：Speka 为
     # Windows 桌面听写翻译应用，需下载安装，精确链接封禁
     "https://studios.web.id/speka",
