@@ -4510,6 +4510,14 @@ BLOCKED_DOMAINS = {
     # 一律拦；标题门同步放宽 daily trivia 规则为 daily 后 25 字内
     # 出现 trivia（全库命中 7 条全是每日答题纯游戏）
     "playgeofc.com",
+    # 2026-12-31 22:07 CST 轮自查补封（实测确认，离线验全库 8808 条
+    # 各仅命中本条，0 误伤）：newnetguard.github.io 是须在树莓派上
+    # 自托管安装的家庭网络控制面板，peakable.net 是随机发现网站的
+    # 目录式页面、本身不是工具，adventofpuzzles.io 是纯逻辑谜题
+    # 游戏站，按自托管/目录/游戏口径一律拦
+    "newnetguard.github.io",
+    "peakable.net",
+    "adventofpuzzles.io",
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {

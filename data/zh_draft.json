@@ -2021,6 +2021,12 @@
     "zh_oneliner": "在浏览器里独立调整音频的速度与音高，处理完直接导出 WAV 文件",
     "zh_title": "Soniqo 音频变速变调"
   },
+  "https://app.tapelark.com": {
+    "en_oneliner": "Record internet radio, live TV streams and tab audio right in your browser, handy for saving a clip of a live broadcast on the spot.",
+    "en_title": "Tapelark: Record Radio, TV Streams and Browser Tabs Online",
+    "zh_oneliner": "在浏览器里直接录制网络电台、电视直播流和标签页音频，适合想留存直播片段的人随手开录。",
+    "zh_title": "Tapelark 在线录制电台、电视流与浏览器标签页"
+  },
   "https://app.taxonomap.com": {
     "en_oneliner": "Explore species records from around the world on an interactive map — click any region to see its biodiversity data.",
     "en_title": "Taxonomap: An interactive map of biodiversity data from around the world",
@@ -14746,6 +14752,12 @@
     "en_title": "GodSay Bible Verse Generator",
     "zh_oneliner": "随机生成一句圣经经文，做成可分享的卡片，每天翻一句也不重样。",
     "zh_title": "每日圣经金句生成器"
+  },
+  "https://golb.fun": {
+    "en_oneliner": "Sketch on a web canvas and watch your drawing come to life as a little animation, great for quick playful clips and creative doodles.",
+    "en_title": "Golb.fun: Draw Something and Watch It Come Alive",
+    "zh_oneliner": "在网页画布上随手涂画，画作会动起来变成小动画，适合快速做趣味动图和创意草图。",
+    "zh_title": "Golb.fun 画点什么，看它活起来"
   },
   "https://goldcalculator.pro": {
     "en_oneliner": "Estimate the melt value of gold jewelry and scrap gold.",
