@@ -10576,6 +10576,10 @@ BLOCKED_URLS = {
     # 按“不收目录页/纯 API 平台”口径拦，只拦这一条链接
     "https://alexandria.firecrawl.dev/categories/people",
     "https://alexandria.firecrawl.dev/categories/people?ref=producthunt",
+    # 2026-12-31 08:07 PST / 2027-01-01 00:07 CST 轮新到人工审补封
+    # 1 条（精确链接）：XBill 2.1 为移植到 WebAssembly 的纯游戏，
+    # 按游戏口径一律拦，只拦这一条链接，不封域名
+    "https://simone.computer/xbill",
 }
 
 # 文章味路径段（按段全等匹配）
