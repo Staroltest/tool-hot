@@ -22073,6 +22073,12 @@
     "zh_oneliner": "一部 AI 原生的商务电话：来电、短信和语音留言收进同一个收件箱，忙不过来时 AI 替你接听、分类并预约。",
     "zh_title": "Ody：AI 商务电话"
   },
+  "https://off-by-some.github.io/VectorRabbit": {
+    "en_oneliner": "Convert bitmap images into editable SVG vectors right in the browser, handy for vectorizing raster artwork for further editing",
+    "en_title": "VectorRabbit Raster to SVG",
+    "zh_oneliner": "在浏览器里把位图转换成可编辑的 SVG 矢量图，适合把位图素材快速矢量化后继续编辑",
+    "zh_title": "VectorRabbit 光栅图转 SVG"
+  },
   "https://offdays.io": {
     "en_oneliner": "Plan annual leave around any country's public holidays",
     "en_title": "Offdays Annual Leave Planner",
@@ -29008,6 +29014,12 @@
     "en_title": "Stencil Room",
     "zh_oneliner": "把画稿转成纹身描图：线条清理、按毫米定尺寸、导出可打印的 PDF，全程浏览器本地完成，免费不用注册。",
     "zh_title": "Stencil Room：纹身描图纸制作器"
+  },
+  "https://stephenwil.github.io/voxel-viewer/?demo=gcode": {
+    "en_oneliner": "Inspect 3D prints and sliced G-code as voxels in the browser to check print structure and toolpaths",
+    "en_title": "Voxel Viewer",
+    "zh_oneliner": "在浏览器里以体素形式查看 3D 打印模型和切片 G-code，方便检查打印结构与路径",
+    "zh_title": "Voxel Viewer 体素查看器"
   },
   "https://stepinside.app/?ref=producthunt": {
     "en_oneliner": "Turn a property listing link or street address into a walkable 3D home tour with a floor plan you can share.",
