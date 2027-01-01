@@ -12257,6 +12257,12 @@
     "zh_oneliner": "上传一张正面照，浏览器本地用 478 个面部关键点算出对称度、脸型与和谐度评分，照片不上传。",
     "zh_title": "FaceScan Lab：浏览器里的面部比例分析"
   },
+  "https://faceshape-detector.org": {
+    "en_oneliner": "Upload a photo to detect your face shape right in the browser, with the detection method explained on the page",
+    "en_title": "Face Shape Detector",
+    "zh_oneliner": "在浏览器里上传照片检测脸型，页面还公开检测方法的说明，适合想了解自己脸型与算法原理的人",
+    "zh_title": "Face Shape Detector 脸型检测"
+  },
   "https://facesketch.app": {
     "en_oneliner": "Upload a portrait photo and turn it into a sketch-style drawing right in your browser.",
     "en_title": "FaceSketch: turn a photo into a sketch",
