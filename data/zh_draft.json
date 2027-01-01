@@ -2093,6 +2093,12 @@
     "zh_oneliner": "把 3D 模型变成能在网页里互动查看、还能用 AR 呈现的产品展示页。",
     "zh_title": "Zyvolab 3D：3D 模型变网页 AR 展示"
   },
+  "https://apparatus.p10node.org": {
+    "en_oneliner": "An interactive atlas for searching scientific instruments and assembling experimental setups by their ports in the browser",
+    "en_title": "Apparatus Scientific Instrument Atlas",
+    "zh_oneliner": "在浏览器里检索科学仪器并按端口拼搭实验装置的交互图谱",
+    "zh_title": "Apparatus 科学仪器图谱"
+  },
   "https://appareldiary.com": {
     "en_oneliner": "A free set of garment factory calculators — SMV, AQL, yarn count conversion, fabric GSM and more — each with its formula and a worked example.",
     "en_title": "Apparel Diary",
@@ -3094,6 +3100,12 @@
     "en_title": "Daily Bible Study Planner",
     "zh_oneliner": "帮你安排每日圣经研读进度的在线计划工具，把长期读经拆成每天可完成的一小段",
     "zh_title": "Daily Bible Study Planner 每日读经计划"
+  },
+  "https://befaithfultoday.com/christian-wallpaper": {
+    "en_oneliner": "Pick scripture and backgrounds online to generate downloadable Christian-themed phone wallpapers",
+    "en_title": "Christian Wallpaper Maker",
+    "zh_oneliner": "在线挑选经文与背景，生成可下载的基督教主题手机壁纸",
+    "zh_title": "Christian Wallpaper Maker 基督教壁纸生成器"
   },
   "https://behavly.io/?ref=producthunt": {
     "en_oneliner": "An agentic analytics and lifecycle email platform for SaaS teams, bringing user-behavior insight and automated outreach into one web workspace.",
@@ -22132,6 +22144,12 @@
     "en_title": "Show HN: Oh Fax - fax up to 100 pages for $2",
     "zh_oneliner": "在浏览器里直接发传真，最多一次发 100 页、只要 2 美元，不用传真机也不用装软件。",
     "zh_title": "Oh Fax：2 美元发 100 页传真"
+  },
+  "https://ohrwin.com": {
+    "en_oneliner": "An online simulator for practicing trading with friends on simulated markets and reviewing price moves",
+    "en_title": "Ohrwin Trading Practice Simulator",
+    "zh_oneliner": "和朋友一起用模拟行情练习交易、复盘走势的在线模拟器",
+    "zh_title": "Ohrwin 交易练习模拟器"
   },
   "https://ohsovideo.com": {
     "en_oneliner": "Free in-browser video tools to compress, trim, caption, convert, and mute.",
