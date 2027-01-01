@@ -16081,6 +16081,14 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
             if cat_label else
             f"{_name(site, lang)} 只收点开就能在浏览器里用的工具，无需下载安装。")
     context_html = f'<p class="item-context">{esc(context_text)}</p>'
+    # 详情页标题补分类（2027-01-01 流量改进）：短标题（如只有工具名）
+    # 在搜索结果里看不出是什么类工具；标题不足 45 字且有分类时补上
+    # 分类名，长标题不补以免把品牌挤出截断区。历史详情页用
+    # patch_item_title_20270101.py 同步补齐。
+    page_title = f"{title} · {_name(site, lang)}"
+    if (cat_label and len(title) < 45 and cat_label not in title
+            and not (lang == "en" and _CJK_RE.search(cat_label))):
+        page_title = f"{title} – {cat_label} · {_name(site, lang)}"
     reason_html = (f'<section class="item-sec"><h2>{_L(lang, "推荐理由", "Why this matters")}</h2>'
                    f'<p>{esc(it.get("reason", ""))}</p></section>' if it.get("reason") else "")
     tags_html = ""
@@ -16104,7 +16112,7 @@ def render_item(site, it, related, is_selected, daily_issue, lang="zh"):
         cards = "".join(feed_item(r, base="../", lang=lang) for r in related)
         related_html = (f'<section class="item-sec"><h2>{_L(lang, "相关条目", "Related items")}</h2>'
                         f'<div class="item-related-list">{cards}</div></section>')
-    return (page_open(site, "all", f"{title} · {_name(site, lang)}", desc,
+    return (page_open(site, "all", page_title, desc,
                       prefix="index.html", base="../", canonical=canonical,
                       page_cls=" page-reading", ld_blocks=ld_blocks,
                       og_type="website",
