@@ -18443,6 +18443,12 @@
     "zh_oneliner": "九个行业的免费定价计算器，报价前先把成本和利润算准。",
     "zh_title": "Ledgerline 行业定价计算器"
   },
+  "https://leetdeck.com": {
+    "en_oneliner": "Coding interview problems as practice cards, with the ones you struggle on returning until you can solve them on your own",
+    "en_title": "LeetDeck Coding Interview Practice Cards",
+    "zh_oneliner": "把编程面试题做成抽卡练习，答不顺的题目会反复出现，直到能独立解出",
+    "zh_title": "LeetDeck 编程面试题卡片练习"
+  },
   "https://leftrightgift.com": {
     "en_oneliner": "Host a Christmas gift exchange from one screen",
     "en_title": "Left Right Gift Exchange Host",
