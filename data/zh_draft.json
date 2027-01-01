@@ -15575,6 +15575,12 @@
     "zh_oneliner": "一分钟做一张急救卡：血型、过敏、常用药和紧急联系人全写进二维码里，扫码就能看，信息不上传到网上。",
     "zh_title": "HelpCard：免费急救二维码卡"
   },
+  "https://henrygetz.github.io/PhotoBomb3D": {
+    "en_oneliner": "Lay out any image as a printable net, then print and fold it into a 3D cube",
+    "en_title": "PhotoBomb3D — Fold a Photo into a 3D Cube",
+    "zh_oneliner": "把任意图片排版成可打印的展开图，打印后折成一个 3D 立方体",
+    "zh_title": "PhotoBomb3D 图片折 3D 立方体"
+  },
   "https://herculean.chat": {
     "en_oneliner": "A task management app that uses AI for personal planning and follow-through, ready to use in the browser.",
     "en_title": "Herculean: AI Personal Planning and Execution",

@@ -175,6 +175,12 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2026-12-31 23:07 PST / 2027-01-01 15:07 CST 轮新到 3 条
+    # 人工全审补封 2 域：metro-sim 为驾驶地铁列车的纯模拟
+    # 游戏（play/simulator/score 信号），AgentHire 为按次
+    # 付费购买 AI 技能的纯 API 平台，均非浏览器即用工具
+    "metro-sim.unmesh.dev",
+    "agenthire.cc",
     # 2026-12-31 14:37 PST / 2027-01-01 06:37 CST 轮新到 3 条
     # 人工全审补封 1 域：getreservr 为面向预约型商家的预订
     # SaaS 落地页（JS 空壳、无输入/按钮/表单控件信号），
