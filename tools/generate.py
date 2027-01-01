@@ -5177,6 +5177,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 04:37 PST / 20:37 CST 轮新到 1 条人工审补封
+    # 精确链接：ai-world-generator 页无输入/上传/canvas 控件，
+    # walk/game/explore 信号为主，为图片世界漫游探索/营销页，
+    # 非浏览器即用工具；根站有真实工具信号，只拦链接不封域
+    "https://thecreativestudio.live/ai-world-generator",
     # 2027-01-01 19:38 CST 主聊补轮补封 1 条（精确链接）：
     # EquipSetu 为建筑设备租赁 marketplace，非工具
     "https://equipsetu.co.in/search",
