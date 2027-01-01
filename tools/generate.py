@@ -5215,6 +5215,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 13:07 PST / 2027-01-02 05:07 CST 轮新到 1 条
+    # 人工审补封精确链接：A 90s 16-Bit Arcade Hockey Game
+    # 为街机曲棍球纯游戏，按游戏口径一律拦；只拦链接不封域，
+    # 标题门同步加 arcade…game 规则
+    "https://crossbarlegends.com",
+    "https://crossbarlegends.com/",
     # 2027-01-01 12:07 PST / 2027-01-02 04:07 CST 轮新到 1 条
     # 人工审补封精确链接：Explore New York City in Lego 为
     # 画布探索可视化页、无输入控件，非浏览器即用工具；
@@ -11627,6 +11633,12 @@ def title_gate(*titles):
         # pages”，每日游戏加同日答案页）漏进热点榜；离线验过全库
         # 9940 条，命中 8 条全是每日纯游戏站，0 误伤
         if re.search(r"\bdaily\s+(?:browser\s+)?games?\b", low):
+            return False, "game_title"
+        # “arcade … game”（如“A 90s 16-Bit Arcade Hockey Game”）：
+        # 街机类纯游戏，按游戏口径一律拦（2027-01-02 05:07 CST
+        # 轮已进热点榜；离线验过全库 8596 条标题，命中 6 条全是
+        # 街机纯游戏，0 误伤）
+        if re.search(r"\barcade\b(?:\s+\w+){0,2}\s+game\b", low):
             return False, "game_title"
         # “daily trivia”（如“Deep Cut - Daily trivia where popular
         # answers make you lose”）：每日答题类纯游戏，按游戏口径一律
