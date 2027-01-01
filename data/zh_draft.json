@@ -19967,6 +19967,12 @@
     "zh_oneliner": "免费生成可打印的数学练习卷，附配套答案，支持 A4 和 US Letter 纸张",
     "zh_title": "Math Worksheet Generator 数学练习生成器"
   },
+  "https://mathy.game/skill-trees": {
+    "en_oneliner": "Explore eight math branches as connected skill trees, try examples and see the prerequisites for each topic",
+    "en_title": "Mathy Math Skill Trees",
+    "zh_oneliner": "用技能树地图看清八大数学分支如何互相关联，点开节点就能试例题、找前置知识",
+    "zh_title": "Mathy 数学技能树"
+  },
   "https://matikiri.net": {
     "en_oneliner": "A music streaming platform with AI tools — discover new tracks by genre and generate your own beats and compositions in the browser.",
     "en_title": "Matikiri: discover music and generate beats with AI",
@@ -34672,6 +34678,12 @@
     "en_title": "WriteNaturally AI Text Humanizer and Detector",
     "zh_oneliner": "把 AI 生成的文字改写得更自然，也能检测一段文本的 AI 痕迹，粘贴进去即可处理",
     "zh_title": "WriteNaturally AI 文本人性化与检测"
+  },
+  "https://writermode.io": {
+    "en_oneliner": "A calm writing space with sources beside your draft, highlighting, citations and context-aware AI help",
+    "en_title": "Writer Mode Writing Workspace",
+    "zh_oneliner": "把资料摆在草稿旁对照阅读、标注并引用，带上下文 AI 辅助的安静写作空间",
+    "zh_title": "Writer Mode 写作工作台"
   },
   "https://writermode.io/?ref=producthunt": {
     "en_oneliner": "A calm, accessible writing workspace with context-aware AI, research tools and citations built in — everything you need to go from a first thought to a finished draft.",
