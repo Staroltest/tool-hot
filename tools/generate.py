@@ -175,6 +175,21 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-01 05:07 PST / 21:07 CST 轮新到 36 条人工全审
+    # 补封 8 域：LeadHoot 为 Reddit 线索邮件提醒服务、AvidTrak
+    # 为通话追踪 SaaS、FeedbackChat 为 AI 聊天挂件服务、
+    # Dialogoo 为视频聊天室服务、KedrConnect 为经 Telegram
+    # 管理的 VPN 服务、Je Gère Mes Apparts 为房东租赁管理
+    # SaaS/自托管、Dear Fortuna 为占卜/塔罗娱乐页、TennisEdge
+    # 为网球统计/排名内容站，均非浏览器即用工具
+    "leadhoot.com",
+    "avidtrak.com",
+    "feedbackchat.com",
+    "dialogoo.com",
+    "kedrconnect.top",
+    "jegeremesapparts.fr",
+    "dearfortuna.com",
+    "tennisedge.ru",
     # 2027-01-01 02:37 PST / 18:37 CST 轮新到 2 条人工全审
     # 补封 1 域：F1 News 为 F1 新闻聚合站（标题自述 News、
     # archive/filter 信号），非浏览器即用工具
@@ -5177,6 +5192,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 05:07 PST / 21:07 CST 轮新到 36 条人工全审
+    # 补封 1 条精确链接：Rayter Dental Mini 为小型牙科诊所
+    # 云端执业管理 SaaS 落地页，非浏览器即用工具；只拦链接
+    "https://rayter.group/dental-mini",
+    "https://rayter.group/dental-mini/",
     # 2027-01-01 04:37 PST / 20:37 CST 轮新到 1 条人工审补封
     # 精确链接：ai-world-generator 页无输入/上传/canvas 控件，
     # walk/game/explore 信号为主，为图片世界漫游探索/营销页，
