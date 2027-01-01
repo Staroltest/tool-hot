@@ -226,6 +226,10 @@ BLOCKED_DOMAINS = {
     # 补封 1 域：Alaya.town 为开放世界探索页（canvas、walk/world
     # 信号、无输入控件），非浏览器即用工具
     "alaya.town",
+    # 2027-01-01 02:07 PST / 18:07 CST 轮新到 1 条人工审补封 1 域：
+    # Fredrin 为桌面应用（macOS/Windows/Linux 客户端、下载与定价
+    # 信号），非浏览器即用工具
+    "fredrin.com",
     # 2026-12-30 21:07 PST / 12-31 13:07 CST 轮新到 2 条人工全审
     # 补封 1 域：Realdetector 为面向 AI 智能体的 MCP 服务落地页
     # （mcp/定价信号、无输入控件），非浏览器即用工具
