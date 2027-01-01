@@ -34577,6 +34577,12 @@
     "zh_oneliner": "按收入与支出测算余额能否撑到下一个发薪日，帮你提前调整预算",
     "zh_title": "Aurum 发薪日预算计算器"
   },
+  "https://www.autoeditor.app": {
+    "en_oneliner": "Upload long-form footage, give plain-language instructions, and let AI cut silences, find hooks and pace the edit into a publish-ready video",
+    "en_title": "AutoEditor AI Video Editor",
+    "zh_oneliner": "上传长视频后用自然语言下指令，AI 自动剪掉静音、找钩子并调整节奏，生成可发布的成片",
+    "zh_title": "AutoEditor AI 视频剪辑"
+  },
   "https://www.autostrum.com": {
     "en_oneliner": "Turns guitar tabs into a tempo-adjustable play-along so you can practice at your own pace until it clicks.",
     "en_title": "Autostrum – Play Along with Guitar Tabs at Your Own Tempo",
