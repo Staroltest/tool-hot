@@ -4579,6 +4579,14 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2027-01-01 06:37 PST / 22:37 CST 轮二次生成新到 4 条
+    # 人工全审补封 2 域：Heliohaul 为共享星系探索娱乐，
+    # WeighMint 为食物日记应用落地页（安装信号为主、
+    # 无浏览器可用工具控件），均非浏览器即用工具
+    "heliohaul.com",
+    "www.heliohaul.com",
+    "weighmint.com",
+    "www.weighmint.com",
     # 2026-12-31 10:07 PST / 2027-01-01 02:07 CST 轮新到 4 条
     # 人工全审补封 3 域：Science Signals 为每日论文资讯/
     # 订阅服务，Burn 为烧纸模拟玩具，Big Wide 为社交网络
@@ -5192,6 +5200,11 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 06:37 PST / 22:37 CST 轮新到 4 条人工全审
+    # 补封 1 条精确链接：katelabs replay 为黑客事件新闻回放
+    # 内容页，非浏览器即用工具；只拦链接不封域
+    "https://katelabs.io/replay",
+    "https://katelabs.io/replay/",
     # 2027-01-01 05:07 PST / 21:07 CST 轮新到 36 条人工全审
     # 补封 1 条精确链接：Rayter Dental Mini 为小型牙科诊所
     # 云端执业管理 SaaS 落地页，非浏览器即用工具；只拦链接

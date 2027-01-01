@@ -5459,6 +5459,12 @@
     "zh_oneliner": "和 AI 代理一起写代码、用 Python 和 SQL 分析数据，并把重复任务自动化。",
     "zh_title": "Cognya AI 代理协作工作台"
   },
+  "https://cogore.com": {
+    "en_oneliner": "A free platform for interactively exploring LLM pretraining in the browser",
+    "en_title": "Cogore LLM Pretraining Learning Platform",
+    "zh_oneliner": "在浏览器里交互探索大模型预训练过程的免费学习平台",
+    "zh_title": "Cogore LLM 预训练学习平台"
+  },
   "https://cohesive-colors.com": {
     "en_oneliner": "Generate cohesive colour palettes of 3 to 10 swatches, all blended around one shared key colour in OKLab, ready to paste into CSS or Tailwind.",
     "en_title": "Cohesive Colors",
@@ -22511,6 +22517,12 @@
     "zh_oneliner": "一个 .NET 工作流库，让代码在中断后能从停下的地方继续跑，适合需要长时间、可靠执行的工作流场景。",
     "zh_title": "FCQRS.Workflows for .NET：能断点续跑的持久化工作流代码"
   },
+  "https://ooopsie.dev": {
+    "en_oneliner": "An online tool for interactively simulating CPU out-of-order pipelines and exploring instruction scheduling step by step",
+    "en_title": "Ooopsie Out-of-Order Pipeline Simulator",
+    "zh_oneliner": "交互模拟 CPU 乱序执行流水线并逐步探索指令调度的在线工具",
+    "zh_title": "Ooopsie 乱序流水线模拟器"
+  },
   "https://opdo.ai/insights/how-to-design-camera-data-center-robot": {
     "en_oneliner": "When a robot cannot see well, the problem is often the lens and optics rather than the algorithm, and this article explains how data center robots can be designed around optics to improve perception.",
     "en_title": "Improve perception in robots by building around the optics instead",
@@ -24076,6 +24088,12 @@
     "en_title": "PlanFig Canadian Phone Plan Calculator",
     "zh_oneliner": "签约前算清手机套餐的真实总成本",
     "zh_title": "PlanFig 加拿大手机套餐计算器"
+  },
+  "https://planiato.app": {
+    "en_oneliner": "An online year planner that lays out a whole year of plans on a single page",
+    "en_title": "Planiato Whole-Year One-Page Planner",
+    "zh_oneliner": "把整年计划排在一页上总览的在线年度规划工具",
+    "zh_title": "Planiato 全年一页规划"
   },
   "https://planlay.app/en": {
     "en_oneliner": "Free planners for tile, flooring and heating layouts in 20 languages.",
@@ -30353,6 +30371,12 @@
     "zh_oneliner": "用滑杆和 AI 在浏览器里做参数化三维建模，改参数即可实时调整模型",
     "zh_title": "TellCAD 浏览器参数化 CAD"
   },
+  "https://temanashi.pages.dev/tool": {
+    "en_oneliner": "Convert Japanese invoice PDFs to CSV locally in the browser with no file upload",
+    "en_title": "Japanese Invoice PDF to CSV Converter",
+    "zh_oneliner": "在浏览器本地把日语发票 PDF 转成 CSV，无需上传文件",
+    "zh_title": "日语发票 PDF 转 CSV"
+  },
   "https://temblit.com/en/website": {
     "en_oneliner": "A complete website for your trade, generated from one sentence.",
     "en_title": "Temblit One-Sentence Website Builder",
@@ -36160,6 +36184,12 @@
     "en_title": "Jotlee: An AI-powered career toolkit",
     "zh_oneliner": "面向求职与职业发展的 AI 工具集合，帮你整理求职材料、规划下一步行动。",
     "zh_title": "Jotlee：AI 职业工具箱"
+  },
+  "https://www.juicydevs.com": {
+    "en_oneliner": "A collection of developer utilities that run entirely in the browser, including a SQL binder and database EXPLAIN parser",
+    "en_title": "JuicyDevs Client-Side Developer Tools",
+    "zh_oneliner": "全部在浏览器本地运行的开发小工具合集，含 SQL 参数绑定与数据库执行计划解析",
+    "zh_title": "JuicyDevs 纯前端开发工具箱"
   },
   "https://www.justpuffin.tech/?ref=producthunt": {
     "en_oneliner": "Give your AI agent its own email address, Discord and Telegram seats and a calendar: it drafts replies from your documents and nothing goes out until you approve it.",
