@@ -175,6 +175,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-01 10:07 PST / 2027-01-02 02:07 CST 轮新到 7 条人工全审
+    # 补封 4 域：WikiArcade 与 WikiRunnr 为维基条目竞速纯游戏、
+    # theliveos 为超短落地页转化实验营销页、Recuity 为按网址
+    # 采集职位数据的 API 平台，均非浏览器即用工具
+    "wikiarcade.app",
+    "wikirunnr.com",
+    "theliveos.com",
+    "recuity.ai",
     # 2027-01-01 05:07 PST / 21:07 CST 轮新到 36 条人工全审
     # 补封 8 域：LeadHoot 为 Reddit 线索邮件提醒服务、AvidTrak
     # 为通话追踪 SaaS、FeedbackChat 为 AI 聊天挂件服务、

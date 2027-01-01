@@ -11033,6 +11033,12 @@
     "zh_oneliner": "随手记一次性验证码和草稿，停笔后开始倒计时，到点自动清空，不留痕迹。",
     "zh_title": "Goldfish Pad：停笔 7 秒就自动忘光的临时便签"
   },
+  "https://donnie4i.com": {
+    "en_oneliner": "Upload drawings in the browser to measure quantities and produce estimates and invoices",
+    "en_title": "Ask Donnie Construction Takeoff Estimator",
+    "zh_oneliner": "在浏览器里上传图纸做工程量测算，顺手生成估价与发票",
+    "zh_title": "Ask Donnie 建筑工程量估算"
+  },
   "https://dontbreak.io/for/saas": {
     "en_oneliner": "It walks signup, login, and onboarding like a real user and checks the emails they receive, alerting you the moment a step breaks before users find out.",
     "en_title": "DontBreak: walk your signup and login flows like a real user",
@@ -15646,6 +15652,12 @@
     "en_title": "HeightCompare",
     "zh_oneliner": "输入身高在线直观对比高矮",
     "zh_title": "HeightCompare 身高对比"
+  },
+  "https://hello.vasanthv.net": {
+    "en_oneliner": "A peer-to-peer video call built as static pages, just open the link to connect",
+    "en_title": "Backend-Free P2P Video Call",
+    "zh_oneliner": "纯静态页面实现的点对点视频通话，打开链接即可与对方连线",
+    "zh_title": "无后端 P2P 视频通话"
   },
   "https://hellonewname.com": {
     "en_oneliner": "Answer five questions and get a free step-by-step checklist for changing your name after marriage — Social Security, DMV, passport, banks — in the right order, with what to bring to each.",
@@ -36766,6 +36778,12 @@
     "en_title": "Show HN: I built an infinite canvas to explore 340k artworks from The Met",
     "zh_oneliner": "一张可以无限缩放的画布，装着大都会博物馆 34 万件藏品，随便拖、随便看。",
     "zh_title": "Open Metropolitan：在无限画布上逛大都会博物馆 34 万件藏品"
+  },
+  "https://www.opshelp.com/services/software-cost-reduction": {
+    "en_oneliner": "Enter your current subscriptions to estimate yearly costs for hybrid office suites and SaaS",
+    "en_title": "Microsoft 365 and Google Workspace Hybrid Cost Estimator",
+    "zh_oneliner": "填入现有订阅情况，估算混合办公套件与 SaaS 的年度成本",
+    "zh_title": "Microsoft 365 与 Google Workspace 混合成本估算"
   },
   "https://www.oracompanion.com": {
     "en_oneliner": "Talk or type about your skin and routine, and it helps spot what might be triggering repeat breakouts — no sign-up needed to try.",
