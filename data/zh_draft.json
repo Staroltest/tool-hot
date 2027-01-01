@@ -19913,6 +19913,12 @@
     "zh_oneliner": "把 Markdown 转成可粘贴到 X 文章、LinkedIn 和 Medium 的富文本，全程在浏览器里完成。",
     "zh_title": "md2rich Markdown 转富文本"
   },
+  "https://meadow.page/?ref=producthunt": {
+    "en_oneliner": "Make a small game, card or app in the browser and share it as a link friends can open, play and remix.",
+    "en_title": "meadow – tiny apps in a link",
+    "zh_oneliner": "在浏览器里做个小游戏、卡片或小应用，生成链接发给朋友，对方打开就能玩还能改。",
+    "zh_title": "meadow 链接里的小应用工坊"
+  },
   "https://med.stanford.edu/news/all-news/2026/09/stem-cell-mitochondrial-disease.html": {
     "en_oneliner": "Stanford research suggests bone-marrow transplants could offer a surprising new way to treat mitochondrial diseases.",
     "en_title": "Bone-Marrow transplants offer surprising way to treat mitochondrial diseases",
@@ -27353,6 +27359,12 @@
     "zh_oneliner": "用键盘或触屏在 1906 年地震前的旧金山街头漫步，听缆车铃声、逛店铺、和当地人聊聊。",
     "zh_title": "1906 年的旧金山：地震前的沉浸式漫游"
   },
+  "https://sfia.prdai.dev": {
+    "en_oneliner": "Paste a job description to map it against SFIA skills and responsibility levels.",
+    "en_title": "SFIA Skill Mapper",
+    "zh_oneliner": "粘贴职位描述，自动对照 SFIA 技能与责任等级，看岗位要求落在哪个层级。",
+    "zh_title": "SFIA 技能映射"
+  },
   "https://sfo.airports3d.com": {
     "en_oneliner": "Look over the whole of SFO in your browser, follow real flights as they taxi and take off, and watch BART, Caltrain and the AirTrain moving too.",
     "en_title": "A Live 3D Model of SFO with Real Planes and Trains",
@@ -28234,6 +28246,12 @@
     "en_title": "Socialyn Short Video Cost Planner",
     "zh_oneliner": "渲染前先规划短视频并估算成本",
     "zh_title": "Socialyn 短视频成本规划"
+  },
+  "https://soeasypaper.com/en": {
+    "en_oneliner": "Swap an arXiv link to this domain to get a plainer walkthrough of a dense paper.",
+    "en_title": "SoEasyPaper Paper Explainer",
+    "zh_oneliner": "把 arXiv 论文链接换个域名打开，用更易懂的方式拆解晦涩的论文内容。",
+    "zh_title": "SoEasyPaper 论文速读"
   },
   "https://softryva.com/tools/pdf-studio": {
     "en_oneliner": "Free browser-based PDF tools",
@@ -30802,6 +30820,12 @@
     "en_title": "Show HN: A never-ending programming contest for chess and shogi engines",
     "zh_oneliner": "写一个迷你象棋或将棋引擎编译成 WebAssembly 就能报名参赛，引擎之间自动对弈打分，也能直接在浏览器里和它们下一盘。",
     "zh_title": "TinyAI：国际象棋与将棋引擎竞技场"
+  },
+  "https://tinyasr.io": {
+    "en_oneliner": "Transcribe audio to text locally in the browser, without uploading the recording to a server.",
+    "en_title": "TinyASR Local Browser Transcription",
+    "zh_oneliner": "把音频放进浏览器本地转成文字，识别在本地完成，不用把录音上传到服务器。",
+    "zh_title": "TinyASR 浏览器本地转录"
   },
   "https://tinydeskai.one": {
     "en_oneliner": "Turn your photos into a Tiny Desk-style mini concert video, solo or with the whole band.",
