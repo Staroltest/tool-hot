@@ -11723,6 +11723,12 @@
     "zh_oneliner": "浏览器里免费玩的冷门答案问答游戏，每轮七道题，答案越冷门潜得越深，没有每日次数限制。",
     "zh_title": "Endlessle：冷门答案问答游戏"
   },
+  "https://energiecheckaustria.at": {
+    "en_oneliner": "An energy-use self-check tool for Austrian households to review their consumption.",
+    "en_title": "EnergieCheckAustria Energy Self-Check",
+    "zh_oneliner": "面向奥地利家庭的能源消耗自查工具，快速摸清用电用能情况。",
+    "zh_title": "EnergieCheckAustria 奥地利能源自查"
+  },
   "https://enesunal.github.io/19states": {
     "en_oneliner": "Interactively count how many rotation states a tree has without actually rotating it — a hands-on way for algorithm fans to test their combinatorial intuition",
     "en_title": "19 States: Counting Tree Rotations Without Rotating the Tree",
@@ -20999,6 +21005,12 @@
     "zh_oneliner": "输入网址就能查页面在搜索引擎和 AI 助手眼里长什么样，200 多项检查按搜索影响排好序，逐条告诉你改什么。",
     "zh_title": "Show HN：Mozolite：帮页面被 Google 收录、被 AI 助手引用的 SEO 检测工具"
   },
+  "https://mp-polsterer.at/immobilienrechner": {
+    "en_oneliner": "An online calculator for estimating Austrian property-related costs from your inputs.",
+    "en_title": "MP Polsterer Austrian Property Calculator",
+    "zh_oneliner": "估算奥地利房产相关成本的在线计算器，填入参数即可测算。",
+    "zh_title": "MP Polsterer 奥地利房产计算器"
+  },
   "https://mp4tomp3.to": {
     "en_oneliner": "Turn video files into MP3 audio — simple, free, and right in your browser.",
     "en_title": "MP4toMP3",
@@ -23620,6 +23632,12 @@
     "en_title": "pFind.pro",
     "zh_oneliner": "输入配件编号，一次搜遍多家供应商的重型机械与发动机配件，比价格、看库存和实物图。",
     "zh_title": "pFind.pro：重型机械配件一站式比价"
+  },
+  "https://pflegeaustria.at/kosten": {
+    "en_oneliner": "An online calculator for estimating care service costs in Austria based on your needs.",
+    "en_title": "PflegeAustria Care Cost Calculator",
+    "zh_oneliner": "测算奥地利护理服务费用的在线计算器，按需求估算开支。",
+    "zh_title": "PflegeAustria 奥地利护理费用计算器"
   },
   "https://phials.phoundry.app": {
     "en_oneliner": "A local-first file manager and workspace for knowledge work — organize notes and files right in the browser.",
