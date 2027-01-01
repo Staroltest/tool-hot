@@ -31853,6 +31853,12 @@
     "zh_oneliner": "把网站访问日志粘贴进去，它会算出 AI 爬虫消耗了你多少带宽和服务器成本。",
     "zh_title": "Bot Bill Check：算算 AI 爬虫吃了你多少流量"
   },
+  "https://trybreakpoint.vercel.app": {
+    "en_oneliner": "Enter prompts in the browser to challenge an AI's guardrails and test how well it resists prompt injection",
+    "en_title": "Breakpoint Prompt Injection Playground",
+    "zh_oneliner": "在浏览器里输入提示词挑战 AI 的防护边界，用来测试提示注入的抵御效果",
+    "zh_title": "Breakpoint 提示注入测试场"
+  },
   "https://trybuzzcut.com": {
     "en_oneliner": "Upload a selfie and see yourself with a buzz cut at every guard length from #0 to #8; your face, beard and glasses stay untouched, only the hair changes.",
     "en_title": "Buzz Cut Filter",
@@ -34024,6 +34030,12 @@
     "en_title": "AI and Automation ROI Calculator",
     "zh_oneliner": "填入手头重复活的人力成本，就能估算上自动化后一年能省多少、多久回本，给要不要投入一个数字依据。",
     "zh_title": "AI 与自动化 ROI 计算器"
+  },
+  "https://webfetch.run": {
+    "en_oneliner": "Enter a URL in the browser to fetch and clean web page content into tidy text suited for AI agents",
+    "en_title": "Webfetch Web Content Cleaner",
+    "zh_oneliner": "在浏览器里输入网址即可抓取并清洗网页正文，输出适合 AI 智能体读取的干净内容",
+    "zh_title": "Webfetch 网页内容清洗"
   },
   "https://webhealth.co": {
     "en_oneliner": "Audit a URL and get fixes to paste into your AI assistant",

@@ -4587,6 +4587,13 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2027-01-01 11:07 PST / 2027-01-02 03:07 CST 轮新到 6 条
+    # 人工全审补封：Ultima 1 Multiplayer 为多人纯游戏，
+    # Tico 为需下载/安装的自治公司代理服务落地页
+    # （下载/安装/定价信号、无浏览器即用工具），均非工具
+    "ultima-1-mp.world-domination.com.au",
+    "tico.dev",
+    "www.tico.dev",
     # 2027-01-01 06:37 PST / 22:37 CST 轮二次生成新到 4 条
     # 人工全审补封 2 域：Heliohaul 为共享星系探索娱乐，
     # WeighMint 为食物日记应用落地页（安装信号为主、
@@ -5208,6 +5215,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 11:07 PST / 2027-01-02 03:07 CST 轮新到 6 条
+    # 人工全审补封 2 条精确链接：Swiss Quiz 为答题纯游戏，
+    # KWOP 为让猫四脚落地的纯游戏，按游戏口径一律拦；
+    # 所在域名其余页面不封
+    "https://play.nakarmamana.ch/s/26",
+    "https://play.nakarmamana.ch/s/26/",
+    "https://specr.net/kwop",
+    "https://specr.net/kwop/",
     # 2027-01-02 01:08 CST 主聊补轮补封 6 条（精确链接）：
     # xoenglish 每日听力测试、Conc.social 跳跃游戏、
     # Minecraft PE 网页移植纯游戏、PlumaMap 鸟类迁徙
