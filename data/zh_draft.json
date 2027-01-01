@@ -19685,6 +19685,12 @@
     "zh_oneliner": "为本地服务商家做一份两周促销方案，离线双语工具包",
     "zh_title": "Local Business Offer Studio 促销策划"
   },
+  "https://marketmindhq.pages.dev/tools/url-to-campaign": {
+    "en_oneliner": "Paste a product URL or GitHub release link to generate a 7-day launch sprint plan, handy for indie makers scheduling a release push.",
+    "en_title": "Turn a Product Link into a 7-Day Launch Sprint",
+    "zh_oneliner": "粘贴产品网址或 GitHub 发布页链接，就能生成一份 7 天上线推广冲刺计划，适合独立开发者快速排好发布节奏。",
+    "zh_title": "产品链接转 7 天发布冲刺计划"
+  },
   "https://markets.precisionalgorithms.com": {
     "en_oneliner": "Compare prediction market prices with model probabilities, backed by source-labeled research.",
     "en_title": "Precision Algorithms: Prediction Market Board",
