@@ -17825,6 +17825,12 @@
     "zh_oneliner": "用模板和免费媒体工具在浏览器里做 AI 图片和视频，修图剪片不用换软件。",
     "zh_title": "KinlorAI：带模板的 AI 图片视频工作室"
   },
+  "https://kinocalendar.com/letterboxd": {
+    "en_oneliner": "Match your Letterboxd watchlist against films now playing in theaters to spot the ones you can catch on the big screen",
+    "en_title": "KinoCalendar Letterboxd Theater Lookup",
+    "zh_oneliner": "把 Letterboxd 想看清单和影院正在上映的影片对照，快速找出能去影院看的那几部",
+    "zh_title": "KinoCalendar Letterboxd 影院排片查询"
+  },
   "https://kinshu.co/castle-challenge": {
     "en_oneliner": "A participant took first place in the Castle Challenge run by OpenAI, Citadel Securities, and Sequoia, and shares how it went.",
     "en_title": "1st place in the OpenAI × Citadel Securities × Sequoia Castle Challenge",

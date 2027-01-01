@@ -5200,6 +5200,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 08:07 PST / 2027-01-02 00:07 CST 轮新到 3 条人工全审
+    # 补封 2 条精确链接：Pricebilt Proxy 为 webhook 存储/重试/重放
+    # 服务落地页（无输入控件、定价/订阅/控制台信号），Whimsy
+    # archive 为文学书籍档案浏览站（archive/browse 信号为主），
+    # 均非浏览器即用工具；只拦链接不封域
+    "https://ac32c3d90dddc99b1cd44dd87cd6141e.conew.app/proxy",
+    "https://ac32c3d90dddc99b1cd44dd87cd6141e.conew.app/proxy/",
+    "https://whimsy.fm/archive",
+    "https://whimsy.fm/archive/",
     # 2027-01-01 06:37 PST / 22:37 CST 轮新到 4 条人工全审
     # 补封 1 条精确链接：katelabs replay 为黑客事件新闻回放
     # 内容页，非浏览器即用工具；只拦链接不封域
