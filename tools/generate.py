@@ -175,6 +175,16 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-01 00:07 PST / 16:07 CST 轮新到 11 条人工全审
+    # 补封 4 域：Omi TeamUp 为 AI 队友 SaaS 落地页（无输入
+    # 控件、登录/注册信号）、Skope 为设计灵感目录/画廊、
+    # DevRevenue 为面向扩展的支付服务平台、Spotyum 为
+    # 美食下单/烹饪服务页（JS 空壳、无工具控件），均非
+    # 浏览器即用工具
+    "teamup.builditomi.com",
+    "skope.fyi",
+    "devrevenue.net",
+    "spotyum.vercel.app",
     # 2026-12-31 23:07 PST / 2027-01-01 15:07 CST 轮新到 3 条
     # 人工全审补封 2 域：metro-sim 为驾驶地铁列车的纯模拟
     # 游戏（play/simulator/score 信号），AgentHire 为按次
@@ -5159,6 +5169,15 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 00:07 PST / 16:07 CST 轮新到 11 条人工全审
+    # 补封 2 条精确链接：ZipTwig 为自托管短链（标题明示
+    # self-hosted）、Xiaomi-Robotics-2 为机器人产品展示页，
+    # 均非浏览器即用工具；只拦链接，不封域名
+    "https://ziptwig.github.io",
+    "https://ziptwig.github.io/?ref=producthunt",
+    "https://ziptwig.github.io?ref=producthunt",
+    "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+    "https://robotics.xiaomi.com/xiaomi-robotics-2.html?ref=producthunt",
     # 2026-12-31 15:37 PST / 2027-01-01 07:37 CST 轮新到 2 条
     # 人工全审补封 2 条精确链接：Peace-keeping at speed 为
     # Vulkan 程序化世界游戏/演示页（game/photo/tour 信号）、

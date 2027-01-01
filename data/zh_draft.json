@@ -11033,6 +11033,12 @@
     "zh_oneliner": "优化 AI token 消耗，减少不必要的开支，并追踪任务效率。",
     "zh_title": "Dorothy Merge AI 成本优化"
   },
+  "https://dotell.eu/?ref=producthunt": {
+    "en_oneliner": "Spread an idea out on an endless canvas and organize scattered thoughts at your own pace.",
+    "en_title": "DoTell Endless Canvas",
+    "zh_oneliner": "在无限画布上展开想法，把零散念头铺开来慢慢整理。",
+    "zh_title": "DoTell 无限画布构思"
+  },
   "https://dotfizz.design": {
     "en_oneliner": "Browse copyable design references for color, type, and layout inspiration for designers and coding agents.",
     "en_title": "Dotfizz Design Reference Library",
@@ -31853,6 +31859,12 @@
     "zh_oneliner": "把 Spotify 的歌曲换成 YouTube 视频来播放，点开网页就能像看电视一样放歌。",
     "zh_title": "ope.tv 用 YouTube 视频听 Spotify 歌单"
   },
+  "https://tvalentius.com/impossible-structure": {
+    "en_oneliner": "Explore the coordinate relationships of an impossible structure on canvas and see how its geometry fits together.",
+    "en_title": "Impossible Structure Explorer",
+    "zh_oneliner": "在画布上探索不可能结构的坐标关系，直观查看它的几何构成。",
+    "zh_title": "Impossible Structure 不可能结构探索"
+  },
   "https://tweenery.com": {
     "en_oneliner": "Give it an idea or a link to a post you like, and the AI agent plans, writes, and designs Instagram carousels, TikTok slideshows, or LinkedIn image posts ready to publish.",
     "en_title": "Tweenery",
@@ -34588,6 +34600,12 @@
     "en_title": "I'm not open-sourcing this – you can build it yourself",
     "zh_oneliner": "作者决定不开源自己的项目，却把思路讲清楚，鼓励读者照着做一个属于自己的版本。",
     "zh_title": "这个我不开源，但你可以自己做一个"
+  },
+  "https://www.audialmusic.ai/tools/midi-generation?ref=producthunt": {
+    "en_oneliner": "Upload audio and turn drums, bass or vocals into MIDI you can keep editing.",
+    "en_title": "Audial Audio to MIDI",
+    "zh_oneliner": "上传音频，把鼓、贝斯或人声转成可以继续编辑的 MIDI。",
+    "zh_title": "Audial 音频转 MIDI"
   },
   "https://www.aure-ai.com": {
     "en_oneliner": "Feed it a rough idea and get back a clear, structured AI prompt — ask once, get it right.",
@@ -37343,6 +37361,12 @@
     "zh_oneliner": "上传录音或视频，一键去掉嘶嘶声、电流声、风扇声等背景噪音，只留干净的人声，还能对照原片试听。",
     "zh_title": "去除背景噪音"
   },
+  "https://www.renodraw.com": {
+    "en_oneliner": "Draw scaled renovation blueprints and estimate how much material you need along the way.",
+    "en_title": "RenoDraw Renovation Calculators and Blueprints",
+    "zh_oneliner": "按比例绘制装修蓝图，并顺手估算需要准备多少材料。",
+    "zh_title": "RenoDraw 装修材料计算与蓝图"
+  },
   "https://www.renzmedical.pk/tools/aesthetic-treatment-cost-checker": {
     "en_oneliner": "Compare estimated costs of common aesthetic treatments in Pakistan before you book.",
     "en_title": "Renz Medical Aesthetic Treatment Cost Checker",
@@ -38140,6 +38164,12 @@
     "en_title": "Show HN: Fattura – Parse credit card PDF statements and split family bills",
     "zh_oneliner": "上传银行信用卡账单 PDF，AI 自动读出每笔消费、按家人分账，还能生成准确的 Pix 收款码。",
     "zh_title": "Fattura：信用卡账单 AI 分账工具"
+  },
+  "https://www.usesturdy.online/?ref=producthunt": {
+    "en_oneliner": "Build and run automated workflows in the browser, chaining repetitive steps into a smooth flow.",
+    "en_title": "Sturdy Workflow Automation",
+    "zh_oneliner": "在浏览器里搭建和运行自动化工作流，把重复步骤串成顺畅的流程。",
+    "zh_title": "Sturdy 工作流自动化"
   },
   "https://www.usnews.com/news/top-news/articles/2026-11-15/jensen-huang-discusses-comeback-as-nvidia-ceo-with-allies-ft-reports": {
     "en_oneliner": "According to the Financial Times, Jensen Huang is discussing a possible return as Nvidia CEO with allies.",
