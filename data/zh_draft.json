@@ -26495,6 +26495,12 @@
     "zh_oneliner": "在浏览器里绕黑洞运行并实时光线追踪渲染，可调参数观察引力透镜效果",
     "zh_title": "黑洞轨道光线追踪模拟"
   },
+  "https://ruhrbin.site/Science/Physics/double-pendulum": {
+    "en_oneliner": "Play with forty-one double pendulums in your browser",
+    "en_title": "Forty-One Pendulums",
+    "zh_oneliner": "在浏览器里玩四十一个双摆的混沌运动",
+    "zh_title": "四十一摆模拟"
+  },
   "https://runner.ar/demo": {
     "en_oneliner": "A web-based material requirements planner for plants: explode finished goods by formula to work out raw-material needs and production schedules, with a public demo you can open and try, in Spanish.",
     "en_title": "RunnerAr: MRP for Raw Materials and Production Planning",

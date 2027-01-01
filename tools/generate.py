@@ -5177,6 +5177,10 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 19:38 CST 主聊补轮补封 1 条（精确链接）：
+    # EquipSetu 为建筑设备租赁 marketplace，非工具
+    "https://equipsetu.co.in/search",
+    "https://equipsetu.co.in/search/",
     # 2027-01-01 00:07 PST / 16:07 CST 轮新到 11 条人工全审
     # 补封 2 条精确链接：ZipTwig 为自托管短链（标题明示
     # self-hosted）、Xiaomi-Robotics-2 为机器人产品展示页，
