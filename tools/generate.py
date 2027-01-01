@@ -5200,6 +5200,23 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-02 01:08 CST 主聊补轮补封 6 条（精确链接）：
+    # xoenglish 每日听力测试、Conc.social 跳跃游戏、
+    # Minecraft PE 网页移植纯游戏、PlumaMap 鸟类迁徙
+    # 图鉴查看页、Big Dill 匹克球游戏、ReportDesk
+    # Starter 服务落地页，均非工具
+    "https://www.xoenglish.com/daily",
+    "https://www.xoenglish.com/daily/",
+    "https://conc.social",
+    "https://conc.social/",
+    "https://mcpe.continualmi.com",
+    "https://mcpe.continualmi.com/",
+    "https://plumamap.com",
+    "https://plumamap.com/",
+    "https://playbigdill.com",
+    "https://playbigdill.com/",
+    "https://reportdeskstudio.co.uk",
+    "https://reportdeskstudio.co.uk/",
     # 2027-01-01 08:07 PST / 2027-01-02 00:07 CST 轮新到 3 条人工全审
     # 补封 2 条精确链接：Pricebilt Proxy 为 webhook 存储/重试/重放
     # 服务落地页（无输入控件、定价/订阅/控制台信号），Whimsy

@@ -31187,6 +31187,12 @@
     "zh_oneliner": "TikTok 电商和热门数据仪表盘：什么在涨、涨了多少，一眼看清。",
     "zh_title": "TokConnect：TikTok 数据分析"
   },
+  "https://tokencap.omidahn.workers.dev/demo": {
+    "en_oneliner": "Budget caps and caching for AI API costs",
+    "en_title": "TokenCap Budget Caps",
+    "zh_oneliner": "给 AI 接口成本设预算上限并加缓存",
+    "zh_title": "TokenCap 成本上限"
+  },
   "https://tokenhubs.dev": {
     "en_oneliner": "Estimate monthly LLM API spend from your usage and share the result as a link for teammates to review.",
     "en_title": "TokenHubs LLM API Monthly Cost Calculator",
