@@ -26981,6 +26981,12 @@
     "zh_oneliner": "2896 种海洋生物配着剪纸风插画，按颜色、种类和栖息地浏览，找灵感或涨知识都合适。",
     "zh_title": "Sea Album：按颜色浏览 2896 种海洋生物"
   },
+  "https://seal.aldianapps.com": {
+    "en_oneliner": "Create Bitcoin timestamp proofs for files and complete remote e-signing in the browser, without uploading files to a server",
+    "en_title": "ProofSeal File Timestamping and E-Sign",
+    "zh_oneliner": "在浏览器里为文件生成比特币时间戳存证，并远程完成电子签署，无需把文件上传到服务器",
+    "zh_title": "ProofSeal 文件存证与电子签"
+  },
   "https://sealbook.org": {
     "en_oneliner": "Drop in files, scans, recordings and video — AI finds the people, contradictions and connections, traces each claim to its exact source, and a person signs the findings into a sealed record.",
     "en_title": "SealBook: Run a Whole Investigation from Raw Files to Signed Findings",
