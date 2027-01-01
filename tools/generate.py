@@ -5215,6 +5215,12 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-01 12:07 PST / 2027-01-02 04:07 CST 轮新到 1 条
+    # 人工审补封精确链接：Explore New York City in Lego 为
+    # 画布探索可视化页、无输入控件，非浏览器即用工具；
+    # 所在域名其余页面不封
+    "https://brandonbarker.me/brick-nyc",
+    "https://brandonbarker.me/brick-nyc/",
     # 2027-01-01 11:07 PST / 2027-01-02 03:07 CST 轮新到 6 条
     # 人工全审补封 2 条精确链接：Swiss Quiz 为答题纯游戏，
     # KWOP 为让猫四脚落地的纯游戏，按游戏口径一律拦；
