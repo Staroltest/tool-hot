@@ -175,6 +175,14 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-01 14:07 PST / 2027-01-02 06:07 CST 日报轮新到 3 条
+    # 人工全审补封 3 域：Pivot Bench 为给 AI agent 的谜题游戏
+    # 基准页（game/play/download 信号、无输入控件，纯游戏口径）、
+    # Margin 为 Telegram 助手服务落地页（无浏览器工具控件）、
+    # readforever 为随笔内容阅读站，均非浏览器即用工具
+    "pivotthegame.com",
+    "hellomargin.app",
+    "readforever.sdan.io",
     # 2027-01-01 10:07 PST / 2027-01-02 02:07 CST 轮新到 7 条人工全审
     # 补封 4 域：WikiArcade 与 WikiRunnr 为维基条目竞速纯游戏、
     # theliveos 为超短落地页转化实验营销页、Recuity 为按网址
