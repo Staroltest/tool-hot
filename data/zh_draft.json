@@ -6623,6 +6623,12 @@
     "zh_oneliner": "三种还债策略并排算给你看，选哪条路利息更少一目了然，还不用登录银行账户。",
     "zh_title": "Debtaro：雪球法、雪崩法、最低还款三路对比还债"
   },
+  "https://decaybook.kittenlabs.dev": {
+    "en_oneliner": "Browse PDG 2026 particle decay data interactively in the browser, checking decay modes and branching ratios without the thick handbook",
+    "en_title": "DecayBook Interactive Particle Decay Browser",
+    "zh_oneliner": "在浏览器里交互浏览 PDG 2026 粒子衰变数据，查衰变模式与分支比不用翻厚手册",
+    "zh_title": "DecayBook 粒子衰变交互浏览器"
+  },
   "https://deckterminator.app/en": {
     "en_oneliner": "Turn docs, PDFs and screenshots into editable PowerPoint decks.",
     "en_title": "Deck Terminator: docs and screenshots into editable decks",
