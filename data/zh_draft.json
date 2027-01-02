@@ -18749,6 +18749,12 @@
     "zh_oneliner": "审查界面文案和翻译：生硬的表达、文化冲突、会撑爆界面的长字符串，一次全标出来。",
     "zh_title": "LingoAudit：语言与文案审查"
   },
+  "https://lingomio.de": {
+    "en_oneliner": "A browser-based language learning tool that puts speaking first, for learners who want to turn passive knowledge into real conversation",
+    "en_title": "Lingomio Speaking-First Language Learning",
+    "zh_oneliner": "在浏览器里开口练外语口语的学习工具，强调先说后学，适合想把哑巴外语练成能对话的人",
+    "zh_title": "Lingomio 口语优先语言学习"
+  },
   "https://lingonibble.com": {
     "en_oneliner": "Practice speaking a new language with AI characters in real-life situations — hotel check-ins, job interviews, cafés — with grammar notes in your own language.",
     "en_title": "LingoNibble – Conversational Language Trainer",
