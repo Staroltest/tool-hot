@@ -175,6 +175,46 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-02 00:07 PST / 16:07 CST 轮再生新到 2 条人工审
+    # 补封 1 域：Rookzo 为给 Claude/ChatGPT 用的 SEO 与广告
+    # 插件服务，非浏览器即用工具；My Gilla 头像编辑器保留
+    "rookzo.com",
+    # 2027-01-02 00:07 PST / 16:07 CST 轮 Ignlab 批量新到 36 条
+    # 人工全审补封 14 域：Tapwing 为餐厅 NFC/QR 忠诚度软件服务、
+    # CupomDescontos 为优惠券内容站、SecureBit 为聊天服务、
+    # CNA Exam 为考试练习/指南内容站、RigCare 为车队维护 SaaS、
+    # ArgenFields 为农田地图报告数据平台、Continuity 与
+    # MoveReady 为无浏览器控件的服务演示落地页、Looksmax 为
+    # 人脸打分娱乐测评、Rafter & Bell 为电话筛选服务、
+    # Testward 为须接入 GitHub 的测试影响分析、RTAP 为
+    # Windows 离线转录应用售卖页、SaaSCompass 为软件选型目录、
+    # Sayda 为 AI 接待服务，均非浏览器即用工具
+    "tapwing.ca",
+    "cupomdescontos.com",
+    "securebit.chat",
+    "cnaexampracticetest.com",
+    "rigcare.net",
+    "argenfields.com",
+    "continuity-memory-passport.snellingsdoug.chatgpt.site",
+    "moveready-demo.gigglypuppy256.chatgpt.site",
+    "looksmaxscale.com",
+    "rafterandbell.com",
+    "testward.app",
+    "rtapsoftware.sell.app",
+    "saascompass.si",
+    "sayda.ai",
+    # 2027-01-02 00:07 PST / 16:07 CST 轮新到 5 条人工全审
+    # 补封 4 域：BuffChess 为国际象棋变体纯游戏、Fluid 为
+    # 须装 CLI 经编码智能体使用的云端任务平台、Agent Doctor
+    # 为须 SDK 接入的智能体监控 SaaS（仅注册/登录/文档入口）、
+    # Tailr 为经 MCP 使用的求职自动填写服务（JS 空壳、无浏览器
+    # 工具控件），均非浏览器即用工具；Timbrel 浏览器分轨保留。
+    # 再生时新到 Floodlight 为须下载的桌面文件搜索应用，一并封
+    "floodlight.pro",
+    "buffchess.com",
+    "fluid.sh",
+    "theagentdoctor.com",
+    "tailr-oxzj.onrender.com",
     # 2027-01-01 21:07 PST / 2027-01-02 13:07 CST 轮新到 1 条
     # 人工审补封 1 域：Nytimes.dog 为把新闻首页图片换成狗图
     # 的娱乐新奇站（无输入控件），非浏览器即用工具
@@ -5232,6 +5272,14 @@ BLOCKED_EXACT = {
 # 本身正常，Margeux 工具（margeux.com/studio.html）仍可收，所以只拦
 # 这一条链接，绝不封 margeux.com 整个域名
 BLOCKED_URLS = {
+    # 2027-01-02 00:07 PST / 16:07 CST 轮 Ignlab 批量新到 36 条
+    # 人工全审补封 2 条精确链接：Koban Cloud 为无输入控件的
+    # 产品落地页、Micul Crescător 孵化页无计算控件属指南内容，
+    # 均非浏览器即用工具；所在域名其余页面不封
+    "https://koban.com/product/cloud",
+    "https://koban.com/product/cloud/",
+    "https://miculcrescator.ro/ghid/calculator-si-tabel-de-incubatie",
+    "https://miculcrescator.ro/ghid/calculator-si-tabel-de-incubatie/",
     # 2027-01-01 13:07 PST / 2027-01-02 05:07 CST 轮新到 1 条
     # 人工审补封精确链接：A 90s 16-Bit Arcade Hockey Game
     # 为街机曲棍球纯游戏，按游戏口径一律拦；只拦链接不封域，

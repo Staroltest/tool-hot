@@ -3023,6 +3023,12 @@
     "zh_oneliner": "算清每一单饼干订单的真实成本",
     "zh_title": "BatchQuote 饼干订单成本"
   },
+  "https://batchquote-fdm.quickchannel-6686.chatgpt.site": {
+    "en_oneliner": "Quote FDM print batches from slicer data, even offline",
+    "en_title": "BatchQuote FDM Print Batch Quoting",
+    "zh_oneliner": "用切片数据给 FDM 打印批次报价，断网也能算",
+    "zh_title": "BatchQuote 3D 打印批量报价"
+  },
   "https://batchworks-calculators.vercel.app": {
     "en_oneliner": "Price handmade orders and see how many sales cover a market stall fee",
     "en_title": "Batchworks Maker Calculators",
@@ -3034,6 +3040,12 @@
     "en_title": "Bayainy: The fastest, most accurate way to convert bank statements to Excel",
     "zh_oneliner": "把银行对账单拖进来，一键转成干净整齐的 Excel 表格，省掉逐行复制粘贴的麻烦。",
     "zh_title": "Bayainy：最快最准的银行对账单转 Excel 工具"
+  },
+  "https://bayfold-quote-check.calm-fairy-2750.chatgpt.site": {
+    "en_oneliner": "Compare two apparel factory quotes side by side before placing an order",
+    "en_title": "Bayfold Quote Check",
+    "zh_oneliner": "下单前把两家服装工厂的报价并排比清楚",
+    "zh_title": "Bayfold Quote Check 服装工厂报价对比"
   },
   "https://bazicalculator.net": {
     "en_oneliner": "Get a free BaZi four-pillars chart from your birth time, with forecasts and readings calculated online.",
@@ -3298,6 +3310,12 @@
     "en_title": "Bicycle for Your Mind: Revival of NvALT",
     "zh_oneliner": "一篇讲 NvALT 复活的文章，回顾这款老牌 macOS 效率工具如何被重新带回人们视野。",
     "zh_title": "Bicycle for Your Mind：NvALT 的复兴"
+  },
+  "https://bidtread.palmleavesagency.com": {
+    "en_oneliner": "Compare flooring spec PDFs and flag changes that could alter a bid",
+    "en_title": "BidTread Flooring Spec Comparison",
+    "zh_oneliner": "对比地板规格 PDF，标出可能影响投标价的改动",
+    "zh_title": "BidTread 地板规格对比"
   },
   "https://bifura.ai": {
     "en_oneliner": "Enter your URL for a free Agent Readiness score and see what AI assistants can — and can't — read on your website, starting with the most important fix.",
@@ -4121,6 +4139,12 @@
     "zh_oneliner": "Rust 的日期时间库 Jiff 终于发布 1.0，作者 BurntSushi 长期打磨的时区与日期处理方案至此稳定下来，Rust 开发者可以放心用在生产里了。",
     "zh_title": "Jiff：Rust 的日期时间库发布 1.0"
   },
+  "https://burokado.dev/en/tools/ai-business-audit": {
+    "en_oneliner": "Answer a few questions to find the first workflow worth testing with an AI agent",
+    "en_title": "Burokado AI Business Audit",
+    "zh_oneliner": "填几个问题，找出最值得先拿 AI 智能体试的业务流程",
+    "zh_title": "Burokado AI 业务审计"
+  },
   "https://buropdf.com": {
     "en_oneliner": "Fill in the details to generate tidy PDFs of French receipts, quotes, invoices, and certificates.",
     "en_title": "BuroPDF French Document PDF Generators",
@@ -4355,6 +4379,12 @@
     "zh_oneliner": "用你自己的声音、用对方的语言打电话，跨越语言障碍直接对话。",
     "zh_title": "Echoes：用你自己的声音打越洋电话"
   },
+  "https://callfizz.com": {
+    "en_oneliner": "Call UK and international numbers straight from the browser, no app to install",
+    "en_title": "CallFizz Browser Phone Calls",
+    "zh_oneliner": "直接在浏览器里拨打英国和国际号码，不用装应用",
+    "zh_title": "CallFizz 浏览器打电话"
+  },
   "https://callforme.tel": {
     "en_oneliner": "Hand off phone chores like getting quotes, booking a table or cancelling the gym to an agent that makes the call for you.",
     "en_title": "CallForMe: an agent that makes calls for quotes, bookings and cancellations",
@@ -4588,6 +4618,12 @@
     "en_title": "Show HN: Cashcraft – free precise budgeting without categories",
     "zh_oneliner": "不用给每笔开销贴分类标签，也能把预算算得清清楚楚，而且完全免费。",
     "zh_title": "Show HN：Cashcraft：不用分门别类的免费记账工具"
+  },
+  "https://catalog-relay.pages.dev": {
+    "en_oneliner": "Swap product links across a PDF catalog for a new store without redoing the layout",
+    "en_title": "Catalog Relay Catalog Link Replacement",
+    "zh_oneliner": "换新店时批量改 PDF 产品目录里的链接，不用重排版面",
+    "zh_title": "Catalog Relay 目录链接替换"
   },
   "https://catalog-thread-converter.gratefulcivet9.chatgpt.site": {
     "en_oneliner": "Convert supplier catalogs into Shopify-ready CSV so listing products takes less manual cleanup.",
@@ -5836,6 +5872,12 @@
     "en_title": "Copy That Video",
     "zh_oneliner": "上传一张照片就能复刻 TikTok 上爆火的 AI 视频潮流，换成你当主角，还自带声音。",
     "zh_title": "Copy That Video：用一张照片复刻爆款 AI 视频"
+  },
+  "https://corelyup.com": {
+    "en_oneliner": "Free calculators and converters with no account needed",
+    "en_title": "CorelyUp Calculators and Converters",
+    "zh_oneliner": "免费计算器和转换工具合集，不用开账号",
+    "zh_title": "CorelyUp 计算器与转换器"
   },
   "https://correodesechable.org": {
     "en_oneliner": "A free instant disposable email address with no registration, so your real inbox stays private.",
@@ -11561,6 +11603,12 @@
     "zh_oneliner": "免费的巴基斯坦医学院入学考试备考站，20 套模拟卷、90 份历年真题和分章练习都带答案解析，无需注册就能刷。",
     "zh_title": "Edvo：免费 MDCAT 备考题库"
   },
+  "https://edwtools.com/lab": {
+    "en_oneliner": "Supply chain KPI and planning calculators, no sign-up needed",
+    "en_title": "EDWTools Supply Chain Calculators",
+    "zh_oneliner": "供应链 KPI 与计划类计算器合集，不用注册",
+    "zh_title": "EDWTools 供应链计算器"
+  },
   "https://edx0.dev": {
     "en_oneliner": "Real dev containers in the browser — editor, terminal and AI coding agent included — running Node, Next.js, Python and more with nothing to install.",
     "en_title": "Edx0 — Instant Dev Containers in the Browser",
@@ -13168,6 +13216,12 @@
     "en_title": "Font Generator Pros",
     "zh_oneliner": "输入文字就能预览几十种 Unicode 花体样式，挑中意的复制走，社交资料、昵称立刻有风格。",
     "zh_title": "Font Generator Pros：花体字生成器"
+  },
+  "https://fontivoo.com": {
+    "en_oneliner": "Over a thousand Unicode fancy text styles to generate, copy and paste",
+    "en_title": "Fontivoo Fancy Text Generator",
+    "zh_oneliner": "上千种 Unicode 花体样式，生成后复制粘贴就能用",
+    "zh_title": "Fontivoo 花体字生成器"
   },
   "https://fontkerenpro.com": {
     "en_oneliner": "Generate cool fancy fonts for Instagram, TikTok and gaming nicknames — copy and paste them anywhere.",
@@ -17110,6 +17164,12 @@
     "en_title": "IRMAA Calc 2027: Medicare Surcharge Calculator",
     "zh_oneliner": "免费测算 2027 年 Medicare IRMAA 附加费，带 1 美元悬崖缓冲和 Roth 转换空间提示。",
     "zh_title": "IRMAA Calc 2027：医保附加费计算器"
+  },
+  "https://ironrelay-inventory.netlify.app": {
+    "en_oneliner": "Match stock records to a physical count by SKU and flag what needs a recount",
+    "en_title": "IronRelay Inventory Check",
+    "zh_oneliner": "按 SKU 把账面库存和实盘数对齐，标出要复盘的货",
+    "zh_title": "IronRelay Inventory Check 库存盘点核对"
   },
   "https://isdownnow.com": {
     "en_oneliner": "Check in real time whether a website is down and monitor its uptime live",
@@ -21275,6 +21335,12 @@
     "zh_oneliner": "按每次发薪的周期规划预算，最后只给出一个可花的数字，省去逐笔记账的麻烦",
     "zh_title": "Vitals 按工资周期做预算"
   },
+  "https://mygillapfpmaker.com": {
+    "en_oneliner": "Pose a 3D Gilla avatar, preview the circle crop and save it as a profile picture",
+    "en_title": "My Gilla PFP Maker",
+    "zh_oneliner": "摆好 3D Gilla 形象的姿势，预览圆形裁切后保存成头像",
+    "zh_title": "My Gilla PFP Maker 头像制作"
+  },
   "https://myhn.dev": {
     "en_oneliner": "A fast, modern web reader for Hacker News stories, Ask, Show and comments, with keyboard shortcuts.",
     "en_title": "MHN: A Modern Reader for Hacker News",
@@ -22991,6 +23057,12 @@
     "zh_oneliner": "帮小企业整理客户咨询与预约请求的 AI 前台工作台，问询不再散落各处。",
     "zh_title": "Oxbelle：小企业的 AI 前台"
   },
+  "https://ozsalary.com": {
+    "en_oneliner": "Work out Australian take-home pay and how much tax comes out",
+    "en_title": "OzSalary Australian Salary and Tax Calculator",
+    "zh_oneliner": "算澳大利亚工资到手多少、税扣多少",
+    "zh_title": "OzSalary 澳洲薪资税计算器"
+  },
   "https://p.migdal.pl/kanly": {
     "en_oneliner": "Breaks kanji down by radicals and components, pairs them with mnemonics and spaced repetition, tests your level first and skips what you already know — all 2,136 joyo kanji free.",
     "en_title": "Show HN: Learn Japanese kanji by understanding their parts",
@@ -24353,6 +24425,12 @@
     "zh_oneliner": "免费的园艺、家居项目和财务计算器合集",
     "zh_title": "Plotwise Tools 庭院家居计算器"
   },
+  "https://plrhub.com/tools/bakery-batch-price-calculator": {
+    "en_oneliner": "Price a whole batch of baked goods after labor, sales fees and unsold packs",
+    "en_title": "PLRHub Bakery Batch Price Calculator",
+    "zh_oneliner": "把人工、平台费和卖不掉的份数算进去，给一整批烘焙品定价",
+    "zh_title": "PLRHub 烘焙批量定价计算器"
+  },
   "https://plrs.sh/inbox": {
     "en_oneliner": "Every question your coding agents throw back lands in one inbox with its context, so you can answer them in place instead of hunting across sessions.",
     "en_title": "Polaris Inbox: a decisions inbox for coding agents",
@@ -25330,6 +25408,12 @@
     "en_title": "Quotavani UGC rate calculator",
     "zh_oneliner": "结合市场行情、自身成本与目标利润，为 UGC 品牌合作定价。",
     "zh_title": "Quotavani UGC 报价计算器"
+  },
+  "https://quote-and-margin.web.app/Quote-check.html": {
+    "en_oneliner": "Recheck a wholesale quote after the supplier changes the carton size",
+    "en_title": "Packaging Quote Check",
+    "zh_oneliner": "供应商改了纸箱尺寸后，重新核一遍批发报价还划不划算",
+    "zh_title": "Packaging Quote Check 包装报价核查"
   },
   "https://quote-backwards-calc.pages.dev": {
     "en_oneliner": "Price a freelance project backwards from your target income",
@@ -26812,6 +26896,12 @@
     "en_title": "SaaS Emailer",
     "zh_oneliner": "给 SaaS 产品做的简单邮件营销工具，发营销邮件、管理订阅用户，不用搭复杂的邮件系统。",
     "zh_title": "SaaS Emailer：简单好用的 SaaS 邮件营销"
+  },
+  "https://sadocrypto.com/token-controls": {
+    "en_oneliner": "Check who holds mint and freeze authority on a Solana token without connecting a wallet",
+    "en_title": "Solana Token Controls Inspector",
+    "zh_oneliner": "不连钱包也能查 Solana 代币的增发与冻结权限在谁手里",
+    "zh_title": "Solana Token Controls Inspector 代币权限检查"
   },
   "https://safe-outreach.com": {
     "en_oneliner": "Check in one click whether LinkedIn can detect your Chrome extension, so your account doesn't get flagged before you even send a message.",
@@ -29123,6 +29213,12 @@
     "zh_oneliner": "输入域名，一次查清名下所有主机是否会被 Chrome 2027 年 3 月的 P-256 证书新规拦截。",
     "zh_title": "SSLBoard：查哪些主机将被 Chrome P-256 新规拦截"
   },
+  "https://sssttk.com/tiktok-mp3-downloader": {
+    "en_oneliner": "Paste a TikTok link and get MP3 audio, free with no app to install",
+    "en_title": "TikTok MP3 Downloader",
+    "zh_oneliner": "粘贴 TikTok 链接转成 MP3，免费且不用装应用",
+    "zh_title": "TikTok MP3 Downloader 视频转音频"
+  },
   "https://stackpicked-guides.pages.dev/tools": {
     "en_oneliner": "A row of cost and revenue calculators for courses, email, newsletters and more, handy for doing the maths before choosing tools or setting prices.",
     "en_title": "StackPicked Calculators",
@@ -29843,6 +29939,12 @@
     "zh_oneliner": "加州大学伯克利分校的 SuperMimic 用一个可微世界模型训练人形机器人全身控制，1 张 GPU 训练 3 小时就超过了用 128 张 GPU 练 7 天的 SONIC，还能在真实 Unitree G1 上运行。",
     "zh_title": "SuperMimic：一个可微世界模型训练人形机器人全身控制"
   },
+  "https://supplier-margin-check.adored-isle-0376.chatgpt.site": {
+    "en_oneliner": "See how much gross profit a smaller case quietly eats when the price stays the same",
+    "en_title": "Supplier Margin Check",
+    "zh_oneliner": "整箱变小但总价不变时，看毛利被悄悄吃掉多少",
+    "zh_title": "Supplier Margin Check 供应商毛利核查"
+  },
   "https://surprezo.com": {
     "en_oneliner": "Create a personalized digital gift with photos and a message, shared as a webpage or printable QR card.",
     "en_title": "Surprezo: A Gift QR Code",
@@ -30166,6 +30268,12 @@
     "en_title": "TallCanvas Browser Creation Toolbox",
     "zh_oneliner": "Gridfinity STL、像素画、PNG 转 SVG 等工具都在浏览器里完成",
     "zh_title": "TallCanvas 浏览器创作工具箱"
+  },
+  "https://taller-simple.rymx6.chatgpt.site": {
+    "en_oneliner": "Work out prices, build quotes and keep an eye on sales for makers and small shops",
+    "en_title": "Taller Simple Pricing and Quotes for Small Shops",
+    "zh_oneliner": "给手作人和小店算售价、拼报价单，顺带看销售情况",
+    "zh_title": "Taller Simple 小店定价与报价"
   },
   "https://tallycatalog.com": {
     "en_oneliner": "Look up any company's numbers with their full history and sources — every value traces back to the sentence it came from, with charts and CSVs to quote and reuse.",
@@ -31055,6 +31163,12 @@
     "zh_oneliner": "为 AI 智能体提供临时工作区，并用硬性上限管住花费",
     "zh_title": "Tillpad AI 智能体工作区"
   },
+  "https://timbrel.de/?ref=producthunt": {
+    "en_oneliner": "Upload a song and split it into instrument stems, then solo, loop and slow down your part to practise along",
+    "en_title": "Timbrel Song Stem Practice",
+    "zh_oneliner": "上传一首歌拆成多条乐器轨，独奏、循环、变速跟练自己的声部",
+    "zh_title": "Timbrel 歌曲分轨练习"
+  },
   "https://time.how": {
     "en_oneliner": "Open it and see the live time right now — the most direct way to check the clock.",
     "en_title": "Time.how",
@@ -31402,6 +31516,12 @@
     "en_title": "Salary Calculator Hourly Pay Converter",
     "zh_oneliner": "把时薪换算成周薪、月薪与年薪",
     "zh_title": "时薪换算计算器"
+  },
+  "https://toolmiva.online": {
+    "en_oneliner": "Everyday converters and generators gathered in one place, ready to use",
+    "en_title": "Toolmiva Online Tools Collection",
+    "zh_oneliner": "转换、生成等常用小工具收在一处，打开就能用",
+    "zh_title": "Toolmiva 在线工具合集"
   },
   "https://toolomy.com": {
     "en_oneliner": "A set of free age and date calculators for exact age, reverse birthday lookup and birthday countdowns, all computed locally in your browser with nothing uploaded.",
@@ -34690,6 +34810,12 @@
     "en_title": "Wormhole Transfer: Send Files Peer-to-Peer With a Room Number and Three Words",
     "zh_oneliner": "建一个私人房间，把房间号和三个词的暗号发给对方，两边浏览器连上后就能直接互传文件。",
     "zh_title": "Wormhole Transfer：用房间号加三词暗号点对点传文件"
+  },
+  "https://worthaskingfirst.com/guides/compare-quotes": {
+    "en_oneliner": "Compare two contractor bids with hauling and other easy-to-miss costs included",
+    "en_title": "Worth Asking Contractor Quote Comparison",
+    "zh_oneliner": "把清运等容易漏的费用补齐，再比两份承包商报价",
+    "zh_title": "Worth Asking 承包商报价对比"
   },
   "https://worthmio.com": {
     "en_oneliner": "Enter the price and how you will use it to judge whether a purchase is worth it.",
@@ -39214,6 +39340,12 @@
     "en_title": "YardMath: Home Project Material Calculators",
     "zh_oneliner": "免费算家装要用的材料，混凝土、覆盖物、碎石、地板用量一次算清。",
     "zh_title": "YardMath：家装材料计算器"
+  },
+  "https://yardsift.app": {
+    "en_oneliner": "Free calculators for landscaping and DIY material quantities",
+    "en_title": "YardSift Landscaping Material Calculators",
+    "zh_oneliner": "免费算园林和 DIY 要用的材料量，免得买多买少",
+    "zh_title": "YardSift 园艺材料计算器"
   },
   "https://yavc.app": {
     "en_oneliner": "A tiny desktop that runs in the browser, with small apps in floating windows you can arrange, bookmark, and share.",
