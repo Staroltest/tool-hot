@@ -13445,6 +13445,12 @@
     "zh_oneliner": "FOSDEM 2027 的入选展位名单全部公布，去现场前可以先看看有哪些开源项目值得逛。",
     "zh_title": "FOSDEM 2027 入选展位完整名单"
   },
+  "https://foshanfurniture.app": {
+    "en_oneliner": "Estimate the total landed cost of sourcing furniture from Foshan and benchmark budgets against a neutral sourcing index",
+    "en_title": "Foshan Furniture Landed Cost Calculator",
+    "zh_oneliner": "估算从佛山采购家具的到岸总成本，并用中立采购指数对照做预算规划",
+    "zh_title": "Foshan Furniture 佛山家具落地成本计算器"
+  },
   "https://fosscomics.com/posts/15.%20BSD%20Unix%20Part%205%20-%20The%20Development%20of%20TCP-IP": {
     "en_oneliner": "The latest F/OSS Comics issue tells how TCP/IP came to BSD Unix — an illustrated slice of open-source history.",
     "en_title": "F/OSS Comics #15: BSD Unix, Part 5 – Bringing TCP/IP to BSD",
