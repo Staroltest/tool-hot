@@ -3185,6 +3185,12 @@
     "zh_oneliner": "用保险公司公开的谈判费率估算各健康计划一年的真实花费，选计划前先把账算清楚。",
     "zh_title": "Benefitpredict：按保险公司谈判价估健康计划花费"
   },
+  "https://benwinding.com/mushroom-designer/?v=2&seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&grow=1": {
+    "en_oneliner": "Tweak parameters in your browser to generate mushrooms in all kinds of shapes, handy for inspiration or playful creations.",
+    "en_title": "Mushroom Designer",
+    "zh_oneliner": "在浏览器里调节参数，生成形态各异的蘑菇造型，适合找灵感或做趣味创作。",
+    "zh_title": "Mushroom Designer 蘑菇设计器"
+  },
   "https://berryde.com/projects/satellites": {
     "en_oneliner": "An interactive visualisation of every satellite launched since 1957, built from the GCAT database.",
     "en_title": "Show HN: Every Satellite in Orbit Since 1957",
@@ -13666,6 +13672,12 @@
     "en_title": "FukatSoft",
     "zh_oneliner": "转换、编辑、生成等日常小工具汇在一处，打开浏览器就能用。",
     "zh_title": "FukatSoft 在线工具集"
+  },
+  "https://full-screen.app": {
+    "en_oneliner": "Type text and blow it up full-screen as bold lettering or an LED banner, with wake lock to keep the screen on, handy for holding up a sign.",
+    "en_title": "Fullscreen Text",
+    "zh_oneliner": "输入文字就能全屏放大成醒目大字或 LED 横幅，还能保持屏幕常亮，举牌展示很方便。",
+    "zh_title": "Fullscreen Text 全屏大字工具"
   },
   "https://fullscreenwhite.com": {
     "en_oneliner": "A free fullscreen white screen for testing displays, lighting photos or spotting screen marks — works on phone, computer or TV.",
