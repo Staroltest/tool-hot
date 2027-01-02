@@ -2117,6 +2117,12 @@
     "zh_oneliner": "查七家 AI 助手在回答买家问题时有没有提到你的品牌，顺着引用找到相关的 Reddit 帖子，按你的口吻起草回复，等你点头再发出去。",
     "zh_title": "AppearsIn：AI 回答里的品牌露出监测"
   },
+  "https://appicongenerator.org": {
+    "en_oneliner": "A free in-browser generator for app icons and logos",
+    "en_title": "AppIconGenerator App Icon Generator",
+    "zh_oneliner": "在浏览器里免费生成应用图标与 Logo 的在线生成器",
+    "zh_title": "AppIconGenerator 应用图标生成器"
+  },
   "https://apple-icon-composer.vercel.app": {
     "en_oneliner": "A web recreation of Apple's Icon Composer: stack layers, tune lighting and craft macOS-style app icons right in the browser.",
     "en_title": "Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web",
@@ -30694,6 +30700,12 @@
     "en_title": "TheGeoPot: AI Earth Scanner",
     "zh_oneliner": "对着矿物、硬币、庄稼或植物拍张照，AI 就帮你辨认种类、看健康状况，还能查地质信息，每天免费扫 5 次。",
     "zh_title": "TheGeoPot：AI 地球扫描仪"
+  },
+  "https://theglobalaitimes.com/en/tracker": {
+    "en_oneliner": "A searchable tracker for browsing 321 primary-source AI chip and export-control filings",
+    "en_title": "AI Chip and Export-Control Primary-Source Tracker",
+    "zh_oneliner": "可检索浏览 321 份 AI 芯片与出口管制一手申报文件的数据追踪工具",
+    "zh_title": "AI 芯片与出口管制一手文件追踪器"
   },
   "https://thegoatai.us": {
     "en_oneliner": "A bilingual AI business mentor for entrepreneurs planning their next move.",
