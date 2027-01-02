@@ -299,6 +299,12 @@
     "zh_oneliner": "在浏览器里把歌曲的人声单独分离出来，文件不离开自己的设备，做翻唱和混音素材都方便。",
     "zh_title": "Acapella Extractor 人声提取工具"
   },
+  "https://aceamc.app": {
+    "en_oneliner": "An online practice tool for AMC and other math competitions, letting you drill problems, learn solutions, and build speed at contest pace in the browser",
+    "en_title": "AceAMC Math Competition Practice",
+    "zh_oneliner": "面向 AMC 等数学竞赛的在线练习工具，在浏览器里刷题、学解法并按竞赛节奏提速",
+    "zh_title": "AceAMC 数学竞赛刷题练习"
+  },
   "https://acmeterminal.com": {
     "en_oneliner": "A calm, interactive cyclopedia of knowledge bases, organized across nine domains from language and administration to horticulture and technology.",
     "en_title": "Show HN: Acme Terminal – A calm reference cyclopedia of custom instruments",
@@ -28691,6 +28697,12 @@
     "zh_oneliner": "一个 Mac 菜单栏小应用，专治 Codex 会话太多管不过来，不用再靠通知盯着每个会话的进度。",
     "zh_title": "little-brain：把 Codex 会话放进 Mac 菜单栏"
   },
+  "https://snaipr.com": {
+    "en_oneliner": "Organizes sprawling LLM research into searchable, filterable entries so you can quickly find papers and key points",
+    "en_title": "Snaipr LLM Research Explorer",
+    "zh_oneliner": "把庞杂的 LLM 研究资料整理成可搜索、可筛选的条目，方便快速定位论文与要点",
+    "zh_title": "Snaipr LLM 研究检索整理"
+  },
   "https://snap.brila.ai/?ref=producthunt": {
     "en_oneliner": "Film your shop or studio and say what you do, and Snap turns it into a one-page website people can find in search and AI.",
     "en_title": "Snap by Brila: Film a Video, Get a Website",
@@ -29914,6 +29926,12 @@
     "en_title": "Study in Germany Hub",
     "zh_oneliner": "2377 个德国免费学位项目随便筛，配上 GPA 换算和从申请到签证的七步路线图，留学德国一次讲清。",
     "zh_title": "Study in Germany Hub：德国免费大学选校与 GPA 工具"
+  },
+  "https://stylfa.com/dress-changer": {
+    "en_oneliner": "Upload a photo and use AI to change the outfit, previewing different looks online",
+    "en_title": "Stylfa AI Dress Changer",
+    "zh_oneliner": "上传照片即可用 AI 更换服装造型，在线预览不同穿搭效果",
+    "zh_title": "Stylfa AI 换装工具"
   },
   "https://stylishname-generator.tech": {
     "en_oneliner": "Dress up a plain name with dozens of letter styles and frames, then copy and paste it into games or social profiles.",
