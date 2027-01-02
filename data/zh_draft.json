@@ -12365,6 +12365,12 @@
     "zh_oneliner": "零依赖离线浏览器工具，数据不上传",
     "zh_title": "FairOnce 离线工具箱"
   },
+  "https://faironce.com/app/promptscrub": {
+    "en_oneliner": "Scrub secrets and personal data from text locally in your browser before sharing a prompt, with one-click unmasking when you need the original",
+    "en_title": "PromptScrub Local Secret and PII Scrubber",
+    "zh_oneliner": "在浏览器本地把文本里的密钥和个人信息替换成占位符，分享提示词前先脱敏，需要时一键还原",
+    "zh_title": "PromptScrub 本地密钥与个人信息脱敏"
+  },
   "https://fairwheel.app": {
     "en_oneliner": "Spin a wheel to pick names or settle choices on the spot.",
     "en_title": "FairWheel: spin a wheel to pick names or choices",
