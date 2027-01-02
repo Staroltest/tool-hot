@@ -21935,6 +21935,12 @@
     "zh_oneliner": "一句话简介生成带画面、旁白和字幕的竖屏短视频，不露脸也能做账号。",
     "zh_title": "NoFaceKit：无脸短视频生成器"
   },
+  "https://noirfate.com/?lang=en": {
+    "en_oneliner": "Compute true-solar-time BaZi charts locally in the browser with the VSOP87 ephemeris, plus 3D tarot draws, for anyone who wants to check the chart math themselves",
+    "en_title": "NoirFate Ephemeris, BaZi and Tarot Tool",
+    "zh_oneliner": "在浏览器本地用 VSOP87 星历排真太阳时八字，并提供 3D 塔罗抽牌，适合想自己核对命盘计算过程的人",
+    "zh_title": "NoirFate 星历八字与塔罗工具"
+  },
   "https://noisecleaner.app": {
     "en_oneliner": "Upload audio and strip out background noise for cleaner voices, handy for podcast edits and meeting recordings.",
     "en_title": "Noise Cleaner",
