@@ -175,6 +175,15 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-02 00:37 PST / 16:37 CST 轮 Ignlab 批量新到 36 条
+    # 人工全审补封 4 域：BookedRadar 为 AI 电话接待服务、
+    # IndiaTravelRegister 为商家名录/询价目录、DeskZX 为
+    # 网站目录、Flipick 为企业视频平台落地页（演示/定价信号、
+    # 无可用工具控件），均非浏览器即用工具
+    "bookedradar.com",
+    "indiatravelregister.com",
+    "deskzx.com",
+    "flipick.com",
     # 2027-01-02 00:07 PST / 16:07 CST 轮再生新到 2 条人工审
     # 补封 1 域：Rookzo 为给 Claude/ChatGPT 用的 SEO 与广告
     # 插件服务，非浏览器即用工具；My Gilla 头像编辑器保留
@@ -4644,6 +4653,9 @@ BLOCKED_DOMAINS = {
 }
 # 只拦根域本身（部署子域仍可收，如 *.vercel.app 上的工具）
 BLOCKED_EXACT = {
+    # 2027-01-02 00:37 PST / 16:37 CST 轮新到人工审补封：
+    # Chatbot Release Comparison 为一页式 QA 报告、无工具控件
+    "chatbot-release-comparison.usefulsmallthings.com",
     # 2027-01-01 11:07 PST / 2027-01-02 03:07 CST 轮新到 6 条
     # 人工全审补封：Ultima 1 Multiplayer 为多人纯游戏，
     # Tico 为需下载/安装的自治公司代理服务落地页
