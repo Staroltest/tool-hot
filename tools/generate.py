@@ -175,6 +175,13 @@ def local_name(tag):
 # 域名黑名单：后缀匹配（子域名同样拦截），覆盖文章/博客/新闻/社交/
 # 仓库/视频/目录站与短链
 BLOCKED_DOMAINS = {
+    # 2027-01-02 02:37 PST / 18:37 CST 轮新到 1 条人工审补封
+    # 1 子域：Connect 为面向朋友的小型社交网络服务，无工具
+    # 控件信号，非浏览器即用工具
+    "connect.yunedia.com",
+    # 同轮再生新到 AiBi 人工审补封：带 Android 应用与注册的
+    # 群聊/AI 助手服务（安装与注册信号强），非浏览器即用工具
+    "reson8.life",
     # 2027-01-02 00:37 PST / 16:37 CST 轮 Ignlab 批量新到 36 条
     # 人工全审补封 4 域：BookedRadar 为 AI 电话接待服务、
     # IndiaTravelRegister 为商家名录/询价目录、DeskZX 为
